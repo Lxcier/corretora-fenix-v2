@@ -1,1 +1,53 @@
-aW1wb3J0IHsgdXNlRWZmZWN0LCB1c2VTdGF0ZSB9IGZyb20gInJlYWN0IjsKaW1wb3J0IHsgTGluayB9IGZyb20gIkB0YW5zdGFjay9yZWFjdC1yb3V0ZXIiOwppbXBvcnQgeyBGcmFtZSB9IGZyb20gIkAvY29tcG9uZW50cy9zaXRlL0ZyYW1lIjsKaW1wb3J0IHsgcmVhZExlYWQsIHR5cGUgTGVhZCB9IGZyb20gIkAvbGliL2xlYWRzIjsKaW1wb3J0IHsgUEhPTkVfRElTUExBWSwgd2FMaW5rIH0gZnJvbSAiQC9saWIvY29udGFjdCI7Cgpjb25zdCB0aXRsZXM6IFJlY29yZDxMZWFkWyJmbHV4byJdLCBzdHJpbmc+ID0gewogIGNvbnRhdG86ICJNZW5zYWdlbSBhbm90YWRhIiwKICB2aXNpdGE6ICJWaXNpdGEgcGVkaWRhIiwKICBwcm9wb3N0YTogIlByb3Bvc3RhIG5hIG1lc2EiLAogIGVuY29tZW5kYTogIkVuY29tZW5kYSByZWdpc3RyYWRhIiwKICBzaW11bGFjYW86ICJTaW11bGHDp8OjbyBndWFyZGFkYSIsCn07CgpleHBvcnQgZnVuY3Rpb24gQ29uZmlybVZpZXcoKSB7CiAgY29uc3QgW2xlYWQsIHNldExlYWRdID0gdXNlU3RhdGU8TGVhZCB8IG51bGw+KG51bGwpOwogIHVzZUVmZmVjdCgoKSA9PiB7CiAgICBzZXRMZWFkKHJlYWRMZWFkKCkpOwogIH0sIFtdKTsKCiAgY29uc3QgaGVhZGxpbmUgPSBsZWFkID8gdGl0bGVzW2xlYWQuZmx1eG9dIDogIlJlY2ViaWRvIjsKCiAgcmV0dXJuICgKICAgIDxGcmFtZT4KICAgICAgPG1haW4gY2xhc3NOYW1lPSJteC1hdXRvIGZsZXggbWluLWgtWzcwdmhdIG1heC13LXhsIGZsZXgtY29sIGp1c3RpZnktY2VudGVyIHB4LTQgcHQtMjQgcGItMTYiPgogICAgICAgIDxwIGNsYXNzTmFtZT0idGV4dC1zbSBmb250LXNlbWlib2xkIHRyYWNraW5nLXdpZGVzdCB0ZXh0LWFjY2VudCB1cHBlcmNhc2UiPkNvcnJldG9yYSBGw6puaXg8L3A+CiAgICAgICAgPGgxIGNsYXNzTmFtZT0ibXQtMiBmb250LWRpc3BsYXkgdGV4dC01eGwgZm9udC1zZW1pYm9sZCB0ZXh0LXByaW1hcnkiPntoZWFkbGluZX08L2gxPgogICAgICAgIDxwIGNsYXNzTmFtZT0ibXQtNCB0ZXh0LW11dGVkIj4KICAgICAgICAgIHtsZWFkPy5ub21lID8gYCR7bGVhZC5ub21lfSwgYSBlcXVpcGUgcmV0b3JuYSBlbSBgIDogIkEgZXF1aXBlIHJldG9ybmEgZW0gIn0KICAgICAgICAgIDxzdHJvbmcgY2xhc3NOYW1lPSJ0ZXh0LWluayI+e2xlYWQ/LmNvbnRhdG8gfHwgUEhPTkVfRElTUExBWX08L3N0cm9uZz4gbm8gaG9yw6FyaW8gY29tZXJjaWFsLgogICAgICAgICAgSXN0byBmaWNhIHPDsyBuZXN0ZSBuYXZlZ2Fkb3Ig4oCUIG5hZGEgw6kgcHVibGljYWRvLgogICAgICAgIDwvcD4KICAgICAgICB7bGVhZCAmJiAoCiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibXQtNiByb3VuZGVkLWNhcmQgYm9yZGVyIGJvcmRlci1saW5lIGJnLXN1cmZhY2UgcC01Ij4KICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJmb250LXNlbWlib2xkIj57bGVhZC50aXR1bG99PC9wPgogICAgICAgICAgICA8cCBjbGFzc05hbWU9Im10LTIgdGV4dC1zbSBsZWFkaW5nLXJlbGF4ZWQgdGV4dC1tdXRlZCI+e2xlYWQuZGV0YWxoZX08L3A+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICApfQogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJtdC02IGZsZXggZmxleC13cmFwIGdhcC0zIj4KICAgICAgICAgIDxMaW5rIHRvPSIvIiBjbGFzc05hbWU9ImlubGluZS1mbGV4IGgtMTIgaXRlbXMtY2VudGVyIHJvdW5kZWQteGwgYmctcHJpbWFyeSBweC01IGZvbnQtc2VtaWJvbGQgdGV4dC1vbi1wcmltYXJ5Ij4KICAgICAgICAgICAgVm9sdGFyIGFvIGluw61jaW8KICAgICAgICAgIDwvTGluaz4KICAgICAgICAgIDxhCiAgICAgICAgICAgIGhyZWY9e3dhTGluayhsZWFkID8gYCR7bGVhZC50aXR1bG99LiAke2xlYWQuZGV0YWxoZX1gIDogIk9sw6EsIGFjYWJlaSBkZSBlbnZpYXIgdW0gcGVkaWRvIHBlbG8gc2l0ZS4iKX0KICAgICAgICAgICAgY2xhc3NOYW1lPSJpbmxpbmUtZmxleCBoLTEyIGl0ZW1zLWNlbnRlciByb3VuZGVkLXhsIGJnLWFjY2VudCBweC01IGZvbnQtc2VtaWJvbGQgdGV4dC1pbmsiCiAgICAgICAgICA+CiAgICAgICAgICAgIEFicmlyIFdoYXRzQXBwCiAgICAgICAgICA8L2E+CiAgICAgICAgPC9kaXY+CiAgICAgIDwvbWFpbj4KICAgIDwvRnJhbWU+CiAgKTsKfQo=
+import { useEffect, useState } from "react";
+import { Link } from "@tanstack/react-router";
+import { Frame } from "@/components/site/Frame";
+import { readLead, type Lead } from "@/lib/leads";
+import { PHONE_DISPLAY, waLink } from "@/lib/contact";
+
+const titles: Record<Lead["fluxo"], string> = {
+  contato: "Mensagem anotada",
+  visita: "Visita pedida",
+  proposta: "Proposta na mesa",
+  encomenda: "Encomenda registrada",
+  simulacao: "Simulação guardada",
+};
+
+export function ConfirmView() {
+  const [lead, setLead] = useState<Lead | null>(null);
+  useEffect(() => {
+    setLead(readLead());
+  }, []);
+
+  const headline = lead ? titles[lead.fluxo] : "Recebido";
+
+  return (
+    <Frame>
+      <main className="mx-auto flex min-h-[70vh] max-w-xl flex-col justify-center px-4 pt-24 pb-16">
+        <p className="text-sm font-semibold tracking-widest text-accent uppercase">Corretora Fênix</p>
+        <h1 className="mt-2 font-display text-5xl font-semibold text-primary">{headline}</h1>
+        <p className="mt-4 text-muted">
+          {lead?.nome ? `${lead.nome}, a equipe retorna em ` : "A equipe retorna em "}
+          <strong className="text-ink">{lead?.contato || PHONE_DISPLAY}</strong> no horário comercial.
+          Isto fica só neste navegador — nada é publicado.
+        </p>
+        {lead && (
+          <div className="mt-6 rounded-card border border-line bg-surface p-5">
+            <p className="font-semibold">{lead.titulo}</p>
+            <p className="mt-2 text-sm leading-relaxed text-muted">{lead.detalhe}</p>
+          </div>
+        )}
+        <div className="mt-6 flex flex-wrap gap-3">
+          <Link to="/" className="inline-flex h-12 items-center rounded-xl bg-primary px-5 font-semibold text-on-primary">
+            Voltar ao início
+          </Link>
+          <a
+            href={waLink(lead ? `${lead.titulo}. ${lead.detalhe}` : "Olá, acabei de enviar um pedido pelo site.")}
+            className="inline-flex h-12 items-center rounded-xl bg-accent px-5 font-semibold text-ink"
+          >
+            Abrir WhatsApp
+          </a>
+        </div>
+      </main>
+    </Frame>
+  );
+}

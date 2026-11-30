@@ -1,1 +1,90 @@
-IyEvdXNyL2Jpbi9lbnYgbm9kZQovKioKICogRGVwbG95LXRpbWUgZGF0YWJhc2UgbWlncmF0b3IgKG5vZGUtcG9zdGdyZXMsIGBwZ2ApLgogKgogKiBSdW5zIGR1cmluZyBgbnBtIHJ1biBidWlsZGAg4oCUIG9uIGV2ZXJ5IFZlcmNlbCBkZXBsb3kg4oCUIGFwcGx5aW5nIHBlbmRpbmcgZmlsZXMKICogaW4gLi4vbWlncmF0aW9ucyB0byBEQVRBQkFTRV9VUkwuIEVhY2ggZmlsZSBpcyBhcHBsaWVkIGluIG9uZSB0cmFuc2FjdGlvbiBhbmQKICogcmVjb3JkZWQgaW4gYSBgX21pZ3JhdGlvbnNgIHRhYmxlLCBzbyBpdCBydW5zIG9uY2UgYW5kIGlzIHNhZmUgdG8gcmUtcnVuLgogKgogKiBUaGUgcmVhZCBpcyBub24tcmVjdXJzaXZlLCBzbyB0aGUgb3B0LWluIGF1dGggc2NoZW1hIHVuZGVyIG1pZ3JhdGlvbnMvYXV0aC8KICogaXMgbm90IGFwcGxpZWQgdG8gYW4gYXBwIHRoYXQgbmV2ZXIgYXNrZWQgZm9yIHNpZ24taW4uCiAqCiAqIE5vIERBVEFCQVNFX1VSTCAobG9jYWwgLyBwcmV2aWV3IGJ1aWxkcykgLT4gc2tpcDsgdGhlIFBHTGl0ZSBmYWxsYmFjayBhcHBsaWVzCiAqIHRoZSBzYW1lIGZpbGVzIGF0IHN0YXJ0dXAgaW5zdGVhZCAoc2VlIHNyYy9saWIvZGIudHMpLgogKi8KaW1wb3J0IHsgcmVhZGRpciwgcmVhZEZpbGUgfSBmcm9tICJub2RlOmZzL3Byb21pc2VzIjsKaW1wb3J0IHsgZmlsZVVSTFRvUGF0aCB9IGZyb20gIm5vZGU6dXJsIjsKaW1wb3J0IHsgZGlybmFtZSwgam9pbiB9IGZyb20gIm5vZGU6cGF0aCI7CmltcG9ydCBwZyBmcm9tICJwZyI7CmltcG9ydCB7IHBlbmRpbmdNaWdyYXRpb25zIH0gZnJvbSAiLi9taWdyYXRpb24tcGxhbi5tanMiOwoKY29uc3QgZGF0YWJhc2VVcmwgPSBwcm9jZXNzLmVudi5EQVRBQkFTRV9VUkw7CmlmICghZGF0YWJhc2VVcmwpIHsKICBjb25zb2xlLmxvZygKICAgICJbbWlncmF0ZV0gREFUQUJBU0VfVVJMIG5vdCBzZXQg4oCUIHNraXBwaW5nICh0aGUgUEdMaXRlIGZhbGxiYWNrIG1pZ3JhdGVzIGl0c2VsZikuIiwKICApOwogIHByb2Nlc3MuZXhpdCgwKTsKfQoKY29uc3QgbWlncmF0aW9uc0RpciA9IGpvaW4oZGlybmFtZShmaWxlVVJMVG9QYXRoKGltcG9ydC5tZXRhLnVybCkpLCAiLi4iLCAibWlncmF0aW9ucyIpOwoKYXN5bmMgZnVuY3Rpb24gbWFpbigpIHsKICBsZXQgZW50cmllczsKICB0cnkgewogICAgZW50cmllcyA9IGF3YWl0IHJlYWRkaXIobWlncmF0aW9uc0Rpcik7CiAgfSBjYXRjaCB7CiAgICBjb25zb2xlLmxvZygiW21pZ3JhdGVdIG5vIG1pZ3JhdGlvbnMvIGRpcmVjdG9yeSDigJQgbm90aGluZyB0byBkby4iKTsKICAgIHJldHVybjsKICB9CiAgLy8gQW4gYXBwIHdpdGggbm8gc2NoZW1hIG9mIGl0cyBvd24gbXVzdCBub3QgcGF5IGZvciBhIGRhdGFiYXNlIGNvbm5lY3Rpb24uCiAgaWYgKHBlbmRpbmdNaWdyYXRpb25zKGVudHJpZXMsIFtdKS5sZW5ndGggPT09IDApIHsKICAgIGNvbnNvbGUubG9nKCJbbWlncmF0ZV0gbm8gbWlncmF0aW9ucyDigJQgbm90aGluZyB0byBkby4iKTsKICAgIHJldHVybjsKICB9CgogIGNvbnN0IHBvb2wgPSBuZXcgcGcuUG9vbCh7IGNvbm5lY3Rpb25TdHJpbmc6IGRhdGFiYXNlVXJsLCBtYXg6IDEgfSk7CiAgY29uc3QgY2xpZW50ID0gYXdhaXQgcG9vbC5jb25uZWN0KCk7CiAgdHJ5IHsKICAgIGF3YWl0IGNsaWVudC5xdWVyeSgKICAgICAgIkNSRUFURSBUQUJMRSBJRiBOT1QgRVhJU1RTIF9taWdyYXRpb25zIChuYW1lIFRFWFQgUFJJTUFSWSBLRVksIGFwcGxpZWRfYXQgVElNRVNUQU1QVFogTk9UIE5VTEwgREVGQVVMVCBub3coKSkiLAogICAgKTsKICAgIGNvbnN0IGFwcGxpZWQgPSAoYXdhaXQgY2xpZW50LnF1ZXJ5KCJTRUxFQ1QgbmFtZSBGUk9NIF9taWdyYXRpb25zIikpLnJvd3MubWFwKAogICAgICAocikgPT4gci5uYW1lLAogICAgKTsKCiAgICBsZXQgY291bnQgPSAwOwogICAgZm9yIChjb25zdCB7IG5hbWUgfSBvZiBwZW5kaW5nTWlncmF0aW9ucyhlbnRyaWVzLCBhcHBsaWVkKSkgewogICAgICBjb25zdCB0ZXh0ID0gYXdhaXQgcmVhZEZpbGUoam9pbihtaWdyYXRpb25zRGlyLCBuYW1lKSwgInV0ZjgiKTsKICAgICAgdHJ5IHsKICAgICAgICBhd2FpdCBjbGllbnQucXVlcnkoIkJFR0lOIik7CiAgICAgICAgLy8gcGcncyBzaW1wbGUtcXVlcnkgcHJvdG9jb2wgcnVucyBhIHdob2xlIG11bHRpLXN0YXRlbWVudCBmaWxlIGF0IG9uY2UuCiAgICAgICAgYXdhaXQgY2xpZW50LnF1ZXJ5KHRleHQpOwogICAgICAgIGF3YWl0IGNsaWVudC5xdWVyeSgiSU5TRVJUIElOVE8gX21pZ3JhdGlvbnMgKG5hbWUpIFZBTFVFUyAoJDEpIiwgW25hbWVdKTsKICAgICAgICBhd2FpdCBjbGllbnQucXVlcnkoIkNPTU1JVCIpOwogICAgICB9IGNhdGNoIChlcnIpIHsKICAgICAgICBjb25zb2xlLmVycm9yKGBbbWlncmF0ZV0gZXJyb3IgYXBwbHlpbmcgJHtuYW1lfWApOwogICAgICAgIHRyeSB7CiAgICAgICAgICBhd2FpdCBjbGllbnQucXVlcnkoIlJPTExCQUNLIik7CiAgICAgICAgfSBjYXRjaCB7CiAgICAgICAgICAvLyBST0xMQkFDSyBmYWlscyB3aGVuIHRoZSBjb25uZWN0aW9uIGRpZWQg4oCUIGtlZXAgdGhlIG9yaWdpbmFsIGVycm9yLgogICAgICAgIH0KICAgICAgICB0aHJvdyBlcnI7CiAgICAgIH0KICAgICAgY29uc29sZS5sb2coYFttaWdyYXRlXSBhcHBsaWVkICR7bmFtZX1gKTsKICAgICAgY291bnQgKz0gMTsKICAgIH0KICAgIGNvbnNvbGUubG9nKGNvdW50ID8gYFttaWdyYXRlXSBkb25lIOKAlCAke2NvdW50fSBtaWdyYXRpb24ocykgYXBwbGllZC5gIDogIlttaWdyYXRlXSB1cCB0byBkYXRlLiIpOwogIH0gZmluYWxseSB7CiAgICBjbGllbnQucmVsZWFzZSgpOwogICAgYXdhaXQgcG9vbC5lbmQoKTsKICB9Cn0KCm1haW4oKS5jYXRjaCgoZXJyKSA9PiB7CiAgY29uc29sZS5lcnJvcigiW21pZ3JhdGVdIGZhaWxlZDoiLCBlcnI/Lm1lc3NhZ2UgfHwgZXJyKTsKICAvLyBwZyBlcnJvcnMgY2FycnkgdGhlIGNvbnRleHQgbmVlZGVkIHRvIGRlYnVnIGEgYmFkIFNRTCBmaWxlLgogIGZvciAoY29uc3Qga2V5IG9mIFsiY29kZSIsICJkZXRhaWwiLCAiaGludCIsICJwb3NpdGlvbiIsICJ3aGVyZSJdKSB7CiAgICBpZiAoZXJyPy5ba2V5XSAhPSBudWxsKSBjb25zb2xlLmVycm9yKGBbbWlncmF0ZV0gICAke2tleX06ICR7ZXJyW2tleV19YCk7CiAgfQogIHByb2Nlc3MuZXhpdCgxKTsKfSk7Cg==
+#!/usr/bin/env node
+/**
+ * Deploy-time database migrator (node-postgres, `pg`).
+ *
+ * Runs during `npm run build` — on every Vercel deploy — applying pending files
+ * in ../migrations to DATABASE_URL. Each file is applied in one transaction and
+ * recorded in a `_migrations` table, so it runs once and is safe to re-run.
+ *
+ * The read is non-recursive, so the opt-in auth schema under migrations/auth/
+ * is not applied to an app that never asked for sign-in.
+ *
+ * No DATABASE_URL (local / preview builds) -> skip; the PGLite fallback applies
+ * the same files at startup instead (see src/lib/db.ts).
+ */
+import { readdir, readFile } from "node:fs/promises";
+import { fileURLToPath } from "node:url";
+import { dirname, join } from "node:path";
+import pg from "pg";
+import { pendingMigrations } from "./migration-plan.mjs";
+
+const databaseUrl = process.env.DATABASE_URL;
+if (!databaseUrl) {
+  console.log(
+    "[migrate] DATABASE_URL not set — skipping (the PGLite fallback migrates itself).",
+  );
+  process.exit(0);
+}
+
+const migrationsDir = join(dirname(fileURLToPath(import.meta.url)), "..", "migrations");
+
+async function main() {
+  let entries;
+  try {
+    entries = await readdir(migrationsDir);
+  } catch {
+    console.log("[migrate] no migrations/ directory — nothing to do.");
+    return;
+  }
+  // An app with no schema of its own must not pay for a database connection.
+  if (pendingMigrations(entries, []).length === 0) {
+    console.log("[migrate] no migrations — nothing to do.");
+    return;
+  }
+
+  const pool = new pg.Pool({ connectionString: databaseUrl, max: 1 });
+  const client = await pool.connect();
+  try {
+    await client.query(
+      "CREATE TABLE IF NOT EXISTS _migrations (name TEXT PRIMARY KEY, applied_at TIMESTAMPTZ NOT NULL DEFAULT now())",
+    );
+    const applied = (await client.query("SELECT name FROM _migrations")).rows.map(
+      (r) => r.name,
+    );
+
+    let count = 0;
+    for (const { name } of pendingMigrations(entries, applied)) {
+      const text = await readFile(join(migrationsDir, name), "utf8");
+      try {
+        await client.query("BEGIN");
+        // pg's simple-query protocol runs a whole multi-statement file at once.
+        await client.query(text);
+        await client.query("INSERT INTO _migrations (name) VALUES ($1)", [name]);
+        await client.query("COMMIT");
+      } catch (err) {
+        console.error(`[migrate] error applying ${name}`);
+        try {
+          await client.query("ROLLBACK");
+        } catch {
+          // ROLLBACK fails when the connection died — keep the original error.
+        }
+        throw err;
+      }
+      console.log(`[migrate] applied ${name}`);
+      count += 1;
+    }
+    console.log(count ? `[migrate] done — ${count} migration(s) applied.` : "[migrate] up to date.");
+  } finally {
+    client.release();
+    await pool.end();
+  }
+}
+
+main().catch((err) => {
+  console.error("[migrate] failed:", err?.message || err);
+  // pg errors carry the context needed to debug a bad SQL file.
+  for (const key of ["code", "detail", "hint", "position", "where"]) {
+    if (err?.[key] != null) console.error(`[migrate]   ${key}: ${err[key]}`);
+  }
+  process.exit(1);
+});

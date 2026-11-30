@@ -1,1 +1,14 @@
-aW1wb3J0IHsgY3JlYXRlRmlsZVJvdXRlIH0gZnJvbSAiQHRhbnN0YWNrL3JlYWN0LXJvdXRlciI7CmltcG9ydCB7IERlYWxWaWV3IH0gZnJvbSAiQC9jb21wb25lbnRzL2RlYWwvRGVhbFZpZXciOwoKZXhwb3J0IGNvbnN0IFJvdXRlID0gY3JlYXRlRmlsZVJvdXRlKCIvbmVnb2NpYWNhbyIpKHsKICB2YWxpZGF0ZVNlYXJjaDogKHNlYXJjaDogUmVjb3JkPHN0cmluZywgdW5rbm93bj4pID0+ICh7CiAgICBhdGl2bzogdHlwZW9mIHNlYXJjaC5hdGl2byA9PT0gInN0cmluZyIgPyBzZWFyY2guYXRpdm8gOiB1bmRlZmluZWQsCiAgfSksCiAgY29tcG9uZW50OiBQYWdlLAp9KTsKCmZ1bmN0aW9uIFBhZ2UoKSB7CiAgY29uc3QgeyBhdGl2byB9ID0gUm91dGUudXNlU2VhcmNoKCk7CiAgcmV0dXJuIDxEZWFsVmlldyBhc3NldElkPXthdGl2b30gLz47Cn0K
+import { createFileRoute } from "@tanstack/react-router";
+import { DealView } from "@/components/deal/DealView";
+
+export const Route = createFileRoute("/negociacao")({
+  validateSearch: (search: Record<string, unknown>) => ({
+    ativo: typeof search.ativo === "string" ? search.ativo : undefined,
+  }),
+  component: Page,
+});
+
+function Page() {
+  const { ativo } = Route.useSearch();
+  return <DealView assetId={ativo} />;
+}

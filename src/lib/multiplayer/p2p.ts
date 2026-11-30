@@ -1,1 +1,570 @@
-LyoqCiAqIEZ1bGwtbWVzaCBXZWJSVEMgcm9vbXM6IG9uZSBSVENQZWVyQ29ubmVjdGlvbiBwZXIgcmVtb3RlIHBlZXIsIHNpZ25hbGVkCiAqIHRocm91Z2ggL2FwaS9ydGMgKHNlZSBzaWduYWxpbmcuc2VydmVyLnRzKSwgZ2FtZSBkYXRhIGZsb3dpbmcgZGlyZWN0bHkKICogYnJvd3Nlci10by1icm93c2VyIGFmdGVyd2FyZHMuIENsaWVudC1hdXRob3JpdGF0aXZlIGJ5IGNvbnN0cnVjdGlvbiDigJQgc2VlCiAqIHRoZSBtdWx0aXBsYXllci1wMnAgc2tpbGwgZm9yIHdoZW4gTk9UIHRvIHVzZSB0aGlzLgogKgogKiBOZWdvdGlhdGlvbiBmb2xsb3dzIHRoZSAicGVyZmVjdCBuZWdvdGlhdGlvbiIgcGF0dGVybjogb24gYSBnbGFyZSAoYm90aAogKiBzaWRlcyBvZmZlcmluZyBhdCBvbmNlKSB0aGUgcG9saXRlIHBlZXIg4oCUIHRoZSBsZXhpY29ncmFwaGljYWxseSBzbWFsbGVyIGlkIOKAlAogKiByb2xscyBiYWNrIGFuZCBhY2NlcHRzLCBzbyBwYWlycyBjb252ZXJnZSB3aXRob3V0IHdlZGdpbmcuCiAqLwoKZXhwb3J0IHR5cGUgU2lnbmFsS2luZCA9ICJvZmZlciIgfCAiYW5zd2VyIiB8ICJpY2UiOwoKLyoqCiAqIFdpcmUgY29udHJhY3QgYmV0d2VlbiB0aGlzIGNsaWVudCBhbmQgdGhlIHNpZ25hbGluZyByZWxheSB0aGUgYXBwIHByb3ZpZGVzCiAqIGF0IC9hcGkvcnRjIChzZWUgdGhlIG11bHRpcGxheWVyLXAycCBza2lsbCBmb3IgYSByZWZlcmVuY2UgaW1wbGVtZW50YXRpb24pLgogKiBUaGUgY2xpZW50IG9ubHkgbmVlZHMgdGhlc2Ugc2hhcGVzIOKAlCB0aGUgcmVsYXkncyBzdG9yYWdlIGlzIHRoZSBhcHAncyBjaG9pY2UuCiAqLwpleHBvcnQgaW50ZXJmYWNlIFBlZXJSb3cgewogIGlkOiBzdHJpbmc7CiAgbmFtZTogc3RyaW5nOwp9CmV4cG9ydCBpbnRlcmZhY2UgU2lnbmFsUm93IHsKICBpZDogbnVtYmVyOwogIGZyb206IHN0cmluZzsKICBraW5kOiBTaWduYWxLaW5kOwogIHBheWxvYWQ6IHVua25vd247Cn0KZXhwb3J0IGludGVyZmFjZSBSdGNQb2xsUmVzcG9uc2UgewogIHBlZXJzOiBQZWVyUm93W107CiAgc2lnbmFsczogU2lnbmFsUm93W107Cn0KCmV4cG9ydCBpbnRlcmZhY2UgUGVlckluZm8gewogIGlkOiBzdHJpbmc7CiAgbmFtZTogc3RyaW5nOwogIGNvbm5lY3Rpb25TdGF0ZTogUlRDUGVlckNvbm5lY3Rpb25TdGF0ZTsKICAvKiogU2VsZWN0ZWQgbG9jYWwgSUNFIGNhbmRpZGF0ZSB0eXBlOiBob3N0IHwgc3JmbHggfCBwcmZseCB8IHJlbGF5LiAqLwogIGNhbmRpZGF0ZVR5cGU6IHN0cmluZyB8IG51bGw7CiAgLyoqIERhdGEtY2hhbm5lbCBwaW5nIFJUVCAobXMpLCBtZWFzdXJlZCBldmVyeSAycyBvbmNlIGNvbm5lY3RlZC4gKi8KICBydHRNczogbnVtYmVyIHwgbnVsbDsKfQoKZXhwb3J0IGludGVyZmFjZSBQMlBSb29tT3B0aW9ucyB7CiAgcm9vbTogc3RyaW5nOwogIHNlbGZJZDogc3RyaW5nOwogIG5hbWU/OiBzdHJpbmc7CiAgLyoqIERlZmF1bHRzIHRvIFZJVEVfU1RVTl9VUkxTIChjb21tYS1zZXBhcmF0ZWQpIG9yIEdvb2dsZSBwdWJsaWMgU1RVTi4gKi8KICBpY2VTZXJ2ZXJzPzogUlRDSWNlU2VydmVyW107CiAgb25QZWVyc0NoYW5nZWQ/OiAocGVlcnM6IFBlZXJJbmZvW10pID0+IHZvaWQ7CiAgLyoqIEZpcmVzIGZvciBib3RoIHRoZSB1bnJlbGlhYmxlICJzdGF0ZSIgYW5kIHJlbGlhYmxlICJyZWxpYWJsZSIgY2hhbm5lbHMuICovCiAgb25NZXNzYWdlPzogKGZyb206IHN0cmluZywgZGF0YTogdW5rbm93biwgY2hhbm5lbDogInN0YXRlIiB8ICJyZWxpYWJsZSIpID0+IHZvaWQ7CiAgLyoqIEZpcmVzIG9uY2UsIG9uIHRoZSBmaXJzdCBzdWNjZXNzZnVsIHNpZ25hbGluZyBwb2xsIChyZWdpc3RyYXRpb24pLiAqLwogIG9uQ29ubmVjdGVkPzogKCkgPT4gdm9pZDsKfQoKaW50ZXJmYWNlIFBlZXJTbG90IHsKICBwYzogUlRDUGVlckNvbm5lY3Rpb247CiAgc3RhdGU/OiBSVENEYXRhQ2hhbm5lbDsKICByZWxpYWJsZT86IFJUQ0RhdGFDaGFubmVsOwogIG1ha2luZ09mZmVyOiBib29sZWFuOwogIGlnbm9yZU9mZmVyOiBib29sZWFuOwogIC8qKiBJQ0UgY2FuZGlkYXRlcyB0aGF0IGFycml2ZWQgYmVmb3JlIHRoZSByZW1vdGUgZGVzY3JpcHRpb24gKGJ1ZmZlcmVkKS4gKi8KICBwZW5kaW5nQ2FuZGlkYXRlczogUlRDSWNlQ2FuZGlkYXRlSW5pdFtdOwogIC8qKiBMYXN0IHRpbWUgdGhpcyBwYWlyIG1hZGUgb2JzZXJ2YWJsZSBwcm9ncmVzcyB0b3dhcmQgY29ubmVjdGVkLiAqLwogIGxhc3RQcm9ncmVzc0F0OiBudW1iZXI7CiAgLyoqIFdhdGNoZG9nIHJlY3JlYXRpb25zIChkaWFsZXIpIC8gc3RhbGwgd2luZG93cyAocmVjZWl2ZXIpIHNvIGZhci4gKi8KICByZWNvdmVyeUF0dGVtcHRzOiBudW1iZXI7CiAgLyoqIEdhdmUgdXAgYWZ0ZXIgTUFYX1JFQ09WRVJZX0FUVEVNUFRTIOKAlCBleGNsdWRlZCBmcm9tIGZhc3QtcG9sbCBwcmVzc3VyZS4gKi8KICB0ZXJtaW5hbD86IGJvb2xlYW47CiAgLyoqIE9uZS1zaG90OiBwYyB3YXMgYWxyZWFkeSByZWNyZWF0ZWQgdG8gYWJzb3JiIGEgZmFpbGluZyByZW1vdGUgb2ZmZXIuICovCiAgcmVjcmVhdGVkRm9yT2ZmZXI/OiBib29sZWFuOwogIGluZm86IFBlZXJJbmZvOwogIHBpbmdTZW50QXQ/OiBudW1iZXI7Cn0KCmNvbnN0IEZBU1RfUE9MTF9NUyA9IDQwMDsKY29uc3QgSURMRV9QT0xMX01TID0gMjAwMDsKY29uc3QgUElOR19JTlRFUlZBTF9NUyA9IDIwMDA7CmNvbnN0IFNUQUxMX01TID0gMTBfMDAwOwpjb25zdCBNQVhfUkVDT1ZFUllfQVRURU1QVFMgPSAzOwpjb25zdCBTSUdOQUxfUkVUUllfREVMQVlTX01TID0gWzI1MCwgNzUwXTsKCmV4cG9ydCBmdW5jdGlvbiBkZWZhdWx0SWNlU2VydmVycygpOiBSVENJY2VTZXJ2ZXJbXSB7CiAgY29uc3QgdXJscyA9IChpbXBvcnQubWV0YS5lbnYuVklURV9TVFVOX1VSTFMgYXMgc3RyaW5nIHwgdW5kZWZpbmVkKQogICAgPy5zcGxpdCgiLCIpCiAgICAubWFwKCh1KSA9PiB1LnRyaW0oKSkKICAgIC5maWx0ZXIoQm9vbGVhbik7CiAgLy8gVHdvIGluZGVwZW5kZW50IHByb3ZpZGVyczogSUNFIHF1ZXJpZXMgYWxsIG9mIHRoZW0gaW4gcGFyYWxsZWwgZHVyaW5nCiAgLy8gZ2F0aGVyaW5nLCBzbyBlaXRoZXIgb25lIGJlaW5nIHVucmVhY2hhYmxlIGNvc3RzIG5vdGhpbmcuCiAgcmV0dXJuIFsKICAgIHsKICAgICAgdXJsczogdXJscz8ubGVuZ3RoID8gdXJscyA6IFsic3R1bjpzdHVuLmwuZ29vZ2xlLmNvbToxOTMwMiIsICJzdHVuOnN0dW4uY2xvdWRmbGFyZS5jb206MzQ3OCJdLAogICAgfSwKICBdOwp9CgpleHBvcnQgY2xhc3MgUDJQUm9vbSB7CiAgcHJpdmF0ZSByZWFkb25seSBvcHRzOiBQMlBSb29tT3B0aW9uczsKICBwcml2YXRlIHJlYWRvbmx5IHBlZXJzID0gbmV3IE1hcDxzdHJpbmcsIFBlZXJTbG90PigpOwogIC8qKiBQZXItcmVtb3RlLXBlZXIgc2lnbmFsIGRlbGl2ZXJ5IGNoYWlucyAob3JkZXItcHJlc2VydmluZykuICovCiAgcHJpdmF0ZSByZWFkb25seSBzaWduYWxRdWV1ZXMgPSBuZXcgTWFwPHN0cmluZywgUHJvbWlzZTx2b2lkPj4oKTsKICBwcml2YXRlIGN1cnNvciA9IDA7CiAgcHJpdmF0ZSBwb2xsVGltZXI6IFJldHVyblR5cGU8dHlwZW9mIHNldFRpbWVvdXQ+IHwgbnVsbCA9IG51bGw7CiAgcHJpdmF0ZSBwaW5nVGltZXI6IFJldHVyblR5cGU8dHlwZW9mIHNldEludGVydmFsPiB8IG51bGwgPSBudWxsOwogIHByaXZhdGUgY2xvc2VkID0gZmFsc2U7CiAgcHJpdmF0ZSBldmVyUG9sbGVkID0gZmFsc2U7CiAgcHJpdmF0ZSBsYXN0UGVlcnNGaW5nZXJwcmludCA9ICIiOwoKICBjb25zdHJ1Y3RvcihvcHRzOiBQMlBSb29tT3B0aW9ucykgewogICAgdGhpcy5vcHRzID0gb3B0czsKICB9CgogIC8qKgogICAqIFRoZSBmaXJzdCBwb2xsIElTIHRoZSBqb2luOiBpdCByZWdpc3RlcnMgdGhpcyBwZWVyIGFuZCByZXR1cm5zIHRoZQogICAqIHJvc3Rlci4gQSBmYWlsZWQgZmlyc3QgcG9sbCAoY29sZCBEQiwgb2ZmbGluZSB0YWIpIG11c3Qgbm90IHN0cmFuZCB0aGUKICAgKiByb29tOiB0aGUgbG9vcCBhbmQgdGltZXJzIHN0YXJ0IHJlZ2FyZGxlc3MgYW5kIHRoZSBuZXh0IHBvbGwgcmV0cmllcy4KICAgKi8KICBhc3luYyBqb2luKCk6IFByb21pc2U8dm9pZD4gewogICAgdHJ5IHsKICAgICAgYXdhaXQgdGhpcy5wb2xsT25jZSgpOwogICAgfSBjYXRjaCB7CiAgICAgIC8vIEZpcnN0IHBvbGwgY2FuIGZhaWwgdHJhbnNpZW50bHk7IHRoZSBzY2hlZHVsZWQgbG9vcCBiZWxvdyByZXRyaWVzLgogICAgfQogICAgaWYgKHRoaXMuY2xvc2VkKSByZXR1cm47CiAgICB0aGlzLnNjaGVkdWxlUG9sbCh0aGlzLmFueVBhaXJDb25uZWN0aW5nKCkgPyBGQVNUX1BPTExfTVMgOiBJRExFX1BPTExfTVMpOwogICAgdGhpcy5waW5nVGltZXIgPSBzZXRJbnRlcnZhbCgoKSA9PiB7CiAgICAgIHRoaXMucGluZ0FsbCgpOwogICAgICB0aGlzLndhdGNoZG9nKCk7CiAgICB9LCBQSU5HX0lOVEVSVkFMX01TKTsKICB9CgogIGNsb3NlKCk6IHZvaWQgewogICAgdGhpcy5jbG9zZWQgPSB0cnVlOwogICAgaWYgKHRoaXMucG9sbFRpbWVyKSBjbGVhclRpbWVvdXQodGhpcy5wb2xsVGltZXIpOwogICAgaWYgKHRoaXMucGluZ1RpbWVyKSBjbGVhckludGVydmFsKHRoaXMucGluZ1RpbWVyKTsKICAgIGZvciAoY29uc3Qgc2xvdCBvZiB0aGlzLnBlZXJzLnZhbHVlcygpKSBzbG90LnBjLmNsb3NlKCk7CiAgICB0aGlzLnBlZXJzLmNsZWFyKCk7CiAgICAvLyBMZWF2aW5nIHRoZSByb3N0ZXIgaXMgdGhlIHRlYXJkb3duIGJyb2FkY2FzdDogZXZlcnlvbmUncyBuZXh0IHBvbGwKICAgIC8vIGRyb3BzIHRoaXMgcGVlciBhbmQgY2xvc2VzIHRoZWlyIHNpZGUgb2YgdGhlIHBhaXIuCiAgICB2b2lkIGZldGNoKCIvYXBpL3J0YyIsIHsKICAgICAgbWV0aG9kOiAiUE9TVCIsCiAgICAgIGhlYWRlcnM6IHsgImNvbnRlbnQtdHlwZSI6ICJhcHBsaWNhdGlvbi9qc29uIiB9LAogICAgICBib2R5OiBKU09OLnN0cmluZ2lmeSh7IG9wOiAibGVhdmUiLCByb29tOiB0aGlzLm9wdHMucm9vbSwgcGVlcjogdGhpcy5vcHRzLnNlbGZJZCB9KSwKICAgICAga2VlcGFsaXZlOiB0cnVlLAogICAgfSkuY2F0Y2goKCkgPT4ge30pOwogIH0KCiAgLyoqIFNlbmQgb24gdGhlIHVucmVsaWFibGUgZ2FtZS1zdGF0ZSBjaGFubmVsIChkcm9wcyBzdGFsZSBwYWNrZXRzKS4gKi8KICBicm9hZGNhc3QoZGF0YTogdW5rbm93bik6IHZvaWQgewogICAgY29uc3Qgd2lyZSA9IEpTT04uc3RyaW5naWZ5KHsgdDogImQiLCBkOiBkYXRhIH0pOwogICAgZm9yIChjb25zdCBzbG90IG9mIHRoaXMucGVlcnMudmFsdWVzKCkpIHsKICAgICAgaWYgKHNsb3Quc3RhdGU/LnJlYWR5U3RhdGUgPT09ICJvcGVuIikgc2xvdC5zdGF0ZS5zZW5kKHdpcmUpOwogICAgfQogIH0KCiAgLyoqIFNlbmQgcmVsaWFibHkgKG9yZGVyZWQpIHRvIG9uZSBwZWVyLCBvciB0byBhbGwgd2hlbiBwZWVySWQgaXMgb21pdHRlZC4gKi8KICBzZW5kKGRhdGE6IHVua25vd24sIHBlZXJJZD86IHN0cmluZyk6IHZvaWQgewogICAgY29uc3Qgd2lyZSA9IEpTT04uc3RyaW5naWZ5KHsgdDogImQiLCBkOiBkYXRhIH0pOwogICAgY29uc3QgdGFyZ2V0cyA9IHBlZXJJZCA/IFt0aGlzLnBlZXJzLmdldChwZWVySWQpXSA6IFsuLi50aGlzLnBlZXJzLnZhbHVlcygpXTsKICAgIGZvciAoY29uc3Qgc2xvdCBvZiB0YXJnZXRzKSB7CiAgICAgIGlmIChzbG90Py5yZWxpYWJsZT8ucmVhZHlTdGF0ZSA9PT0gIm9wZW4iKSBzbG90LnJlbGlhYmxlLnNlbmQod2lyZSk7CiAgICB9CiAgfQoKICBwZWVyTGlzdCgpOiBQZWVySW5mb1tdIHsKICAgIHJldHVybiBbLi4udGhpcy5wZWVycy52YWx1ZXMoKV0ubWFwKChzKSA9PiAoeyAuLi5zLmluZm8gfSkpOwogIH0KCiAgLy8g4pSA4pSAIHNpZ25hbGluZyBsb29wIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAoKICBwcml2YXRlIHNjaGVkdWxlUG9sbChkZWxheTogbnVtYmVyKTogdm9pZCB7CiAgICBpZiAodGhpcy5jbG9zZWQpIHJldHVybjsKICAgIGlmICh0aGlzLnBvbGxUaW1lcikgY2xlYXJUaW1lb3V0KHRoaXMucG9sbFRpbWVyKTsKICAgIHRoaXMucG9sbFRpbWVyID0gc2V0VGltZW91dCgoKSA9PiB2b2lkIHRoaXMucG9sbCgpLCBkZWxheSk7CiAgfQoKICBwcml2YXRlIGFueVBhaXJDb25uZWN0aW5nKCk6IGJvb2xlYW4gewogICAgZm9yIChjb25zdCBzIG9mIHRoaXMucGVlcnMudmFsdWVzKCkpIHsKICAgICAgLy8gVGVybWluYWwgcGFpcnMgKE5BVC1ibG9ja2VkIGFmdGVyIGFsbCByZWNvdmVyeSBhdHRlbXB0cykgbXVzdCBub3QgcGluCiAgICAgIC8vIHRoZSBzZXNzaW9uIGF0IHRoZSA0MDBtcyBmYXN0LXBvbGwgcmF0ZS4KICAgICAgaWYgKHMudGVybWluYWwpIGNvbnRpbnVlOwogICAgICBpZiAocy5pbmZvLmNvbm5lY3Rpb25TdGF0ZSAhPT0gImNvbm5lY3RlZCIpIHJldHVybiB0cnVlOwogICAgfQogICAgcmV0dXJuIGZhbHNlOwogIH0KCiAgcHJpdmF0ZSBhc3luYyBwb2xsT25jZSgpOiBQcm9taXNlPHZvaWQ+IHsKICAgIGNvbnN0IHBhcmFtcyA9IG5ldyBVUkxTZWFyY2hQYXJhbXMoewogICAgICByb29tOiB0aGlzLm9wdHMucm9vbSwKICAgICAgcGVlcjogdGhpcy5vcHRzLnNlbGZJZCwKICAgICAgbmFtZTogdGhpcy5vcHRzLm5hbWUgPz8gIiIsCiAgICAgIHNpbmNlOiBTdHJpbmcodGhpcy5jdXJzb3IpLAogICAgfSk7CiAgICBjb25zdCByZXMgPSBhd2FpdCBmZXRjaChgL2FwaS9ydGM/JHtwYXJhbXN9YCk7CiAgICBpZiAodGhpcy5jbG9zZWQpIHJldHVybjsKICAgIGlmICghcmVzLm9rKSB0aHJvdyBuZXcgRXJyb3IoYHNpZ25hbGluZyBwb2xsIGZhaWxlZDogJHtyZXMuc3RhdHVzfWApOwogICAgY29uc3QgYm9keSA9IChhd2FpdCByZXMuanNvbigpKSBhcyBSdGNQb2xsUmVzcG9uc2U7CiAgICBpZiAodGhpcy5jbG9zZWQpIHJldHVybjsKICAgIGlmICghdGhpcy5ldmVyUG9sbGVkKSB7CiAgICAgIHRoaXMuZXZlclBvbGxlZCA9IHRydWU7CiAgICAgIHRoaXMub3B0cy5vbkNvbm5lY3RlZD8uKCk7CiAgICB9CiAgICB0aGlzLnJlY29uY2lsZVJvc3Rlcihib2R5LnBlZXJzKTsKICAgIGNvbnN0IHJvc3RlciA9IG5ldyBTZXQoYm9keS5wZWVycy5tYXAoKHApID0+IHAuaWQpKTsKICAgIGZvciAoY29uc3Qgc2lnIG9mIGJvZHkuc2lnbmFscykgewogICAgICB0aGlzLmN1cnNvciA9IE1hdGgubWF4KHRoaXMuY3Vyc29yLCBzaWcuaWQpOwogICAgICBhd2FpdCB0aGlzLm9uU2lnbmFsKHNpZy5mcm9tLCBzaWcua2luZCwgc2lnLnBheWxvYWQsIHJvc3Rlcik7CiAgICAgIGlmICh0aGlzLmNsb3NlZCkgcmV0dXJuOwogICAgfQogIH0KCiAgcHJpdmF0ZSBhc3luYyBwb2xsKCk6IFByb21pc2U8dm9pZD4gewogICAgaWYgKHRoaXMuY2xvc2VkKSByZXR1cm47CiAgICB0cnkgewogICAgICBhd2FpdCB0aGlzLnBvbGxPbmNlKCk7CiAgICB9IGNhdGNoIHsKICAgICAgLy8gVHJhbnNpZW50IHBvbGwgZmFpbHVyZXMgYXJlIGV4cGVjdGVkICh0YWIgc2xlZXAsIGRlcGxveSByb2xsKTsgcmV0cnkuCiAgICB9CiAgICB0aGlzLnNjaGVkdWxlUG9sbCh0aGlzLmFueVBhaXJDb25uZWN0aW5nKCkgPyBGQVNUX1BPTExfTVMgOiBJRExFX1BPTExfTVMpOwogIH0KCiAgcHJpdmF0ZSByZWNvbmNpbGVSb3N0ZXIocGVlcnM6IHsgaWQ6IHN0cmluZzsgbmFtZTogc3RyaW5nIH1bXSk6IHZvaWQgewogICAgY29uc3QgYWxpdmUgPSBuZXcgU2V0KHBlZXJzLm1hcCgocCkgPT4gcC5pZCkpOwogICAgZm9yIChjb25zdCBwIG9mIHBlZXJzKSB7CiAgICAgIGlmIChwLmlkID09PSB0aGlzLm9wdHMuc2VsZklkKSBjb250aW51ZTsKICAgICAgY29uc3QgZXhpc3RpbmcgPSB0aGlzLnBlZXJzLmdldChwLmlkKTsKICAgICAgaWYgKGV4aXN0aW5nKSB7CiAgICAgICAgZXhpc3RpbmcuaW5mby5uYW1lID0gcC5uYW1lOwogICAgICB9IGVsc2UgewogICAgICAgIC8vIEV4YWN0bHkgb25lIHNpZGUgZGlhbHMgZWFjaCBwYWlyOyB0aGUgb3RoZXIgd2FpdHMgZm9yIHRoZSBvZmZlci4KICAgICAgICB0aGlzLmNvbm5lY3RUbyhwLmlkLCBwLm5hbWUsIHRoaXMub3B0cy5zZWxmSWQgPiBwLmlkKTsKICAgICAgfQogICAgfQogICAgZm9yIChjb25zdCBbaWQsIHNsb3RdIG9mIHRoaXMucGVlcnMpIHsKICAgICAgaWYgKCFhbGl2ZS5oYXMoaWQpKSB7CiAgICAgICAgc2xvdC5wYy5jbG9zZSgpOwogICAgICAgIHRoaXMucGVlcnMuZGVsZXRlKGlkKTsKICAgICAgfQogICAgfQogICAgdGhpcy5lbWl0UGVlcnMoKTsKICB9CgogIC8vIOKUgOKUgCBwZXItcGFpciBjb25uZWN0aW9uIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAoKICBwcml2YXRlIGNvbm5lY3RUbyhwZWVySWQ6IHN0cmluZywgbmFtZTogc3RyaW5nLCBpbml0aWF0b3I6IGJvb2xlYW4pOiBQZWVyU2xvdCB8IG51bGwgewogICAgaWYgKHRoaXMuY2xvc2VkKSByZXR1cm4gbnVsbDsKICAgIGNvbnN0IHBjID0gbmV3IFJUQ1BlZXJDb25uZWN0aW9uKHsKICAgICAgaWNlU2VydmVyczogdGhpcy5vcHRzLmljZVNlcnZlcnMgPz8gZGVmYXVsdEljZVNlcnZlcnMoKSwKICAgIH0pOwogICAgY29uc3Qgc2xvdDogUGVlclNsb3QgPSB7CiAgICAgIHBjLAogICAgICBtYWtpbmdPZmZlcjogZmFsc2UsCiAgICAgIGlnbm9yZU9mZmVyOiBmYWxzZSwKICAgICAgcGVuZGluZ0NhbmRpZGF0ZXM6IFtdLAogICAgICBsYXN0UHJvZ3Jlc3NBdDogRGF0ZS5ub3coKSwKICAgICAgcmVjb3ZlcnlBdHRlbXB0czogMCwKICAgICAgaW5mbzogewogICAgICAgIGlkOiBwZWVySWQsCiAgICAgICAgbmFtZSwKICAgICAgICBjb25uZWN0aW9uU3RhdGU6IHBjLmNvbm5lY3Rpb25TdGF0ZSwKICAgICAgICBjYW5kaWRhdGVUeXBlOiBudWxsLAogICAgICAgIHJ0dE1zOiBudWxsLAogICAgICB9LAogICAgfTsKICAgIHRoaXMucGVlcnMuc2V0KHBlZXJJZCwgc2xvdCk7CgogICAgcGMub25pY2VjYW5kaWRhdGUgPSAoZSkgPT4gewogICAgICBpZiAoZS5jYW5kaWRhdGUpIHZvaWQgdGhpcy5zZW5kU2lnbmFsKHBlZXJJZCwgImljZSIsIGUuY2FuZGlkYXRlLnRvSlNPTigpKTsKICAgIH07CiAgICBwYy5vbmNvbm5lY3Rpb25zdGF0ZWNoYW5nZSA9ICgpID0+IHsKICAgICAgc2xvdC5pbmZvLmNvbm5lY3Rpb25TdGF0ZSA9IHBjLmNvbm5lY3Rpb25TdGF0ZTsKICAgICAgaWYgKHBjLmNvbm5lY3Rpb25TdGF0ZSA9PT0gImNvbm5lY3RpbmciIHx8IHBjLmNvbm5lY3Rpb25TdGF0ZSA9PT0gImNvbm5lY3RlZCIpIHsKICAgICAgICBzbG90Lmxhc3RQcm9ncmVzc0F0ID0gRGF0ZS5ub3coKTsKICAgICAgfQogICAgICBpZiAocGMuY29ubmVjdGlvblN0YXRlID09PSAiY29ubmVjdGVkIikgewogICAgICAgIHNsb3QucmVjb3ZlcnlBdHRlbXB0cyA9IDA7CiAgICAgICAgc2xvdC50ZXJtaW5hbCA9IGZhbHNlOwogICAgICAgIHZvaWQgdGhpcy5yZWFkQ2FuZGlkYXRlVHlwZShzbG90KTsKICAgICAgfQogICAgICB0aGlzLmVtaXRQZWVycygpOwogICAgICBpZiAocGMuY29ubmVjdGlvblN0YXRlID09PSAiZmFpbGVkIikgewogICAgICAgIC8vIFJlZmlyZXMgbmVnb3RpYXRpb25uZWVkZWQg4oaSIGEgZnJlc2ggb2ZmZXIgdGhyb3VnaCBzaWduYWxpbmcsIHNvIGEKICAgICAgICAvLyBsb3N0IG9mZmVyIG9yIGRlYWQgcGF0aCBjYW5ub3Qgd2VkZ2UgdGhlIHBhaXIgKGdsYXJlLXNhZmUpLgogICAgICAgIHBjLnJlc3RhcnRJY2UoKTsKICAgICAgfQogICAgICBpZiAocGMuY29ubmVjdGlvblN0YXRlID09PSAiZmFpbGVkIiB8fCBwYy5jb25uZWN0aW9uU3RhdGUgPT09ICJkaXNjb25uZWN0ZWQiKSB7CiAgICAgICAgdGhpcy5zY2hlZHVsZVBvbGwoRkFTVF9QT0xMX01TKTsKICAgICAgfQogICAgfTsKICAgIHBjLm9ubmVnb3RpYXRpb25uZWVkZWQgPSBhc3luYyAoKSA9PiB7CiAgICAgIHRyeSB7CiAgICAgICAgc2xvdC5tYWtpbmdPZmZlciA9IHRydWU7CiAgICAgICAgYXdhaXQgcGMuc2V0TG9jYWxEZXNjcmlwdGlvbigpOwogICAgICAgIGF3YWl0IHRoaXMuc2VuZFNpZ25hbChwZWVySWQsICJvZmZlciIsIHBjLmxvY2FsRGVzY3JpcHRpb24hLnRvSlNPTigpKTsKICAgICAgfSBjYXRjaCB7CiAgICAgICAgLy8gQSBmYWlsZWQgb2ZmZXIgaXMgcmV0cmllZCBvbiB0aGUgbmV4dCBuZWdvdGlhdGlvbm5lZWRlZC4KICAgICAgfSBmaW5hbGx5IHsKICAgICAgICBzbG90Lm1ha2luZ09mZmVyID0gZmFsc2U7CiAgICAgIH0KICAgIH07CiAgICBwYy5vbmRhdGFjaGFubmVsID0gKGUpID0+IHRoaXMuYXR0YWNoQ2hhbm5lbChzbG90LCBlLmNoYW5uZWwpOwoKICAgIGlmIChpbml0aWF0b3IpIHsKICAgICAgLy8gQ3JlYXRpbmcgdGhlIGNoYW5uZWxzIHRyaWdnZXJzIG5lZ290aWF0aW9ubmVlZGVkIOKGkiB0aGUgb2ZmZXIuCiAgICAgIHRoaXMuYXR0YWNoQ2hhbm5lbCgKICAgICAgICBzbG90LAogICAgICAgIHBjLmNyZWF0ZURhdGFDaGFubmVsKCJzdGF0ZSIsIHsgb3JkZXJlZDogZmFsc2UsIG1heFJldHJhbnNtaXRzOiAwIH0pLAogICAgICApOwogICAgICB0aGlzLmF0dGFjaENoYW5uZWwoc2xvdCwgcGMuY3JlYXRlRGF0YUNoYW5uZWwoInJlbGlhYmxlIiwgeyBvcmRlcmVkOiB0cnVlIH0pKTsKICAgIH0KICAgIHJldHVybiBzbG90OwogIH0KCiAgcHJpdmF0ZSBhdHRhY2hDaGFubmVsKHNsb3Q6IFBlZXJTbG90LCBjaGFubmVsOiBSVENEYXRhQ2hhbm5lbCk6IHZvaWQgewogICAgaWYgKGNoYW5uZWwubGFiZWwgPT09ICJzdGF0ZSIpIHNsb3Quc3RhdGUgPSBjaGFubmVsOwogICAgZWxzZSBzbG90LnJlbGlhYmxlID0gY2hhbm5lbDsKICAgIGNoYW5uZWwub25vcGVuID0gKCkgPT4gewogICAgICBzbG90Lmxhc3RQcm9ncmVzc0F0ID0gRGF0ZS5ub3coKTsKICAgIH07CiAgICBjaGFubmVsLm9ubWVzc2FnZSA9IChlKSA9PiB7CiAgICAgIGxldCBtc2c6IHsgdDogc3RyaW5nOyBkPzogdW5rbm93biB9OwogICAgICB0cnkgewogICAgICAgIG1zZyA9IEpTT04ucGFyc2UoZS5kYXRhIGFzIHN0cmluZykgYXMgeyB0OiBzdHJpbmc7IGQ/OiB1bmtub3duIH07CiAgICAgIH0gY2F0Y2ggewogICAgICAgIHJldHVybjsKICAgICAgfQogICAgICBpZiAobXNnLnQgPT09ICJwaW5nIikgewogICAgICAgIGlmIChzbG90LnN0YXRlPy5yZWFkeVN0YXRlID09PSAib3BlbiIpIHsKICAgICAgICAgIHNsb3Quc3RhdGUuc2VuZChKU09OLnN0cmluZ2lmeSh7IHQ6ICJwb25nIiB9KSk7CiAgICAgICAgfQogICAgICB9IGVsc2UgaWYgKG1zZy50ID09PSAicG9uZyIpIHsKICAgICAgICBpZiAoc2xvdC5waW5nU2VudEF0KSB7CiAgICAgICAgICBzbG90LmluZm8ucnR0TXMgPSBNYXRoLnJvdW5kKHBlcmZvcm1hbmNlLm5vdygpIC0gc2xvdC5waW5nU2VudEF0KTsKICAgICAgICAgIHNsb3QucGluZ1NlbnRBdCA9IHVuZGVmaW5lZDsKICAgICAgICAgIHRoaXMuZW1pdFBlZXJzKCk7CiAgICAgICAgfQogICAgICB9IGVsc2UgewogICAgICAgIHRoaXMub3B0cy5vbk1lc3NhZ2U/LigKICAgICAgICAgIHNsb3QuaW5mby5pZCwKICAgICAgICAgIG1zZy5kLAogICAgICAgICAgY2hhbm5lbC5sYWJlbCA9PT0gInN0YXRlIiA/ICJzdGF0ZSIgOiAicmVsaWFibGUiLAogICAgICAgICk7CiAgICAgIH0KICAgIH07CiAgfQoKICAvKiogQXBwbHkgYnVmZmVyZWQgSUNFIGNhbmRpZGF0ZXMgb25jZSBhIHJlbW90ZSBkZXNjcmlwdGlvbiBpcyBpbiBwbGFjZS4gKi8KICBwcml2YXRlIGFzeW5jIGZsdXNoUGVuZGluZ0NhbmRpZGF0ZXMoc2xvdDogUGVlclNsb3QpOiBQcm9taXNlPHZvaWQ+IHsKICAgIHdoaWxlIChzbG90LnBlbmRpbmdDYW5kaWRhdGVzLmxlbmd0aCA+IDApIHsKICAgICAgY29uc3QgY2FuZGlkYXRlID0gc2xvdC5wZW5kaW5nQ2FuZGlkYXRlcy5zaGlmdCgpITsKICAgICAgdHJ5IHsKICAgICAgICBhd2FpdCBzbG90LnBjLmFkZEljZUNhbmRpZGF0ZShjYW5kaWRhdGUpOwogICAgICB9IGNhdGNoIChlcnIpIHsKICAgICAgICBpZiAoIXNsb3QuaWdub3JlT2ZmZXIpIGNvbnNvbGUud2FybigiW3AycF0gYWRkSWNlQ2FuZGlkYXRlIGZhaWxlZDoiLCBlcnIpOwogICAgICB9CiAgICAgIGlmICh0aGlzLmNsb3NlZCkgcmV0dXJuOwogICAgfQogIH0KCiAgcHJpdmF0ZSBhc3luYyBvblNpZ25hbCgKICAgIGZyb206IHN0cmluZywKICAgIGtpbmQ6IFNpZ25hbEtpbmQsCiAgICBwYXlsb2FkOiB1bmtub3duLAogICAgcm9zdGVyOiBTZXQ8c3RyaW5nPiwKICApOiBQcm9taXNlPHZvaWQ+IHsKICAgIGlmICh0aGlzLmNsb3NlZCkgcmV0dXJuOwogICAgbGV0IHNsb3QgPSB0aGlzLnBlZXJzLmdldChmcm9tKTsKICAgIGlmICghc2xvdCkgewogICAgICAvLyBOZXcgcGVlcnMgZGlhbCB1cyBpbiB0aGUgc2FtZSBwb2xsIHRoYXQgYWRkcyB0aGVtIHRvIHRoZSByb3N0ZXIuCiAgICAgIC8vIFNpZ25hbHMgb3V0bGl2ZSBtZW1iZXJzaGlwLCBzbyBkcm9wIHNlbmRlcnMgdGhlIHJvc3RlciBkb2Vzbid0IHZvdWNoIGZvci4KICAgICAgaWYgKCFyb3N0ZXIuaGFzKGZyb20pKSByZXR1cm47CiAgICAgIGNvbnN0IGNyZWF0ZWQgPSB0aGlzLmNvbm5lY3RUbyhmcm9tLCAiIiwgZmFsc2UpOwogICAgICBpZiAoIWNyZWF0ZWQpIHJldHVybjsKICAgICAgc2xvdCA9IGNyZWF0ZWQ7CiAgICB9CiAgICBjb25zdCBwb2xpdGUgPSB0aGlzLm9wdHMuc2VsZklkIDwgZnJvbTsKCiAgICB0cnkgewogICAgICBpZiAoa2luZCA9PT0gIm9mZmVyIiB8fCBraW5kID09PSAiYW5zd2VyIikgewogICAgICAgIGNvbnN0IGRlc2NyaXB0aW9uID0gcGF5bG9hZCBhcyBSVENTZXNzaW9uRGVzY3JpcHRpb25Jbml0OwogICAgICAgIGNvbnN0IGNvbGxpc2lvbiA9CiAgICAgICAgICBraW5kID09PSAib2ZmZXIiICYmIChzbG90Lm1ha2luZ09mZmVyIHx8IHNsb3QucGMuc2lnbmFsaW5nU3RhdGUgIT09ICJzdGFibGUiKTsKICAgICAgICBzbG90Lmlnbm9yZU9mZmVyID0gIXBvbGl0ZSAmJiBjb2xsaXNpb247CiAgICAgICAgaWYgKHNsb3QuaWdub3JlT2ZmZXIpIHJldHVybjsKICAgICAgICB0cnkgewogICAgICAgICAgYXdhaXQgc2xvdC5wYy5zZXRSZW1vdGVEZXNjcmlwdGlvbihkZXNjcmlwdGlvbik7IC8vIGltcGxpY2l0IHJvbGxiYWNrIHdoZW4gcG9saXRlCiAgICAgICAgfSBjYXRjaCAoZXJyKSB7CiAgICAgICAgICAvLyBBIHBjIHJlc3VtZWQgZnJvbSBzdXNwZW5kIGNhbiBiZSB1bmFibGUgdG8gdGFrZSBhbnkgbmV3IHJlbW90ZQogICAgICAgICAgLy8gb2ZmZXIgKHN0YWxlIERUTFMgZmluZ2VycHJpbnQpLiBSZWJ1aWxkIHRoZSBwYWlyIG9uY2UgYW5kIGFwcGx5CiAgICAgICAgICAvLyB0aGUgc2FtZSBvZmZlciB0byB0aGUgZnJlc2ggcGMgYmVmb3JlIGdpdmluZyB1cC4KICAgICAgICAgIGlmIChraW5kICE9PSAib2ZmZXIiIHx8IHNsb3QucmVjcmVhdGVkRm9yT2ZmZXIpIHRocm93IGVycjsKICAgICAgICAgIGNvbnN0IGF0dGVtcHRzID0gc2xvdC5yZWNvdmVyeUF0dGVtcHRzOwogICAgICAgICAgY29uc3QgbmFtZSA9IHNsb3QuaW5mby5uYW1lOwogICAgICAgICAgc2xvdC5wYy5jbG9zZSgpOwogICAgICAgICAgdGhpcy5wZWVycy5kZWxldGUoZnJvbSk7CiAgICAgICAgICBjb25zdCBmcmVzaCA9IHRoaXMuY29ubmVjdFRvKGZyb20sIG5hbWUsIGZhbHNlKTsKICAgICAgICAgIGlmICghZnJlc2gpIHJldHVybjsKICAgICAgICAgIGZyZXNoLnJlY292ZXJ5QXR0ZW1wdHMgPSBhdHRlbXB0czsKICAgICAgICAgIGZyZXNoLnJlY3JlYXRlZEZvck9mZmVyID0gdHJ1ZTsKICAgICAgICAgIHNsb3QgPSBmcmVzaDsKICAgICAgICAgIGF3YWl0IHNsb3QucGMuc2V0UmVtb3RlRGVzY3JpcHRpb24oZGVzY3JpcHRpb24pOwogICAgICAgIH0KICAgICAgICBpZiAodGhpcy5jbG9zZWQpIHJldHVybjsKICAgICAgICBhd2FpdCB0aGlzLmZsdXNoUGVuZGluZ0NhbmRpZGF0ZXMoc2xvdCk7CiAgICAgICAgaWYgKHRoaXMuY2xvc2VkKSByZXR1cm47CiAgICAgICAgaWYgKGtpbmQgPT09ICJvZmZlciIpIHsKICAgICAgICAgIGF3YWl0IHNsb3QucGMuc2V0TG9jYWxEZXNjcmlwdGlvbigpOwogICAgICAgICAgaWYgKHRoaXMuY2xvc2VkKSByZXR1cm47CiAgICAgICAgICBhd2FpdCB0aGlzLnNlbmRTaWduYWwoZnJvbSwgImFuc3dlciIsIHNsb3QucGMubG9jYWxEZXNjcmlwdGlvbiEudG9KU09OKCkpOwogICAgICAgIH0KICAgICAgfSBlbHNlIGlmIChraW5kID09PSAiaWNlIikgewogICAgICAgIGNvbnN0IGNhbmRpZGF0ZSA9IHBheWxvYWQgYXMgUlRDSWNlQ2FuZGlkYXRlSW5pdDsKICAgICAgICBpZiAoIXNsb3QucGMucmVtb3RlRGVzY3JpcHRpb24pIHsKICAgICAgICAgIC8vIENhbmRpZGF0ZSByYWNlZCBhaGVhZCBvZiBpdHMgU0RQIOKAlCBob2xkIGl0IHVudGlsIHRoZSBkZXNjcmlwdGlvbgogICAgICAgICAgLy8gbGFuZHMgKGZsdXNoZWQgYWZ0ZXIgZXZlcnkgc3VjY2Vzc2Z1bCBzZXRSZW1vdGVEZXNjcmlwdGlvbikuCiAgICAgICAgICBzbG90LnBlbmRpbmdDYW5kaWRhdGVzLnB1c2goY2FuZGlkYXRlKTsKICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgICAgdHJ5IHsKICAgICAgICAgIGF3YWl0IHNsb3QucGMuYWRkSWNlQ2FuZGlkYXRlKGNhbmRpZGF0ZSk7CiAgICAgICAgfSBjYXRjaCAoZXJyKSB7CiAgICAgICAgICAvLyBUaGUgZW5jbG9zaW5nIGNhdGNoIHdvdWxkIHN3YWxsb3cgYSByZXRocm93OyBsb2cgdGhlIHJlYWwgc2lnbmFsLgogICAgICAgICAgaWYgKCFzbG90Lmlnbm9yZU9mZmVyKSBjb25zb2xlLndhcm4oIltwMnBdIGFkZEljZUNhbmRpZGF0ZSBmYWlsZWQ6IiwgZXJyKTsKICAgICAgICB9CiAgICAgIH0KICAgIH0gY2F0Y2ggewogICAgICAvLyBOZWdvdGlhdGlvbiBlcnJvcnMgcmVzb2x2ZSBvbiB0aGUgbmV4dCBvZmZlciBjeWNsZTsgc3RhdGUgaXMgdmlzaWJsZQogICAgICAvLyB0byB0aGUgYXBwIHZpYSBjb25uZWN0aW9uU3RhdGUuCiAgICB9CiAgfQoKICAvKioKICAgKiBTaWduYWxzIGFyZSBzZXJpYWxpemVkIHBlciByZW1vdGUgcGVlciAoYSBjYW5kaWRhdGUgbXVzdCBuZXZlciBvdmVydGFrZQogICAqIGl0cyBTRFAgaW50byB0aGUgREIpIGFuZCByZXRyaWVkIG9uIGZhaWx1cmUgd2l0aCBzaG9ydCBiYWNrb2ZmLgogICAqLwogIHByaXZhdGUgc2VuZFNpZ25hbCh0bzogc3RyaW5nLCBraW5kOiBTaWduYWxLaW5kLCBwYXlsb2FkOiB1bmtub3duKTogUHJvbWlzZTx2b2lkPiB7CiAgICBjb25zdCBwcmV2ID0gdGhpcy5zaWduYWxRdWV1ZXMuZ2V0KHRvKSA/PyBQcm9taXNlLnJlc29sdmUoKTsKICAgIGNvbnN0IG5leHQgPSBwcmV2LnRoZW4oKCkgPT4gdGhpcy5wb3N0U2lnbmFsKHRvLCBraW5kLCBwYXlsb2FkKSk7CiAgICB0aGlzLnNpZ25hbFF1ZXVlcy5zZXQoCiAgICAgIHRvLAogICAgICBuZXh0LmNhdGNoKCgpID0+IHt9KSwKICAgICk7CiAgICByZXR1cm4gbmV4dDsKICB9CgogIHByaXZhdGUgYXN5bmMgcG9zdFNpZ25hbCh0bzogc3RyaW5nLCBraW5kOiBTaWduYWxLaW5kLCBwYXlsb2FkOiB1bmtub3duKTogUHJvbWlzZTx2b2lkPiB7CiAgICBmb3IgKGxldCBhdHRlbXB0ID0gMDsgOyBhdHRlbXB0KyspIHsKICAgICAgaWYgKHRoaXMuY2xvc2VkKSByZXR1cm47CiAgICAgIHRyeSB7CiAgICAgICAgY29uc3QgcmVzID0gYXdhaXQgZmV0Y2goIi9hcGkvcnRjIiwgewogICAgICAgICAgbWV0aG9kOiAiUE9TVCIsCiAgICAgICAgICBoZWFkZXJzOiB7ICJjb250ZW50LXR5cGUiOiAiYXBwbGljYXRpb24vanNvbiIgfSwKICAgICAgICAgIGJvZHk6IEpTT04uc3RyaW5naWZ5KHsKICAgICAgICAgICAgb3A6ICJzaWduYWwiLAogICAgICAgICAgICByb29tOiB0aGlzLm9wdHMucm9vbSwKICAgICAgICAgICAgZnJvbTogdGhpcy5vcHRzLnNlbGZJZCwKICAgICAgICAgICAgdG8sCiAgICAgICAgICAgIGtpbmQsCiAgICAgICAgICAgIHBheWxvYWQsCiAgICAgICAgICB9KSwKICAgICAgICB9KTsKICAgICAgICBpZiAocmVzLm9rKSByZXR1cm47CiAgICAgICAgdGhyb3cgbmV3IEVycm9yKGBzaWduYWwgUE9TVCBmYWlsZWQ6ICR7cmVzLnN0YXR1c31gKTsKICAgICAgfSBjYXRjaCAoZXJyKSB7CiAgICAgICAgaWYgKGF0dGVtcHQgPj0gU0lHTkFMX1JFVFJZX0RFTEFZU19NUy5sZW5ndGgpIHsKICAgICAgICAgIC8vIERlbGl2ZXJ5IGdhdmUgdXA7IHRoZSBwYWlyIGNvbnZlcmdlcyBvbiB0aGUgbmV4dCBvZmZlciBjeWNsZSAob3IKICAgICAgICAgIC8vIHRoZSB3YXRjaGRvZyByZWJ1aWxkcyBpdCkuIExvZ2dlZCBvbmNlIHNvIGZhaWx1cmVzIGFyZSB2aXNpYmxlLgogICAgICAgICAgY29uc29sZS53YXJuKGBbcDJwXSBzaWduYWwgJHtraW5kfSB0byAke3RvfSBmYWlsZWQgYWZ0ZXIgcmV0cmllc2AsIGVycik7CiAgICAgICAgICByZXR1cm47CiAgICAgICAgfQogICAgICAgIGF3YWl0IG5ldyBQcm9taXNlKChyKSA9PiBzZXRUaW1lb3V0KHIsIFNJR05BTF9SRVRSWV9ERUxBWVNfTVNbYXR0ZW1wdF0pKTsKICAgICAgfQogICAgfQogIH0KCiAgLy8g4pSA4pSAIGRpYWdub3N0aWNzICsgcmVjb3Zlcnkg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACgogIHByaXZhdGUgcGluZ0FsbCgpOiB2b2lkIHsKICAgIGNvbnN0IHdpcmUgPSBKU09OLnN0cmluZ2lmeSh7IHQ6ICJwaW5nIiB9KTsKICAgIGZvciAoY29uc3Qgc2xvdCBvZiB0aGlzLnBlZXJzLnZhbHVlcygpKSB7CiAgICAgIGlmIChzbG90LnN0YXRlPy5yZWFkeVN0YXRlICE9PSAib3BlbiIpIGNvbnRpbnVlOwogICAgICBjb25zdCBzdGFsZSA9CiAgICAgICAgc2xvdC5waW5nU2VudEF0ICE9PSB1bmRlZmluZWQgJiYgcGVyZm9ybWFuY2Uubm93KCkgLSBzbG90LnBpbmdTZW50QXQgPiAyICogUElOR19JTlRFUlZBTF9NUzsKICAgICAgaWYgKHNsb3QucGluZ1NlbnRBdCA9PT0gdW5kZWZpbmVkIHx8IHN0YWxlKSB7CiAgICAgICAgLy8gQSBsb3N0IHBvbmcgbXVzdCBub3QgZnJlZXplIHJ0dE1zIGZvcmV2ZXI6IGV4cGlyZSBhbmQgcmUtcGluZy4KICAgICAgICBzbG90LnBpbmdTZW50QXQgPSBwZXJmb3JtYW5jZS5ub3coKTsKICAgICAgICBzbG90LnN0YXRlLnNlbmQod2lyZSk7CiAgICAgIH0KICAgIH0KICB9CgogIC8qKgogICAqIFN0dWNrLXBhaXIgcmVjb3ZlcnksIHBpZ2d5YmFja2VkIG9uIHRoZSBwaW5nIGludGVydmFsLiBBIHBhaXIgdGhhdCBoYXMKICAgKiBtYWRlIG5vIHByb2dyZXNzIGZvciBTVEFMTF9NUyBnZXRzIHJlYnVpbHQgYnkgdGhlIGRpYWxlciB3aXRoIGEgRlJFU0gKICAgKiBSVENQZWVyQ29ubmVjdGlvbiAobmV3IERUTFMgaWRlbnRpdHkg4oCUIGZpeGVzIHRoZSBzdXNwZW5kL3Jlc3VtZQogICAqIGZpbmdlcnByaW50IHdlZGdlKS4gQWZ0ZXIgTUFYX1JFQ09WRVJZX0FUVEVNUFRTIHRoZSBwYWlyIGlzIHRlcm1pbmFsOgogICAqIHZpc2libGUgdG8gdGhlIGFwcCBhcyBpdHMgbGFzdCBjb25uZWN0aW9uU3RhdGUsIGlnbm9yZWQgYnkgZmFzdC1wb2xsLgogICAqLwogIHByaXZhdGUgd2F0Y2hkb2coKTogdm9pZCB7CiAgICBpZiAodGhpcy5jbG9zZWQpIHJldHVybjsKICAgIGNvbnN0IG5vdyA9IERhdGUubm93KCk7CiAgICBmb3IgKGNvbnN0IFtwZWVySWQsIHNsb3RdIG9mIHRoaXMucGVlcnMpIHsKICAgICAgLy8gcGMuY2xvc2UoKSBhbmQgc29tZSBzdXNwZW5kL3Jlc3VtZSB3ZWRnZXMgbmV2ZXIgZmlyZQogICAgICAvLyBjb25uZWN0aW9uc3RhdGVjaGFuZ2Ug4oCUIHJlYWQgdGhlIExJVkUgc3RhdGUgc28gYSBzaWxlbnRseS1kZWFkIHBjCiAgICAgIC8vIHN0aWxsIHRyaXBzIHRoZSBzdGFsbCB0aW1lciBpbnN0ZWFkIG9mIGhpZGluZyBiZWhpbmQgYSBjYWNoZWQKICAgICAgLy8gImNvbm5lY3RlZCIuIE9ubHkgbGl2ZSBwcm9ncmVzcyBzdGF0ZXMgcmVmcmVzaCB0aGUgc3RhbGwgY2xvY2suCiAgICAgIGNvbnN0IGxpdmUgPSBzbG90LnBjLmNvbm5lY3Rpb25TdGF0ZTsKICAgICAgaWYgKGxpdmUgIT09IHNsb3QuaW5mby5jb25uZWN0aW9uU3RhdGUpIHsKICAgICAgICBzbG90LmluZm8uY29ubmVjdGlvblN0YXRlID0gbGl2ZTsKICAgICAgICBpZiAobGl2ZSA9PT0gImNvbm5lY3RpbmciIHx8IGxpdmUgPT09ICJjb25uZWN0ZWQiKSBzbG90Lmxhc3RQcm9ncmVzc0F0ID0gbm93OwogICAgICAgIHRoaXMuZW1pdFBlZXJzKCk7CiAgICAgIH0KICAgICAgaWYgKHNsb3QudGVybWluYWwgfHwgbGl2ZSA9PT0gImNvbm5lY3RlZCIpIGNvbnRpbnVlOwogICAgICBpZiAobm93IC0gc2xvdC5sYXN0UHJvZ3Jlc3NBdCA8PSBTVEFMTF9NUykgY29udGludWU7CiAgICAgIGlmIChzbG90LnJlY292ZXJ5QXR0ZW1wdHMgPj0gTUFYX1JFQ09WRVJZX0FUVEVNUFRTKSB7CiAgICAgICAgc2xvdC50ZXJtaW5hbCA9IHRydWU7CiAgICAgICAgdGhpcy5lbWl0UGVlcnMoKTsKICAgICAgICBjb250aW51ZTsKICAgICAgfQogICAgICBzbG90LnJlY292ZXJ5QXR0ZW1wdHMgKz0gMTsKICAgICAgc2xvdC5sYXN0UHJvZ3Jlc3NBdCA9IG5vdzsgLy8gcmUtYXJtIHRoZSBzdGFsbCB3aW5kb3cKICAgICAgaWYgKHRoaXMub3B0cy5zZWxmSWQgPiBwZWVySWQpIHsKICAgICAgICAvLyBXZSBhcmUgdGhlIGRpYWxlcjogcmVidWlsZCB0aGUgcGFpciBmcm9tIHNjcmF0Y2guCiAgICAgICAgY29uc3QgeyBuYW1lIH0gPSBzbG90LmluZm87CiAgICAgICAgY29uc3QgYXR0ZW1wdHMgPSBzbG90LnJlY292ZXJ5QXR0ZW1wdHM7CiAgICAgICAgc2xvdC5wYy5jbG9zZSgpOwogICAgICAgIHRoaXMucGVlcnMuZGVsZXRlKHBlZXJJZCk7CiAgICAgICAgY29uc3QgZnJlc2ggPSB0aGlzLmNvbm5lY3RUbyhwZWVySWQsIG5hbWUsIHRydWUpOwogICAgICAgIGlmIChmcmVzaCkgZnJlc2gucmVjb3ZlcnlBdHRlbXB0cyA9IGF0dGVtcHRzOwogICAgICAgIHRoaXMuc2NoZWR1bGVQb2xsKEZBU1RfUE9MTF9NUyk7CiAgICAgIH0KICAgICAgLy8gUmVjZWl2ZXIgc2lkZTogY291bnQgdGhlIHN0YWxsIHdpbmRvdyBhbmQgd2FpdCBmb3IgdGhlIGRpYWxlcidzCiAgICAgIC8vIGZyZXNoIG9mZmVyIChvblNpZ25hbCBhYnNvcmJzIGl0LCByZWNyZWF0aW5nIG91ciBwYyBpZiBuZWVkZWQpLgogICAgfQogIH0KCiAgcHJpdmF0ZSBhc3luYyByZWFkQ2FuZGlkYXRlVHlwZShzbG90OiBQZWVyU2xvdCk6IFByb21pc2U8dm9pZD4gewogICAgLy8gcmVsYXkgPSBUVVJOIChub25lIGNvbmZpZ3VyZWQgYnkgZGVmYXVsdCk7IHNyZmx4L2hvc3QgPSBkaXJlY3QgcGF0aC4KICAgIHRyeSB7CiAgICAgIGNvbnN0IHN0YXRzID0gYXdhaXQgc2xvdC5wYy5nZXRTdGF0cygpOwogICAgICBsZXQgc2VsZWN0ZWQ6IFJUQ0ljZUNhbmRpZGF0ZVBhaXJTdGF0cyB8IHVuZGVmaW5lZDsKICAgICAgc3RhdHMuZm9yRWFjaCgocykgPT4gewogICAgICAgIGlmIChzLnR5cGUgPT09ICJjYW5kaWRhdGUtcGFpciIgJiYgKHMgYXMgUlRDSWNlQ2FuZGlkYXRlUGFpclN0YXRzKS5ub21pbmF0ZWQpIHsKICAgICAgICAgIHNlbGVjdGVkID0gcyBhcyBSVENJY2VDYW5kaWRhdGVQYWlyU3RhdHM7CiAgICAgICAgfQogICAgICB9KTsKICAgICAgY29uc3QgbG9jYWxJZCA9IHNlbGVjdGVkPy5sb2NhbENhbmRpZGF0ZUlkOwogICAgICBpZiAobG9jYWxJZCkgewogICAgICAgIGNvbnN0IGxvY2FsID0gc3RhdHMuZ2V0KGxvY2FsSWQpIGFzIHsgY2FuZGlkYXRlVHlwZT86IHN0cmluZyB9IHwgdW5kZWZpbmVkOwogICAgICAgIHNsb3QuaW5mby5jYW5kaWRhdGVUeXBlID0gbG9jYWw/LmNhbmRpZGF0ZVR5cGUgPz8gbnVsbDsKICAgICAgICB0aGlzLmVtaXRQZWVycygpOwogICAgICB9CiAgICB9IGNhdGNoIHsKICAgICAgLy8gZ2V0U3RhdHMgaXMgYmVzdC1lZmZvcnQgZGlhZ25vc3RpY3Mgb25seS4KICAgIH0KICB9CgogIHByaXZhdGUgZW1pdFBlZXJzKCk6IHZvaWQgewogICAgLy8gT25seSBub3RpZnkgd2hlbiBzb21ldGhpbmcgb2JzZXJ2YWJsZSBhY3R1YWxseSBjaGFuZ2VkIOKAlCBSZWFjdCBzdGF0ZQogICAgLy8gc2V0dGVycyBvdGhlcndpc2UgcmUtcmVuZGVyIGNvbnN1bWVycyBvbiBldmVyeSBwb2xsL3BpbmcuCiAgICBjb25zdCBsaXN0ID0gdGhpcy5wZWVyTGlzdCgpOwogICAgY29uc3QgZmluZ2VycHJpbnQgPSBKU09OLnN0cmluZ2lmeSgKICAgICAgbGlzdC5tYXAoKHApID0+IFtwLmlkLCBwLm5hbWUsIHAuY29ubmVjdGlvblN0YXRlLCBwLmNhbmRpZGF0ZVR5cGUsIHAucnR0TXNdKSwKICAgICk7CiAgICBpZiAoZmluZ2VycHJpbnQgPT09IHRoaXMubGFzdFBlZXJzRmluZ2VycHJpbnQpIHJldHVybjsKICAgIHRoaXMubGFzdFBlZXJzRmluZ2VycHJpbnQgPSBmaW5nZXJwcmludDsKICAgIHRoaXMub3B0cy5vblBlZXJzQ2hhbmdlZD8uKGxpc3QpOwogIH0KfQo=
+/**
+ * Full-mesh WebRTC rooms: one RTCPeerConnection per remote peer, signaled
+ * through /api/rtc (see signaling.server.ts), game data flowing directly
+ * browser-to-browser afterwards. Client-authoritative by construction — see
+ * the multiplayer-p2p skill for when NOT to use this.
+ *
+ * Negotiation follows the "perfect negotiation" pattern: on a glare (both
+ * sides offering at once) the polite peer — the lexicographically smaller id —
+ * rolls back and accepts, so pairs converge without wedging.
+ */
+
+export type SignalKind = "offer" | "answer" | "ice";
+
+/**
+ * Wire contract between this client and the signaling relay the app provides
+ * at /api/rtc (see the multiplayer-p2p skill for a reference implementation).
+ * The client only needs these shapes — the relay's storage is the app's choice.
+ */
+export interface PeerRow {
+  id: string;
+  name: string;
+}
+export interface SignalRow {
+  id: number;
+  from: string;
+  kind: SignalKind;
+  payload: unknown;
+}
+export interface RtcPollResponse {
+  peers: PeerRow[];
+  signals: SignalRow[];
+}
+
+export interface PeerInfo {
+  id: string;
+  name: string;
+  connectionState: RTCPeerConnectionState;
+  /** Selected local ICE candidate type: host | srflx | prflx | relay. */
+  candidateType: string | null;
+  /** Data-channel ping RTT (ms), measured every 2s once connected. */
+  rttMs: number | null;
+}
+
+export interface P2PRoomOptions {
+  room: string;
+  selfId: string;
+  name?: string;
+  /** Defaults to VITE_STUN_URLS (comma-separated) or Google public STUN. */
+  iceServers?: RTCIceServer[];
+  onPeersChanged?: (peers: PeerInfo[]) => void;
+  /** Fires for both the unreliable "state" and reliable "reliable" channels. */
+  onMessage?: (from: string, data: unknown, channel: "state" | "reliable") => void;
+  /** Fires once, on the first successful signaling poll (registration). */
+  onConnected?: () => void;
+}
+
+interface PeerSlot {
+  pc: RTCPeerConnection;
+  state?: RTCDataChannel;
+  reliable?: RTCDataChannel;
+  makingOffer: boolean;
+  ignoreOffer: boolean;
+  /** ICE candidates that arrived before the remote description (buffered). */
+  pendingCandidates: RTCIceCandidateInit[];
+  /** Last time this pair made observable progress toward connected. */
+  lastProgressAt: number;
+  /** Watchdog recreations (dialer) / stall windows (receiver) so far. */
+  recoveryAttempts: number;
+  /** Gave up after MAX_RECOVERY_ATTEMPTS — excluded from fast-poll pressure. */
+  terminal?: boolean;
+  /** One-shot: pc was already recreated to absorb a failing remote offer. */
+  recreatedForOffer?: boolean;
+  info: PeerInfo;
+  pingSentAt?: number;
+}
+
+const FAST_POLL_MS = 400;
+const IDLE_POLL_MS = 2000;
+const PING_INTERVAL_MS = 2000;
+const STALL_MS = 10_000;
+const MAX_RECOVERY_ATTEMPTS = 3;
+const SIGNAL_RETRY_DELAYS_MS = [250, 750];
+
+export function defaultIceServers(): RTCIceServer[] {
+  const urls = (import.meta.env.VITE_STUN_URLS as string | undefined)
+    ?.split(",")
+    .map((u) => u.trim())
+    .filter(Boolean);
+  // Two independent providers: ICE queries all of them in parallel during
+  // gathering, so either one being unreachable costs nothing.
+  return [
+    {
+      urls: urls?.length ? urls : ["stun:stun.l.google.com:19302", "stun:stun.cloudflare.com:3478"],
+    },
+  ];
+}
+
+export class P2PRoom {
+  private readonly opts: P2PRoomOptions;
+  private readonly peers = new Map<string, PeerSlot>();
+  /** Per-remote-peer signal delivery chains (order-preserving). */
+  private readonly signalQueues = new Map<string, Promise<void>>();
+  private cursor = 0;
+  private pollTimer: ReturnType<typeof setTimeout> | null = null;
+  private pingTimer: ReturnType<typeof setInterval> | null = null;
+  private closed = false;
+  private everPolled = false;
+  private lastPeersFingerprint = "";
+
+  constructor(opts: P2PRoomOptions) {
+    this.opts = opts;
+  }
+
+  /**
+   * The first poll IS the join: it registers this peer and returns the
+   * roster. A failed first poll (cold DB, offline tab) must not strand the
+   * room: the loop and timers start regardless and the next poll retries.
+   */
+  async join(): Promise<void> {
+    try {
+      await this.pollOnce();
+    } catch {
+      // First poll can fail transiently; the scheduled loop below retries.
+    }
+    if (this.closed) return;
+    this.schedulePoll(this.anyPairConnecting() ? FAST_POLL_MS : IDLE_POLL_MS);
+    this.pingTimer = setInterval(() => {
+      this.pingAll();
+      this.watchdog();
+    }, PING_INTERVAL_MS);
+  }
+
+  close(): void {
+    this.closed = true;
+    if (this.pollTimer) clearTimeout(this.pollTimer);
+    if (this.pingTimer) clearInterval(this.pingTimer);
+    for (const slot of this.peers.values()) slot.pc.close();
+    this.peers.clear();
+    // Leaving the roster is the teardown broadcast: everyone's next poll
+    // drops this peer and closes their side of the pair.
+    void fetch("/api/rtc", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ op: "leave", room: this.opts.room, peer: this.opts.selfId }),
+      keepalive: true,
+    }).catch(() => {});
+  }
+
+  /** Send on the unreliable game-state channel (drops stale packets). */
+  broadcast(data: unknown): void {
+    const wire = JSON.stringify({ t: "d", d: data });
+    for (const slot of this.peers.values()) {
+      if (slot.state?.readyState === "open") slot.state.send(wire);
+    }
+  }
+
+  /** Send reliably (ordered) to one peer, or to all when peerId is omitted. */
+  send(data: unknown, peerId?: string): void {
+    const wire = JSON.stringify({ t: "d", d: data });
+    const targets = peerId ? [this.peers.get(peerId)] : [...this.peers.values()];
+    for (const slot of targets) {
+      if (slot?.reliable?.readyState === "open") slot.reliable.send(wire);
+    }
+  }
+
+  peerList(): PeerInfo[] {
+    return [...this.peers.values()].map((s) => ({ ...s.info }));
+  }
+
+  // ── signaling loop ─────────────────────────────────────────────────────────
+
+  private schedulePoll(delay: number): void {
+    if (this.closed) return;
+    if (this.pollTimer) clearTimeout(this.pollTimer);
+    this.pollTimer = setTimeout(() => void this.poll(), delay);
+  }
+
+  private anyPairConnecting(): boolean {
+    for (const s of this.peers.values()) {
+      // Terminal pairs (NAT-blocked after all recovery attempts) must not pin
+      // the session at the 400ms fast-poll rate.
+      if (s.terminal) continue;
+      if (s.info.connectionState !== "connected") return true;
+    }
+    return false;
+  }
+
+  private async pollOnce(): Promise<void> {
+    const params = new URLSearchParams({
+      room: this.opts.room,
+      peer: this.opts.selfId,
+      name: this.opts.name ?? "",
+      since: String(this.cursor),
+    });
+    const res = await fetch(`/api/rtc?${params}`);
+    if (this.closed) return;
+    if (!res.ok) throw new Error(`signaling poll failed: ${res.status}`);
+    const body = (await res.json()) as RtcPollResponse;
+    if (this.closed) return;
+    if (!this.everPolled) {
+      this.everPolled = true;
+      this.opts.onConnected?.();
+    }
+    this.reconcileRoster(body.peers);
+    const roster = new Set(body.peers.map((p) => p.id));
+    for (const sig of body.signals) {
+      this.cursor = Math.max(this.cursor, sig.id);
+      await this.onSignal(sig.from, sig.kind, sig.payload, roster);
+      if (this.closed) return;
+    }
+  }
+
+  private async poll(): Promise<void> {
+    if (this.closed) return;
+    try {
+      await this.pollOnce();
+    } catch {
+      // Transient poll failures are expected (tab sleep, deploy roll); retry.
+    }
+    this.schedulePoll(this.anyPairConnecting() ? FAST_POLL_MS : IDLE_POLL_MS);
+  }
+
+  private reconcileRoster(peers: { id: string; name: string }[]): void {
+    const alive = new Set(peers.map((p) => p.id));
+    for (const p of peers) {
+      if (p.id === this.opts.selfId) continue;
+      const existing = this.peers.get(p.id);
+      if (existing) {
+        existing.info.name = p.name;
+      } else {
+        // Exactly one side dials each pair; the other waits for the offer.
+        this.connectTo(p.id, p.name, this.opts.selfId > p.id);
+      }
+    }
+    for (const [id, slot] of this.peers) {
+      if (!alive.has(id)) {
+        slot.pc.close();
+        this.peers.delete(id);
+      }
+    }
+    this.emitPeers();
+  }
+
+  // ── per-pair connection ────────────────────────────────────────────────────
+
+  private connectTo(peerId: string, name: string, initiator: boolean): PeerSlot | null {
+    if (this.closed) return null;
+    const pc = new RTCPeerConnection({
+      iceServers: this.opts.iceServers ?? defaultIceServers(),
+    });
+    const slot: PeerSlot = {
+      pc,
+      makingOffer: false,
+      ignoreOffer: false,
+      pendingCandidates: [],
+      lastProgressAt: Date.now(),
+      recoveryAttempts: 0,
+      info: {
+        id: peerId,
+        name,
+        connectionState: pc.connectionState,
+        candidateType: null,
+        rttMs: null,
+      },
+    };
+    this.peers.set(peerId, slot);
+
+    pc.onicecandidate = (e) => {
+      if (e.candidate) void this.sendSignal(peerId, "ice", e.candidate.toJSON());
+    };
+    pc.onconnectionstatechange = () => {
+      slot.info.connectionState = pc.connectionState;
+      if (pc.connectionState === "connecting" || pc.connectionState === "connected") {
+        slot.lastProgressAt = Date.now();
+      }
+      if (pc.connectionState === "connected") {
+        slot.recoveryAttempts = 0;
+        slot.terminal = false;
+        void this.readCandidateType(slot);
+      }
+      this.emitPeers();
+      if (pc.connectionState === "failed") {
+        // Refires negotiationneeded → a fresh offer through signaling, so a
+        // lost offer or dead path cannot wedge the pair (glare-safe).
+        pc.restartIce();
+      }
+      if (pc.connectionState === "failed" || pc.connectionState === "disconnected") {
+        this.schedulePoll(FAST_POLL_MS);
+      }
+    };
+    pc.onnegotiationneeded = async () => {
+      try {
+        slot.makingOffer = true;
+        await pc.setLocalDescription();
+        await this.sendSignal(peerId, "offer", pc.localDescription!.toJSON());
+      } catch {
+        // A failed offer is retried on the next negotiationneeded.
+      } finally {
+        slot.makingOffer = false;
+      }
+    };
+    pc.ondatachannel = (e) => this.attachChannel(slot, e.channel);
+
+    if (initiator) {
+      // Creating the channels triggers negotiationneeded → the offer.
+      this.attachChannel(
+        slot,
+        pc.createDataChannel("state", { ordered: false, maxRetransmits: 0 }),
+      );
+      this.attachChannel(slot, pc.createDataChannel("reliable", { ordered: true }));
+    }
+    return slot;
+  }
+
+  private attachChannel(slot: PeerSlot, channel: RTCDataChannel): void {
+    if (channel.label === "state") slot.state = channel;
+    else slot.reliable = channel;
+    channel.onopen = () => {
+      slot.lastProgressAt = Date.now();
+    };
+    channel.onmessage = (e) => {
+      let msg: { t: string; d?: unknown };
+      try {
+        msg = JSON.parse(e.data as string) as { t: string; d?: unknown };
+      } catch {
+        return;
+      }
+      if (msg.t === "ping") {
+        if (slot.state?.readyState === "open") {
+          slot.state.send(JSON.stringify({ t: "pong" }));
+        }
+      } else if (msg.t === "pong") {
+        if (slot.pingSentAt) {
+          slot.info.rttMs = Math.round(performance.now() - slot.pingSentAt);
+          slot.pingSentAt = undefined;
+          this.emitPeers();
+        }
+      } else {
+        this.opts.onMessage?.(
+          slot.info.id,
+          msg.d,
+          channel.label === "state" ? "state" : "reliable",
+        );
+      }
+    };
+  }
+
+  /** Apply buffered ICE candidates once a remote description is in place. */
+  private async flushPendingCandidates(slot: PeerSlot): Promise<void> {
+    while (slot.pendingCandidates.length > 0) {
+      const candidate = slot.pendingCandidates.shift()!;
+      try {
+        await slot.pc.addIceCandidate(candidate);
+      } catch (err) {
+        if (!slot.ignoreOffer) console.warn("[p2p] addIceCandidate failed:", err);
+      }
+      if (this.closed) return;
+    }
+  }
+
+  private async onSignal(
+    from: string,
+    kind: SignalKind,
+    payload: unknown,
+    roster: Set<string>,
+  ): Promise<void> {
+    if (this.closed) return;
+    let slot = this.peers.get(from);
+    if (!slot) {
+      // New peers dial us in the same poll that adds them to the roster.
+      // Signals outlive membership, so drop senders the roster doesn't vouch for.
+      if (!roster.has(from)) return;
+      const created = this.connectTo(from, "", false);
+      if (!created) return;
+      slot = created;
+    }
+    const polite = this.opts.selfId < from;
+
+    try {
+      if (kind === "offer" || kind === "answer") {
+        const description = payload as RTCSessionDescriptionInit;
+        const collision =
+          kind === "offer" && (slot.makingOffer || slot.pc.signalingState !== "stable");
+        slot.ignoreOffer = !polite && collision;
+        if (slot.ignoreOffer) return;
+        try {
+          await slot.pc.setRemoteDescription(description); // implicit rollback when polite
+        } catch (err) {
+          // A pc resumed from suspend can be unable to take any new remote
+          // offer (stale DTLS fingerprint). Rebuild the pair once and apply
+          // the same offer to the fresh pc before giving up.
+          if (kind !== "offer" || slot.recreatedForOffer) throw err;
+          const attempts = slot.recoveryAttempts;
+          const name = slot.info.name;
+          slot.pc.close();
+          this.peers.delete(from);
+          const fresh = this.connectTo(from, name, false);
+          if (!fresh) return;
+          fresh.recoveryAttempts = attempts;
+          fresh.recreatedForOffer = true;
+          slot = fresh;
+          await slot.pc.setRemoteDescription(description);
+        }
+        if (this.closed) return;
+        await this.flushPendingCandidates(slot);
+        if (this.closed) return;
+        if (kind === "offer") {
+          await slot.pc.setLocalDescription();
+          if (this.closed) return;
+          await this.sendSignal(from, "answer", slot.pc.localDescription!.toJSON());
+        }
+      } else if (kind === "ice") {
+        const candidate = payload as RTCIceCandidateInit;
+        if (!slot.pc.remoteDescription) {
+          // Candidate raced ahead of its SDP — hold it until the description
+          // lands (flushed after every successful setRemoteDescription).
+          slot.pendingCandidates.push(candidate);
+          return;
+        }
+        try {
+          await slot.pc.addIceCandidate(candidate);
+        } catch (err) {
+          // The enclosing catch would swallow a rethrow; log the real signal.
+          if (!slot.ignoreOffer) console.warn("[p2p] addIceCandidate failed:", err);
+        }
+      }
+    } catch {
+      // Negotiation errors resolve on the next offer cycle; state is visible
+      // to the app via connectionState.
+    }
+  }
+
+  /**
+   * Signals are serialized per remote peer (a candidate must never overtake
+   * its SDP into the DB) and retried on failure with short backoff.
+   */
+  private sendSignal(to: string, kind: SignalKind, payload: unknown): Promise<void> {
+    const prev = this.signalQueues.get(to) ?? Promise.resolve();
+    const next = prev.then(() => this.postSignal(to, kind, payload));
+    this.signalQueues.set(
+      to,
+      next.catch(() => {}),
+    );
+    return next;
+  }
+
+  private async postSignal(to: string, kind: SignalKind, payload: unknown): Promise<void> {
+    for (let attempt = 0; ; attempt++) {
+      if (this.closed) return;
+      try {
+        const res = await fetch("/api/rtc", {
+          method: "POST",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify({
+            op: "signal",
+            room: this.opts.room,
+            from: this.opts.selfId,
+            to,
+            kind,
+            payload,
+          }),
+        });
+        if (res.ok) return;
+        throw new Error(`signal POST failed: ${res.status}`);
+      } catch (err) {
+        if (attempt >= SIGNAL_RETRY_DELAYS_MS.length) {
+          // Delivery gave up; the pair converges on the next offer cycle (or
+          // the watchdog rebuilds it). Logged once so failures are visible.
+          console.warn(`[p2p] signal ${kind} to ${to} failed after retries`, err);
+          return;
+        }
+        await new Promise((r) => setTimeout(r, SIGNAL_RETRY_DELAYS_MS[attempt]));
+      }
+    }
+  }
+
+  // ── diagnostics + recovery ─────────────────────────────────────────────────
+
+  private pingAll(): void {
+    const wire = JSON.stringify({ t: "ping" });
+    for (const slot of this.peers.values()) {
+      if (slot.state?.readyState !== "open") continue;
+      const stale =
+        slot.pingSentAt !== undefined && performance.now() - slot.pingSentAt > 2 * PING_INTERVAL_MS;
+      if (slot.pingSentAt === undefined || stale) {
+        // A lost pong must not freeze rttMs forever: expire and re-ping.
+        slot.pingSentAt = performance.now();
+        slot.state.send(wire);
+      }
+    }
+  }
+
+  /**
+   * Stuck-pair recovery, piggybacked on the ping interval. A pair that has
+   * made no progress for STALL_MS gets rebuilt by the dialer with a FRESH
+   * RTCPeerConnection (new DTLS identity — fixes the suspend/resume
+   * fingerprint wedge). After MAX_RECOVERY_ATTEMPTS the pair is terminal:
+   * visible to the app as its last connectionState, ignored by fast-poll.
+   */
+  private watchdog(): void {
+    if (this.closed) return;
+    const now = Date.now();
+    for (const [peerId, slot] of this.peers) {
+      // pc.close() and some suspend/resume wedges never fire
+      // connectionstatechange — read the LIVE state so a silently-dead pc
+      // still trips the stall timer instead of hiding behind a cached
+      // "connected". Only live progress states refresh the stall clock.
+      const live = slot.pc.connectionState;
+      if (live !== slot.info.connectionState) {
+        slot.info.connectionState = live;
+        if (live === "connecting" || live === "connected") slot.lastProgressAt = now;
+        this.emitPeers();
+      }
+      if (slot.terminal || live === "connected") continue;
+      if (now - slot.lastProgressAt <= STALL_MS) continue;
+      if (slot.recoveryAttempts >= MAX_RECOVERY_ATTEMPTS) {
+        slot.terminal = true;
+        this.emitPeers();
+        continue;
+      }
+      slot.recoveryAttempts += 1;
+      slot.lastProgressAt = now; // re-arm the stall window
+      if (this.opts.selfId > peerId) {
+        // We are the dialer: rebuild the pair from scratch.
+        const { name } = slot.info;
+        const attempts = slot.recoveryAttempts;
+        slot.pc.close();
+        this.peers.delete(peerId);
+        const fresh = this.connectTo(peerId, name, true);
+        if (fresh) fresh.recoveryAttempts = attempts;
+        this.schedulePoll(FAST_POLL_MS);
+      }
+      // Receiver side: count the stall window and wait for the dialer's
+      // fresh offer (onSignal absorbs it, recreating our pc if needed).
+    }
+  }
+
+  private async readCandidateType(slot: PeerSlot): Promise<void> {
+    // relay = TURN (none configured by default); srflx/host = direct path.
+    try {
+      const stats = await slot.pc.getStats();
+      let selected: RTCIceCandidatePairStats | undefined;
+      stats.forEach((s) => {
+        if (s.type === "candidate-pair" && (s as RTCIceCandidatePairStats).nominated) {
+          selected = s as RTCIceCandidatePairStats;
+        }
+      });
+      const localId = selected?.localCandidateId;
+      if (localId) {
+        const local = stats.get(localId) as { candidateType?: string } | undefined;
+        slot.info.candidateType = local?.candidateType ?? null;
+        this.emitPeers();
+      }
+    } catch {
+      // getStats is best-effort diagnostics only.
+    }
+  }
+
+  private emitPeers(): void {
+    // Only notify when something observable actually changed — React state
+    // setters otherwise re-render consumers on every poll/ping.
+    const list = this.peerList();
+    const fingerprint = JSON.stringify(
+      list.map((p) => [p.id, p.name, p.connectionState, p.candidateType, p.rttMs]),
+    );
+    if (fingerprint === this.lastPeersFingerprint) return;
+    this.lastPeersFingerprint = fingerprint;
+    this.opts.onPeersChanged?.(list);
+  }
+}

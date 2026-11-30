@@ -1,1 +1,6 @@
-aW1wb3J0IHsgY3JlYXRlRmlsZVJvdXRlIH0gZnJvbSAiQHRhbnN0YWNrL3JlYWN0LXJvdXRlciI7CmltcG9ydCB7IE9yZGVyVmlldyB9IGZyb20gIkAvY29tcG9uZW50cy9vcmRlci9PcmRlclZpZXciOwoKZXhwb3J0IGNvbnN0IFJvdXRlID0gY3JlYXRlRmlsZVJvdXRlKCIvZW5jb21lbmRhciIpKHsKICBjb21wb25lbnQ6IE9yZGVyVmlldywKfSk7Cg==
+import { createFileRoute } from "@tanstack/react-router";
+import { OrderView } from "@/components/order/OrderView";
+
+export const Route = createFileRoute("/encomendar")({
+  component: OrderView,
+});

@@ -1,1 +1,90 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgewogIGV4aXN0c1N5bmMsCiAgbWtkaXJTeW5jLAogIG1rZHRlbXBTeW5jLAogIHJlYWRGaWxlU3luYywKICByZWFkZGlyU3luYywKICB3cml0ZUZpbGVTeW5jLAp9IGZyb20gIm5vZGU6ZnMiOwppbXBvcnQgeyB0bXBkaXIgfSBmcm9tICJub2RlOm9zIjsKaW1wb3J0IHsgam9pbiB9IGZyb20gIm5vZGU6cGF0aCI7CmltcG9ydCB7IHRlc3QgfSBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBpc01pZ3JhdGlvbkZpbGUsIG1pZ3JhdGlvbk5hbWUsIHBlbmRpbmdNaWdyYXRpb25zIH0gZnJvbSAiLi9taWdyYXRpb24tcGxhbi5tanMiOwppbXBvcnQgeyBwcm9qZWN0Um9vdCB9IGZyb20gIi4vd2l0aC1hcHAtZW52Lm1qcyI7Cgpjb25zdCBBVVRIX01JR1JBVElPTiA9ICIwMDAxX2F1dGguc3FsIjsKCi8qKgogKiBUaGUgYXV0aC1vbiBjb3B5IG9mIHRoZSBCZXR0ZXIgQXV0aCBzY2hlbWEgYW5kIGl0cyBzb3VyY2UsIG9yIG51bGwgd2hlbiB0aGUKICogYXBwIGhhcyBub3QgdHVybmVkIHNpZ24taW4gb24gKHRoZSBzaGlwcGVkIHN0YXRlKS4KICovCmZ1bmN0aW9uIGF1dGhTY2hlbWFDb3B5KHJvb3QpIHsKICBjb25zdCBjb3B5ID0gam9pbihyb290LCAibWlncmF0aW9ucyIsIEFVVEhfTUlHUkFUSU9OKTsKICBjb25zdCBzb3VyY2UgPSBqb2luKHJvb3QsICJtaWdyYXRpb25zL2F1dGgiLCBBVVRIX01JR1JBVElPTik7CiAgaWYgKCFleGlzdHNTeW5jKGNvcHkpIHx8ICFleGlzdHNTeW5jKHNvdXJjZSkpIHJldHVybiBudWxsOwogIHJldHVybiB7IGNvcHk6IHJlYWRGaWxlU3luYyhjb3B5LCAidXRmOCIpLCBzb3VyY2U6IHJlYWRGaWxlU3luYyhzb3VyY2UsICJ1dGY4IikgfTsKfQoKdGVzdCgiX21pZ3JhdGlvbnMga2V5cyBvbiBiYXNlbmFtZSwgbm90IHBhdGgiLCAoKSA9PiB7CiAgYXNzZXJ0LmVxdWFsKG1pZ3JhdGlvbk5hbWUoIi9taWdyYXRpb25zLzAwMDJfdG9kb3Muc3FsIiksICIwMDAyX3RvZG9zLnNxbCIpOwogIGFzc2VydC5lcXVhbChtaWdyYXRpb25OYW1lKCJtaWdyYXRpb25zL2F1dGgvMDAwMV9hdXRoLnNxbCIpLCAiMDAwMV9hdXRoLnNxbCIpOwogIGFzc2VydC5lcXVhbChtaWdyYXRpb25OYW1lKCIwMDAxX2F1dGguc3FsIiksICIwMDAxX2F1dGguc3FsIik7Cn0pOwoKdGVzdCgiYSBmaWxlIGFscmVhZHkgYXBwbGllZCBmcm9tIGFub3RoZXIgZGlyZWN0b3J5IGRvZXMgbm90IHJlLWFwcGx5IiwgKCkgPT4gewogIC8vIFRoZSBhdXRoLW9uIHBhdGggY29waWVzIG1pZ3JhdGlvbnMvYXV0aC8wMDAxX2F1dGguc3FsIGludG8gdGhlIGdsb2JiZWQKICAvLyBkaXJlY3Rvcnk7IGEgZGF0YWJhc2UgdGhhdCBhbHJlYWR5IGhhcyBpdCBtdXN0IG5vdCBydW4gaXQgdHdpY2UuCiAgYXNzZXJ0LmRlZXBFcXVhbChwZW5kaW5nTWlncmF0aW9ucyhbIi9taWdyYXRpb25zLzAwMDFfYXV0aC5zcWwiXSwgWyIwMDAxX2F1dGguc3FsIl0pLCBbXSk7Cn0pOwoKdGVzdCgicGVuZGluZyBtaWdyYXRpb25zIGFyZSByZXR1cm5lZCBpbiBuYW1lIG9yZGVyIiwgKCkgPT4gewogIGFzc2VydC5kZWVwRXF1YWwoCiAgICBwZW5kaW5nTWlncmF0aW9ucygKICAgICAgWyIvbWlncmF0aW9ucy8wMDAzX2Muc3FsIiwgIi9taWdyYXRpb25zLzAwMDFfYS5zcWwiLCAiL21pZ3JhdGlvbnMvMDAwMl9iLnNxbCJdLAogICAgICBbIjAwMDFfYS5zcWwiXSwKICAgICksCiAgICBbCiAgICAgIHsgbmFtZTogIjAwMDJfYi5zcWwiLCBwYXRoOiAiL21pZ3JhdGlvbnMvMDAwMl9iLnNxbCIgfSwKICAgICAgeyBuYW1lOiAiMDAwM19jLnNxbCIsIHBhdGg6ICIvbWlncmF0aW9ucy8wMDAzX2Muc3FsIiB9LAogICAgXSwKICApOwp9KTsKCnRlc3QoIm5vbi0uc3FsIGVudHJpZXMgYXJlIGRyb3BwZWQgKHJlYWRkaXIgYWxzbyB5aWVsZHMgdGhlIGF1dGgvIGRpcmVjdG9yeSkiLCAoKSA9PiB7CiAgYXNzZXJ0LmVxdWFsKGlzTWlncmF0aW9uRmlsZSgiYXV0aCIpLCBmYWxzZSk7CiAgYXNzZXJ0LmRlZXBFcXVhbChwZW5kaW5nTWlncmF0aW9ucyhbImF1dGgiLCAiUkVBRE1FLm1kIl0sIFtdKSwgW10pOwp9KTsKCnRlc3QoInRoZSBhdXRoIHNjaGVtYSBzaGlwcyBvdXRzaWRlIHRoZSBnbG9iYmVkIGRpcmVjdG9yeSIsICgpID0+IHsKICBjb25zdCBtaWdyYXRpb25zRGlyID0gam9pbihwcm9qZWN0Um9vdCgpLCAibWlncmF0aW9ucyIpOwogIGFzc2VydC5kZWVwRXF1YWwocGVuZGluZ01pZ3JhdGlvbnMocmVhZGRpclN5bmMobWlncmF0aW9uc0RpciksIFtdKSwgW10pOwogIGFzc2VydC5vayhyZWFkZGlyU3luYyhqb2luKG1pZ3JhdGlvbnNEaXIsICJhdXRoIikpLmluY2x1ZGVzKCIwMDAxX2F1dGguc3FsIikpOwp9KTsKCnRlc3QoInRoaXMgd29ya3NwYWNlJ3MgYXV0aCBzY2hlbWEgY29weSBpcyBieXRlLWlkZW50aWNhbCB0byBpdHMgc291cmNlIiwgKCkgPT4gewogIC8vIEFuIGVkaXRlZCBjb3B5IGRpdmVyZ2VzIHNpbGVudGx5OiBiYXNlbmFtZSBrZXlpbmcgc2tpcHMgaXQgb24gYSBkYXRhYmFzZQogIC8vIHRoYXQgYWxyZWFkeSByYW4gdGhlIG9yaWdpbmFsLCBhbmQgYXBwbGllcyBpdCBvbiBhIGZyZXNoIFBHTGl0ZSBwcmV2aWV3LgogIGNvbnN0IHBhaXIgPSBhdXRoU2NoZW1hQ29weShwcm9qZWN0Um9vdCgpKTsKICBpZiAocGFpciA9PT0gbnVsbCkgcmV0dXJuOyAvLyBzaWduLWluIG9mZiDigJQgbm90aGluZyBoYXMgYmVlbiBjb3BpZWQgdXAKICBhc3NlcnQuZXF1YWwoCiAgICBwYWlyLmNvcHksCiAgICBwYWlyLnNvdXJjZSwKICAgICJtaWdyYXRpb25zLzAwMDFfYXV0aC5zcWwgaGFzIGJlZW4gZWRpdGVkIOKAlCBpdCBtdXN0IHN0YXkgYSB2ZXJiYXRpbSBjb3B5IG9mIG1pZ3JhdGlvbnMvYXV0aC8wMDAxX2F1dGguc3FsIiwKICApOwp9KTsKCnRlc3QoInRoZSBjb3B5IGNoZWNrIHJlYWRzIGJvdGggZmlsZXMgYW5kIGNhdGNoZXMgYW4gZWRpdCIsICgpID0+IHsKICBjb25zdCByb290ID0gbWtkdGVtcFN5bmMoam9pbih0bXBkaXIoKSwgImF1dGgtc2NoZW1hLSIpKTsKICBta2RpclN5bmMoam9pbihyb290LCAibWlncmF0aW9ucy9hdXRoIiksIHsgcmVjdXJzaXZlOiB0cnVlIH0pOwogIHdyaXRlRmlsZVN5bmMoam9pbihyb290LCAibWlncmF0aW9ucy9hdXRoIiwgQVVUSF9NSUdSQVRJT04pLCAiY3JlYXRlIHRhYmxlIHQgKCk7XG4iKTsKICBhc3NlcnQuZXF1YWwoYXV0aFNjaGVtYUNvcHkocm9vdCksIG51bGwpOwoKICB3cml0ZUZpbGVTeW5jKGpvaW4ocm9vdCwgIm1pZ3JhdGlvbnMiLCBBVVRIX01JR1JBVElPTiksICJjcmVhdGUgdGFibGUgdCAoKTtcbiIpOwogIGNvbnN0IHNhbWUgPSBhdXRoU2NoZW1hQ29weShyb290KTsKICBhc3NlcnQuZXF1YWwoc2FtZS5jb3B5LCBzYW1lLnNvdXJjZSk7CgogIHdyaXRlRmlsZVN5bmMoam9pbihyb290LCAibWlncmF0aW9ucyIsIEFVVEhfTUlHUkFUSU9OKSwgImNyZWF0ZSB0YWJsZSB0ICh4IGludCk7XG4iKTsKICBjb25zdCBkcmlmdGVkID0gYXV0aFNjaGVtYUNvcHkocm9vdCk7CiAgYXNzZXJ0Lm5vdEVxdWFsKGRyaWZ0ZWQuY29weSwgZHJpZnRlZC5zb3VyY2UpOwp9KTsK
+import assert from "node:assert/strict";
+import {
+  existsSync,
+  mkdirSync,
+  mkdtempSync,
+  readFileSync,
+  readdirSync,
+  writeFileSync,
+} from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { test } from "node:test";
+import { isMigrationFile, migrationName, pendingMigrations } from "./migration-plan.mjs";
+import { projectRoot } from "./with-app-env.mjs";
+
+const AUTH_MIGRATION = "0001_auth.sql";
+
+/**
+ * The auth-on copy of the Better Auth schema and its source, or null when the
+ * app has not turned sign-in on (the shipped state).
+ */
+function authSchemaCopy(root) {
+  const copy = join(root, "migrations", AUTH_MIGRATION);
+  const source = join(root, "migrations/auth", AUTH_MIGRATION);
+  if (!existsSync(copy) || !existsSync(source)) return null;
+  return { copy: readFileSync(copy, "utf8"), source: readFileSync(source, "utf8") };
+}
+
+test("_migrations keys on basename, not path", () => {
+  assert.equal(migrationName("/migrations/0002_todos.sql"), "0002_todos.sql");
+  assert.equal(migrationName("migrations/auth/0001_auth.sql"), "0001_auth.sql");
+  assert.equal(migrationName("0001_auth.sql"), "0001_auth.sql");
+});
+
+test("a file already applied from another directory does not re-apply", () => {
+  // The auth-on path copies migrations/auth/0001_auth.sql into the globbed
+  // directory; a database that already has it must not run it twice.
+  assert.deepEqual(pendingMigrations(["/migrations/0001_auth.sql"], ["0001_auth.sql"]), []);
+});
+
+test("pending migrations are returned in name order", () => {
+  assert.deepEqual(
+    pendingMigrations(
+      ["/migrations/0003_c.sql", "/migrations/0001_a.sql", "/migrations/0002_b.sql"],
+      ["0001_a.sql"],
+    ),
+    [
+      { name: "0002_b.sql", path: "/migrations/0002_b.sql" },
+      { name: "0003_c.sql", path: "/migrations/0003_c.sql" },
+    ],
+  );
+});
+
+test("non-.sql entries are dropped (readdir also yields the auth/ directory)", () => {
+  assert.equal(isMigrationFile("auth"), false);
+  assert.deepEqual(pendingMigrations(["auth", "README.md"], []), []);
+});
+
+test("the auth schema ships outside the globbed directory", () => {
+  const migrationsDir = join(projectRoot(), "migrations");
+  assert.deepEqual(pendingMigrations(readdirSync(migrationsDir), []), []);
+  assert.ok(readdirSync(join(migrationsDir, "auth")).includes("0001_auth.sql"));
+});
+
+test("this workspace's auth schema copy is byte-identical to its source", () => {
+  // An edited copy diverges silently: basename keying skips it on a database
+  // that already ran the original, and applies it on a fresh PGLite preview.
+  const pair = authSchemaCopy(projectRoot());
+  if (pair === null) return; // sign-in off — nothing has been copied up
+  assert.equal(
+    pair.copy,
+    pair.source,
+    "migrations/0001_auth.sql has been edited — it must stay a verbatim copy of migrations/auth/0001_auth.sql",
+  );
+});
+
+test("the copy check reads both files and catches an edit", () => {
+  const root = mkdtempSync(join(tmpdir(), "auth-schema-"));
+  mkdirSync(join(root, "migrations/auth"), { recursive: true });
+  writeFileSync(join(root, "migrations/auth", AUTH_MIGRATION), "create table t ();\n");
+  assert.equal(authSchemaCopy(root), null);
+
+  writeFileSync(join(root, "migrations", AUTH_MIGRATION), "create table t ();\n");
+  const same = authSchemaCopy(root);
+  assert.equal(same.copy, same.source);
+
+  writeFileSync(join(root, "migrations", AUTH_MIGRATION), "create table t (x int);\n");
+  const drifted = authSchemaCopy(root);
+  assert.notEqual(drifted.copy, drifted.source);
+});

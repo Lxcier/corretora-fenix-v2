@@ -1,1 +1,343 @@
-IyEvdXNyL2Jpbi9lbnYgbm9kZQovKioKICogT3ducyA6ODA4MSwgdGhlIGJ1aWx0LW91dHB1dCBRQSBwcmV2aWV3LgogKgogKiBgdml0ZSBwcmV2aWV3YCBpcyBzdHJpY3RQb3J0LCBzbyBhIHByZXZpZXcgbGVmdCBvdmVyIGZyb20gYW4gZWFybGllciB0dXJuCiAqIGJvdGggZmFpbHMgdGhlIG5leHQgc3RhcnQgYW5kIGtlZXBzIHNlcnZpbmcgdGhlIHByZXZpb3VzIGJ1aWxkJ3Mgb3V0cHV0LgogKiBFdmVyeSByZXN0YXJ0IHRoZXJlZm9yZSBraWxscyB0aGUgY3VycmVudCBwb3J0IG93bmVyIGZpcnN0LCB3aG9ldmVyIHN0YXJ0ZWQKICogaXQuIE93bmVycyBjb21lIGZyb20gL3Byb2MsIHNvIHRoaXMgcnVucyBvbmx5IGluc2lkZSB0aGUgTGludXggc2FuZGJveC4KICoKICogICBub2RlIHNjcmlwdHMvcHJldmlldy5tanMgc3RvcHxyZXN0YXJ0CiAqLwppbXBvcnQgeyBzcGF3biB9IGZyb20gIm5vZGU6Y2hpbGRfcHJvY2VzcyI7CmltcG9ydCB7CiAgZXhpc3RzU3luYywKICBta2RpclN5bmMsCiAgb3BlblN5bmMsCiAgcmVhZEZpbGVTeW5jLAogIHJlYWRkaXJTeW5jLAogIHJlYWRsaW5rU3luYywKICBybVN5bmMsCiAgd3JpdGVGaWxlU3luYywKfSBmcm9tICJub2RlOmZzIjsKaW1wb3J0IHsgZGlybmFtZSwgam9pbiB9IGZyb20gIm5vZGU6cGF0aCI7CmltcG9ydCB7IGZpbGVVUkxUb1BhdGgsIHBhdGhUb0ZpbGVVUkwgfSBmcm9tICJub2RlOnVybCI7Cgpjb25zdCBQUkVWSUVXX1BPUlQgPSA4MDgxOwpjb25zdCBQUkVWSUVXX1VSTCA9IGBodHRwOi8vMTI3LjAuMC4xOiR7UFJFVklFV19QT1JUfS9gOwoKY29uc3QgUk9PVCA9IGpvaW4oZGlybmFtZShmaWxlVVJMVG9QYXRoKGltcG9ydC5tZXRhLnVybCkpLCAiLi4iKTsKY29uc3QgUElEX0ZJTEUgPSBqb2luKFJPT1QsICIuZ3Jvay9wcmV2aWV3LnBpZCIpOwpjb25zdCBMT0dfRklMRSA9IGpvaW4oUk9PVCwgIi5ncm9rL3ByZXZpZXcubG9nIik7CmNvbnN0IFJFQURZX1RJTUVPVVRfTVMgPSBOdW1iZXIocHJvY2Vzcy5lbnYuUFJFVklFV19SRUFEWV9USU1FT1VUX01TIHx8IDYwMDAwKTsKY29uc3QgR1JBQ0VfTVMgPSAzMDAwOwpjb25zdCBQT0xMX01TID0gMTAwOwoKZXhwb3J0IGZ1bmN0aW9uIHBhcnNlUHJldmlld0FyZ3MoYXJndikgewogIGNvbnN0IFthY3Rpb24sIC4uLnJlc3RdID0gYXJndjsKICBpZiAoIWFjdGlvbikgcmV0dXJuIHsgZXJyb3I6ICJ1c2FnZTogbm9kZSBzY3JpcHRzL3ByZXZpZXcubWpzIHN0b3B8cmVzdGFydCIgfTsKICBpZiAocmVzdC5sZW5ndGggPiAwKSByZXR1cm4geyBlcnJvcjogYHVuZXhwZWN0ZWQgYXJndW1lbnQ6ICR7cmVzdFswXX1gIH07CiAgaWYgKCFbInN0b3AiLCAicmVzdGFydCJdLmluY2x1ZGVzKGFjdGlvbikpIHsKICAgIHJldHVybiB7IGVycm9yOiBgdW5rbm93biBhY3Rpb246ICR7YWN0aW9ufSAoZXhwZWN0ZWQgc3RvcCBvciByZXN0YXJ0KWAgfTsKICB9CiAgcmV0dXJuIHsgYWN0aW9uIH07Cn0KCmV4cG9ydCBmdW5jdGlvbiBwYXJzZVBpZCh0ZXh0KSB7CiAgY29uc3QgcGlkID0gTnVtYmVyLnBhcnNlSW50KFN0cmluZyh0ZXh0ID8/ICIiKS50cmltKCksIDEwKTsKICAvLyBwaWQgMSBpcyB0aGUgc2FuZGJveCBpbml0IOKAlCBuZXZlciB0aGUgcHJldmlldywgYW5kIGRhbmdlcm91cyB0byBzaWduYWwuCiAgcmV0dXJuIE51bWJlci5pc0ludGVnZXIocGlkKSAmJiBwaWQgPiAxID8gcGlkIDogbnVsbDsKfQoKLyoqIHBnaWQgb2YgYSBwcm9jZXNzIGZyb20gaXRzIC9wcm9jLzxwaWQ+L3N0YXQgbGluZS4gKi8KZXhwb3J0IGZ1bmN0aW9uIHBhcnNlUGdpZChzdGF0KSB7CiAgY29uc3QgbGluZSA9IFN0cmluZyhzdGF0ID8/ICIiKTsKICAvLyBUaGUgY29tbSBmaWVsZCBpcyBwYXJlbnRoZXNpc2VkIGFuZCBtYXkgaXRzZWxmIGNvbnRhaW4gc3BhY2VzOyBzdGF0ZSwgcHBpZAogIC8vIGFuZCBwZ3JwIGFyZSB0aGUgdGhyZWUgZmllbGRzIGFmdGVyIGl0LgogIGNvbnN0IGVuZCA9IGxpbmUubGFzdEluZGV4T2YoIikgIik7CiAgaWYgKGVuZCA9PT0gLTEpIHJldHVybiBudWxsOwogIGNvbnN0IHBnaWQgPSBOdW1iZXIucGFyc2VJbnQobGluZS5zbGljZShlbmQgKyAyKS5zcGxpdCgvXHMrLylbMl0sIDEwKTsKICByZXR1cm4gTnVtYmVyLmlzSW50ZWdlcihwZ2lkKSAmJiBwZ2lkID4gMCA/IHBnaWQgOiBudWxsOwp9Cgpjb25zdCBUQ1BfTElTVEVOID0gIjBBIjsKCi8qKiBTb2NrZXQgaW5vZGVzIG9mIHRoZSBMSVNURU4gc29ja2V0cyBvbiBgcG9ydGAgaW4gYSAvcHJvYy9uZXQvdGNweyw2fSBkdW1wLiAqLwpleHBvcnQgZnVuY3Rpb24gcGFyc2VMaXN0ZW5lcklub2Rlcyhwcm9jTmV0VGNwLCBwb3J0KSB7CiAgY29uc3Qgd2FudGVkID0gYDoke3BvcnQudG9TdHJpbmcoMTYpLnRvVXBwZXJDYXNlKCkucGFkU3RhcnQoNCwgIjAiKX1gOwogIGNvbnN0IGlub2RlcyA9IFtdOwogIGZvciAoY29uc3QgbGluZSBvZiBTdHJpbmcocHJvY05ldFRjcCA/PyAiIikuc3BsaXQoIlxuIikpIHsKICAgIGNvbnN0IGNvbHMgPSBsaW5lLnRyaW0oKS5zcGxpdCgvXHMrLyk7CiAgICBpZiAoY29scy5sZW5ndGggPCAxMCB8fCBjb2xzWzNdICE9PSBUQ1BfTElTVEVOIHx8ICFjb2xzWzFdLmVuZHNXaXRoKHdhbnRlZCkpIGNvbnRpbnVlOwogICAgaWYgKC9eXGQrJC8udGVzdChjb2xzWzldKSkgaW5vZGVzLnB1c2goY29sc1s5XSk7CiAgfQogIHJldHVybiBpbm9kZXM7Cn0KCmV4cG9ydCBmdW5jdGlvbiBsb29rc0xpa2VQcmV2aWV3UHJvY2VzcyhjbWRsaW5lKSB7CiAgLy8gL3Byb2MvPHBpZD4vY21kbGluZSBpcyBOVUwtc2VwYXJhdGVkLgogIGNvbnN0IGFyZ3YgPSBTdHJpbmcoY21kbGluZSA/PyAiIikKICAgIC5zcGxpdCgiXDAiKQogICAgLmZpbHRlcihCb29sZWFuKQogICAgLmpvaW4oIiAiKTsKICAvLyBUaGUgc2FuZGJveCBzZXJ2aWNlIHJ1bnMgc2NyaXB0cy9wcmV2aWV3LXRodW1ibmFpbC5tanMgaW4gdGhpcyBib3gsIGFuZAogIC8vIHRoaXMgc2NyaXB0IGNhbiBiZSBydW5uaW5nIGNvbmN1cnJlbnRseTogbmVpdGhlciBpcyBldmVyIGEgdGFyZ2V0LgogIGlmICgvXGJwcmV2aWV3W1x3LV0qXC5tanNcYi8udGVzdChhcmd2KSkgcmV0dXJuIGZhbHNlOwogIC8vIFRoZSBgbnBtIHJ1biBwcmV2aWV3YCB3cmFwcGVyIChgbnBtLWNsaS5qcyBydW4gcHJldmlld2ApIGFuZCBpdHMgdml0ZSBjaGlsZC4KICAvLyBgcHJldmlld2AgbXVzdCBiZSB0aGUgd2hvbGUgc2NyaXB0IG5hbWU6IGBydW4gcHJldmlldzpzdG9wYC9gcHJldmlldzpyZXN0YXJ0YAogIC8vIGFyZSB0aGlzIHRvb2xpbmcncyBvd24gd3JhcHBlcnMsIGFuZCBgdml0ZSBidWlsZCAtLW91dERpciBwcmV2aWV3LWRpc3RgIGlzCiAgLy8gbm90IGEgc2VydmVyLgogIHJldHVybiAvXGJydW5ccytwcmV2aWV3KD86XHN8JCkvLnRlc3QoYXJndikgfHwgL1xidml0ZVxiXHMrcHJldmlld1xiLy50ZXN0KGFyZ3YpOwp9CgovKioKICogUGlkcyB0byBzaWduYWwuIFBvcnQgb3duZXJzIGFyZSBvd25lcnMgYnkgZGVmaW5pdGlvbjsgdGhlIHBpZGZpbGUgcGlkIGlzIG9ubHkKICogYSBjbGFpbSBsZWZ0IGJ5IGFuIGVhcmxpZXIgcnVuIOKAlCBwaWRzIGFyZSByZS11c2VkIGFjcm9zcyBoaWJlcm5hdGUvcmV2aXZlLCBzbwogKiBzaWduYWwgaXQgb25seSB3aGVuIGl0cyBjb21tYW5kIGxpbmUgc3RpbGwgbG9va3MgbGlrZSB0aGUgcHJldmlldy4KICovCmV4cG9ydCBmdW5jdGlvbiBwcmV2aWV3T3duZXJzKHsgcG9ydFBpZHMsIHBpZEZpbGVQaWQsIGNtZGxpbmVPZiB9KSB7CiAgY29uc3Qgb3duZXJzID0gbmV3IFNldChwb3J0UGlkcyk7CiAgaWYgKAogICAgcGlkRmlsZVBpZCAhPT0gbnVsbCAmJgogICAgIW93bmVycy5oYXMocGlkRmlsZVBpZCkgJiYKICAgIGxvb2tzTGlrZVByZXZpZXdQcm9jZXNzKGNtZGxpbmVPZihwaWRGaWxlUGlkKSkKICApIHsKICAgIG93bmVycy5hZGQocGlkRmlsZVBpZCk7CiAgfQogIHJldHVybiBbLi4ub3duZXJzXTsKfQoKYXN5bmMgZnVuY3Rpb24gd2FpdEZvckV4aXQocGlkcywgeyBpc0FsaXZlLCBzbGVlcCwgdGltZW91dE1zLCBwb2xsTXMgfSkgewogIGxldCByZW1haW5pbmcgPSBwaWRzLmZpbHRlcigocGlkKSA9PiBpc0FsaXZlKHBpZCkpOwogIGZvciAobGV0IHdhaXRlZCA9IDA7IHJlbWFpbmluZy5sZW5ndGggPiAwICYmIHdhaXRlZCA8IHRpbWVvdXRNczsgd2FpdGVkICs9IHBvbGxNcykgewogICAgYXdhaXQgc2xlZXAocG9sbE1zKTsKICAgIHJlbWFpbmluZyA9IHJlbWFpbmluZy5maWx0ZXIoKHBpZCkgPT4gaXNBbGl2ZShwaWQpKTsKICB9CiAgcmV0dXJuIHJlbWFpbmluZzsKfQoKLyoqCiAqIFNJR1RFUk0gZXZlcnkgbGl2ZSBwaWQsIHRoZW4gU0lHS0lMTCB3aGF0ZXZlciBvdXRsaXZlcyB0aGUgZ3JhY2UgcGVyaW9kLgogKiBSZXR1cm5zIGB7IHNpZ25hbGxlZCwga2lsbGVkLCBzdHViYm9ybiB9YCDigJQgYHN0dWJib3JuYCBpcyBzdGlsbCBhbGl2ZSBhZnRlcgogKiB0aGUgU0lHS0lMTCB3YWl0LCB3aGljaCBtZWFucyB0aGUgcG9ydCBpcyBub3QgcmVsaWFibHkgZnJlZS4KICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiB0ZXJtaW5hdGVQaWRzKAogIHBpZHMsCiAgeyBraWxsLCBpc0FsaXZlLCBzbGVlcCwgZ3JhY2VNcyA9IEdSQUNFX01TLCBwb2xsTXMgPSBQT0xMX01TIH0sCikgewogIGNvbnN0IHNpZ25hbGxlZCA9IHBpZHMuZmlsdGVyKChwaWQpID0+IGlzQWxpdmUocGlkKSk7CiAgZm9yIChjb25zdCBwaWQgb2Ygc2lnbmFsbGVkKSBraWxsKHBpZCwgIlNJR1RFUk0iKTsKICBjb25zdCBraWxsZWQgPSBhd2FpdCB3YWl0Rm9yRXhpdChzaWduYWxsZWQsIHsgaXNBbGl2ZSwgc2xlZXAsIHRpbWVvdXRNczogZ3JhY2VNcywgcG9sbE1zIH0pOwogIGZvciAoY29uc3QgcGlkIG9mIGtpbGxlZCkga2lsbChwaWQsICJTSUdLSUxMIik7CiAgY29uc3Qgc3R1YmJvcm4gPSBhd2FpdCB3YWl0Rm9yRXhpdChraWxsZWQsIHsgaXNBbGl2ZSwgc2xlZXAsIHRpbWVvdXRNczogZ3JhY2VNcywgcG9sbE1zIH0pOwogIHJldHVybiB7IHNpZ25hbGxlZCwga2lsbGVkLCBzdHViYm9ybiB9Owp9CgovKioKICogV2hhdCBgc3RvcGAgcmVwb3J0cy4gYGFmdGVyYCBpcyB0aGUgcG9zdC1raWxsIHBvcnQgY2hlY2s6IGB1bmF0dHJpYnV0ZWQ6IHRydWVgCiAqIG1lYW5zIGEgbGlzdGVuZXIgZXhpc3RzIHdob3NlIHBpZCBjb3VsZCBub3QgYmUgcmVzb2x2ZWQsIHNvIGl0IG1heSBub3QgY2xhaW0KICogdGhlIHBvcnQgaXMgZnJlZS4KICovCmV4cG9ydCBmdW5jdGlvbiBzdG9wT3V0Y29tZSh7IHNpZ25hbGxlZCwgc3R1YmJvcm4sIGFmdGVyIH0pIHsKICBjb25zdCBoZWxkID0gWy4uLm5ldyBTZXQoWy4uLnN0dWJib3JuLCAuLi5hZnRlci5waWRzXSldOwogIGlmIChoZWxkLmxlbmd0aCA+IDApIHsKICAgIHJldHVybiB7IG9rOiBmYWxzZSwgZXJyb3I6IGBwb3J0ICR7UFJFVklFV19QT1JUfSBpcyBzdGlsbCBoZWxkIGJ5IHBpZChzKSAke2hlbGQuam9pbigiLCAiKX1gIH07CiAgfQogIGlmIChhZnRlci51bmF0dHJpYnV0ZWQpIHsKICAgIHJldHVybiB7CiAgICAgIG9rOiBmYWxzZSwKICAgICAgZXJyb3I6IGBwb3J0ICR7UFJFVklFV19QT1JUfSBpcyBoZWxkIGJ5IGEgcHJvY2VzcyB0aGlzIHNjcmlwdCBjYW5ub3Qgc2VlYCwKICAgIH07CiAgfQogIGNvbnN0IG1lc3NhZ2UgPQogICAgc2lnbmFsbGVkLmxlbmd0aCA+IDAKICAgICAgPyBgc3RvcHBlZCBwaWQocykgJHtzaWduYWxsZWQuam9pbigiLCAiKX0g4oCUIHBvcnQgJHtQUkVWSUVXX1BPUlR9IGlzIGZyZWVgCiAgICAgIDogYG5vdGhpbmcgd2FzIGxpc3RlbmluZyBvbiAke1BSRVZJRVdfUE9SVH1gOwogIHJldHVybiB7IG9rOiB0cnVlLCBtZXNzYWdlIH07Cn0KCmNvbnN0IHNsZWVwID0gKG1zKSA9PiBuZXcgUHJvbWlzZSgocmVzb2x2ZSkgPT4gc2V0VGltZW91dChyZXNvbHZlLCBtcykpOwoKZnVuY3Rpb24gaXNBbGl2ZShwaWQpIHsKICB0cnkgewogICAgcHJvY2Vzcy5raWxsKHBpZCwgMCk7CiAgICByZXR1cm4gdHJ1ZTsKICB9IGNhdGNoIChlcnIpIHsKICAgIHJldHVybiBlcnI/LmNvZGUgPT09ICJFUEVSTSI7CiAgfQp9CgpmdW5jdGlvbiBwZ2lkT2YocGlkKSB7CiAgdHJ5IHsKICAgIHJldHVybiBwYXJzZVBnaWQocmVhZEZpbGVTeW5jKGAvcHJvYy8ke3BpZH0vc3RhdGAsICJ1dGY4IikpOwogIH0gY2F0Y2ggewogICAgcmV0dXJuIG51bGw7CiAgfQp9CgpmdW5jdGlvbiBraWxsUGlkKHBpZCwgc2lnbmFsKSB7CiAgLy8gcmVzdGFydCgpIGRldGFjaGVzIHRoZSBzZXJ2ZXIgaW50byBpdHMgb3duIHByb2Nlc3MgZ3JvdXAsIHNvIHNpZ25hbCB0aGUKICAvLyBncm91cCB0byByZWFjaCBgdml0ZWAgdW5kZXIgdGhlIGBucG1gIHdyYXBwZXIuIE9ubHkgZm9yIGEgbGVhZGVyOiBgLXBpZGAgb24KICAvLyBhIHBpZCB0aGF0IGxlYWRzIG5vIGdyb3VwIHN0aWxsIHJlYWNoZXMgYW55IHVucmVsYXRlZCBncm91cCBudW1iZXJlZCBwaWQuCiAgaWYgKHBnaWRPZihwaWQpID09PSBwaWQpIHsKICAgIHRyeSB7CiAgICAgIHByb2Nlc3Mua2lsbCgtcGlkLCBzaWduYWwpOwogICAgICByZXR1cm47CiAgICB9IGNhdGNoIHsKICAgICAgLy8gVGhlIGdyb3VwIGV4aXRlZCBiZXR3ZWVuIHRoZSBwZ2lkIHJlYWQgYW5kIHRoZSBzaWduYWwuCiAgICB9CiAgfQogIHRyeSB7CiAgICBwcm9jZXNzLmtpbGwocGlkLCBzaWduYWwpOwogIH0gY2F0Y2ggewogICAgLy8gRXhpdGVkIGJldHdlZW4gdGhlIGxpdmVuZXNzIGNoZWNrIGFuZCB0aGUgc2lnbmFsLgogIH0KfQoKZnVuY3Rpb24gY21kbGluZU9mKHBpZCkgewogIHRyeSB7CiAgICByZXR1cm4gcmVhZEZpbGVTeW5jKGAvcHJvYy8ke3BpZH0vY21kbGluZWAsICJ1dGY4Iik7CiAgfSBjYXRjaCB7CiAgICAvLyBVc3VhbGx5IGEgZGVhZCBwaWQg4oCUIHRoZSBzdGFsZSBwaWRmaWxlIHRoaXMgY29ycm9ib3JhdGlvbiBleGlzdHMgZm9yLgogICAgcmV0dXJuICIiOwogIH0KfQoKZnVuY3Rpb24gcmVhZFBpZEZpbGUoKSB7CiAgdHJ5IHsKICAgIHJldHVybiBwYXJzZVBpZChyZWFkRmlsZVN5bmMoUElEX0ZJTEUsICJ1dGY4IikpOwogIH0gY2F0Y2ggewogICAgcmV0dXJuIG51bGw7CiAgfQp9CgpmdW5jdGlvbiBwaWRzRm9yU29ja2V0SW5vZGVzKGlub2RlcykgewogIGNvbnN0IHRhcmdldHMgPSBuZXcgU2V0KFsuLi5pbm9kZXNdLm1hcCgoaW5vZGUpID0+IGBzb2NrZXQ6WyR7aW5vZGV9XWApKTsKICBjb25zdCBwaWRzID0gW107CiAgZm9yIChjb25zdCBlbnRyeSBvZiByZWFkZGlyU3luYygiL3Byb2MiKSkgewogICAgY29uc3QgcGlkID0gcGFyc2VQaWQoZW50cnkpOwogICAgaWYgKHBpZCA9PT0gbnVsbCB8fCBwaWQgPT09IHByb2Nlc3MucGlkKSBjb250aW51ZTsKICAgIGxldCBmZHM7CiAgICB0cnkgewogICAgICBmZHMgPSByZWFkZGlyU3luYyhgL3Byb2MvJHtwaWR9L2ZkYCk7CiAgICB9IGNhdGNoIHsKICAgICAgLy8gRXhpdGVkIG1pZC1zY2FuLCBvciBvd25lZCBieSBhbm90aGVyIHVzZXIuCiAgICAgIGNvbnRpbnVlOwogICAgfQogICAgZm9yIChjb25zdCBmZCBvZiBmZHMpIHsKICAgICAgdHJ5IHsKICAgICAgICBpZiAodGFyZ2V0cy5oYXMocmVhZGxpbmtTeW5jKGAvcHJvYy8ke3BpZH0vZmQvJHtmZH1gKSkpIHsKICAgICAgICAgIHBpZHMucHVzaChwaWQpOwogICAgICAgICAgYnJlYWs7CiAgICAgICAgfQogICAgICB9IGNhdGNoIHsKICAgICAgICAvLyBmZCBjbG9zZWQgbWlkLXNjYW4uCiAgICAgIH0KICAgIH0KICB9CiAgcmV0dXJuIHBpZHM7Cn0KCi8qKgogKiBgeyBwaWRzLCB1bmF0dHJpYnV0ZWQgfWAg4oCUIGB1bmF0dHJpYnV0ZWQ6IHRydWVgIHdoZW4gdGhlIHBvcnQgaGFzIGEgbGlzdGVuZXIKICogd2hvc2Ugb3duaW5nIHBpZCBjb3VsZCBub3QgYmUgcmVzb2x2ZWQgKGFuIGZkIGRpciB3ZSBtYXkgbm90IHJlYWQpLgogKi8KZnVuY3Rpb24gcG9ydE93bmVycygpIHsKICBjb25zdCBpbm9kZXMgPSBuZXcgU2V0KCk7CiAgZm9yIChjb25zdCBmaWxlIG9mIFsiL3Byb2MvbmV0L3RjcCIsICIvcHJvYy9uZXQvdGNwNiJdKSB7CiAgICBsZXQgZHVtcDsKICAgIHRyeSB7CiAgICAgIGR1bXAgPSByZWFkRmlsZVN5bmMoZmlsZSwgInV0ZjgiKTsKICAgIH0gY2F0Y2ggewogICAgICAvLyB0Y3A2IGlzIGFic2VudCB3aGVuIHRoZSBib3ggaGFzIG5vIElQdjYuCiAgICAgIGNvbnRpbnVlOwogICAgfQogICAgZm9yIChjb25zdCBpbm9kZSBvZiBwYXJzZUxpc3RlbmVySW5vZGVzKGR1bXAsIFBSRVZJRVdfUE9SVCkpIGlub2Rlcy5hZGQoaW5vZGUpOwogIH0KICBjb25zdCBwaWRzID0gaW5vZGVzLnNpemUgPiAwID8gcGlkc0ZvclNvY2tldElub2Rlcyhpbm9kZXMpIDogW107CiAgcmV0dXJuIHsgcGlkcywgdW5hdHRyaWJ1dGVkOiBpbm9kZXMuc2l6ZSA+IDAgJiYgcGlkcy5sZW5ndGggPT09IDAgfTsKfQoKYXN5bmMgZnVuY3Rpb24gc3RvcChhbm5vdW5jZSA9IHRydWUpIHsKICBjb25zdCBvd25lcnMgPSBwcmV2aWV3T3duZXJzKHsKICAgIHBvcnRQaWRzOiBwb3J0T3duZXJzKCkucGlkcywKICAgIHBpZEZpbGVQaWQ6IHJlYWRQaWRGaWxlKCksCiAgICBjbWRsaW5lT2YsCiAgfSk7CiAgY29uc3QgeyBzaWduYWxsZWQsIHN0dWJib3JuIH0gPSBhd2FpdCB0ZXJtaW5hdGVQaWRzKG93bmVycywgeyBraWxsOiBraWxsUGlkLCBpc0FsaXZlLCBzbGVlcCB9KTsKCiAgY29uc3Qgb3V0Y29tZSA9IHN0b3BPdXRjb21lKHsgc2lnbmFsbGVkLCBzdHViYm9ybiwgYWZ0ZXI6IHBvcnRPd25lcnMoKSB9KTsKICBpZiAoIW91dGNvbWUub2spIHsKICAgIC8vIEtlZXAgdGhlIHBpZGZpbGU6IGEgc3Vydml2b3IgdGhlIHBvcnQgc2NhbiBjYW5ub3QgYXR0cmlidXRlIGxlYXZlcyBpdCBhcwogICAgLy8gdGhlIG9ubHkgcmVjb3JkIGEgcmV0cnkgY291bGQgdXNlLgogICAgY29uc29sZS5lcnJvcihgW3ByZXZpZXddICR7b3V0Y29tZS5lcnJvcn1gKTsKICAgIHJldHVybiBmYWxzZTsKICB9CiAgcm1TeW5jKFBJRF9GSUxFLCB7IGZvcmNlOiB0cnVlIH0pOwogIGlmIChhbm5vdW5jZSkgY29uc29sZS5sb2coYFtwcmV2aWV3XSAke291dGNvbWUubWVzc2FnZX1gKTsKICByZXR1cm4gdHJ1ZTsKfQoKYXN5bmMgZnVuY3Rpb24gd2FpdEZvclJlYWR5KGZhaWx1cmUpIHsKICBjb25zdCBkZWFkbGluZSA9IERhdGUubm93KCkgKyBSRUFEWV9USU1FT1VUX01TOwogIHdoaWxlIChEYXRlLm5vdygpIDwgZGVhZGxpbmUgJiYgZmFpbHVyZSgpID09PSBudWxsKSB7CiAgICB0cnkgewogICAgICAvLyBBbnkgSFRUUCByZXNwb25zZSBtZWFucyB0aGUgc2VydmVyIGlzIGJvdW5kOyBhIDQwNCBpcyBzdGlsbCByZWFkeS4KICAgICAgYXdhaXQgZmV0Y2goUFJFVklFV19VUkwsIHsgc2lnbmFsOiBBYm9ydFNpZ25hbC50aW1lb3V0KDIwMDApIH0pOwogICAgICByZXR1cm4gdHJ1ZTsKICAgIH0gY2F0Y2ggewogICAgICBhd2FpdCBzbGVlcCgyNTApOwogICAgfQogIH0KICByZXR1cm4gZmFsc2U7Cn0KCmFzeW5jIGZ1bmN0aW9uIHJlc3RhcnQoKSB7CiAgaWYgKCEoYXdhaXQgc3RvcCgpKSkgcmV0dXJuIDE7CgogIG1rZGlyU3luYyhkaXJuYW1lKExPR19GSUxFKSwgeyByZWN1cnNpdmU6IHRydWUgfSk7CiAgY29uc3QgbG9nID0gb3BlblN5bmMoTE9HX0ZJTEUsICJhIik7CiAgY29uc3QgY2hpbGQgPSBzcGF3bigibnBtIiwgWyJydW4iLCAicHJldmlldyJdLCB7CiAgICBjd2Q6IFJPT1QsCiAgICBkZXRhY2hlZDogdHJ1ZSwKICAgIHN0ZGlvOiBbImlnbm9yZSIsIGxvZywgbG9nXSwKICB9KTsKICBjaGlsZC51bnJlZigpOwogIHdyaXRlRmlsZVN5bmMoUElEX0ZJTEUsIGAke2NoaWxkLnBpZH1cbmApOwoKICBsZXQgZmFpbHVyZSA9IG51bGw7CiAgY2hpbGQub24oImVycm9yIiwgKGVycikgPT4gewogICAgZmFpbHVyZSA9IGBucG0gcnVuIHByZXZpZXcgY291bGQgbm90IGJlIHNwYXduZWQ6ICR7ZXJyLm1lc3NhZ2V9YDsKICB9KTsKICBjaGlsZC5vbigiZXhpdCIsIChjb2RlLCBzaWduYWwpID0+IHsKICAgIGZhaWx1cmUgPSBgbnBtIHJ1biBwcmV2aWV3IGV4aXRlZCBlYXJseSAoJHtzaWduYWwgPz8gYGNvZGUgJHtjb2RlfWB9KWA7CiAgfSk7CgogIGlmICghKGF3YWl0IHdhaXRGb3JSZWFkeSgoKSA9PiBmYWlsdXJlKSkpIHsKICAgIGNvbnN0IHNlY3MgPSBNYXRoLnJvdW5kKFJFQURZX1RJTUVPVVRfTVMgLyAxMDAwKTsKICAgIGNvbnN0IHdoeSA9CiAgICAgIGZhaWx1cmUgPz8KICAgICAgYG5vdGhpbmcgYW5zd2VyZWQgb24gJHtQUkVWSUVXX1VSTH0gd2l0aGluICR7c2Vjc31zIOKAlCBjaGVjayB0aGF0IHZpdGUuY29uZmlnLnRzIGAgKwogICAgICAgIGBzdGlsbCBzZXRzIHByZXZpZXcucG9ydCAke1BSRVZJRVdfUE9SVH1gOwogICAgY29uc29sZS5lcnJvcihgW3ByZXZpZXddICR7d2h5fSDigJQgc2VlICR7TE9HX0ZJTEV9YCk7CiAgICAvLyBBIHNlcnZlciB0aGF0IGJpbmRzIGEgZmV3IHNlY29uZHMgbGF0ZXIgd291bGQgc2VydmUgYSBidWlsZCB0aGUgYWdlbnQgaGFzCiAgICAvLyBhbHJlYWR5IGJlZW4gdG9sZCB0byBkaXN0cnVzdC4KICAgIGF3YWl0IHN0b3AoZmFsc2UpOwogICAgcmV0dXJuIDE7CiAgfQogIGNvbnNvbGUubG9nKGBbcHJldmlld10gc2VydmluZyAke1BSRVZJRVdfVVJMfSAocGlkICR7Y2hpbGQucGlkfSwgbG9nICR7TE9HX0ZJTEV9KWApOwogIHJldHVybiAwOwp9CgppZiAocHJvY2Vzcy5hcmd2WzFdICYmIGltcG9ydC5tZXRhLnVybCA9PT0gcGF0aFRvRmlsZVVSTChwcm9jZXNzLmFyZ3ZbMV0pLmhyZWYpIHsKICBjb25zdCBhcmdzID0gcGFyc2VQcmV2aWV3QXJncyhwcm9jZXNzLmFyZ3Yuc2xpY2UoMikpOwogIGlmIChhcmdzLmVycm9yKSB7CiAgICBjb25zb2xlLmVycm9yKGBbcHJldmlld10gJHthcmdzLmVycm9yfWApOwogICAgcHJvY2Vzcy5leGl0KDEpOwogIH0KICBpZiAoIWV4aXN0c1N5bmMoIi9wcm9jL3NlbGYiKSkgewogICAgY29uc29sZS5lcnJvcigiW3ByZXZpZXddIG5vIC9wcm9jIOKAlCB0aGlzIHNjcmlwdCBvbmx5IHJ1bnMgaW5zaWRlIHRoZSBzYW5kYm94Iik7CiAgICBwcm9jZXNzLmV4aXQoMSk7CiAgfQogIHByb2Nlc3MuZXhpdENvZGUgPSBhcmdzLmFjdGlvbiA9PT0gInN0b3AiID8gKChhd2FpdCBzdG9wKCkpID8gMCA6IDEpIDogYXdhaXQgcmVzdGFydCgpOwp9Cg==
+#!/usr/bin/env node
+/**
+ * Owns :8081, the built-output QA preview.
+ *
+ * `vite preview` is strictPort, so a preview left over from an earlier turn
+ * both fails the next start and keeps serving the previous build's output.
+ * Every restart therefore kills the current port owner first, whoever started
+ * it. Owners come from /proc, so this runs only inside the Linux sandbox.
+ *
+ *   node scripts/preview.mjs stop|restart
+ */
+import { spawn } from "node:child_process";
+import {
+  existsSync,
+  mkdirSync,
+  openSync,
+  readFileSync,
+  readdirSync,
+  readlinkSync,
+  rmSync,
+  writeFileSync,
+} from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath, pathToFileURL } from "node:url";
+
+const PREVIEW_PORT = 8081;
+const PREVIEW_URL = `http://127.0.0.1:${PREVIEW_PORT}/`;
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
+const PID_FILE = join(ROOT, ".grok/preview.pid");
+const LOG_FILE = join(ROOT, ".grok/preview.log");
+const READY_TIMEOUT_MS = Number(process.env.PREVIEW_READY_TIMEOUT_MS || 60000);
+const GRACE_MS = 3000;
+const POLL_MS = 100;
+
+export function parsePreviewArgs(argv) {
+  const [action, ...rest] = argv;
+  if (!action) return { error: "usage: node scripts/preview.mjs stop|restart" };
+  if (rest.length > 0) return { error: `unexpected argument: ${rest[0]}` };
+  if (!["stop", "restart"].includes(action)) {
+    return { error: `unknown action: ${action} (expected stop or restart)` };
+  }
+  return { action };
+}
+
+export function parsePid(text) {
+  const pid = Number.parseInt(String(text ?? "").trim(), 10);
+  // pid 1 is the sandbox init — never the preview, and dangerous to signal.
+  return Number.isInteger(pid) && pid > 1 ? pid : null;
+}
+
+/** pgid of a process from its /proc/<pid>/stat line. */
+export function parsePgid(stat) {
+  const line = String(stat ?? "");
+  // The comm field is parenthesised and may itself contain spaces; state, ppid
+  // and pgrp are the three fields after it.
+  const end = line.lastIndexOf(") ");
+  if (end === -1) return null;
+  const pgid = Number.parseInt(line.slice(end + 2).split(/\s+/)[2], 10);
+  return Number.isInteger(pgid) && pgid > 0 ? pgid : null;
+}
+
+const TCP_LISTEN = "0A";
+
+/** Socket inodes of the LISTEN sockets on `port` in a /proc/net/tcp{,6} dump. */
+export function parseListenerInodes(procNetTcp, port) {
+  const wanted = `:${port.toString(16).toUpperCase().padStart(4, "0")}`;
+  const inodes = [];
+  for (const line of String(procNetTcp ?? "").split("\n")) {
+    const cols = line.trim().split(/\s+/);
+    if (cols.length < 10 || cols[3] !== TCP_LISTEN || !cols[1].endsWith(wanted)) continue;
+    if (/^\d+$/.test(cols[9])) inodes.push(cols[9]);
+  }
+  return inodes;
+}
+
+export function looksLikePreviewProcess(cmdline) {
+  // /proc/<pid>/cmdline is NUL-separated.
+  const argv = String(cmdline ?? "")
+    .split("\0")
+    .filter(Boolean)
+    .join(" ");
+  // The sandbox service runs scripts/preview-thumbnail.mjs in this box, and
+  // this script can be running concurrently: neither is ever a target.
+  if (/\bpreview[\w-]*\.mjs\b/.test(argv)) return false;
+  // The `npm run preview` wrapper (`npm-cli.js run preview`) and its vite child.
+  // `preview` must be the whole script name: `run preview:stop`/`preview:restart`
+  // are this tooling's own wrappers, and `vite build --outDir preview-dist` is
+  // not a server.
+  return /\brun\s+preview(?:\s|$)/.test(argv) || /\bvite\b\s+preview\b/.test(argv);
+}
+
+/**
+ * Pids to signal. Port owners are owners by definition; the pidfile pid is only
+ * a claim left by an earlier run — pids are re-used across hibernate/revive, so
+ * signal it only when its command line still looks like the preview.
+ */
+export function previewOwners({ portPids, pidFilePid, cmdlineOf }) {
+  const owners = new Set(portPids);
+  if (
+    pidFilePid !== null &&
+    !owners.has(pidFilePid) &&
+    looksLikePreviewProcess(cmdlineOf(pidFilePid))
+  ) {
+    owners.add(pidFilePid);
+  }
+  return [...owners];
+}
+
+async function waitForExit(pids, { isAlive, sleep, timeoutMs, pollMs }) {
+  let remaining = pids.filter((pid) => isAlive(pid));
+  for (let waited = 0; remaining.length > 0 && waited < timeoutMs; waited += pollMs) {
+    await sleep(pollMs);
+    remaining = remaining.filter((pid) => isAlive(pid));
+  }
+  return remaining;
+}
+
+/**
+ * SIGTERM every live pid, then SIGKILL whatever outlives the grace period.
+ * Returns `{ signalled, killed, stubborn }` — `stubborn` is still alive after
+ * the SIGKILL wait, which means the port is not reliably free.
+ */
+export async function terminatePids(
+  pids,
+  { kill, isAlive, sleep, graceMs = GRACE_MS, pollMs = POLL_MS },
+) {
+  const signalled = pids.filter((pid) => isAlive(pid));
+  for (const pid of signalled) kill(pid, "SIGTERM");
+  const killed = await waitForExit(signalled, { isAlive, sleep, timeoutMs: graceMs, pollMs });
+  for (const pid of killed) kill(pid, "SIGKILL");
+  const stubborn = await waitForExit(killed, { isAlive, sleep, timeoutMs: graceMs, pollMs });
+  return { signalled, killed, stubborn };
+}
+
+/**
+ * What `stop` reports. `after` is the post-kill port check: `unattributed: true`
+ * means a listener exists whose pid could not be resolved, so it may not claim
+ * the port is free.
+ */
+export function stopOutcome({ signalled, stubborn, after }) {
+  const held = [...new Set([...stubborn, ...after.pids])];
+  if (held.length > 0) {
+    return { ok: false, error: `port ${PREVIEW_PORT} is still held by pid(s) ${held.join(", ")}` };
+  }
+  if (after.unattributed) {
+    return {
+      ok: false,
+      error: `port ${PREVIEW_PORT} is held by a process this script cannot see`,
+    };
+  }
+  const message =
+    signalled.length > 0
+      ? `stopped pid(s) ${signalled.join(", ")} — port ${PREVIEW_PORT} is free`
+      : `nothing was listening on ${PREVIEW_PORT}`;
+  return { ok: true, message };
+}
+
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+function isAlive(pid) {
+  try {
+    process.kill(pid, 0);
+    return true;
+  } catch (err) {
+    return err?.code === "EPERM";
+  }
+}
+
+function pgidOf(pid) {
+  try {
+    return parsePgid(readFileSync(`/proc/${pid}/stat`, "utf8"));
+  } catch {
+    return null;
+  }
+}
+
+function killPid(pid, signal) {
+  // restart() detaches the server into its own process group, so signal the
+  // group to reach `vite` under the `npm` wrapper. Only for a leader: `-pid` on
+  // a pid that leads no group still reaches any unrelated group numbered pid.
+  if (pgidOf(pid) === pid) {
+    try {
+      process.kill(-pid, signal);
+      return;
+    } catch {
+      // The group exited between the pgid read and the signal.
+    }
+  }
+  try {
+    process.kill(pid, signal);
+  } catch {
+    // Exited between the liveness check and the signal.
+  }
+}
+
+function cmdlineOf(pid) {
+  try {
+    return readFileSync(`/proc/${pid}/cmdline`, "utf8");
+  } catch {
+    // Usually a dead pid — the stale pidfile this corroboration exists for.
+    return "";
+  }
+}
+
+function readPidFile() {
+  try {
+    return parsePid(readFileSync(PID_FILE, "utf8"));
+  } catch {
+    return null;
+  }
+}
+
+function pidsForSocketInodes(inodes) {
+  const targets = new Set([...inodes].map((inode) => `socket:[${inode}]`));
+  const pids = [];
+  for (const entry of readdirSync("/proc")) {
+    const pid = parsePid(entry);
+    if (pid === null || pid === process.pid) continue;
+    let fds;
+    try {
+      fds = readdirSync(`/proc/${pid}/fd`);
+    } catch {
+      // Exited mid-scan, or owned by another user.
+      continue;
+    }
+    for (const fd of fds) {
+      try {
+        if (targets.has(readlinkSync(`/proc/${pid}/fd/${fd}`))) {
+          pids.push(pid);
+          break;
+        }
+      } catch {
+        // fd closed mid-scan.
+      }
+    }
+  }
+  return pids;
+}
+
+/**
+ * `{ pids, unattributed }` — `unattributed: true` when the port has a listener
+ * whose owning pid could not be resolved (an fd dir we may not read).
+ */
+function portOwners() {
+  const inodes = new Set();
+  for (const file of ["/proc/net/tcp", "/proc/net/tcp6"]) {
+    let dump;
+    try {
+      dump = readFileSync(file, "utf8");
+    } catch {
+      // tcp6 is absent when the box has no IPv6.
+      continue;
+    }
+    for (const inode of parseListenerInodes(dump, PREVIEW_PORT)) inodes.add(inode);
+  }
+  const pids = inodes.size > 0 ? pidsForSocketInodes(inodes) : [];
+  return { pids, unattributed: inodes.size > 0 && pids.length === 0 };
+}
+
+async function stop(announce = true) {
+  const owners = previewOwners({
+    portPids: portOwners().pids,
+    pidFilePid: readPidFile(),
+    cmdlineOf,
+  });
+  const { signalled, stubborn } = await terminatePids(owners, { kill: killPid, isAlive, sleep });
+
+  const outcome = stopOutcome({ signalled, stubborn, after: portOwners() });
+  if (!outcome.ok) {
+    // Keep the pidfile: a survivor the port scan cannot attribute leaves it as
+    // the only record a retry could use.
+    console.error(`[preview] ${outcome.error}`);
+    return false;
+  }
+  rmSync(PID_FILE, { force: true });
+  if (announce) console.log(`[preview] ${outcome.message}`);
+  return true;
+}
+
+async function waitForReady(failure) {
+  const deadline = Date.now() + READY_TIMEOUT_MS;
+  while (Date.now() < deadline && failure() === null) {
+    try {
+      // Any HTTP response means the server is bound; a 404 is still ready.
+      await fetch(PREVIEW_URL, { signal: AbortSignal.timeout(2000) });
+      return true;
+    } catch {
+      await sleep(250);
+    }
+  }
+  return false;
+}
+
+async function restart() {
+  if (!(await stop())) return 1;
+
+  mkdirSync(dirname(LOG_FILE), { recursive: true });
+  const log = openSync(LOG_FILE, "a");
+  const child = spawn("npm", ["run", "preview"], {
+    cwd: ROOT,
+    detached: true,
+    stdio: ["ignore", log, log],
+  });
+  child.unref();
+  writeFileSync(PID_FILE, `${child.pid}\n`);
+
+  let failure = null;
+  child.on("error", (err) => {
+    failure = `npm run preview could not be spawned: ${err.message}`;
+  });
+  child.on("exit", (code, signal) => {
+    failure = `npm run preview exited early (${signal ?? `code ${code}`})`;
+  });
+
+  if (!(await waitForReady(() => failure))) {
+    const secs = Math.round(READY_TIMEOUT_MS / 1000);
+    const why =
+      failure ??
+      `nothing answered on ${PREVIEW_URL} within ${secs}s — check that vite.config.ts ` +
+        `still sets preview.port ${PREVIEW_PORT}`;
+    console.error(`[preview] ${why} — see ${LOG_FILE}`);
+    // A server that binds a few seconds later would serve a build the agent has
+    // already been told to distrust.
+    await stop(false);
+    return 1;
+  }
+  console.log(`[preview] serving ${PREVIEW_URL} (pid ${child.pid}, log ${LOG_FILE})`);
+  return 0;
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const args = parsePreviewArgs(process.argv.slice(2));
+  if (args.error) {
+    console.error(`[preview] ${args.error}`);
+    process.exit(1);
+  }
+  if (!existsSync("/proc/self")) {
+    console.error("[preview] no /proc — this script only runs inside the sandbox");
+    process.exit(1);
+  }
+  process.exitCode = args.action === "stop" ? ((await stop()) ? 0 : 1) : await restart();
+}

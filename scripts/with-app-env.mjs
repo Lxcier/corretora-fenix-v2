@@ -1,1 +1,130 @@
-IyEvdXNyL2Jpbi9lbnYgbm9kZQovKioKICogUnVuIGEgY29tbWFuZCB3aXRoIGAuZ3Jvay9hcHAtZW52Lmpzb25gIG1lcmdlZCBpbnRvIGl0cyBlbnZpcm9ubWVudC4KICoKICogYGRldmAsIGBidWlsZGAgYW5kIGBwcmV2aWV3YCBhbGwgcm91dGUgdGhyb3VnaCB0aGlzIHdyYXBwZXIsIHNvIHRoZSBkZXYKICogc2VydmVyLCB0aGUgYnVpbHQgYnVuZGxlIGFuZCB0aGUgcHJldmlldyBzZXJ2ZXIgY2FuIG5ldmVyIGRpc2FncmVlIGFib3V0CiAqIGBWSVRFX0FVVEhfRU5BQkxFRGAg4oCUIGEgZGl2ZXJnZW5jZSB0aGF0IG9ubHkgc2hvd3MgdXAgYXMgYSBidWlsdC1vdXRwdXQKICogbWlzbWF0Y2ggbG9uZyBhZnRlciB0aGUgZmFjdC4gQW55dGhpbmcgdGhhdCBzdGFydHMgVml0ZSBkaXJlY3RseSBieXBhc3NlcyBpdC4KICoKICogT25seSBgVklURV9gLXByZWZpeGVkIGtleXMgYXJlIGhvbm9yZWQ6IHRoZSBmaWxlIGlzIGEgYnVpbGQgZmxhZyBjYXJyaWVyLCBub3QKICogYSBzZWNyZXQgc3RvcmUsIGFuZCBvbmx5IGBWSVRFX2AgdmFycyByZWFjaCB0aGUgYnJvd3NlciBhbnl3YXkuIEEgcmVhbAogKiBgcHJvY2Vzcy5lbnZgIGVudHJ5IGFsd2F5cyB3aW5zLCBzbyBhbiBleHBsaWNpdCBvdmVycmlkZSBzdGlsbCB3b3Jrcy4KICoKICogVGhhdCBwcmVjZWRlbmNlIGFsc28gbWVhbnMgdGhlIGZpbGUgZ292ZXJucyB0aGlzIHdvcmtzcGFjZSBvbmx5LiBBIGRlcGxveWVkCiAqIGJ1aWxkIHJ1bnMgd2l0aCB0aGUgcHJvdmlkZXIncyBwcm9qZWN0IGVudiwgd2hlcmUgdGhlIGRlcGxveWVyIHNldHMKICogYFZJVEVfQVVUSF9FTkFCTEVEYCBpdHNlbGYgKHRvZGF5IHVuY29uZGl0aW9uYWxseSBgInRydWUiYCksIHNvIHRoZSBkZXBsb3llZAogKiBmbGFnIGlzIHRoZSBwbGF0Zm9ybSdzLCBub3QgdGhpcyBmaWxlJ3MuCiAqCiAqIFZpdGUgcGlja3MgdGhlIHZhbHVlcyB1cCBiZWNhdXNlIGBsb2FkRW52YCBwcmVmaXgtbWF0Y2hlcyBlbnRyaWVzIGFscmVhZHkgaW4KICogYHByb2Nlc3MuZW52YCwgd2hpY2ggaXMgd2h5IHRoZSBtZXJnZSBoYXMgdG8gaGFwcGVuIGJlZm9yZSBWaXRlIHN0YXJ0cy4KICovCmltcG9ydCB7IHNwYXduIH0gZnJvbSAibm9kZTpjaGlsZF9wcm9jZXNzIjsKaW1wb3J0IHsgcmVhZEZpbGVTeW5jLCByZWFscGF0aFN5bmMgfSBmcm9tICJub2RlOmZzIjsKaW1wb3J0IHsgY29uc3RhbnRzIGFzIG9zQ29uc3RhbnRzIH0gZnJvbSAibm9kZTpvcyI7CmltcG9ydCB7IGRpcm5hbWUsIGpvaW4gfSBmcm9tICJub2RlOnBhdGgiOwppbXBvcnQgeyBmaWxlVVJMVG9QYXRoIH0gZnJvbSAibm9kZTp1cmwiOwoKZXhwb3J0IGNvbnN0IEFQUF9FTlZfUkVMX1BBVEggPSAiLmdyb2svYXBwLWVudi5qc29uIjsKCmNvbnN0IFZJVEVfUFJFRklYID0gIlZJVEVfIjsKCi8qKgogKiBQYXJzZSBhbiBhcHAtZW52IGRvY3VtZW50LCBrZWVwaW5nIG9ubHkgYFZJVEVfYC1wcmVmaXhlZCBzdHJpbmcgZW50cmllcy4KICogQW55dGhpbmcgdW5wYXJzZWFibGUgaXMgYW4gZW1wdHkgZW52aXJvbm1lbnQg4oCUIGEgd29ya3NwYWNlIHdpdGhvdXQgdGhlIGZpbGUKICogbXVzdCBiZWhhdmUgZXhhY3RseSBsaWtlIHRvZGF5IChhdXRoIG9uLCBubyBvdmVycmlkZXMpLgogKi8KZXhwb3J0IGZ1bmN0aW9uIHBhcnNlQXBwRW52KHRleHQpIHsKICBsZXQgcGFyc2VkOwogIHRyeSB7CiAgICBwYXJzZWQgPSBKU09OLnBhcnNlKHRleHQpOwogIH0gY2F0Y2ggewogICAgcmV0dXJuIHt9OwogIH0KICBpZiAocGFyc2VkID09PSBudWxsIHx8IHR5cGVvZiBwYXJzZWQgIT09ICJvYmplY3QiIHx8IEFycmF5LmlzQXJyYXkocGFyc2VkKSkgcmV0dXJuIHt9OwogIGNvbnN0IGVudiA9IHt9OwogIGZvciAoY29uc3QgW2tleSwgdmFsdWVdIG9mIE9iamVjdC5lbnRyaWVzKHBhcnNlZCkpIHsKICAgIGlmICgha2V5LnN0YXJ0c1dpdGgoVklURV9QUkVGSVgpKSBjb250aW51ZTsKICAgIGlmICh0eXBlb2YgdmFsdWUgIT09ICJzdHJpbmciKSBjb250aW51ZTsKICAgIGVudltrZXldID0gdmFsdWU7CiAgfQogIHJldHVybiBlbnY7Cn0KCi8qKiBUaGUgYXBwIGVudiByZWNvcmRlZCB1bmRlciBgcm9vdGAsIG9yIGB7fWAgd2hlbiB0aGUgZmlsZSBpcyBhYnNlbnQuICovCmV4cG9ydCBmdW5jdGlvbiByZWFkQXBwRW52KHJvb3QpIHsKICB0cnkgewogICAgcmV0dXJuIHBhcnNlQXBwRW52KHJlYWRGaWxlU3luYyhqb2luKHJvb3QsIEFQUF9FTlZfUkVMX1BBVEgpLCAidXRmOCIpKTsKICB9IGNhdGNoIHsKICAgIHJldHVybiB7fTsKICB9Cn0KCi8qKiBGaWxlIHZhbHVlcyB1bmRlciB0aGUgcHJvY2VzcyBlbnZpcm9ubWVudDogYW4gZXhwbGljaXQgb3ZlcnJpZGUgd2lucy4gKi8KZXhwb3J0IGZ1bmN0aW9uIG1lcmdlQXBwRW52KGFwcEVudiwgcHJvY2Vzc0VudikgewogIHJldHVybiB7IC4uLmFwcEVudiwgLi4ucHJvY2Vzc0VudiB9Owp9CgovKioKICogVHJhbnNsYXRlIGEgY2hpbGQncyBgZXhpdGAgYChjb2RlLCBzaWduYWwpYCBpbnRvIHRoaXMgcHJvY2VzcydzIGV4aXQgc3RhdHVzLgogKgogKiBEbyBub3QgcmUtcmFpc2UgdGhlIHNpZ25hbCB3aXRoIGBwcm9jZXNzLmtpbGwocHJvY2Vzcy5waWQsIHNpZ25hbClgOiB1bmRlcgogKiBxZW11LXVzZXIgKGFtZDY0IGltYWdlIGJ1aWxkcyBvbiBhbiBhcm0gaG9zdCkgYSBzZWxmLWRpcmVjdGVkIHNpZ25hbCBpcwogKiByb3V0aW5lbHkgZGVsaXZlcmVkIGFzIFNJR1NFR1YgdG8gdGhlIHdyb25nIHByb2Nlc3MsIHdoaWNoIHRha2VzIGRvd24gdGhlCiAqIHRlc3Qgd29ya2VyIGFuZCBmYWlscyB0aGUgaW1hZ2UgYnVpbGQuIGAxMjggKyBzaWdub2AgaXMgd2hhdCBhIHNoZWxsIHJlcG9ydHMKICogZm9yIGEgc2lnbmFsLWtpbGxlZCBjb21tYW5kLCBzbyBhIGNhbmNlbGxlZCBgdml0ZSBidWlsZGAgaXMgc3RpbGwgYSBmYWlsdXJlLgogKi8KZXhwb3J0IGZ1bmN0aW9uIGV4aXRTdGF0dXNGcm9tQ2hpbGQoY29kZSwgc2lnbmFsKSB7CiAgaWYgKHNpZ25hbCkgewogICAgY29uc3Qgc2lnbm8gPSBvc0NvbnN0YW50cy5zaWduYWxzW3NpZ25hbF07CiAgICByZXR1cm4gMTI4ICsgKHR5cGVvZiBzaWdubyA9PT0gIm51bWJlciIgPyBzaWdubyA6IDEpOwogIH0KICByZXR1cm4gY29kZSA/PyAxOwp9CgovKiogVGhlIHdvcmtzcGFjZSByb290ICh0aGlzIGZpbGUgbGl2ZXMgaW4gYDxyb290Pi9zY3JpcHRzL2ApLiAqLwpleHBvcnQgZnVuY3Rpb24gcHJvamVjdFJvb3QoKSB7CiAgcmV0dXJuIGRpcm5hbWUoZGlybmFtZShmaWxlVVJMVG9QYXRoKGltcG9ydC5tZXRhLnVybCkpKTsKfQoKLyoqCiAqIFdoZXRoZXIgYG1vZHVsZVVybGAgaXMgdGhlIHNjcmlwdCBub2RlIHdhcyBhc2tlZCB0byBydW4uCiAqCiAqIEJvdGggc2lkZXMgYXJlIHJlc29sdmVkIHRocm91Z2ggc3ltbGlua3M6IG5vZGUgcmVhbHBhdGhzIGBpbXBvcnQubWV0YS51cmxgCiAqIGJ1dCBsZWF2ZXMgYHByb2Nlc3MuYXJndlsxXWAgYXMgdHlwZWQsIHNvIGNvbXBhcmluZyB0aGVtIHJhdyBtYWtlcyBhIENMSQogKiBsYXVuY2hlZCB0aHJvdWdoIGEgc3ltbGlua2VkIHBhdGggKGAvdG1wYCBvbiBtYWNPUykgYSBzaWxlbnQgbm8tb3AuCiAqLwpleHBvcnQgZnVuY3Rpb24gaXNNYWluTW9kdWxlKG1vZHVsZVVybCkgewogIGNvbnN0IGVudHJ5ID0gcHJvY2Vzcy5hcmd2WzFdOwogIGlmICghZW50cnkpIHJldHVybiBmYWxzZTsKICB0cnkgewogICAgcmV0dXJuIHJlYWxwYXRoU3luYyhlbnRyeSkgPT09IGZpbGVVUkxUb1BhdGgobW9kdWxlVXJsKTsKICB9IGNhdGNoIHsKICAgIHJldHVybiBmYWxzZTsKICB9Cn0KCmZ1bmN0aW9uIG1haW4oYXJndikgewogIGNvbnN0IFtjb21tYW5kLCAuLi5hcmdzXSA9IGFyZ3Y7CiAgaWYgKCFjb21tYW5kKSB7CiAgICBjb25zb2xlLmVycm9yKCJ1c2FnZTogbm9kZSBzY3JpcHRzL3dpdGgtYXBwLWVudi5tanMgPGNvbW1hbmQ+IFthcmdz4oCmXSIpOwogICAgcHJvY2Vzcy5leGl0KDIpOwogIH0KICBjb25zdCBlbnYgPSBtZXJnZUFwcEVudihyZWFkQXBwRW52KHByb2plY3RSb290KCkpLCBwcm9jZXNzLmVudik7CiAgY29uc3QgY2hpbGQgPSBzcGF3bihjb21tYW5kLCBhcmdzLCB7IHN0ZGlvOiAiaW5oZXJpdCIsIGVudiB9KTsKICAvLyBUaGUgZGV2IHNlcnZlciBpcyBsb25nLXJ1bm5pbmcgYW5kIGlzIHN0b3BwZWQgYnkgc2lnbmFsbGluZyB0aGlzIHdyYXBwZXIuCiAgZm9yIChjb25zdCBzaWduYWwgb2YgWyJTSUdJTlQiLCAiU0lHVEVSTSIsICJTSUdIVVAiXSkgewogICAgcHJvY2Vzcy5vbihzaWduYWwsICgpID0+IGNoaWxkLmtpbGwoc2lnbmFsKSk7CiAgfQogIGNoaWxkLm9uKCJlcnJvciIsIChlcnIpID0+IHsKICAgIGNvbnNvbGUuZXJyb3IoYFt3aXRoLWFwcC1lbnZdIGZhaWxlZCB0byBydW4gJHtjb21tYW5kfTpgLCBlcnI/Lm1lc3NhZ2UgfHwgZXJyKTsKICAgIHByb2Nlc3MuZXhpdCgxMjcpOwogIH0pOwogIGNoaWxkLm9uKCJleGl0IiwgKGNvZGUsIHNpZ25hbCkgPT4gewogICAgcHJvY2Vzcy5leGl0KGV4aXRTdGF0dXNGcm9tQ2hpbGQoY29kZSwgc2lnbmFsKSk7CiAgfSk7Cn0KCmlmIChpc01haW5Nb2R1bGUoaW1wb3J0Lm1ldGEudXJsKSkgewogIG1haW4ocHJvY2Vzcy5hcmd2LnNsaWNlKDIpKTsKfQo=
+#!/usr/bin/env node
+/**
+ * Run a command with `.grok/app-env.json` merged into its environment.
+ *
+ * `dev`, `build` and `preview` all route through this wrapper, so the dev
+ * server, the built bundle and the preview server can never disagree about
+ * `VITE_AUTH_ENABLED` — a divergence that only shows up as a built-output
+ * mismatch long after the fact. Anything that starts Vite directly bypasses it.
+ *
+ * Only `VITE_`-prefixed keys are honored: the file is a build flag carrier, not
+ * a secret store, and only `VITE_` vars reach the browser anyway. A real
+ * `process.env` entry always wins, so an explicit override still works.
+ *
+ * That precedence also means the file governs this workspace only. A deployed
+ * build runs with the provider's project env, where the deployer sets
+ * `VITE_AUTH_ENABLED` itself (today unconditionally `"true"`), so the deployed
+ * flag is the platform's, not this file's.
+ *
+ * Vite picks the values up because `loadEnv` prefix-matches entries already in
+ * `process.env`, which is why the merge has to happen before Vite starts.
+ */
+import { spawn } from "node:child_process";
+import { readFileSync, realpathSync } from "node:fs";
+import { constants as osConstants } from "node:os";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+
+export const APP_ENV_REL_PATH = ".grok/app-env.json";
+
+const VITE_PREFIX = "VITE_";
+
+/**
+ * Parse an app-env document, keeping only `VITE_`-prefixed string entries.
+ * Anything unparseable is an empty environment — a workspace without the file
+ * must behave exactly like today (auth on, no overrides).
+ */
+export function parseAppEnv(text) {
+  let parsed;
+  try {
+    parsed = JSON.parse(text);
+  } catch {
+    return {};
+  }
+  if (parsed === null || typeof parsed !== "object" || Array.isArray(parsed)) return {};
+  const env = {};
+  for (const [key, value] of Object.entries(parsed)) {
+    if (!key.startsWith(VITE_PREFIX)) continue;
+    if (typeof value !== "string") continue;
+    env[key] = value;
+  }
+  return env;
+}
+
+/** The app env recorded under `root`, or `{}` when the file is absent. */
+export function readAppEnv(root) {
+  try {
+    return parseAppEnv(readFileSync(join(root, APP_ENV_REL_PATH), "utf8"));
+  } catch {
+    return {};
+  }
+}
+
+/** File values under the process environment: an explicit override wins. */
+export function mergeAppEnv(appEnv, processEnv) {
+  return { ...appEnv, ...processEnv };
+}
+
+/**
+ * Translate a child's `exit` `(code, signal)` into this process's exit status.
+ *
+ * Do not re-raise the signal with `process.kill(process.pid, signal)`: under
+ * qemu-user (amd64 image builds on an arm host) a self-directed signal is
+ * routinely delivered as SIGSEGV to the wrong process, which takes down the
+ * test worker and fails the image build. `128 + signo` is what a shell reports
+ * for a signal-killed command, so a cancelled `vite build` is still a failure.
+ */
+export function exitStatusFromChild(code, signal) {
+  if (signal) {
+    const signo = osConstants.signals[signal];
+    return 128 + (typeof signo === "number" ? signo : 1);
+  }
+  return code ?? 1;
+}
+
+/** The workspace root (this file lives in `<root>/scripts/`). */
+export function projectRoot() {
+  return dirname(dirname(fileURLToPath(import.meta.url)));
+}
+
+/**
+ * Whether `moduleUrl` is the script node was asked to run.
+ *
+ * Both sides are resolved through symlinks: node realpaths `import.meta.url`
+ * but leaves `process.argv[1]` as typed, so comparing them raw makes a CLI
+ * launched through a symlinked path (`/tmp` on macOS) a silent no-op.
+ */
+export function isMainModule(moduleUrl) {
+  const entry = process.argv[1];
+  if (!entry) return false;
+  try {
+    return realpathSync(entry) === fileURLToPath(moduleUrl);
+  } catch {
+    return false;
+  }
+}
+
+function main(argv) {
+  const [command, ...args] = argv;
+  if (!command) {
+    console.error("usage: node scripts/with-app-env.mjs <command> [args…]");
+    process.exit(2);
+  }
+  const env = mergeAppEnv(readAppEnv(projectRoot()), process.env);
+  const child = spawn(command, args, { stdio: "inherit", env });
+  // The dev server is long-running and is stopped by signalling this wrapper.
+  for (const signal of ["SIGINT", "SIGTERM", "SIGHUP"]) {
+    process.on(signal, () => child.kill(signal));
+  }
+  child.on("error", (err) => {
+    console.error(`[with-app-env] failed to run ${command}:`, err?.message || err);
+    process.exit(127);
+  });
+  child.on("exit", (code, signal) => {
+    process.exit(exitStatusFromChild(code, signal));
+  });
+}
+
+if (isMainModule(import.meta.url)) {
+  main(process.argv.slice(2));
+}

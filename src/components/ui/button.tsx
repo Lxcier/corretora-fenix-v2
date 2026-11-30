@@ -1,1 +1,33 @@
-aW1wb3J0IHR5cGUgeyBCdXR0b25IVE1MQXR0cmlidXRlcyB9IGZyb20gInJlYWN0IjsKaW1wb3J0IHsgY3ZhLCB0eXBlIFZhcmlhbnRQcm9wcyB9IGZyb20gImNsYXNzLXZhcmlhbmNlLWF1dGhvcml0eSI7CmltcG9ydCB7IGNuIH0gZnJvbSAiQC9saWIvY24iOwoKY29uc3QgYnV0dG9uU3R5bGVzID0gY3ZhKAogICJpbmxpbmUtZmxleCBpdGVtcy1jZW50ZXIganVzdGlmeS1jZW50ZXIgZ2FwLTIgcm91bmRlZC14bCBmb250LXNlbWlib2xkIHRyYW5zaXRpb24tY29sb3JzIGR1cmF0aW9uLTIwMCBkaXNhYmxlZDpwb2ludGVyLWV2ZW50cy1ub25lIGRpc2FibGVkOm9wYWNpdHktNTAiLAogIHsKICAgIHZhcmlhbnRzOiB7CiAgICAgIHZhcmlhbnQ6IHsKICAgICAgICBwcmltYXJ5OiAiYmctcHJpbWFyeSB0ZXh0LW9uLXByaW1hcnkgaG92ZXI6YmctcHJpbWFyeS1kYXJrIiwKICAgICAgICBhY2NlbnQ6ICJiZy1hY2NlbnQgdGV4dC1pbmsgaG92ZXI6YmctYWNjZW50LWRhcmsiLAogICAgICAgIHN1cmZhY2U6ICJib3JkZXIgYm9yZGVyLWxpbmUgYmctc3VyZmFjZSB0ZXh0LWluayBob3Zlcjpib3JkZXItYWNjZW50IiwKICAgICAgICBnaG9zdDogImJnLXRyYW5zcGFyZW50IHRleHQtaW5oZXJpdCBob3Zlcjp0ZXh0LWFjY2VudCIsCiAgICAgICAgZGFyazogImJnLWhlcm8gdGV4dC1vbi1kYXJrIGhvdmVyOmJnLWRlZXAiLAogICAgICB9LAogICAgICBzaXplOiB7CiAgICAgICAgc206ICJoLTEwIHB4LTMgdGV4dC1zbSIsCiAgICAgICAgbWQ6ICJoLTEyIHB4LTUgdGV4dC1zbSIsCiAgICAgICAgbGc6ICJoLTE0IHB4LTYgdGV4dC1iYXNlIiwKICAgICAgfSwKICAgIH0sCiAgICBkZWZhdWx0VmFyaWFudHM6IHsgdmFyaWFudDogInByaW1hcnkiLCBzaXplOiAibWQiIH0sCiAgfSwKKTsKCnR5cGUgUHJvcHMgPSBCdXR0b25IVE1MQXR0cmlidXRlczxIVE1MQnV0dG9uRWxlbWVudD4gJiBWYXJpYW50UHJvcHM8dHlwZW9mIGJ1dHRvblN0eWxlcz47CgpleHBvcnQgZnVuY3Rpb24gQnV0dG9uKHsgY2xhc3NOYW1lLCB2YXJpYW50LCBzaXplLCB0eXBlID0gImJ1dHRvbiIsIC4uLnByb3BzIH06IFByb3BzKSB7CiAgcmV0dXJuIDxidXR0b24gdHlwZT17dHlwZX0gY2xhc3NOYW1lPXtjbihidXR0b25TdHlsZXMoeyB2YXJpYW50LCBzaXplIH0pLCBjbGFzc05hbWUpfSB7Li4ucHJvcHN9IC8+Owp9CgpleHBvcnQgY29uc3QgZmllbGRDbGFzcyA9CiAgImgtMTIgdy1mdWxsIHJvdW5kZWQteGwgYm9yZGVyIGJvcmRlci1saW5lIGJnLXN1cmZhY2UgcHgtMyB0ZXh0LXNtIHRleHQtaW5rIG91dGxpbmUtbm9uZSB0cmFuc2l0aW9uLWNvbG9ycyBwbGFjZWhvbGRlcjp0ZXh0LW11dGVkIGZvY3VzOmJvcmRlci1hY2NlbnQiOwo=
+import type { ButtonHTMLAttributes } from "react";
+import { cva, type VariantProps } from "class-variance-authority";
+import { cn } from "@/lib/cn";
+
+const buttonStyles = cva(
+  "inline-flex items-center justify-center gap-2 rounded-xl font-semibold transition-colors duration-200 disabled:pointer-events-none disabled:opacity-50",
+  {
+    variants: {
+      variant: {
+        primary: "bg-primary text-on-primary hover:bg-primary-dark",
+        accent: "bg-accent text-ink hover:bg-accent-dark",
+        surface: "border border-line bg-surface text-ink hover:border-accent",
+        ghost: "bg-transparent text-inherit hover:text-accent",
+        dark: "bg-hero text-on-dark hover:bg-deep",
+      },
+      size: {
+        sm: "h-10 px-3 text-sm",
+        md: "h-12 px-5 text-sm",
+        lg: "h-14 px-6 text-base",
+      },
+    },
+    defaultVariants: { variant: "primary", size: "md" },
+  },
+);
+
+type Props = ButtonHTMLAttributes<HTMLButtonElement> & VariantProps<typeof buttonStyles>;
+
+export function Button({ className, variant, size, type = "button", ...props }: Props) {
+  return <button type={type} className={cn(buttonStyles({ variant, size }), className)} {...props} />;
+}
+
+export const fieldClass =
+  "h-12 w-full rounded-xl border border-line bg-surface px-3 text-sm text-ink outline-none transition-colors placeholder:text-muted focus:border-accent";

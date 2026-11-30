@@ -1,1 +1,36 @@
-aW1wb3J0IHsgZGVzY3JpYmUsIGl0IH0gZnJvbSAibm9kZTp0ZXN0IjsKaW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgewogIFJFQURJTkVTU19QUk9CRV9ERUxBWVNfTVMsCiAgUkVBRElORVNTX1BST0JFX01BWF9UT1RBTF9NUywKICByZWFkaW5lc3NQcm9iZURlbGF5TXMsCiAgcmVhZGluZXNzUHJvYmVFeGhhdXN0ZWQsCn0gZnJvbSAiLi9yZWFkaW5lc3Mtc2NoZWR1bGUudHMiOwoKZGVzY3JpYmUoInJlYWRpbmVzc1Byb2JlRGVsYXlNcyIsICgpID0+IHsKICBpdCgiYmFja3Mgb2ZmIHRocm91Z2ggdGhlIHNjaGVkdWxlIGFuZCB0aGVuIGhvbGRzIHRoZSBsYXN0IGRlbGF5IiwgKCkgPT4gewogICAgY29uc3QgbGFzdCA9IFJFQURJTkVTU19QUk9CRV9ERUxBWVNfTVNbUkVBRElORVNTX1BST0JFX0RFTEFZU19NUy5sZW5ndGggLSAxXTsKICAgIGFzc2VydC5kZWVwRXF1YWwoCiAgICAgIFswLCAxLCAyLCAzLCA0LCA1MF0ubWFwKHJlYWRpbmVzc1Byb2JlRGVsYXlNcyksCiAgICAgIFsuLi5SRUFESU5FU1NfUFJPQkVfREVMQVlTX01TLCBsYXN0LCBsYXN0XSwKICAgICk7CiAgfSk7CgogIGl0KCJjbGFtcHMgYSBuZWdhdGl2ZSBhdHRlbXB0IHRvIHRoZSBmaXJzdCBkZWxheSIsICgpID0+IHsKICAgIGFzc2VydC5lcXVhbChyZWFkaW5lc3NQcm9iZURlbGF5TXMoLTMpLCBSRUFESU5FU1NfUFJPQkVfREVMQVlTX01TWzBdKTsKICB9KTsKfSk7CgpkZXNjcmliZSgicmVhZGluZXNzUHJvYmVFeGhhdXN0ZWQiLCAoKSA9PiB7CiAgaXQoImdpdmVzIHVwIG9ubHkgb25jZSB0aGUgdG90YWwgd2FpdCBidWRnZXQgaGFzIGVsYXBzZWQiLCAoKSA9PiB7CiAgICBhc3NlcnQuZXF1YWwocmVhZGluZXNzUHJvYmVFeGhhdXN0ZWQoMV8wMDAsIDFfMDAwKSwgZmFsc2UpOwogICAgYXNzZXJ0LmVxdWFsKAogICAgICByZWFkaW5lc3NQcm9iZUV4aGF1c3RlZCgxXzAwMCwgMV8wMDAgKyBSRUFESU5FU1NfUFJPQkVfTUFYX1RPVEFMX01TIC0gMSksCiAgICAgIGZhbHNlLAogICAgKTsKICAgIGFzc2VydC5lcXVhbCgKICAgICAgcmVhZGluZXNzUHJvYmVFeGhhdXN0ZWQoMV8wMDAsIDFfMDAwICsgUkVBRElORVNTX1BST0JFX01BWF9UT1RBTF9NUyksCiAgICAgIHRydWUsCiAgICApOwogIH0pOwp9KTsK
+import { describe, it } from "node:test";
+import assert from "node:assert/strict";
+import {
+  READINESS_PROBE_DELAYS_MS,
+  READINESS_PROBE_MAX_TOTAL_MS,
+  readinessProbeDelayMs,
+  readinessProbeExhausted,
+} from "./readiness-schedule.ts";
+
+describe("readinessProbeDelayMs", () => {
+  it("backs off through the schedule and then holds the last delay", () => {
+    const last = READINESS_PROBE_DELAYS_MS[READINESS_PROBE_DELAYS_MS.length - 1];
+    assert.deepEqual(
+      [0, 1, 2, 3, 4, 50].map(readinessProbeDelayMs),
+      [...READINESS_PROBE_DELAYS_MS, last, last],
+    );
+  });
+
+  it("clamps a negative attempt to the first delay", () => {
+    assert.equal(readinessProbeDelayMs(-3), READINESS_PROBE_DELAYS_MS[0]);
+  });
+});
+
+describe("readinessProbeExhausted", () => {
+  it("gives up only once the total wait budget has elapsed", () => {
+    assert.equal(readinessProbeExhausted(1_000, 1_000), false);
+    assert.equal(
+      readinessProbeExhausted(1_000, 1_000 + READINESS_PROBE_MAX_TOTAL_MS - 1),
+      false,
+    );
+    assert.equal(
+      readinessProbeExhausted(1_000, 1_000 + READINESS_PROBE_MAX_TOTAL_MS),
+      true,
+    );
+  });
+});

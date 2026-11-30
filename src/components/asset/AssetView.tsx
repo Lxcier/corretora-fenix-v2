@@ -1,1 +1,240 @@
-aW1wb3J0IHsgdXNlU3RhdGUgfSBmcm9tICJyZWFjdCI7CmltcG9ydCB7IExpbmssIHVzZU5hdmlnYXRlIH0gZnJvbSAiQHRhbnN0YWNrL3JlYWN0LXJvdXRlciI7CmltcG9ydCB7CiAgQmF0aCwKICBCZWREb3VibGUsCiAgQ2FsZW5kYXIsCiAgQ2hldnJvbkxlZnQsCiAgQ2hldnJvblJpZ2h0LAogIEZ1ZWwsCiAgR2F1Z2UsCiAgSGVhcnQsCiAgTWFwUGluLAogIFJ1bGVyLAogIFNjYWxlLAp9IGZyb20gImx1Y2lkZS1yZWFjdCI7CmltcG9ydCB7IGFzc2V0cywgZ2V0QXNzZXQsIHR5cGUgQXNzZXQgfSBmcm9tICJAL2RhdGEvY2F0YWxvZyI7CmltcG9ydCB7IEFzc2V0Q2FyZCB9IGZyb20gIkAvY29tcG9uZW50cy9zaXRlL0Fzc2V0Q2FyZCI7CmltcG9ydCB7IEZyYW1lLCBub3RpZnlDb21wYXJlIH0gZnJvbSAiQC9jb21wb25lbnRzL3NpdGUvRnJhbWUiOwppbXBvcnQgeyBCdXR0b24sIGZpZWxkQ2xhc3MgfSBmcm9tICJAL2NvbXBvbmVudHMvdWkvYnV0dG9uIjsKaW1wb3J0IHsgd2FGb3JBc3NldCB9IGZyb20gIkAvbGliL2NvbnRhY3QiOwppbXBvcnQgeyBicmwsIGttIH0gZnJvbSAiQC9saWIvZm9ybWF0IjsKaW1wb3J0IHsgYnVpbGRTY2hlZHVsZSB9IGZyb20gIkAvbGliL2ZpbmFuY2UiOwppbXBvcnQgeyBzYXZlTGVhZCB9IGZyb20gIkAvbGliL2xlYWRzIjsKaW1wb3J0IHsgdXNlUHJlZnMgfSBmcm9tICJAL2xpYi9wcmVmcyI7CgpmdW5jdGlvbiBwcmljZUxpbmUoYXNzZXQ6IEFzc2V0KSB7CiAgcmV0dXJuIGFzc2V0LmZvclJlbnQgJiYgYXNzZXQucmVudFByaWNlCiAgICA/IGAke2JybChhc3NldC5wcmljZSl9IG91ICR7YnJsKGFzc2V0LnJlbnRQcmljZSl9L23DqnNgCiAgICA6IGJybChhc3NldC5wcmljZSk7Cn0KCmV4cG9ydCBmdW5jdGlvbiBBc3NldFZpZXcoeyBpZCB9OiB7IGlkOiBzdHJpbmcgfSkgewogIGNvbnN0IGFzc2V0ID0gZ2V0QXNzZXQoaWQpOwogIGlmICghYXNzZXQpIHsKICAgIHJldHVybiAoCiAgICAgIDxGcmFtZT4KICAgICAgICA8bWFpbiBjbGFzc05hbWU9Im14LWF1dG8gZmxleCBtaW4taC1bNzB2aF0gbWF4LXctbGcgZmxleC1jb2wgaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyIHB4LTQgcHQtMjQgdGV4dC1jZW50ZXIiPgogICAgICAgICAgPHAgY2xhc3NOYW1lPSJmb250LWRpc3BsYXkgdGV4dC02eGwgZm9udC1ib2xkIHRleHQtcHJpbWFyeSI+NDA0PC9wPgogICAgICAgICAgPGgxIGNsYXNzTmFtZT0ibXQtMiBmb250LWRpc3BsYXkgdGV4dC0zeGwgZm9udC1zZW1pYm9sZCI+QW7Dum5jaW8gbsOjbyBlbmNvbnRyYWRvPC9oMT4KICAgICAgICAgIDxwIGNsYXNzTmFtZT0ibXQtMiB0ZXh0LW11dGVkIj5Fc3NlIGPDs2RpZ28gc2FpdSBkYSBjYXJ0ZWlyYSBvdSBvIGxpbmsgZXN0w6EgaW5jb21wbGV0by48L3A+CiAgICAgICAgICA8TGluayB0bz0iLyIgY2xhc3NOYW1lPSJtdC02IGlubGluZS1mbGV4IGgtMTIgaXRlbXMtY2VudGVyIHJvdW5kZWQteGwgYmctcHJpbWFyeSBweC01IGZvbnQtc2VtaWJvbGQgdGV4dC1vbi1wcmltYXJ5Ij4KICAgICAgICAgICAgVm9sdGFyIGFvIGluw61jaW8KICAgICAgICAgIDwvTGluaz4KICAgICAgICA8L21haW4+CiAgICAgIDwvRnJhbWU+CiAgICApOwogIH0KCiAgcmV0dXJuIDxEZXRhaWwgYXNzZXQ9e2Fzc2V0fSAvPjsKfQoKZnVuY3Rpb24gRGV0YWlsKHsgYXNzZXQgfTogeyBhc3NldDogQXNzZXQgfSkgewogIGNvbnN0IG5hdmlnYXRlID0gdXNlTmF2aWdhdGUoKTsKICBjb25zdCBbaW5kZXgsIHNldEluZGV4XSA9IHVzZVN0YXRlKDApOwogIGNvbnN0IFt2aXNpdCwgc2V0VmlzaXRdID0gdXNlU3RhdGUoeyBub21lOiAiIiwgY29udGF0bzogIiIsIHF1YW5kbzogIiIgfSk7CiAgY29uc3QgZmF2b3JpdGUgPSB1c2VQcmVmcygoc3RhdGUpID0+IHN0YXRlLmZhdm9yaXRlcy5pbmNsdWRlcyhhc3NldC5pZCkpOwogIGNvbnN0IGh5ZHJhdGVkID0gdXNlUHJlZnMoKHN0YXRlKSA9PiBzdGF0ZS5oeWRyYXRlZCk7CiAgY29uc3QgdG9nZ2xlRmF2b3JpdGUgPSB1c2VQcmVmcygoc3RhdGUpID0+IHN0YXRlLnRvZ2dsZUZhdm9yaXRlKTsKICBjb25zdCB0b2dnbGVDb21wYXJlID0gdXNlUHJlZnMoKHN0YXRlKSA9PiBzdGF0ZS50b2dnbGVDb21wYXJlKTsKICBjb25zdCBwaG90byA9IGFzc2V0LmltYWdlc1tpbmRleF0gPz8gYXNzZXQuaW1hZ2VzWzBdOwogIGNvbnN0IGZpbmFuY2VCYXNlID0gTWF0aC5yb3VuZChhc3NldC5wcmljZSAqIDAuOCk7CiAgY29uc3QgcHJldmlldyA9IGJ1aWxkU2NoZWR1bGUoZmluYW5jZUJhc2UsIDEwLjQ5LCBhc3NldC5raW5kID09PSAiaW1vdmVsIiA/IDM2MCA6IDQ4LCAicHJpY2UiKVswXTsKICBjb25zdCBzaW1pbGFyID0gYXNzZXRzCiAgICAuZmlsdGVyKChpdGVtKSA9PiBpdGVtLmtpbmQgPT09IGFzc2V0LmtpbmQgJiYgaXRlbS5pZCAhPT0gYXNzZXQuaWQgJiYgKGl0ZW0uY2l0eSA9PT0gYXNzZXQuY2l0eSB8fCBpdGVtLnByb3BlcnR5VHlwZSA9PT0gYXNzZXQucHJvcGVydHlUeXBlIHx8IGl0ZW0udmVoaWNsZVR5cGUgPT09IGFzc2V0LnZlaGljbGVUeXBlKSkKICAgIC5zbGljZSgwLCAzKTsKCiAgZnVuY3Rpb24gc3RlcChkaXI6IG51bWJlcikgewogICAgc2V0SW5kZXgoKGN1cnJlbnQpID0+IChjdXJyZW50ICsgZGlyICsgYXNzZXQuaW1hZ2VzLmxlbmd0aCkgJSBhc3NldC5pbWFnZXMubGVuZ3RoKTsKICB9CgogIHJldHVybiAoCiAgICA8RnJhbWU+CiAgICAgIDxtYWluIGNsYXNzTmFtZT0ibXgtYXV0byBtYXgtdy02eGwgcHgtNCBwdC0yOCBwYi0xNiI+CiAgICAgICAgPHAgY2xhc3NOYW1lPSJ0ZXh0LXNtIHRleHQtbXV0ZWQiPgogICAgICAgICAgPExpbmsgdG89e2Fzc2V0LmtpbmQgPT09ICJpbW92ZWwiID8gIi9pbW92ZWlzIiA6ICIvdmVpY3Vsb3MifSBjbGFzc05hbWU9ImhvdmVyOnRleHQtcHJpbWFyeSI+CiAgICAgICAgICAgIHthc3NldC5raW5kID09PSAiaW1vdmVsIiA/ICJJbcOzdmVpcyIgOiAiVmXDrWN1bG9zIn0KICAgICAgICAgIDwvTGluaz4KICAgICAgICAgIDxzcGFuPiAvIHthc3NldC5jb2RlfTwvc3Bhbj4KICAgICAgICA8L3A+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9Im10LTMgZ3JpZCBnYXAtOCBsZzpncmlkLWNvbHMtWzEuNmZyXzAuOGZyXSI+CiAgICAgICAgICA8ZGl2PgogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0icmVsYXRpdmUgb3ZlcmZsb3ctaGlkZGVuIHJvdW5kZWQtY2FyZCBiZy1oZXJvIj4KICAgICAgICAgICAgICA8aW1nIHNyYz17cGhvdG99IGFsdD17YXNzZXQudGl0bGV9IGNsYXNzTmFtZT0iaC03MiB3LWZ1bGwgb2JqZWN0LWNvdmVyIHNtOmgtOTYgbGc6YXNwZWN0LXZpZGVvIGxnOmgtYXV0byIgLz4KICAgICAgICAgICAgICB7YXNzZXQuaW1hZ2VzLmxlbmd0aCA+IDEgJiYgKAogICAgICAgICAgICAgICAgPD4KICAgICAgICAgICAgICAgICAgPGJ1dHRvbiB0eXBlPSJidXR0b24iIGFyaWEtbGFiZWw9IkZvdG8gYW50ZXJpb3IiIG9uQ2xpY2s9eygpID0+IHN0ZXAoLTEpfSBjbGFzc05hbWU9ImFic29sdXRlIHRvcC0xLzIgbGVmdC0zIGdyaWQgaC0xMSB3LTExIC10cmFuc2xhdGUteS0xLzIgcGxhY2UtaXRlbXMtY2VudGVyIHJvdW5kZWQtZnVsbCBiZy1zdXJmYWNlLzkwIj4KICAgICAgICAgICAgICAgICAgICA8Q2hldnJvbkxlZnQgLz4KICAgICAgICAgICAgICAgICAgPC9idXR0b24+CiAgICAgICAgICAgICAgICAgIDxidXR0b24gdHlwZT0iYnV0dG9uIiBhcmlhLWxhYmVsPSJQcsOzeGltYSBmb3RvIiBvbkNsaWNrPXsoKSA9PiBzdGVwKDEpfSBjbGFzc05hbWU9ImFic29sdXRlIHRvcC0xLzIgcmlnaHQtMyBncmlkIGgtMTEgdy0xMSAtdHJhbnNsYXRlLXktMS8yIHBsYWNlLWl0ZW1zLWNlbnRlciByb3VuZGVkLWZ1bGwgYmctc3VyZmFjZS85MCI+CiAgICAgICAgICAgICAgICAgICAgPENoZXZyb25SaWdodCAvPgogICAgICAgICAgICAgICAgICA8L2J1dHRvbj4KICAgICAgICAgICAgICAgIDwvPgogICAgICAgICAgICAgICl9CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICB7YXNzZXQuaW1hZ2VzLmxlbmd0aCA+IDEgJiYgKAogICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJtdC0zIGZsZXggZ2FwLTIgb3ZlcmZsb3cteC1hdXRvIj4KICAgICAgICAgICAgICAgIHthc3NldC5pbWFnZXMubWFwKChzcmMsIHBob3RvSW5kZXgpID0+ICgKICAgICAgICAgICAgICAgICAgPGJ1dHRvbiBrZXk9e3NyY30gdHlwZT0iYnV0dG9uIiBvbkNsaWNrPXsoKSA9PiBzZXRJbmRleChwaG90b0luZGV4KX0gY2xhc3NOYW1lPXtgc2hyaW5rLTAgb3ZlcmZsb3ctaGlkZGVuIHJvdW5kZWQtbGcgYm9yZGVyLTIgJHtwaG90b0luZGV4ID09PSBpbmRleCA/ICJib3JkZXItcHJpbWFyeSIgOiAiYm9yZGVyLXRyYW5zcGFyZW50In1gfT4KICAgICAgICAgICAgICAgICAgICA8aW1nIHNyYz17c3JjfSBhbHQ9IiIgY2xhc3NOYW1lPSJoLTE2IHctMjQgb2JqZWN0LWNvdmVyIiAvPgogICAgICAgICAgICAgICAgICA8L2J1dHRvbj4KICAgICAgICAgICAgICAgICkpfQogICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICApfQoKICAgICAgICAgICAgPGgxIGNsYXNzTmFtZT0ibXQtNiBmb250LWRpc3BsYXkgdGV4dC00eGwgZm9udC1zZW1pYm9sZCBtZDp0ZXh0LTV4bCI+e2Fzc2V0LnRpdGxlfTwvaDE+CiAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0ibXQtMiBmbGV4IGl0ZW1zLWNlbnRlciBnYXAtMSB0ZXh0LW11dGVkIj4KICAgICAgICAgICAgICA8TWFwUGluIGNsYXNzTmFtZT0ic2l6ZS00IiAvPiB7YXNzZXQubmVpZ2hib3Job29kfSDCtyB7YXNzZXQuY2l0eX0ve2Fzc2V0LnN0YXRlfQogICAgICAgICAgICA8L3A+CiAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0ibXQtNCBsZWFkaW5nLXJlbGF4ZWQgdGV4dC1tdXRlZCI+e2Fzc2V0LmRlc2NyaXB0aW9ufTwvcD4KCiAgICAgICAgICAgIDx1bCBjbGFzc05hbWU9Im10LTYgZ3JpZCBncmlkLWNvbHMtMiBnYXAtMyBzbTpncmlkLWNvbHMtNCI+CiAgICAgICAgICAgICAge2Fzc2V0LmtpbmQgPT09ICJpbW92ZWwiID8gKAogICAgICAgICAgICAgICAgPD4KICAgICAgICAgICAgICAgICAge2Fzc2V0LmFyZWEgIT0gbnVsbCAmJiA8RmFjdCBpY29uPXtSdWxlcn0gbGFiZWw9IsOBcmVhIiB2YWx1ZT17YCR7YXNzZXQuYXJlYX0gbcKyYH0gLz59CiAgICAgICAgICAgICAgICAgIHthc3NldC5iZWRyb29tcyAhPSBudWxsICYmIDxGYWN0IGljb249e0JlZERvdWJsZX0gbGFiZWw9IlF1YXJ0b3MiIHZhbHVlPXtTdHJpbmcoYXNzZXQuYmVkcm9vbXMpfSAvPn0KICAgICAgICAgICAgICAgICAge2Fzc2V0LmJhdGhyb29tcyAhPSBudWxsICYmIDxGYWN0IGljb249e0JhdGh9IGxhYmVsPSJCYW5oZWlyb3MiIHZhbHVlPXtTdHJpbmcoYXNzZXQuYmF0aHJvb21zKX0gLz59CiAgICAgICAgICAgICAgICAgIHthc3NldC5wYXJraW5nICE9IG51bGwgJiYgPEZhY3QgaWNvbj17U2NhbGV9IGxhYmVsPSJWYWdhcyIgdmFsdWU9e1N0cmluZyhhc3NldC5wYXJraW5nKX0gLz59CiAgICAgICAgICAgICAgICA8Lz4KICAgICAgICAgICAgICApIDogKAogICAgICAgICAgICAgICAgPD4KICAgICAgICAgICAgICAgICAgPEZhY3QgaWNvbj17Q2FsZW5kYXJ9IGxhYmVsPSJBbm8iIHZhbHVlPXtTdHJpbmcoYXNzZXQueWVhcil9IC8+CiAgICAgICAgICAgICAgICAgIDxGYWN0IGljb249e0dhdWdlfSBsYWJlbD0iS20iIHZhbHVlPXthc3NldC5taWxlYWdlICE9IG51bGwgPyBrbShhc3NldC5taWxlYWdlKSA6ICLigJQifSAvPgogICAgICAgICAgICAgICAgICA8RmFjdCBpY29uPXtGdWVsfSBsYWJlbD0iQ29tYnVzdMOtdmVsIiB2YWx1ZT17YXNzZXQuZnVlbCA/PyAi4oCUIn0gLz4KICAgICAgICAgICAgICAgICAgPEZhY3QgaWNvbj17U2NhbGV9IGxhYmVsPSJDw6JtYmlvIiB2YWx1ZT17YXNzZXQudHJhbnNtaXNzaW9uID8/ICLigJQifSAvPgogICAgICAgICAgICAgICAgPC8+CiAgICAgICAgICAgICAgKX0KICAgICAgICAgICAgPC91bD4KCiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJtdC02IGZsZXggZmxleC13cmFwIGdhcC0yIj4KICAgICAgICAgICAgICB7YXNzZXQucG9pbnRzLm1hcCgocG9pbnQpID0+ICgKICAgICAgICAgICAgICAgIDxzcGFuIGtleT17cG9pbnR9IGNsYXNzTmFtZT0icm91bmRlZC1mdWxsIGJnLXN1cmZhY2UgcHgtMyBweS0xIHRleHQtc20gZm9udC1tZWRpdW0gcmluZy0xIHJpbmctbGluZSI+CiAgICAgICAgICAgICAgICAgIHtwb2ludH0KICAgICAgICAgICAgICAgIDwvc3Bhbj4KICAgICAgICAgICAgICApKX0KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICA8L2Rpdj4KCiAgICAgICAgICA8YXNpZGUgY2xhc3NOYW1lPSJoLWZpdCBzcGFjZS15LTQgbGc6c3RpY2t5IGxnOnRvcC0yOCI+CiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJyb3VuZGVkLWNhcmQgYm9yZGVyIGJvcmRlci1saW5lIGJnLXN1cmZhY2UgcC01Ij4KICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9InRleHQtc20gdGV4dC1tdXRlZCI+e2Fzc2V0LmNvZGV9PC9wPgogICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0ibXQtMSBmb250LWRpc3BsYXkgdGV4dC00eGwgZm9udC1ib2xkIHRleHQtcHJpbWFyeSI+e2JybChhc3NldC5wcmljZSl9PC9wPgogICAgICAgICAgICAgIHthc3NldC5yZW50UHJpY2UgJiYgPHAgY2xhc3NOYW1lPSJ0ZXh0LXNtIHRleHQtbXV0ZWQiPkFsdWd1ZWwge2JybChhc3NldC5yZW50UHJpY2UpfSAvIG3DqnM8L3A+fQogICAgICAgICAgICAgIHsoYXNzZXQuY29uZG9GZWUgfHwgYXNzZXQuaXB0dSkgJiYgKAogICAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJtdC0yIHRleHQtc20gdGV4dC1tdXRlZCI+CiAgICAgICAgICAgICAgICAgIHthc3NldC5jb25kb0ZlZSA/IGBDb25kb23DrW5pbyAke2JybChhc3NldC5jb25kb0ZlZSl9YCA6ICIifQogICAgICAgICAgICAgICAgICB7YXNzZXQuY29uZG9GZWUgJiYgYXNzZXQuaXB0dSA/ICIgwrcgIiA6ICIifQogICAgICAgICAgICAgICAgICB7YXNzZXQuaXB0dSA/IGBJUFRVICR7YnJsKGFzc2V0LmlwdHUpfS9tw6pzYCA6ICIifQogICAgICAgICAgICAgICAgPC9wPgogICAgICAgICAgICAgICl9CiAgICAgICAgICAgICAge3ByZXZpZXcgJiYgKAogICAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJtdC0zIHJvdW5kZWQteGwgYmctYmcgcHgtMyBweS0zIHRleHQtc20iPgogICAgICAgICAgICAgICAgICBFbnRyYWRhIGRlIDIwJSBlIG8gcmVzdG8gZW0ge2Fzc2V0LmtpbmQgPT09ICJpbW92ZWwiID8gIjM2MCIgOiAiNDgifSBtZXNlcyBuYSBQUklDRSBmaWNhIGVtIHRvcm5vIGRleyIgIn0KICAgICAgICAgICAgICAgICAgPHN0cm9uZz57YnJsKHByZXZpZXcucGF5bWVudCl9PC9zdHJvbmc+IG5hIHByaW1laXJhIHBhcmNlbGEuCiAgICAgICAgICAgICAgICAgIDxMaW5rIHRvPSIvZmluYW5jaWFtZW50byIgc2VhcmNoPXt7IGF0aXZvOiBhc3NldC5pZCB9fSBjbGFzc05hbWU9Im10LTEgYmxvY2sgZm9udC1zZW1pYm9sZCB0ZXh0LXByaW1hcnkiPgogICAgICAgICAgICAgICAgICAgIEFicmlyIHNpbXVsYWRvcgogICAgICAgICAgICAgICAgICA8L0xpbms+CiAgICAgICAgICAgICAgICA8L3A+CiAgICAgICAgICAgICAgKX0KICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibXQtNCBncmlkIGdyaWQtY29scy0yIGdhcC0yIj4KICAgICAgICAgICAgICAgIDxidXR0b24KICAgICAgICAgICAgICAgICAgdHlwZT0iYnV0dG9uIgogICAgICAgICAgICAgICAgICBvbkNsaWNrPXsoKSA9PiB0b2dnbGVGYXZvcml0ZShhc3NldC5pZCl9CiAgICAgICAgICAgICAgICAgIGNsYXNzTmFtZT0iaW5saW5lLWZsZXggaC0xMiBpdGVtcy1jZW50ZXIganVzdGlmeS1jZW50ZXIgZ2FwLTIgcm91bmRlZC14bCBib3JkZXIgYm9yZGVyLWxpbmUgZm9udC1zZW1pYm9sZCIKICAgICAgICAgICAgICAgID4KICAgICAgICAgICAgICAgICAgPEhlYXJ0IGNsYXNzTmFtZT17aHlkcmF0ZWQgJiYgZmF2b3JpdGUgPyAic2l6ZS00IGZpbGwtcHJpbWFyeSB0ZXh0LXByaW1hcnkiIDogInNpemUtNCJ9IC8+CiAgICAgICAgICAgICAgICAgIFNhbHZhcgogICAgICAgICAgICAgICAgPC9idXR0b24+CiAgICAgICAgICAgICAgICA8YnV0dG9uCiAgICAgICAgICAgICAgICAgIHR5cGU9ImJ1dHRvbiIKICAgICAgICAgICAgICAgICAgb25DbGljaz17KCkgPT4gbm90aWZ5Q29tcGFyZSh0b2dnbGVDb21wYXJlKGFzc2V0LmlkKSl9CiAgICAgICAgICAgICAgICAgIGNsYXNzTmFtZT0iaW5saW5lLWZsZXggaC0xMiBpdGVtcy1jZW50ZXIganVzdGlmeS1jZW50ZXIgZ2FwLTIgcm91bmRlZC14bCBib3JkZXIgYm9yZGVyLWxpbmUgZm9udC1zZW1pYm9sZCIKICAgICAgICAgICAgICAgID4KICAgICAgICAgICAgICAgICAgPFNjYWxlIGNsYXNzTmFtZT0ic2l6ZS00IiAvPgogICAgICAgICAgICAgICAgICBDb21wYXJhcgogICAgICAgICAgICAgICAgPC9idXR0b24+CiAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgPGEKICAgICAgICAgICAgICAgIGhyZWY9e3dhRm9yQXNzZXQoYXNzZXQpfQogICAgICAgICAgICAgICAgY2xhc3NOYW1lPSJtdC0zIGlubGluZS1mbGV4IGgtMTIgdy1mdWxsIGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWNlbnRlciByb3VuZGVkLXhsIGJnLWFjY2VudCBmb250LXNlbWlib2xkIHRleHQtaW5rIGhvdmVyOmJnLWFjY2VudC1kYXJrIgogICAgICAgICAgICAgID4KICAgICAgICAgICAgICAgIENoYW1hciBubyBXaGF0c0FwcAogICAgICAgICAgICAgIDwvYT4KICAgICAgICAgICAgICA8TGluawogICAgICAgICAgICAgICAgdG89Ii9uZWdvY2lhY2FvIgogICAgICAgICAgICAgICAgc2VhcmNoPXt7IGF0aXZvOiBhc3NldC5pZCB9fQogICAgICAgICAgICAgICAgY2xhc3NOYW1lPSJtdC0yIGlubGluZS1mbGV4IGgtMTIgdy1mdWxsIGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWNlbnRlciByb3VuZGVkLXhsIGJnLXByaW1hcnkgZm9udC1zZW1pYm9sZCB0ZXh0LW9uLXByaW1hcnkgaG92ZXI6YmctcHJpbWFyeS1kYXJrIgogICAgICAgICAgICAgID4KICAgICAgICAgICAgICAgIEZhemVyIHByb3Bvc3RhCiAgICAgICAgICAgICAgPC9MaW5rPgogICAgICAgICAgICA8L2Rpdj4KCiAgICAgICAgICAgIDxmb3JtCiAgICAgICAgICAgICAgY2xhc3NOYW1lPSJyb3VuZGVkLWNhcmQgYm9yZGVyIGJvcmRlci1saW5lIGJnLXN1cmZhY2UgcC01IgogICAgICAgICAgICAgIG9uU3VibWl0PXsoZXZlbnQpID0+IHsKICAgICAgICAgICAgICAgIGV2ZW50LnByZXZlbnREZWZhdWx0KCk7CiAgICAgICAgICAgICAgICBzYXZlTGVhZCh7CiAgICAgICAgICAgICAgICAgIGZsdXhvOiAidmlzaXRhIiwKICAgICAgICAgICAgICAgICAgdGl0dWxvOiBgVmlzaXRhIOKAlCAke2Fzc2V0LnRpdGxlfWAsCiAgICAgICAgICAgICAgICAgIGRldGFsaGU6IGAke2Fzc2V0LmNvZGV9LiBRdWFuZG86ICR7dmlzaXQucXVhbmRvIHx8ICJhIGNvbWJpbmFyIn0uYCwKICAgICAgICAgICAgICAgICAgbm9tZTogdmlzaXQubm9tZS50cmltKCksCiAgICAgICAgICAgICAgICAgIGNvbnRhdG86IHZpc2l0LmNvbnRhdG8udHJpbSgpLAogICAgICAgICAgICAgICAgfSk7CiAgICAgICAgICAgICAgICB2b2lkIG5hdmlnYXRlKHsgdG86ICIvY29uZmlybWFjYW8iIH0pOwogICAgICAgICAgICAgIH19CiAgICAgICAgICAgID4KICAgICAgICAgICAgICA8aDIgY2xhc3NOYW1lPSJmb250LWRpc3BsYXkgdGV4dC0yeGwgZm9udC1zZW1pYm9sZCI+QWdlbmRhciB2aXNpdGE8L2gyPgogICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJtdC0zIHNwYWNlLXktMiI+CiAgICAgICAgICAgICAgICA8aW5wdXQgcmVxdWlyZWQgY2xhc3NOYW1lPXtmaWVsZENsYXNzfSBwbGFjZWhvbGRlcj0iTm9tZSIgdmFsdWU9e3Zpc2l0Lm5vbWV9IG9uQ2hhbmdlPXsoZXZlbnQpID0+IHNldFZpc2l0KHsgLi4udmlzaXQsIG5vbWU6IGV2ZW50LnRhcmdldC52YWx1ZSB9KX0gLz4KICAgICAgICAgICAgICAgIDxpbnB1dCByZXF1aXJlZCBjbGFzc05hbWU9e2ZpZWxkQ2xhc3N9IHBsYWNlaG9sZGVyPSJXaGF0c0FwcCIgdmFsdWU9e3Zpc2l0LmNvbnRhdG99IG9uQ2hhbmdlPXsoZXZlbnQpID0+IHNldFZpc2l0KHsgLi4udmlzaXQsIGNvbnRhdG86IGV2ZW50LnRhcmdldC52YWx1ZSB9KX0gLz4KICAgICAgICAgICAgICAgIDxpbnB1dCBjbGFzc05hbWU9e2ZpZWxkQ2xhc3N9IHBsYWNlaG9sZGVyPSJEaWEgZSBwZXLDrW9kbyIgdmFsdWU9e3Zpc2l0LnF1YW5kb30gb25DaGFuZ2U9eyhldmVudCkgPT4gc2V0VmlzaXQoeyAuLi52aXNpdCwgcXVhbmRvOiBldmVudC50YXJnZXQudmFsdWUgfSl9IC8+CiAgICAgICAgICAgICAgICA8QnV0dG9uIHR5cGU9InN1Ym1pdCIgY2xhc3NOYW1lPSJ3LWZ1bGwiPlBlZGlyIGhvcsOhcmlvPC9CdXR0b24+CiAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgIDwvZm9ybT4KICAgICAgICAgIDwvYXNpZGU+CiAgICAgICAgPC9kaXY+CgogICAgICAgIHtzaW1pbGFyLmxlbmd0aCA+IDAgJiYgKAogICAgICAgICAgPHNlY3Rpb24gY2xhc3NOYW1lPSJtdC0xNCI+CiAgICAgICAgICAgIDxoMiBjbGFzc05hbWU9ImZvbnQtZGlzcGxheSB0ZXh0LTN4bCBmb250LXNlbWlib2xkIHRleHQtcHJpbWFyeSI+UGFyZWNpZG9zPC9oMj4KICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9Im10LTUgZ3JpZCBnYXAtNSBtZDpncmlkLWNvbHMtMyI+CiAgICAgICAgICAgICAge3NpbWlsYXIubWFwKChpdGVtKSA9PiAoCiAgICAgICAgICAgICAgICA8QXNzZXRDYXJkIGtleT17aXRlbS5pZH0gYXNzZXQ9e2l0ZW19IC8+CiAgICAgICAgICAgICAgKSl9CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPC9zZWN0aW9uPgogICAgICAgICl9CiAgICAgIDwvbWFpbj4KICAgIDwvRnJhbWU+CiAgKTsKfQoKZnVuY3Rpb24gRmFjdCh7IGljb246IEljb24sIGxhYmVsLCB2YWx1ZSB9OiB7IGljb246IHR5cGVvZiBSdWxlcjsgbGFiZWw6IHN0cmluZzsgdmFsdWU6IHN0cmluZyB9KSB7CiAgcmV0dXJuICgKICAgIDxsaSBjbGFzc05hbWU9InJvdW5kZWQteGwgYm9yZGVyIGJvcmRlci1saW5lIGJnLXN1cmZhY2UgcC0zIj4KICAgICAgPEljb24gY2xhc3NOYW1lPSJzaXplLTQgdGV4dC1wcmltYXJ5IiAvPgogICAgICA8cCBjbGFzc05hbWU9Im10LTIgdGV4dC14cyB0ZXh0LW11dGVkIj57bGFiZWx9PC9wPgogICAgICA8cCBjbGFzc05hbWU9ImZvbnQtc2VtaWJvbGQiPnt2YWx1ZX08L3A+CiAgICA8L2xpPgogICk7Cn0K
+import { useState } from "react";
+import { Link, useNavigate } from "@tanstack/react-router";
+import {
+  Bath,
+  BedDouble,
+  Calendar,
+  ChevronLeft,
+  ChevronRight,
+  Fuel,
+  Gauge,
+  Heart,
+  MapPin,
+  Ruler,
+  Scale,
+} from "lucide-react";
+import { assets, getAsset, type Asset } from "@/data/catalog";
+import { AssetCard } from "@/components/site/AssetCard";
+import { Frame, notifyCompare } from "@/components/site/Frame";
+import { Button, fieldClass } from "@/components/ui/button";
+import { waForAsset } from "@/lib/contact";
+import { brl, km } from "@/lib/format";
+import { buildSchedule } from "@/lib/finance";
+import { saveLead } from "@/lib/leads";
+import { usePrefs } from "@/lib/prefs";
+
+function priceLine(asset: Asset) {
+  return asset.forRent && asset.rentPrice
+    ? `${brl(asset.price)} ou ${brl(asset.rentPrice)}/mês`
+    : brl(asset.price);
+}
+
+export function AssetView({ id }: { id: string }) {
+  const asset = getAsset(id);
+  if (!asset) {
+    return (
+      <Frame>
+        <main className="mx-auto flex min-h-[70vh] max-w-lg flex-col items-center justify-center px-4 pt-24 text-center">
+          <p className="font-display text-6xl font-bold text-primary">404</p>
+          <h1 className="mt-2 font-display text-3xl font-semibold">Anúncio não encontrado</h1>
+          <p className="mt-2 text-muted">Esse código saiu da carteira ou o link está incompleto.</p>
+          <Link to="/" className="mt-6 inline-flex h-12 items-center rounded-xl bg-primary px-5 font-semibold text-on-primary">
+            Voltar ao início
+          </Link>
+        </main>
+      </Frame>
+    );
+  }
+
+  return <Detail asset={asset} />;
+}
+
+function Detail({ asset }: { asset: Asset }) {
+  const navigate = useNavigate();
+  const [index, setIndex] = useState(0);
+  const [visit, setVisit] = useState({ nome: "", contato: "", quando: "" });
+  const favorite = usePrefs((state) => state.favorites.includes(asset.id));
+  const hydrated = usePrefs((state) => state.hydrated);
+  const toggleFavorite = usePrefs((state) => state.toggleFavorite);
+  const toggleCompare = usePrefs((state) => state.toggleCompare);
+  const photo = asset.images[index] ?? asset.images[0];
+  const financeBase = Math.round(asset.price * 0.8);
+  const preview = buildSchedule(financeBase, 10.49, asset.kind === "imovel" ? 360 : 48, "price")[0];
+  const similar = assets
+    .filter((item) => item.kind === asset.kind && item.id !== asset.id && (item.city === asset.city || item.propertyType === asset.propertyType || item.vehicleType === asset.vehicleType))
+    .slice(0, 3);
+
+  function step(dir: number) {
+    setIndex((current) => (current + dir + asset.images.length) % asset.images.length);
+  }
+
+  return (
+    <Frame>
+      <main className="mx-auto max-w-6xl px-4 pt-28 pb-16">
+        <p className="text-sm text-muted">
+          <Link to={asset.kind === "imovel" ? "/imoveis" : "/veiculos"} className="hover:text-primary">
+            {asset.kind === "imovel" ? "Imóveis" : "Veículos"}
+          </Link>
+          <span> / {asset.code}</span>
+        </p>
+        <div className="mt-3 grid gap-8 lg:grid-cols-[1.6fr_0.8fr]">
+          <div>
+            <div className="relative overflow-hidden rounded-card bg-hero">
+              <img src={photo} alt={asset.title} className="h-72 w-full object-cover sm:h-96 lg:aspect-video lg:h-auto" />
+              {asset.images.length > 1 && (
+                <>
+                  <button type="button" aria-label="Foto anterior" onClick={() => step(-1)} className="absolute top-1/2 left-3 grid h-11 w-11 -translate-y-1/2 place-items-center rounded-full bg-surface/90">
+                    <ChevronLeft />
+                  </button>
+                  <button type="button" aria-label="Próxima foto" onClick={() => step(1)} className="absolute top-1/2 right-3 grid h-11 w-11 -translate-y-1/2 place-items-center rounded-full bg-surface/90">
+                    <ChevronRight />
+                  </button>
+                </>
+              )}
+            </div>
+            {asset.images.length > 1 && (
+              <div className="mt-3 flex gap-2 overflow-x-auto">
+                {asset.images.map((src, photoIndex) => (
+                  <button key={src} type="button" onClick={() => setIndex(photoIndex)} className={`shrink-0 overflow-hidden rounded-lg border-2 ${photoIndex === index ? "border-primary" : "border-transparent"}`}>
+                    <img src={src} alt="" className="h-16 w-24 object-cover" />
+                  </button>
+                ))}
+              </div>
+            )}
+
+            <h1 className="mt-6 font-display text-4xl font-semibold md:text-5xl">{asset.title}</h1>
+            <p className="mt-2 flex items-center gap-1 text-muted">
+              <MapPin className="size-4" /> {asset.neighborhood} · {asset.city}/{asset.state}
+            </p>
+            <p className="mt-4 leading-relaxed text-muted">{asset.description}</p>
+
+            <ul className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
+              {asset.kind === "imovel" ? (
+                <>
+                  {asset.area != null && <Fact icon={Ruler} label="Área" value={`${asset.area} m²`} />}
+                  {asset.bedrooms != null && <Fact icon={BedDouble} label="Quartos" value={String(asset.bedrooms)} />}
+                  {asset.bathrooms != null && <Fact icon={Bath} label="Banheiros" value={String(asset.bathrooms)} />}
+                  {asset.parking != null && <Fact icon={Scale} label="Vagas" value={String(asset.parking)} />}
+                </>
+              ) : (
+                <>
+                  <Fact icon={Calendar} label="Ano" value={String(asset.year)} />
+                  <Fact icon={Gauge} label="Km" value={asset.mileage != null ? km(asset.mileage) : "—"} />
+                  <Fact icon={Fuel} label="Combustível" value={asset.fuel ?? "—"} />
+                  <Fact icon={Scale} label="Câmbio" value={asset.transmission ?? "—"} />
+                </>
+              )}
+            </ul>
+
+            <div className="mt-6 flex flex-wrap gap-2">
+              {asset.points.map((point) => (
+                <span key={point} className="rounded-full bg-surface px-3 py-1 text-sm font-medium ring-1 ring-line">
+                  {point}
+                </span>
+              ))}
+            </div>
+          </div>
+
+          <aside className="h-fit space-y-4 lg:sticky lg:top-28">
+            <div className="rounded-card border border-line bg-surface p-5">
+              <p className="text-sm text-muted">{asset.code}</p>
+              <p className="mt-1 font-display text-4xl font-bold text-primary">{brl(asset.price)}</p>
+              {asset.rentPrice && <p className="text-sm text-muted">Aluguel {brl(asset.rentPrice)} / mês</p>}
+              {(asset.condoFee || asset.iptu) && (
+                <p className="mt-2 text-sm text-muted">
+                  {asset.condoFee ? `Condomínio ${brl(asset.condoFee)}` : ""}
+                  {asset.condoFee && asset.iptu ? " · " : ""}
+                  {asset.iptu ? `IPTU ${brl(asset.iptu)}/mês` : ""}
+                </p>
+              )}
+              {preview && (
+                <p className="mt-3 rounded-xl bg-bg px-3 py-3 text-sm">
+                  Entrada de 20% e o resto em {asset.kind === "imovel" ? "360" : "48"} meses na PRICE fica em torno de{" "}
+                  <strong>{brl(preview.payment)}</strong> na primeira parcela.
+                  <Link to="/financiamento" search={{ ativo: asset.id }} className="mt-1 block font-semibold text-primary">
+                    Abrir simulador
+                  </Link>
+                </p>
+              )}
+              <div className="mt-4 grid grid-cols-2 gap-2">
+                <button
+                  type="button"
+                  onClick={() => toggleFavorite(asset.id)}
+                  className="inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-line font-semibold"
+                >
+                  <Heart className={hydrated && favorite ? "size-4 fill-primary text-primary" : "size-4"} />
+                  Salvar
+                </button>
+                <button
+                  type="button"
+                  onClick={() => notifyCompare(toggleCompare(asset.id))}
+                  className="inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-line font-semibold"
+                >
+                  <Scale className="size-4" />
+                  Comparar
+                </button>
+              </div>
+              <a
+                href={waForAsset(asset)}
+                className="mt-3 inline-flex h-12 w-full items-center justify-center rounded-xl bg-accent font-semibold text-ink hover:bg-accent-dark"
+              >
+                Chamar no WhatsApp
+              </a>
+              <Link
+                to="/negociacao"
+                search={{ ativo: asset.id }}
+                className="mt-2 inline-flex h-12 w-full items-center justify-center rounded-xl bg-primary font-semibold text-on-primary hover:bg-primary-dark"
+              >
+                Fazer proposta
+              </Link>
+            </div>
+
+            <form
+              className="rounded-card border border-line bg-surface p-5"
+              onSubmit={(event) => {
+                event.preventDefault();
+                saveLead({
+                  fluxo: "visita",
+                  titulo: `Visita — ${asset.title}`,
+                  detalhe: `${asset.code}. Quando: ${visit.quando || "a combinar"}.`,
+                  nome: visit.nome.trim(),
+                  contato: visit.contato.trim(),
+                });
+                void navigate({ to: "/confirmacao" });
+              }}
+            >
+              <h2 className="font-display text-2xl font-semibold">Agendar visita</h2>
+              <div className="mt-3 space-y-2">
+                <input required className={fieldClass} placeholder="Nome" value={visit.nome} onChange={(event) => setVisit({ ...visit, nome: event.target.value })} />
+                <input required className={fieldClass} placeholder="WhatsApp" value={visit.contato} onChange={(event) => setVisit({ ...visit, contato: event.target.value })} />
+                <input className={fieldClass} placeholder="Dia e período" value={visit.quando} onChange={(event) => setVisit({ ...visit, quando: event.target.value })} />
+                <Button type="submit" className="w-full">Pedir horário</Button>
+              </div>
+            </form>
+          </aside>
+        </div>
+
+        {similar.length > 0 && (
+          <section className="mt-14">
+            <h2 className="font-display text-3xl font-semibold text-primary">Parecidos</h2>
+            <div className="mt-5 grid gap-5 md:grid-cols-3">
+              {similar.map((item) => (
+                <AssetCard key={item.id} asset={item} />
+              ))}
+            </div>
+          </section>
+        )}
+      </main>
+    </Frame>
+  );
+}
+
+function Fact({ icon: Icon, label, value }: { icon: typeof Ruler; label: string; value: string }) {
+  return (
+    <li className="rounded-xl border border-line bg-surface p-3">
+      <Icon className="size-4 text-primary" />
+      <p className="mt-2 text-xs text-muted">{label}</p>
+      <p className="font-semibold">{value}</p>
+    </li>
+  );
+}

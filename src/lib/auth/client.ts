@@ -1,1 +1,236 @@
-aW1wb3J0IHsgZ2VuZXJpY09BdXRoQ2xpZW50IH0gZnJvbSAiYmV0dGVyLWF1dGgvY2xpZW50L3BsdWdpbnMiOwppbXBvcnQgeyBjcmVhdGVBdXRoQ2xpZW50IH0gZnJvbSAiYmV0dGVyLWF1dGgvcmVhY3QiOwppbXBvcnQgeyBydW5QcmVTaWduSW5TaWduT3V0LCBydW5TaWduT3V0IH0gZnJvbSAiLi4vLi4vLi4vc2NyaXB0cy9zaWduLW91dC1wbGFuLm1qcyI7CmltcG9ydCB7IEdST0tfUFJPVklERVJTIH0gZnJvbSAiLi9wcm92aWRlcnMiOwoKLyoqCiAqIEJldHRlciBBdXRoIGNsaWVudCBmb3IgdGhpcyBSZWFjdCBTUEEgKGJyb3dzZXItc2lkZSkuCiAqCiAqIFRhbGtzIHRvIHRoaXMgYXBwJ3MgT1dOIEJldHRlciBBdXRoIGF0IHNhbWUtb3JpZ2luIGAvYXBpL2F1dGgvKmAuIEluIHRoZSBsaXZlCiAqIHByZXZpZXcgdGhlIGFwcCBpcyBhbiBlbWJlZGRlZCBpZnJhbWUgd2l0aCBQQVJUSVRJT05FRCBjb29raWVzLCBzbyBhZnRlciBhCiAqIHBvcHVwIHNpZ24taW4gaXQgY2FuJ3QgcmVhZCB0aGUgc2Vzc2lvbiBjb29raWUg4oCUIGl0IGF1dGhlbnRpY2F0ZXMgd2l0aCBhCiAqIGJlYXJlciB0b2tlbiBpbnN0ZWFkIChjYXB0dXJlZCBmcm9tIHRoZSBwb3B1cCwgc2VlIGBzaWduSW5gKS4gVGhlIGBvblJlcXVlc3RgCiAqIGhvb2sgYXR0YWNoZXMgdGhhdCB0b2tlbiB3aGVuIHByZXNlbnQ7IHdoZW4gZGVwbG95ZWQgKGNvb2tpZSBhdXRoKSBubyB0b2tlbgogKiBpcyBzdG9yZWQsIHNvIG5vdGhpbmcgY2hhbmdlcy4KICoKICogVG8gc2lnbiBvdXQgY2FsbCBgc2lnbk91dCgpYCBiZWxvdywgTk9UIGBhdXRoQ2xpZW50LnNpZ25PdXQoKWA6IHRoZSByYXcgY2FsbAogKiBsZWF2ZXMgdGhlIGJlYXJlciB0b2tlbiBpbiBwbGFjZSwgYW5kIGBvblJlcXVlc3RgIGtlZXBzIHJlLWF0dGFjaGluZyBpdCwgc28KICogdGhlIHZpc2l0b3Igc3RheXMgc2lnbmVkIGluLgogKi8KZXhwb3J0IGNvbnN0IGF1dGhDbGllbnQgPSBjcmVhdGVBdXRoQ2xpZW50KHsKICBwbHVnaW5zOiBbZ2VuZXJpY09BdXRoQ2xpZW50KCldLAogIGZldGNoT3B0aW9uczogewogICAgb25SZXF1ZXN0KGN0eCkgewogICAgICBjb25zdCB0b2tlbiA9IGdldEJlYXJlclRva2VuKCk7CiAgICAgIGlmICh0b2tlbikgY3R4LmhlYWRlcnMuc2V0KCJBdXRob3JpemF0aW9uIiwgYEJlYXJlciAke3Rva2VufWApOwogICAgICByZXR1cm4gY3R4OwogICAgfSwKICB9LAp9KTsKCi8qKgogKiBUcnVlIHdoZW4gc2lnbi1pbiBVSSBzaG91bGQgYmUgc2hvd24g4oCUIGkuZS4gd2hlbmV2ZXIgYFZJVEVfQVVUSF9FTkFCTEVEYCBpcwogKiBub3QgYCJmYWxzZSJgLiBUaGUgc2hpcHBlZCB0ZW1wbGF0ZSBzZXRzIGl0IHRvIGAiZmFsc2UiYAogKiAoYC5ncm9rL2FwcC1lbnYuanNvbmApLCB3aGljaCBzZWxlY3RzIHRoZSBkZXYgdXNlciAoc2VlIGB1c2UtY3VycmVudC11c2VyYCk7CiAqIHdpdGggdGhlIGtleSByZW1vdmVkLCBzaWduLWluIGlzIHJlYWwgaW4gcHJldmlldyAoYmFrZWQgcHJldmlldyBjbGllbnQpIGFuZAogKiB3aGVuIGRlcGxveWVkIChpbmplY3RlZCBwZXItYXBwIGNsaWVudCkuCiAqLwpleHBvcnQgY29uc3QgYXV0aEVuYWJsZWQgPSBpbXBvcnQubWV0YS5lbnYuVklURV9BVVRIX0VOQUJMRUQgIT09ICJmYWxzZSI7CgovKiogVGhlIHVwc3RyZWFtIHByb3ZpZGVycyB0byByZW5kZXIgc2lnbi1pbiBidXR0b25zIGZvci4gKi8KZXhwb3J0IHsgR1JPS19QUk9WSURFUlMgfTsKCi8vIOKUgOKUgCBMaXZlLXByZXZpZXcgYmVhcmVyIHRva2VuIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAovLyBUaGUgZW1iZWRkZWQgcHJldmlldyBpZnJhbWUgaGFzIHBhcnRpdGlvbmVkIGNvb2tpZXMsIHNvIHdlIGtlZXAgdGhlIHNlc3Npb24ncwovLyBiZWFyZXIgdG9rZW4gaW4gc2Vzc2lvblN0b3JhZ2UgYW5kIGF0dGFjaCBpdCB0byBldmVyeSBCZXR0ZXIgQXV0aCByZXF1ZXN0IChhbmQKLy8gdG8gc2VydmVyIGZ1bmN0aW9ucywgdmlhIGBAL2xpYi9hdXRoL21pZGRsZXdhcmVgKS4gRW1wdHkgZXZlcnl3aGVyZSBleGNlcHQgdGhlCi8vIHByZXZpZXcgYWZ0ZXIgYSBwb3B1cCBzaWduLWluLCBzbyB0aGUgY29va2llIHBhdGggaXMgdW50b3VjaGVkIGVsc2V3aGVyZS4KY29uc3QgQkVBUkVSX0tFWSA9ICJncm9rLWF1dGguYmVhcmVyLXRva2VuIjsKCi8qKiBUaGUgc3RvcmVkIHByZXZpZXcgYmVhcmVyIHRva2VuLCBvciBudWxsLiAqLwpleHBvcnQgZnVuY3Rpb24gZ2V0QmVhcmVyVG9rZW4oKTogc3RyaW5nIHwgbnVsbCB7CiAgaWYgKHR5cGVvZiB3aW5kb3cgPT09ICJ1bmRlZmluZWQiKSByZXR1cm4gbnVsbDsKICB0cnkgewogICAgcmV0dXJuIHdpbmRvdy5zZXNzaW9uU3RvcmFnZS5nZXRJdGVtKEJFQVJFUl9LRVkpOwogIH0gY2F0Y2ggewogICAgcmV0dXJuIG51bGw7CiAgfQp9CgpmdW5jdGlvbiBzZXRCZWFyZXJUb2tlbih0b2tlbjogc3RyaW5nIHwgbnVsbCk6IHZvaWQgewogIGlmICh0eXBlb2Ygd2luZG93ID09PSAidW5kZWZpbmVkIikgcmV0dXJuOwogIHRyeSB7CiAgICBpZiAodG9rZW4pIHdpbmRvdy5zZXNzaW9uU3RvcmFnZS5zZXRJdGVtKEJFQVJFUl9LRVksIHRva2VuKTsKICAgIGVsc2Ugd2luZG93LnNlc3Npb25TdG9yYWdlLnJlbW92ZUl0ZW0oQkVBUkVSX0tFWSk7CiAgfSBjYXRjaCB7CiAgICAvKiBzdG9yYWdlIHVuYXZhaWxhYmxlIOKAlCBpZ25vcmUgKi8KICB9Cn0KCi8qKgogKiBUaGUgc2FuZGJveCBsaXZlIHByZXZpZXcgcnVucyB0aGlzIGFwcCBpbnNpZGUgYW4gaWZyYW1lIG9uIGEgYCouZ3Jvay1zYW5kYm94LmNvbWAKICogaG9zdCwgd2hlcmUgYSBmdWxsLXBhZ2UgcmVkaXJlY3QgdG8gdGhlIGJyb2tlciBjYW4ndCB3b3JrIOKAlCBzbyBzaWduLWluIHVzZXMgYQogKiBwb3B1cCB0aGVyZSBhbmQgYSBub3JtYWwgcmVkaXJlY3QgZXZlcnl3aGVyZSBlbHNlLgogKi8KZnVuY3Rpb24gaW5MaXZlUHJldmlldygpOiBib29sZWFuIHsKICByZXR1cm4gKAogICAgdHlwZW9mIHdpbmRvdyAhPT0gInVuZGVmaW5lZCIgJiYKICAgIHdpbmRvdy5sb2NhdGlvbi5ob3N0bmFtZS5lbmRzV2l0aCgiLmdyb2stc2FuZGJveC5jb20iKQogICk7Cn0KCi8qKiBNZXNzYWdlIHRoZSBwb3B1cCBwb3N0cyBiYWNrIHRvIHRoZSBvcGVuZXIgb25jZSBzaWduLWluIGNvbXBsZXRlcy4gKi8KdHlwZSBQb3B1cE1lc3NhZ2UgPSB7IHNvdXJjZTogImdyb2stYXV0aC1wb3B1cCI7IHRva2VuOiBzdHJpbmcgfCBudWxsOyBlcnJvcj86IHN0cmluZyB9OwoKLyoqCiAqIFN0YXJ0IHNpZ24taW4gd2l0aCBvbmUgdXBzdHJlYW0gcHJvdmlkZXIgKGBwcm92aWRlcklkYCBmcm9tIGBHUk9LX1BST1ZJREVSU2ApLAogKiBmZWRlcmF0aW5nIHRocm91Z2ggdGhlIEdyb2sgYXV0aCBicm9rZXIuCiAqCiAqIC0gKipMaXZlIHByZXZpZXcqKiAoYCouZ3Jvay1zYW5kYm94LmNvbWAgaWZyYW1lKTogb3BlbnMgYSBQT1BVUCB0bwogKiAgIGAvYXV0aC9wb3B1cGAsIHNlcnZlZCBieSB0aGUgdGVtcGxhdGUgVml0ZSBwbHVnaW4gKHNlZSBgdml0ZS5jb25maWcudHNgICsKICogICBgcG9wdXAuc2VydmVyLnRzYCkg4oCUIDMwMnMgdG8gdGhlIGJyb2tlci91cHN0cmVhbSBsb2dpbiAobm8gYXBwIGNocm9tZSkgYW5kLAogKiAgIG9uIHJldHVybiwgcG9zdHMgdGhlIHNlc3Npb24gYmVhcmVyIHRva2VuIGJhY2suIFdlIHN0b3JlIGl0IGFuZCByZWZyZXNoIHRoZQogKiAgIHNlc3Npb247IG5vIHRvcC1sZXZlbCBuYXZpZ2F0aW9uIG9mIHRoZSBpZnJhbWUgdG8gdGhlIGJyb2tlci4KICogLSAqKkRlcGxveWVkKiogKGFuZCBsb2NhbCBub24taWZyYW1lKTogYSBub3JtYWwgZnVsbC1wYWdlIHJlZGlyZWN0IGludG8gdGhlIGJyb2tlci4KICoKICogRWl0aGVyIHdheSBpdCBjbGVhcnMgYW55IGV4aXN0aW5nIGxvY2FsIHNlc3Npb24gRklSU1Qgc28gc3dpdGNoaW5nIHByb3ZpZGVycwogKiBhY3R1YWxseSBzd2l0Y2hlcyBpZGVudGl0eS4KICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBzaWduSW4oCiAgcHJvdmlkZXJJZDogc3RyaW5nLAogIG9wdHM6IHsgY2FsbGJhY2tVUkw/OiBzdHJpbmc7IGVycm9yQ2FsbGJhY2tVUkw/OiBzdHJpbmcgfSA9IHt9LAopOiBQcm9taXNlPHZvaWQ+IHsKICBjb25zdCBjYWxsYmFja1VSTCA9IG9wdHMuY2FsbGJhY2tVUkwgPz8gIi8iOwogIGNvbnN0IGVycm9yQ2FsbGJhY2tVUkwgPSBvcHRzLmVycm9yQ2FsbGJhY2tVUkwgPz8gIi8iOwoKICAvLyBPcGVuIHRoZSBwb3B1cCBTWU5DSFJPTk9VU0xZIG9uIHRoZSB1c2VyIGdlc3R1cmUg4oCUIGJlZm9yZSBhbnkgYXdhaXQKICAvLyAoaW5jbHVkaW5nIHNpZ25PdXQpLiBBd2FpdGluZyBmaXJzdCBkcm9wcyB1c2VyLWdlc3R1cmUgcHJpdmlsZWdlIGluIHNvbWUKICAvLyBicm93c2VycyB3aGVuIHRoZSBvcGVuZXIgaXMgYSBjcm9zcy1vcmlnaW4gbGl2ZS1wcmV2aWV3IGlmcmFtZS4KICBjb25zdCBwb3B1cCA9IGluTGl2ZVByZXZpZXcoKSA/IG9wZW5TaWduSW5Qb3B1cChwcm92aWRlcklkKSA6IG51bGw7CgogIC8vIENsZWFyIGFueSBwcmlvciBzZXNzaW9uIHNvIHN3aXRjaGluZyBwcm92aWRlcnMgYWN0dWFsbHkgc3dpdGNoZXMgaWRlbnRpdHkuCiAgLy8gQm91bmRlZCBiZWNhdXNlIHRoZSBwb3B1cCBpcyBhbHJlYWR5IG9wZW4g4oCUIGEgcmVxdWVzdCB0aGF0IG5ldmVyIHNldHRsZXMKICAvLyB3b3VsZCBsZWF2ZSBpdCBoYW5naW5nIOKAlCBidXQgYm91bmRlZCBQRVIgRU5WSVJPTk1FTlQ6IG9ubHkgdGhlIHNlcnZlciBjYW4KICAvLyBlbmQgYSBkZXBsb3llZCBzZXNzaW9uLCBzbyBjdXR0aW5nIGl0IHNob3J0IGF0IHRoZSBwcmV2aWV3J3MgMS41cyB3b3VsZAogIC8vIHN0YXJ0IE9BdXRoIHdpdGggdGhlIG9sZCBzZXNzaW9uIHN0aWxsIGxpdmUuCiAgYXdhaXQgcnVuUHJlU2lnbkluU2lnbk91dCh7CiAgICBsaXZlUHJldmlldzogaW5MaXZlUHJldmlldygpLAogICAgaGFzQmVhcmVyOiBCb29sZWFuKGdldEJlYXJlclRva2VuKCkpLAogICAgcmVxdWVzdFNpZ25PdXQ6ICgpID0+IGF1dGhDbGllbnQuc2lnbk91dCgpLAogICAgY2xlYXJUb2tlbjogKCkgPT4gc2V0QmVhcmVyVG9rZW4obnVsbCksCiAgfSk7CgogIGlmIChpbkxpdmVQcmV2aWV3KCkpIHsKICAgIGlmICghcG9wdXApIHRocm93IG5ldyBFcnJvcigiUG9wLXVwIGJsb2NrZWQg4oCUIGFsbG93IHBvcC11cHMgZm9yIHNpZ24taW4iKTsKICAgIGNvbnN0IHRva2VuID0gYXdhaXQgd2FpdEZvclBvcHVwVG9rZW4ocG9wdXApOwogICAgaWYgKCF0b2tlbikgdGhyb3cgbmV3IEVycm9yKCJTaWduLWluIHdhcyBjYW5jZWxsZWQgb3IgZmFpbGVkIik7CiAgICBzZXRCZWFyZXJUb2tlbih0b2tlbik7CiAgICAvLyBSZWZyZXNoIHRoZSBjbGllbnQgc2Vzc2lvbiBzdG9yZSB3aXRoIHRoZSBiZWFyZXIgYXR0YWNoZWQgKG9uUmVxdWVzdCkuCiAgICAvLyBBdm9pZCBhIGZ1bGwgaWZyYW1lIHJlbG9hZCB3aGVuIHdlJ3JlIGFscmVhZHkgb24gdGhlIGRlc3RpbmF0aW9uIOKAlCB0aGF0CiAgICAvLyByZWxvYWQgd2FzIHRoZSBzbG93ICJzdGlsbCBsb2FkaW5nIGFmdGVyIHRoZSBwb3B1cCBjbG9zZWQiIGZlZWxpbmcuCiAgICB0cnkgewogICAgICBhd2FpdCBhdXRoQ2xpZW50LmdldFNlc3Npb24oKTsKICAgIH0gY2F0Y2ggewogICAgICAvKiBzZXNzaW9uIHN0b3JlIHdpbGwgcmVjb3ZlciBvbiBuZXh0IHVzZVNlc3Npb24gZmV0Y2ggKi8KICAgIH0KICAgIGlmICh0eXBlb2Ygd2luZG93ICE9PSAidW5kZWZpbmVkIikgewogICAgICBjb25zdCBkZXN0ID0gbmV3IFVSTChjYWxsYmFja1VSTCwgd2luZG93LmxvY2F0aW9uLm9yaWdpbik7CiAgICAgIGNvbnN0IGhlcmUgPSB3aW5kb3cubG9jYXRpb247CiAgICAgIGlmIChkZXN0Lm9yaWdpbiAhPT0gaGVyZS5vcmlnaW4gfHwgZGVzdC5wYXRobmFtZSAhPT0gaGVyZS5wYXRobmFtZSB8fCBkZXN0LnNlYXJjaCAhPT0gaGVyZS5zZWFyY2gpIHsKICAgICAgICB3aW5kb3cubG9jYXRpb24uaHJlZiA9IGNhbGxiYWNrVVJMOwogICAgICB9CiAgICB9CiAgICByZXR1cm47CiAgfQoKICBjb25zdCB7IGRhdGEsIGVycm9yIH0gPSBhd2FpdCBhdXRoQ2xpZW50LnNpZ25Jbi5vYXV0aDIoewogICAgcHJvdmlkZXJJZCwKICAgIGNhbGxiYWNrVVJMLAogICAgZXJyb3JDYWxsYmFja1VSTCwKICB9KTsKICBpZiAoZXJyb3IpIHRocm93IG5ldyBFcnJvcihlcnJvci5tZXNzYWdlID8/ICJTaWduLWluIGZhaWxlZCIpOwogIGlmIChkYXRhPy51cmwpIHdpbmRvdy5sb2NhdGlvbi5ocmVmID0gZGF0YS51cmw7Cn0KCi8qKgogKiBPcGVuIGAvYXV0aC9wb3B1cGAgaW4gYSBuZXcgd2luZG93LiBNdXN0IHJ1biBzeW5jaHJvbm91c2x5IGluc2lkZSB0aGUgY2xpY2sKICogaGFuZGxlciAobm8gYXdhaXQgYmVmb3JlIHRoaXMpLiBUaGUgcGF0aCBpcyBzZXJ2ZWQgYnkgdGhlIHRlbXBsYXRlIFZpdGUKICogcGx1Z2luIChgYXV0aFBvcHVwUGx1Z2luYCBpbiB2aXRlLmNvbmZpZy50cykg4oCUIE5PVCBieSBhIFJlYWN0IHJvdXRlLgogKgogKiBPcGVucyB0aGUgcmVhbCBVUkwgZGlyZWN0bHkgKG5vdCBhYm91dDpibGFuayDihpIgYXNzaWduKS4gRnJvbSBhIGNyb3NzLW9yaWdpbgogKiBpZnJhbWUgdGhlIGFib3V0OmJsYW5rIGRhbmNlIG9mdGVuIGZhaWxzIG9uIHRoZSBmaXJzdCBjbGljayBhbmQgdGhlIHdpbmRvdwogKiBlbmRzIHVwIHNob3dpbmcgdGhlIGFwcCBzaGVsbC4KICovCmZ1bmN0aW9uIG9wZW5TaWduSW5Qb3B1cChwcm92aWRlcklkOiBzdHJpbmcpOiBXaW5kb3cgfCBudWxsIHsKICBjb25zdCBvcmlnaW4gPSB3aW5kb3cubG9jYXRpb24ub3JpZ2luOwogIGNvbnN0IHVybCA9IGAke29yaWdpbn0vYXV0aC9wb3B1cD9wcm92aWRlcklkPSR7ZW5jb2RlVVJJQ29tcG9uZW50KHByb3ZpZGVySWQpfWA7CiAgLy8gVW5pcXVlIG5hbWUgcGVyIGF0dGVtcHQgc28gYSBwcmlvciBhdHRlbXB0IHN0dWNrIG9uIHRoZSBTUEEgaXMgbm90IHJldXNlZC4KICBjb25zdCBuYW1lID0gYGdyb2stc2lnbmluLSR7RGF0ZS5ub3coKX1gOwogIHJldHVybiB3aW5kb3cub3Blbih1cmwsIG5hbWUsICJwb3B1cCx3aWR0aD01MDAsaGVpZ2h0PTY1MCIpOwp9CgovKioKICogV2FpdCBmb3IgdGhlIHBvcHVwJ3MgY29tcGxldGlvbiBwYWdlIHRvIHBvc3RNZXNzYWdlIHRoZSBzZXNzaW9uIGJlYXJlciAob3IKICogZm9yIHRoZSB1c2VyIHRvIGRpc21pc3MgdGhlIHBvcHVwKS4KICovCmZ1bmN0aW9uIHdhaXRGb3JQb3B1cFRva2VuKHBvcHVwOiBXaW5kb3cpOiBQcm9taXNlPHN0cmluZyB8IG51bGw+IHsKICByZXR1cm4gbmV3IFByb21pc2UoKHJlc29sdmUpID0+IHsKICAgIGNvbnN0IG9yaWdpbiA9IHdpbmRvdy5sb2NhdGlvbi5vcmlnaW47CiAgICBsZXQgc2V0dGxlZCA9IGZhbHNlOwogICAgbGV0IGNsb3NlVGltZXI6IG51bWJlciB8IHVuZGVmaW5lZDsKICAgIGNvbnN0IHNldHRsZSA9ICh0b2tlbjogc3RyaW5nIHwgbnVsbCkgPT4gewogICAgICBpZiAoc2V0dGxlZCkgcmV0dXJuOwogICAgICBzZXR0bGVkID0gdHJ1ZTsKICAgICAgY2xlYW51cCgpOwogICAgICByZXNvbHZlKHRva2VuKTsKICAgIH07CiAgICBjb25zdCBvbk1lc3NhZ2UgPSAoZXZlbnQ6IE1lc3NhZ2VFdmVudCkgPT4gewogICAgICBpZiAoZXZlbnQub3JpZ2luICE9PSBvcmlnaW4pIHJldHVybjsKICAgICAgY29uc3QgZGF0YSA9IGV2ZW50LmRhdGEgYXMgUG9wdXBNZXNzYWdlIHwgdW5kZWZpbmVkOwogICAgICBpZiAoIWRhdGEgfHwgZGF0YS5zb3VyY2UgIT09ICJncm9rLWF1dGgtcG9wdXAiKSByZXR1cm47CiAgICAgIHNldHRsZShkYXRhLnRva2VuID8/IG51bGwpOwogICAgfTsKICAgIC8vIEZhbGxiYWNrIHdoZW4gdGhlIHVzZXIgZGlzbWlzc2VzIHRoZSBwb3B1cC4gR3JhY2UgcGVyaW9kIGxldHMgdGhlCiAgICAvLyBjb21wbGV0aW9uIHBhZ2UncyBwb3N0TWVzc2FnZSB3aW4gb3ZlciBhIHJhY2luZyBgcG9wdXAuY2xvc2VkYC4KICAgIGNvbnN0IHBvbGxUaW1lciA9IHdpbmRvdy5zZXRJbnRlcnZhbCgoKSA9PiB7CiAgICAgIGlmICghcG9wdXAuY2xvc2VkKSByZXR1cm47CiAgICAgIHdpbmRvdy5jbGVhckludGVydmFsKHBvbGxUaW1lcik7CiAgICAgIGNsb3NlVGltZXIgPSB3aW5kb3cuc2V0VGltZW91dCgoKSA9PiBzZXR0bGUobnVsbCksIDQwMCk7CiAgICB9LCAzMDApOwogICAgZnVuY3Rpb24gY2xlYW51cCgpIHsKICAgICAgd2luZG93LmNsZWFySW50ZXJ2YWwocG9sbFRpbWVyKTsKICAgICAgaWYgKGNsb3NlVGltZXIgIT09IHVuZGVmaW5lZCkgd2luZG93LmNsZWFyVGltZW91dChjbG9zZVRpbWVyKTsKICAgICAgd2luZG93LnJlbW92ZUV2ZW50TGlzdGVuZXIoIm1lc3NhZ2UiLCBvbk1lc3NhZ2UpOwogICAgfQogICAgd2luZG93LmFkZEV2ZW50TGlzdGVuZXIoIm1lc3NhZ2UiLCBvbk1lc3NhZ2UpOwogIH0pOwp9CgovKioKICogU2lnbiBvdXQgb2YgVEhJUyBhcHAncyBsb2NhbCBzZXNzaW9uLCBjbGVhciB0aGUgcHJldmlldyB0b2tlbiwgdGhlbiByZWRpcmVjdC4KICoKICogVXNlIHRoaXMsIG5ldmVyIGBhdXRoQ2xpZW50LnNpZ25PdXQoKWAg4oCUIHNlZSB0aGUgbm90ZSBvbiBgYXV0aENsaWVudGAuCiAqIFNlcXVlbmNpbmcgbGl2ZXMgaW4gYHNjcmlwdHMvc2lnbi1vdXQtcGxhbi5tanNgIHNvIGl0IGNhbiBiZSB1bml0LXRlc3RlZC4KICoKICogKipSZWplY3RzIHdoZW4gZGVwbG95ZWQgaWYgdGhlIHNlcnZlciBuZXZlciBjb25maXJtcy4qKiBUaGVyZSB0aGUgc2Vzc2lvbiBpcwogKiBhbiBIdHRwT25seSBjb29raWUgb25seSB0aGUgc2VydmVyIGNhbiBjbGVhciwgc28gcmVkaXJlY3RpbmcgYW55d2F5IHdvdWxkCiAqIHJlcG9ydCBhIHNpZ24tb3V0IHRoYXQgZGlkIG5vdCBoYXBwZW4uIGA8VXNlckJ1dHRvbiAvPmAgaGFuZGxlcyB0aGF0IGZvciB5b3U7CiAqIGEgaGFuZC1yb2xsZWQgY29udHJvbCBtdXN0IGNhdGNoIGl0IGFuZCBsZXQgdGhlIHZpc2l0b3IgcmV0cnkuIEluIHRoZSBsaXZlCiAqIHByZXZpZXcgdGhlIGxvY2FsIGNsZWFyIGlzIHN1ZmZpY2llbnQsIHNvIGl0IGFsd2F5cyByZXNvbHZlcy4KICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBzaWduT3V0KHJlZGlyZWN0VG8gPSAiLyIpOiBQcm9taXNlPHZvaWQ+IHsKICBhd2FpdCBydW5TaWduT3V0KHsKICAgIGxpdmVQcmV2aWV3OiBpbkxpdmVQcmV2aWV3KCksCiAgICBoYXNCZWFyZXI6IEJvb2xlYW4oZ2V0QmVhcmVyVG9rZW4oKSksCiAgICAvLyBCZXR0ZXIgQXV0aCByZXNvbHZlcyB3aXRoIGB7IGVycm9yIH1gIGluc3RlYWQgb2YgcmVqZWN0aW5nLCBzbyBzdXJmYWNlIGEKICAgIC8vIGZhaWxlZCByZXNwb25zZSBhcyBhIHJlamVjdGlvbiBmb3IgdGhlIHNlcXVlbmNlIHRvIGFjdCBvbi4KICAgIHJlcXVlc3RTaWduT3V0OiBhc3luYyAoKSA9PiB7CiAgICAgIGNvbnN0IHsgZXJyb3IgfSA9IGF3YWl0IGF1dGhDbGllbnQuc2lnbk91dCgpOwogICAgICBpZiAoZXJyb3IpIHRocm93IG5ldyBFcnJvcihlcnJvci5tZXNzYWdlID8/ICJTaWduLW91dCBmYWlsZWQiKTsKICAgIH0sCiAgICBjbGVhclRva2VuOiAoKSA9PiBzZXRCZWFyZXJUb2tlbihudWxsKSwKICAgIHJlZGlyZWN0OiAoKSA9PiB7CiAgICAgIHdpbmRvdy5sb2NhdGlvbi5ocmVmID0gcmVkaXJlY3RUbzsKICAgIH0sCiAgfSk7Cn0K
+import { genericOAuthClient } from "better-auth/client/plugins";
+import { createAuthClient } from "better-auth/react";
+import { runPreSignInSignOut, runSignOut } from "../../../scripts/sign-out-plan.mjs";
+import { GROK_PROVIDERS } from "./providers";
+
+/**
+ * Better Auth client for this React SPA (browser-side).
+ *
+ * Talks to this app's OWN Better Auth at same-origin `/api/auth/*`. In the live
+ * preview the app is an embedded iframe with PARTITIONED cookies, so after a
+ * popup sign-in it can't read the session cookie — it authenticates with a
+ * bearer token instead (captured from the popup, see `signIn`). The `onRequest`
+ * hook attaches that token when present; when deployed (cookie auth) no token
+ * is stored, so nothing changes.
+ *
+ * To sign out call `signOut()` below, NOT `authClient.signOut()`: the raw call
+ * leaves the bearer token in place, and `onRequest` keeps re-attaching it, so
+ * the visitor stays signed in.
+ */
+export const authClient = createAuthClient({
+  plugins: [genericOAuthClient()],
+  fetchOptions: {
+    onRequest(ctx) {
+      const token = getBearerToken();
+      if (token) ctx.headers.set("Authorization", `Bearer ${token}`);
+      return ctx;
+    },
+  },
+});
+
+/**
+ * True when sign-in UI should be shown — i.e. whenever `VITE_AUTH_ENABLED` is
+ * not `"false"`. The shipped template sets it to `"false"`
+ * (`.grok/app-env.json`), which selects the dev user (see `use-current-user`);
+ * with the key removed, sign-in is real in preview (baked preview client) and
+ * when deployed (injected per-app client).
+ */
+export const authEnabled = import.meta.env.VITE_AUTH_ENABLED !== "false";
+
+/** The upstream providers to render sign-in buttons for. */
+export { GROK_PROVIDERS };
+
+// ── Live-preview bearer token ────────────────────────────────────────────────
+// The embedded preview iframe has partitioned cookies, so we keep the session's
+// bearer token in sessionStorage and attach it to every Better Auth request (and
+// to server functions, via `@/lib/auth/middleware`). Empty everywhere except the
+// preview after a popup sign-in, so the cookie path is untouched elsewhere.
+const BEARER_KEY = "grok-auth.bearer-token";
+
+/** The stored preview bearer token, or null. */
+export function getBearerToken(): string | null {
+  if (typeof window === "undefined") return null;
+  try {
+    return window.sessionStorage.getItem(BEARER_KEY);
+  } catch {
+    return null;
+  }
+}
+
+function setBearerToken(token: string | null): void {
+  if (typeof window === "undefined") return;
+  try {
+    if (token) window.sessionStorage.setItem(BEARER_KEY, token);
+    else window.sessionStorage.removeItem(BEARER_KEY);
+  } catch {
+    /* storage unavailable — ignore */
+  }
+}
+
+/**
+ * The sandbox live preview runs this app inside an iframe on a `*.grok-sandbox.com`
+ * host, where a full-page redirect to the broker can't work — so sign-in uses a
+ * popup there and a normal redirect everywhere else.
+ */
+function inLivePreview(): boolean {
+  return (
+    typeof window !== "undefined" &&
+    window.location.hostname.endsWith(".grok-sandbox.com")
+  );
+}
+
+/** Message the popup posts back to the opener once sign-in completes. */
+type PopupMessage = { source: "grok-auth-popup"; token: string | null; error?: string };
+
+/**
+ * Start sign-in with one upstream provider (`providerId` from `GROK_PROVIDERS`),
+ * federating through the Grok auth broker.
+ *
+ * - **Live preview** (`*.grok-sandbox.com` iframe): opens a POPUP to
+ *   `/auth/popup`, served by the template Vite plugin (see `vite.config.ts` +
+ *   `popup.server.ts`) — 302s to the broker/upstream login (no app chrome) and,
+ *   on return, posts the session bearer token back. We store it and refresh the
+ *   session; no top-level navigation of the iframe to the broker.
+ * - **Deployed** (and local non-iframe): a normal full-page redirect into the broker.
+ *
+ * Either way it clears any existing local session FIRST so switching providers
+ * actually switches identity.
+ */
+export async function signIn(
+  providerId: string,
+  opts: { callbackURL?: string; errorCallbackURL?: string } = {},
+): Promise<void> {
+  const callbackURL = opts.callbackURL ?? "/";
+  const errorCallbackURL = opts.errorCallbackURL ?? "/";
+
+  // Open the popup SYNCHRONOUSLY on the user gesture — before any await
+  // (including signOut). Awaiting first drops user-gesture privilege in some
+  // browsers when the opener is a cross-origin live-preview iframe.
+  const popup = inLivePreview() ? openSignInPopup(providerId) : null;
+
+  // Clear any prior session so switching providers actually switches identity.
+  // Bounded because the popup is already open — a request that never settles
+  // would leave it hanging — but bounded PER ENVIRONMENT: only the server can
+  // end a deployed session, so cutting it short at the preview's 1.5s would
+  // start OAuth with the old session still live.
+  await runPreSignInSignOut({
+    livePreview: inLivePreview(),
+    hasBearer: Boolean(getBearerToken()),
+    requestSignOut: () => authClient.signOut(),
+    clearToken: () => setBearerToken(null),
+  });
+
+  if (inLivePreview()) {
+    if (!popup) throw new Error("Pop-up blocked — allow pop-ups for sign-in");
+    const token = await waitForPopupToken(popup);
+    if (!token) throw new Error("Sign-in was cancelled or failed");
+    setBearerToken(token);
+    // Refresh the client session store with the bearer attached (onRequest).
+    // Avoid a full iframe reload when we're already on the destination — that
+    // reload was the slow "still loading after the popup closed" feeling.
+    try {
+      await authClient.getSession();
+    } catch {
+      /* session store will recover on next useSession fetch */
+    }
+    if (typeof window !== "undefined") {
+      const dest = new URL(callbackURL, window.location.origin);
+      const here = window.location;
+      if (dest.origin !== here.origin || dest.pathname !== here.pathname || dest.search !== here.search) {
+        window.location.href = callbackURL;
+      }
+    }
+    return;
+  }
+
+  const { data, error } = await authClient.signIn.oauth2({
+    providerId,
+    callbackURL,
+    errorCallbackURL,
+  });
+  if (error) throw new Error(error.message ?? "Sign-in failed");
+  if (data?.url) window.location.href = data.url;
+}
+
+/**
+ * Open `/auth/popup` in a new window. Must run synchronously inside the click
+ * handler (no await before this). The path is served by the template Vite
+ * plugin (`authPopupPlugin` in vite.config.ts) — NOT by a React route.
+ *
+ * Opens the real URL directly (not about:blank → assign). From a cross-origin
+ * iframe the about:blank dance often fails on the first click and the window
+ * ends up showing the app shell.
+ */
+function openSignInPopup(providerId: string): Window | null {
+  const origin = window.location.origin;
+  const url = `${origin}/auth/popup?providerId=${encodeURIComponent(providerId)}`;
+  // Unique name per attempt so a prior attempt stuck on the SPA is not reused.
+  const name = `grok-signin-${Date.now()}`;
+  return window.open(url, name, "popup,width=500,height=650");
+}
+
+/**
+ * Wait for the popup's completion page to postMessage the session bearer (or
+ * for the user to dismiss the popup).
+ */
+function waitForPopupToken(popup: Window): Promise<string | null> {
+  return new Promise((resolve) => {
+    const origin = window.location.origin;
+    let settled = false;
+    let closeTimer: number | undefined;
+    const settle = (token: string | null) => {
+      if (settled) return;
+      settled = true;
+      cleanup();
+      resolve(token);
+    };
+    const onMessage = (event: MessageEvent) => {
+      if (event.origin !== origin) return;
+      const data = event.data as PopupMessage | undefined;
+      if (!data || data.source !== "grok-auth-popup") return;
+      settle(data.token ?? null);
+    };
+    // Fallback when the user dismisses the popup. Grace period lets the
+    // completion page's postMessage win over a racing `popup.closed`.
+    const pollTimer = window.setInterval(() => {
+      if (!popup.closed) return;
+      window.clearInterval(pollTimer);
+      closeTimer = window.setTimeout(() => settle(null), 400);
+    }, 300);
+    function cleanup() {
+      window.clearInterval(pollTimer);
+      if (closeTimer !== undefined) window.clearTimeout(closeTimer);
+      window.removeEventListener("message", onMessage);
+    }
+    window.addEventListener("message", onMessage);
+  });
+}
+
+/**
+ * Sign out of THIS app's local session, clear the preview token, then redirect.
+ *
+ * Use this, never `authClient.signOut()` — see the note on `authClient`.
+ * Sequencing lives in `scripts/sign-out-plan.mjs` so it can be unit-tested.
+ *
+ * **Rejects when deployed if the server never confirms.** There the session is
+ * an HttpOnly cookie only the server can clear, so redirecting anyway would
+ * report a sign-out that did not happen. `<UserButton />` handles that for you;
+ * a hand-rolled control must catch it and let the visitor retry. In the live
+ * preview the local clear is sufficient, so it always resolves.
+ */
+export async function signOut(redirectTo = "/"): Promise<void> {
+  await runSignOut({
+    livePreview: inLivePreview(),
+    hasBearer: Boolean(getBearerToken()),
+    // Better Auth resolves with `{ error }` instead of rejecting, so surface a
+    // failed response as a rejection for the sequence to act on.
+    requestSignOut: async () => {
+      const { error } = await authClient.signOut();
+      if (error) throw new Error(error.message ?? "Sign-out failed");
+    },
+    clearToken: () => setBearerToken(null),
+    redirect: () => {
+      window.location.href = redirectTo;
+    },
+  });
+}

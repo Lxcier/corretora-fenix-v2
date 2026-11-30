@@ -1,1 +1,66 @@
-ZXhwb3J0IHR5cGUgU3lzdGVtID0gInByaWNlIiB8ICJzYWMiOwoKZXhwb3J0IHR5cGUgSW5zdGFsbG1lbnQgPSB7CiAgbW9udGg6IG51bWJlcjsKICBwYXltZW50OiBudW1iZXI7CiAgaW50ZXJlc3Q6IG51bWJlcjsKICBhbW9ydDogbnVtYmVyOwogIGJhbGFuY2U6IG51bWJlcjsKfTsKCmV4cG9ydCBmdW5jdGlvbiBtb250aGx5UmF0ZShhbm51YWxQZXJjZW50OiBudW1iZXIpIHsKICBpZiAoYW5udWFsUGVyY2VudCA8PSAwKSByZXR1cm4gMDsKICByZXR1cm4gTWF0aC5wb3coMSArIGFubnVhbFBlcmNlbnQgLyAxMDAsIDEgLyAxMikgLSAxOwp9CgpleHBvcnQgZnVuY3Rpb24gYnVpbGRTY2hlZHVsZSgKICBwcmluY2lwYWw6IG51bWJlciwKICBhbm51YWxQZXJjZW50OiBudW1iZXIsCiAgbW9udGhzOiBudW1iZXIsCiAgc3lzdGVtOiBTeXN0ZW0sCik6IEluc3RhbGxtZW50W10gewogIGlmIChwcmluY2lwYWwgPD0gMCB8fCBtb250aHMgPD0gMCkgcmV0dXJuIFtdOwogIGNvbnN0IGkgPSBtb250aGx5UmF0ZShhbm51YWxQZXJjZW50KTsKICBjb25zdCByb3dzOiBJbnN0YWxsbWVudFtdID0gW107CgogIGlmIChzeXN0ZW0gPT09ICJwcmljZSIpIHsKICAgIGNvbnN0IHBtdCA9CiAgICAgIGkgPT09IDAKICAgICAgICA/IHByaW5jaXBhbCAvIG1vbnRocwogICAgICAgIDogKHByaW5jaXBhbCAqIGkgKiBNYXRoLnBvdygxICsgaSwgbW9udGhzKSkgLwogICAgICAgICAgKE1hdGgucG93KDEgKyBpLCBtb250aHMpIC0gMSk7CiAgICBsZXQgYmFsYW5jZSA9IHByaW5jaXBhbDsKICAgIGZvciAobGV0IG1vbnRoID0gMTsgbW9udGggPD0gbW9udGhzOyBtb250aCsrKSB7CiAgICAgIGNvbnN0IGludGVyZXN0ID0gYmFsYW5jZSAqIGk7CiAgICAgIGNvbnN0IGFtb3J0ID0gTWF0aC5taW4oTWF0aC5tYXgocG10IC0gaW50ZXJlc3QsIDApLCBiYWxhbmNlKTsKICAgICAgYmFsYW5jZSA9IE1hdGgubWF4KDAsIGJhbGFuY2UgLSBhbW9ydCk7CiAgICAgIHJvd3MucHVzaCh7IG1vbnRoLCBwYXltZW50OiBhbW9ydCArIGludGVyZXN0LCBpbnRlcmVzdCwgYW1vcnQsIGJhbGFuY2UgfSk7CiAgICB9CiAgICByZXR1cm4gcm93czsKICB9CgogIGNvbnN0IGFtb3J0ID0gcHJpbmNpcGFsIC8gbW9udGhzOwogIGxldCBiYWxhbmNlID0gcHJpbmNpcGFsOwogIGZvciAobGV0IG1vbnRoID0gMTsgbW9udGggPD0gbW9udGhzOyBtb250aCsrKSB7CiAgICBjb25zdCBpbnRlcmVzdCA9IGJhbGFuY2UgKiBpOwogICAgY29uc3QgcGF5bWVudCA9IGFtb3J0ICsgaW50ZXJlc3Q7CiAgICBiYWxhbmNlID0gTWF0aC5tYXgoMCwgYmFsYW5jZSAtIGFtb3J0KTsKICAgIHJvd3MucHVzaCh7IG1vbnRoLCBwYXltZW50LCBpbnRlcmVzdCwgYW1vcnQsIGJhbGFuY2UgfSk7CiAgfQogIHJldHVybiByb3dzOwp9CgpleHBvcnQgZnVuY3Rpb24gc2FtcGxlU2NoZWR1bGUocm93czogSW5zdGFsbG1lbnRbXSwgcG9pbnRzID0gMTgpIHsKICBpZiAocm93cy5sZW5ndGggPD0gcG9pbnRzKSByZXR1cm4gcm93czsKICBjb25zdCBzdGVwID0gKHJvd3MubGVuZ3RoIC0gMSkgLyAocG9pbnRzIC0gMSk7CiAgY29uc3Qgb3V0OiBJbnN0YWxsbWVudFtdID0gW107CiAgZm9yIChsZXQgaSA9IDA7IGkgPCBwb2ludHM7IGkrKykgewogICAgb3V0LnB1c2gocm93c1tNYXRoLnJvdW5kKGkgKiBzdGVwKV0hKTsKICB9CiAgcmV0dXJuIG91dDsKfQoKZXhwb3J0IGZ1bmN0aW9uIHRvdGFscyhyb3dzOiBJbnN0YWxsbWVudFtdLCBwcmluY2lwYWw6IG51bWJlcikgewogIGNvbnN0IHBhaWQgPSByb3dzLnJlZHVjZSgoc3VtLCByb3cpID0+IHN1bSArIHJvdy5wYXltZW50LCAwKTsKICByZXR1cm4geyBwYWlkLCBpbnRlcmVzdDogTWF0aC5tYXgoMCwgcGFpZCAtIHByaW5jaXBhbCkgfTsKfQo=
+export type System = "price" | "sac";
+
+export type Installment = {
+  month: number;
+  payment: number;
+  interest: number;
+  amort: number;
+  balance: number;
+};
+
+export function monthlyRate(annualPercent: number) {
+  if (annualPercent <= 0) return 0;
+  return Math.pow(1 + annualPercent / 100, 1 / 12) - 1;
+}
+
+export function buildSchedule(
+  principal: number,
+  annualPercent: number,
+  months: number,
+  system: System,
+): Installment[] {
+  if (principal <= 0 || months <= 0) return [];
+  const i = monthlyRate(annualPercent);
+  const rows: Installment[] = [];
+
+  if (system === "price") {
+    const pmt =
+      i === 0
+        ? principal / months
+        : (principal * i * Math.pow(1 + i, months)) /
+          (Math.pow(1 + i, months) - 1);
+    let balance = principal;
+    for (let month = 1; month <= months; month++) {
+      const interest = balance * i;
+      const amort = Math.min(Math.max(pmt - interest, 0), balance);
+      balance = Math.max(0, balance - amort);
+      rows.push({ month, payment: amort + interest, interest, amort, balance });
+    }
+    return rows;
+  }
+
+  const amort = principal / months;
+  let balance = principal;
+  for (let month = 1; month <= months; month++) {
+    const interest = balance * i;
+    const payment = amort + interest;
+    balance = Math.max(0, balance - amort);
+    rows.push({ month, payment, interest, amort, balance });
+  }
+  return rows;
+}
+
+export function sampleSchedule(rows: Installment[], points = 18) {
+  if (rows.length <= points) return rows;
+  const step = (rows.length - 1) / (points - 1);
+  const out: Installment[] = [];
+  for (let i = 0; i < points; i++) {
+    out.push(rows[Math.round(i * step)]!);
+  }
+  return out;
+}
+
+export function totals(rows: Installment[], principal: number) {
+  const paid = rows.reduce((sum, row) => sum + row.payment, 0);
+  return { paid, interest: Math.max(0, paid - principal) };
+}

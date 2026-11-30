@@ -1,1 +1,11 @@
-ZXhwb3J0IGZ1bmN0aW9uIGJybCh2YWx1ZTogbnVtYmVyKSB7CiAgcmV0dXJuIHZhbHVlLnRvTG9jYWxlU3RyaW5nKCJwdC1CUiIsIHsKICAgIHN0eWxlOiAiY3VycmVuY3kiLAogICAgY3VycmVuY3k6ICJCUkwiLAogICAgbWF4aW11bUZyYWN0aW9uRGlnaXRzOiAwLAogIH0pOwp9CgpleHBvcnQgZnVuY3Rpb24ga20odmFsdWU6IG51bWJlcikgewogIHJldHVybiBgJHt2YWx1ZS50b0xvY2FsZVN0cmluZygicHQtQlIiKX0ga21gOwp9Cg==
+export function brl(value: number) {
+  return value.toLocaleString("pt-BR", {
+    style: "currency",
+    currency: "BRL",
+    maximumFractionDigits: 0,
+  });
+}
+
+export function km(value: number) {
+  return `${value.toLocaleString("pt-BR")} km`;
+}

@@ -1,1 +1,248 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgeyB0ZXN0IH0gZnJvbSAibm9kZTp0ZXN0IjsKaW1wb3J0IHsKICBERVBMT1lFRF9TSUdOX09VVF9USU1FT1VUX01TLAogIFBSRVZJRVdfU0lHTl9PVVRfVElNRU9VVF9NUywKICBydW5QcmVTaWduSW5TaWduT3V0LAogIHJ1blNpZ25PdXQsCiAgc2V0dGxlV2l0aGluLAogIHNpZ25PdXRUaW1lb3V0TXMsCn0gZnJvbSAiLi9zaWduLW91dC1wbGFuLm1qcyI7Cgpjb25zdCBURVNUX1RJTUVPVVRfTVMgPSAyMDsKCmNvbnN0IGhhbmdzID0gKCkgPT4gbmV3IFByb21pc2UoKCkgPT4ge30pOwpjb25zdCByZWplY3RzID0gKCkgPT4gUHJvbWlzZS5yZWplY3QobmV3IEVycm9yKCJuZXR3b3JrIGRvd24iKSk7CgovKioKICogRHJhaW4gcGVuZGluZyBtaWNyb3Rhc2tzIHdpdGhvdXQgYWR2YW5jaW5nIG1vY2tlZCB0aW1lLCBzbyAiaGFzIGl0IGZpbmlzaGVkCiAqIHlldD8iIGlzIGFuc3dlcmVkIGJ5IHRoZSBtb2NrZWQgY2xvY2sgcmF0aGVyIHRoYW4gYnkgd2FsbC1jbG9jayBsdWNrLgogKiBgc2V0SW1tZWRpYXRlYCBzdGF5cyByZWFsIOKAlCBvbmx5IGBzZXRUaW1lb3V0YCBpcyBtb2NrZWQuCiAqLwpjb25zdCBmbHVzaCA9ICgpID0+IG5ldyBQcm9taXNlKChyZXNvbHZlKSA9PiBzZXRJbW1lZGlhdGUocmVzb2x2ZSkpOwoKLyoqCiAqIEEgYHJ1blNpZ25PdXRgIGNhbGwgd2l0aCB0aGUgYnJvd3NlciBlZmZlY3RzIHJlcGxhY2VkIGJ5IHJlY29yZGVycywgc28gZWFjaAogKiB0ZXN0IGFzc2VydHMgb24gd2hhdCBhY3R1YWxseSBoYXBwZW5lZCByYXRoZXIgdGhhbiBvbiBob3cgaXQgd2FzIHdyaXR0ZW4uCiAqLwpmdW5jdGlvbiBoYXJuZXNzKG92ZXJyaWRlcyA9IHt9KSB7CiAgLyoqIEB0eXBlIHtzdHJpbmdbXX0gKi8KICBjb25zdCBvcmRlciA9IFtdOwogIGxldCByZXF1ZXN0cyA9IDA7CiAgY29uc3Qgc3RlcHMgPSB7CiAgICBsaXZlUHJldmlldzogZmFsc2UsCiAgICBoYXNCZWFyZXI6IHRydWUsCiAgICByZXF1ZXN0U2lnbk91dDogKCkgPT4gewogICAgICByZXF1ZXN0cyArPSAxOwogICAgICByZXR1cm4gUHJvbWlzZS5yZXNvbHZlKCk7CiAgICB9LAogICAgY2xlYXJUb2tlbjogKCkgPT4gb3JkZXIucHVzaCgiY2xlYXIiKSwKICAgIHJlZGlyZWN0OiAoKSA9PiBvcmRlci5wdXNoKCJyZWRpcmVjdCIpLAogICAgdGltZW91dE1zOiBURVNUX1RJTUVPVVRfTVMsCiAgICAuLi5vdmVycmlkZXMsCiAgfTsKICByZXR1cm4gewogICAgb3JkZXIsCiAgICBnZXQgcmVxdWVzdHMoKSB7CiAgICAgIHJldHVybiByZXF1ZXN0czsKICAgIH0sCiAgICBydW46ICgpID0+IHJ1blNpZ25PdXQoc3RlcHMpLAogIH07Cn0KCi8qKiBMaXZlIHByZXZpZXc6IHRoZSBiZWFyZXIgaXMgdGhlIHNlc3Npb24sIHNvIHRoZSBsb2NhbCBjbGVhciBhbHdheXMgd2lucy4gKi8KY29uc3QgcHJldmlldyA9IChvdmVycmlkZXMgPSB7fSkgPT4gaGFybmVzcyh7IGxpdmVQcmV2aWV3OiB0cnVlLCAuLi5vdmVycmlkZXMgfSk7CgovKiogRGVwbG95ZWQ6IG9ubHkgdGhlIHNlcnZlciBjYW4gY2xlYXIgdGhlIGBfX0hvc3QtYCBjb29raWUuICovCmNvbnN0IGRlcGxveWVkID0gKG92ZXJyaWRlcyA9IHt9KSA9PiBoYXJuZXNzKHsgbGl2ZVByZXZpZXc6IGZhbHNlLCAuLi5vdmVycmlkZXMgfSk7CgovLyDilIDilIAgTGl2ZSBwcmV2aWV3IOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAoKdGVzdCgicHJldmlldzogYSBzdWNjZXNzZnVsIHNpZ24tb3V0IGNsZWFycyB0aGUgdG9rZW4sIHRoZW4gcmVkaXJlY3RzIiwgYXN5bmMgKCkgPT4gewogIGNvbnN0IGggPSBwcmV2aWV3KCk7CiAgYXdhaXQgaC5ydW4oKTsKICBhc3NlcnQuZXF1YWwoaC5yZXF1ZXN0cywgMSk7CiAgYXNzZXJ0LmRlZXBFcXVhbChoLm9yZGVyLCBbImNsZWFyIiwgInJlZGlyZWN0Il0pOwp9KTsKCnRlc3QoInByZXZpZXc6IGEgcmVqZWN0ZWQgc2lnbi1vdXQgc3RpbGwgY2xlYXJzIHRoZSB0b2tlbiBhbmQgcmVkaXJlY3RzIiwgYXN5bmMgKCkgPT4gewogIGNvbnN0IGggPSBwcmV2aWV3KHsgcmVxdWVzdFNpZ25PdXQ6IHJlamVjdHMgfSk7CiAgYXdhaXQgaC5ydW4oKTsKICBhc3NlcnQuZGVlcEVxdWFsKGgub3JkZXIsIFsiY2xlYXIiLCAicmVkaXJlY3QiXSk7Cn0pOwoKdGVzdCgicHJldmlldzogYSBzaWduLW91dCB0aGF0IHRocm93cyBzeW5jaHJvbm91c2x5IHN0aWxsIGNsZWFycyBhbmQgcmVkaXJlY3RzIiwgYXN5bmMgKCkgPT4gewogIGNvbnN0IGggPSBwcmV2aWV3KHsKICAgIHJlcXVlc3RTaWduT3V0OiAoKSA9PiB7CiAgICAgIHRocm93IG5ldyBFcnJvcigibm8gZmV0Y2giKTsKICAgIH0sCiAgfSk7CiAgYXdhaXQgaC5ydW4oKTsKICBhc3NlcnQuZGVlcEVxdWFsKGgub3JkZXIsIFsiY2xlYXIiLCAicmVkaXJlY3QiXSk7Cn0pOwoKdGVzdCgicHJldmlldzogYSBzaWduLW91dCB0aGF0IG5ldmVyIHNldHRsZXMgY2xlYXJzIGFuZCByZWRpcmVjdHMgb25jZSB0aGUgd2FpdCBleHBpcmVzIiwgYXN5bmMgKHQpID0+IHsKICB0Lm1vY2sudGltZXJzLmVuYWJsZSh7IGFwaXM6IFsic2V0VGltZW91dCJdIH0pOwogIGNvbnN0IGggPSBwcmV2aWV3KHsgcmVxdWVzdFNpZ25PdXQ6IGhhbmdzIH0pOwogIGNvbnN0IGRvbmUgPSBoLnJ1bigpOwoKICB0Lm1vY2sudGltZXJzLnRpY2soVEVTVF9USU1FT1VUX01TIC0gMSk7CiAgYXdhaXQgZmx1c2goKTsKICBhc3NlcnQuZGVlcEVxdWFsKGgub3JkZXIsIFtdLCAidGhlIHNlcnZlciBzdGlsbCBoYXMgaXRzIHdpbmRvdyDigJQgZG8gbm90IGdpdmUgdXAgZWFybHkiKTsKCiAgdC5tb2NrLnRpbWVycy50aWNrKDEpOwogIGF3YWl0IGRvbmU7CiAgYXNzZXJ0LmRlZXBFcXVhbChoLm9yZGVyLCBbImNsZWFyIiwgInJlZGlyZWN0Il0pOwp9KTsKCnRlc3QoInByZXZpZXc6IG5vIGJlYXJlciBtZWFucyBub3RoaW5nIHRvIGludmFsaWRhdGUsIHNvIG5vIHJlcXVlc3QgaXMgbWFkZSIsIGFzeW5jICgpID0+IHsKICBjb25zdCBoID0gcHJldmlldyh7IGhhc0JlYXJlcjogZmFsc2UgfSk7CiAgYXdhaXQgaC5ydW4oKTsKICBhc3NlcnQuZXF1YWwoaC5yZXF1ZXN0cywgMCk7CiAgYXNzZXJ0LmRlZXBFcXVhbChoLm9yZGVyLCBbImNsZWFyIiwgInJlZGlyZWN0Il0pOwp9KTsKCnRlc3QoInByZXZpZXc6IGEgc3RvcmVkIGJlYXJlciBpcyBzdGlsbCBpbnZhbGlkYXRlZCBzZXJ2ZXItc2lkZSIsIGFzeW5jICgpID0+IHsKICBjb25zdCBoID0gcHJldmlldyh7IGhhc0JlYXJlcjogdHJ1ZSB9KTsKICBhd2FpdCBoLnJ1bigpOwogIGFzc2VydC5lcXVhbChoLnJlcXVlc3RzLCAxKTsKfSk7CgovLyDilIDilIAgRGVwbG95ZWQg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACi8vIEpTIGNhbm5vdCBkZWxldGUgdGhlIEh0dHBPbmx5IGBfX0hvc3QtYCBjb29raWUgYW5kIGBjb29raWVDYWNoZWAga2VlcHMKLy8gc2VydmluZyB0aGUgY2FjaGVkIHNlc3Npb24sIHNvIGFuIHVuY29uZmlybWVkIHNpZ24tb3V0IG11c3QgTk9UIGxvb2sgbGlrZSBvbmUuCgp0ZXN0KCJkZXBsb3llZDogYSBjb25maXJtZWQgc2lnbi1vdXQgY2xlYXJzIHRoZSB0b2tlbiwgdGhlbiByZWRpcmVjdHMiLCBhc3luYyAoKSA9PiB7CiAgY29uc3QgaCA9IGRlcGxveWVkKCk7CiAgYXdhaXQgaC5ydW4oKTsKICBhc3NlcnQuZGVlcEVxdWFsKGgub3JkZXIsIFsiY2xlYXIiLCAicmVkaXJlY3QiXSk7Cn0pOwoKdGVzdCgiZGVwbG95ZWQ6IGEgc2lnbi1vdXQgdGhhdCBuZXZlciBzZXR0bGVzIHRocm93cyBhbmQgZG9lcyBOT1QgcmVkaXJlY3QiLCBhc3luYyAoKSA9PiB7CiAgY29uc3QgaCA9IGRlcGxveWVkKHsgcmVxdWVzdFNpZ25PdXQ6IGhhbmdzIH0pOwogIGF3YWl0IGFzc2VydC5yZWplY3RzKGgucnVuKCksIC9zdGlsbCBzaWduZWQgaW4vKTsKICBhc3NlcnQuZGVlcEVxdWFsKGgub3JkZXIsIFtdLCAibm8gcmVkaXJlY3QgbWF5IGNsYWltIGEgc2lnbi1vdXQgdGhlIHNlcnZlciBuZXZlciBtYWRlIik7Cn0pOwoKdGVzdCgiZGVwbG95ZWQ6IGEgcmVqZWN0ZWQgc2lnbi1vdXQgdGhyb3dzIGFuZCBkb2VzIE5PVCByZWRpcmVjdCIsIGFzeW5jICgpID0+IHsKICBjb25zdCBoID0gZGVwbG95ZWQoeyByZXF1ZXN0U2lnbk91dDogcmVqZWN0cyB9KTsKICBhd2FpdCBhc3NlcnQucmVqZWN0cyhoLnJ1bigpLCAvc3RpbGwgc2lnbmVkIGluLyk7CiAgYXNzZXJ0LmRlZXBFcXVhbChoLm9yZGVyLCBbXSk7Cn0pOwoKdGVzdCgiZGVwbG95ZWQ6IHRoZSB0aW1lb3V0IGlzIGRpc3Rpbmd1aXNoYWJsZSBmcm9tIGEgcmVqZWN0aW9uIiwgYXN5bmMgKCkgPT4gewogIGF3YWl0IGFzc2VydC5yZWplY3RzKGRlcGxveWVkKHsgcmVxdWVzdFNpZ25PdXQ6IGhhbmdzIH0pLnJ1bigpLCAvdGltZWQgb3V0Lyk7CiAgYXdhaXQgYXNzZXJ0LnJlamVjdHMoZGVwbG95ZWQoeyByZXF1ZXN0U2lnbk91dDogcmVqZWN0cyB9KS5ydW4oKSwgL1NpZ24tb3V0IGZhaWxlZC8pOwp9KTsKCi8vIOKUgOKUgCBCb3VuZGVkIHdhaXQgKGFsc28gdXNlZCBieSBgc2lnbkluYCdzIHByZS1zaWduLWluIHNlc3Npb24gY2xlYXIpIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAoKdGVzdCgic2V0dGxlV2l0aGluIHJlcG9ydHMgdGhlIG91dGNvbWUgYW5kIG5ldmVyIHJlamVjdHMiLCBhc3luYyAoKSA9PiB7CiAgYXNzZXJ0LmVxdWFsKGF3YWl0IHNldHRsZVdpdGhpbigoKSA9PiBQcm9taXNlLnJlc29sdmUoKSwgVEVTVF9USU1FT1VUX01TKSwgIm9rIik7CiAgYXNzZXJ0LmVxdWFsKGF3YWl0IHNldHRsZVdpdGhpbihyZWplY3RzLCBURVNUX1RJTUVPVVRfTVMpLCAiZmFpbGVkIik7CiAgYXNzZXJ0LmVxdWFsKGF3YWl0IHNldHRsZVdpdGhpbihoYW5ncywgVEVTVF9USU1FT1VUX01TKSwgInRpbWVvdXQiKTsKfSk7Cgp0ZXN0KCJzZXR0bGVXaXRoaW4gd2FpdHMgaXRzIGZ1bGwgd2luZG93LCB0aGVuIGdpdmVzIHVwIHJhdGhlciB0aGFuIGhhbmdpbmciLCBhc3luYyAodCkgPT4gewogIHQubW9jay50aW1lcnMuZW5hYmxlKHsgYXBpczogWyJzZXRUaW1lb3V0Il0gfSk7CiAgbGV0IG91dGNvbWUgPSBudWxsOwogIGNvbnN0IGRvbmUgPSBzZXR0bGVXaXRoaW4oaGFuZ3MsIFRFU1RfVElNRU9VVF9NUykudGhlbigobykgPT4gKG91dGNvbWUgPSBvKSk7CgogIHQubW9jay50aW1lcnMudGljayhURVNUX1RJTUVPVVRfTVMgLSAxKTsKICBhd2FpdCBmbHVzaCgpOwogIGFzc2VydC5lcXVhbChvdXRjb21lLCBudWxsLCAidGhlIHJlcXVlc3Qgc3RpbGwgaGFzIHRpbWUgbGVmdCIpOwoKICB0Lm1vY2sudGltZXJzLnRpY2soMSk7CiAgYXdhaXQgZG9uZTsKICBhc3NlcnQuZXF1YWwob3V0Y29tZSwgInRpbWVvdXQiLCAidGhlIGNhbGxlciBpcyBuZXZlciBsZWZ0IHdhaXRpbmcgb24gYSB3ZWRnZWQgcmVxdWVzdCIpOwp9KTsKCi8vIOKUgOKUgCBQcmUtc2lnbi1pbiBzZXNzaW9uIGNsZWFyIChgc2lnbkluYCkg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACi8vIFNhbWUgcGVyLWVudmlyb25tZW50IGJvdW5kIGFzIHNpZ24tb3V0LCBidXQgYmVzdCBlZmZvcnQ6IGl0IGFsc28gcnVucyB3aGVuCi8vIHRoZXJlIGlzIG5vIHByaW9yIHNlc3Npb24sIHNvIGEgZmFpbHVyZSBtdXN0IG5ldmVyIGJsb2NrIHNpZ24taW4uCgovKiogQSBwcmUtc2lnbi1pbiBjbGVhciB3aG9zZSByZXF1ZXN0IG5ldmVyIHNldHRsZXMuICovCmZ1bmN0aW9uIHByZVNpZ25JbihsaXZlUHJldmlldywgb3ZlcnJpZGVzID0ge30pIHsKICBsZXQgY2xlYXJlZCA9IDA7CiAgY29uc3QgZG9uZSA9IHJ1blByZVNpZ25JblNpZ25PdXQoewogICAgbGl2ZVByZXZpZXcsCiAgICBoYXNCZWFyZXI6IHRydWUsCiAgICByZXF1ZXN0U2lnbk91dDogaGFuZ3MsCiAgICBjbGVhclRva2VuOiAoKSA9PiAoY2xlYXJlZCArPSAxKSwKICAgIC4uLm92ZXJyaWRlcywKICB9KTsKICByZXR1cm4gewogICAgZG9uZSwKICAgIGdldCBjbGVhcmVkKCkgewogICAgICByZXR1cm4gY2xlYXJlZDsKICAgIH0sCiAgfTsKfQoKdGVzdCgicHJlLXNpZ24taW46IHRoZSBwcmV2aWV3IGNsZWFyIGdpdmVzIHVwIGF0IHRoZSBwcmV2aWV3IGJvdW5kIiwgYXN5bmMgKHQpID0+IHsKICB0Lm1vY2sudGltZXJzLmVuYWJsZSh7IGFwaXM6IFsic2V0VGltZW91dCJdIH0pOwogIGNvbnN0IGggPSBwcmVTaWduSW4odHJ1ZSk7CgogIHQubW9jay50aW1lcnMudGljayhQUkVWSUVXX1NJR05fT1VUX1RJTUVPVVRfTVMgLSAxKTsKICBhd2FpdCBmbHVzaCgpOwogIGFzc2VydC5lcXVhbChoLmNsZWFyZWQsIDApOwoKICB0Lm1vY2sudGltZXJzLnRpY2soMSk7CiAgYXdhaXQgaC5kb25lOwogIGFzc2VydC5lcXVhbChoLmNsZWFyZWQsIDEpOwp9KTsKCnRlc3QoInByZS1zaWduLWluOiBhIGRlcGxveWVkIHNlc3Npb24gZ2V0cyB0aGUgZGVwbG95ZWQgd2luZG93LCBub3QgdGhlIHByZXZpZXcgb25lIiwgYXN5bmMgKHQpID0+IHsKICB0Lm1vY2sudGltZXJzLmVuYWJsZSh7IGFwaXM6IFsic2V0VGltZW91dCJdIH0pOwogIGNvbnN0IGggPSBwcmVTaWduSW4oZmFsc2UpOwoKICB0Lm1vY2sudGltZXJzLnRpY2soUFJFVklFV19TSUdOX09VVF9USU1FT1VUX01TKTsKICBhd2FpdCBmbHVzaCgpOwogIGFzc2VydC5lcXVhbCgKICAgIGguY2xlYXJlZCwKICAgIDAsCiAgICAib25seSB0aGUgc2VydmVyIGNhbiBlbmQgYSBkZXBsb3llZCBzZXNzaW9uIOKAlCBkbyBub3Qgc3RhcnQgT0F1dGggd2hpbGUgaXQgaXMgc3RpbGwgbGl2ZSIsCiAgKTsKCiAgdC5tb2NrLnRpbWVycy50aWNrKERFUExPWUVEX1NJR05fT1VUX1RJTUVPVVRfTVMgLSBQUkVWSUVXX1NJR05fT1VUX1RJTUVPVVRfTVMpOwogIGF3YWl0IGguZG9uZTsKICBhc3NlcnQuZXF1YWwoaC5jbGVhcmVkLCAxKTsKfSk7Cgp0ZXN0KCJwcmUtc2lnbi1pbjogYSBmYWlsZWQgY2xlYXIgbmV2ZXIgYmxvY2tzIHNpZ24taW4iLCBhc3luYyAoKSA9PiB7CiAgLy8gQmVzdCBlZmZvcnQgYnkgZGVzaWduOiB0aGlzIGFsc28gcnVucyB3aXRoIG5vIHByaW9yIHNlc3Npb24gdG8gY2xlYXIuCiAgYXdhaXQgcHJlU2lnbkluKGZhbHNlLCB7IHJlcXVlc3RTaWduT3V0OiByZWplY3RzLCB0aW1lb3V0TXM6IFRFU1RfVElNRU9VVF9NUyB9KS5kb25lOwogIGF3YWl0IHByZVNpZ25Jbih0cnVlLCB7IHJlcXVlc3RTaWduT3V0OiByZWplY3RzLCB0aW1lb3V0TXM6IFRFU1RfVElNRU9VVF9NUyB9KS5kb25lOwp9KTsKCnRlc3QoInByZS1zaWduLWluOiB0aGUgcHJldmlldyBza2lwcyB0aGUgcmVxdWVzdCB3aGVuIHRoZXJlIGlzIG5vIGJlYXJlciIsIGFzeW5jICgpID0+IHsKICBsZXQgcmVxdWVzdHMgPSAwOwogIGNvbnN0IGggPSBwcmVTaWduSW4odHJ1ZSwgewogICAgaGFzQmVhcmVyOiBmYWxzZSwKICAgIHJlcXVlc3RTaWduT3V0OiAoKSA9PiB7CiAgICAgIHJlcXVlc3RzICs9IDE7CiAgICAgIHJldHVybiBoYW5ncygpOwogICAgfSwKICB9KTsKICBhd2FpdCBoLmRvbmU7CiAgYXNzZXJ0LmVxdWFsKHJlcXVlc3RzLCAwKTsKICBhc3NlcnQuZXF1YWwoaC5jbGVhcmVkLCAxKTsKfSk7Cgp0ZXN0KCJldmVyeSBzaWduLW91dCBib3VuZCBjb21lcyBmcm9tIG9uZSBydWxlIiwgKCkgPT4gewogIGFzc2VydC5lcXVhbChzaWduT3V0VGltZW91dE1zKHRydWUpLCBQUkVWSUVXX1NJR05fT1VUX1RJTUVPVVRfTVMpOwogIGFzc2VydC5lcXVhbChzaWduT3V0VGltZW91dE1zKGZhbHNlKSwgREVQTE9ZRURfU0lHTl9PVVRfVElNRU9VVF9NUyk7Cn0pOwoKdGVzdCgidGhlIGRlZmF1bHRzIGFyZSBib3VuZGVkLCBhbmQgZGVwbG95ZWQgd2FpdHMgbG9uZ2VyIHRoYW4gcHJldmlldyIsIGFzeW5jICh0KSA9PiB7CiAgYXNzZXJ0Lm9rKFBSRVZJRVdfU0lHTl9PVVRfVElNRU9VVF9NUyA+IDAgJiYgUFJFVklFV19TSUdOX09VVF9USU1FT1VUX01TIDw9IDIwMDApOwogIGFzc2VydC5vayhERVBMT1lFRF9TSUdOX09VVF9USU1FT1VUX01TID4gUFJFVklFV19TSUdOX09VVF9USU1FT1VUX01TKTsKICBhc3NlcnQub2soREVQTE9ZRURfU0lHTl9PVVRfVElNRU9VVF9NUyA8PSAzMF8wMDApOwoKICB0Lm1vY2sudGltZXJzLmVuYWJsZSh7IGFwaXM6IFsic2V0VGltZW91dCJdIH0pOwogIGNvbnN0IGggPSBwcmV2aWV3KHsgcmVxdWVzdFNpZ25PdXQ6IGhhbmdzLCB0aW1lb3V0TXM6IHVuZGVmaW5lZCB9KTsKICBjb25zdCBkb25lID0gaC5ydW4oKTsKICB0Lm1vY2sudGltZXJzLnRpY2soUFJFVklFV19TSUdOX09VVF9USU1FT1VUX01TKTsKICBhd2FpdCBkb25lOwogIGFzc2VydC5kZWVwRXF1YWwoaC5vcmRlciwgWyJjbGVhciIsICJyZWRpcmVjdCJdKTsKfSk7Cg==
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import {
+  DEPLOYED_SIGN_OUT_TIMEOUT_MS,
+  PREVIEW_SIGN_OUT_TIMEOUT_MS,
+  runPreSignInSignOut,
+  runSignOut,
+  settleWithin,
+  signOutTimeoutMs,
+} from "./sign-out-plan.mjs";
+
+const TEST_TIMEOUT_MS = 20;
+
+const hangs = () => new Promise(() => {});
+const rejects = () => Promise.reject(new Error("network down"));
+
+/**
+ * Drain pending microtasks without advancing mocked time, so "has it finished
+ * yet?" is answered by the mocked clock rather than by wall-clock luck.
+ * `setImmediate` stays real — only `setTimeout` is mocked.
+ */
+const flush = () => new Promise((resolve) => setImmediate(resolve));
+
+/**
+ * A `runSignOut` call with the browser effects replaced by recorders, so each
+ * test asserts on what actually happened rather than on how it was written.
+ */
+function harness(overrides = {}) {
+  /** @type {string[]} */
+  const order = [];
+  let requests = 0;
+  const steps = {
+    livePreview: false,
+    hasBearer: true,
+    requestSignOut: () => {
+      requests += 1;
+      return Promise.resolve();
+    },
+    clearToken: () => order.push("clear"),
+    redirect: () => order.push("redirect"),
+    timeoutMs: TEST_TIMEOUT_MS,
+    ...overrides,
+  };
+  return {
+    order,
+    get requests() {
+      return requests;
+    },
+    run: () => runSignOut(steps),
+  };
+}
+
+/** Live preview: the bearer is the session, so the local clear always wins. */
+const preview = (overrides = {}) => harness({ livePreview: true, ...overrides });
+
+/** Deployed: only the server can clear the `__Host-` cookie. */
+const deployed = (overrides = {}) => harness({ livePreview: false, ...overrides });
+
+// ── Live preview ─────────────────────────────────────────────────────────────
+
+test("preview: a successful sign-out clears the token, then redirects", async () => {
+  const h = preview();
+  await h.run();
+  assert.equal(h.requests, 1);
+  assert.deepEqual(h.order, ["clear", "redirect"]);
+});
+
+test("preview: a rejected sign-out still clears the token and redirects", async () => {
+  const h = preview({ requestSignOut: rejects });
+  await h.run();
+  assert.deepEqual(h.order, ["clear", "redirect"]);
+});
+
+test("preview: a sign-out that throws synchronously still clears and redirects", async () => {
+  const h = preview({
+    requestSignOut: () => {
+      throw new Error("no fetch");
+    },
+  });
+  await h.run();
+  assert.deepEqual(h.order, ["clear", "redirect"]);
+});
+
+test("preview: a sign-out that never settles clears and redirects once the wait expires", async (t) => {
+  t.mock.timers.enable({ apis: ["setTimeout"] });
+  const h = preview({ requestSignOut: hangs });
+  const done = h.run();
+
+  t.mock.timers.tick(TEST_TIMEOUT_MS - 1);
+  await flush();
+  assert.deepEqual(h.order, [], "the server still has its window — do not give up early");
+
+  t.mock.timers.tick(1);
+  await done;
+  assert.deepEqual(h.order, ["clear", "redirect"]);
+});
+
+test("preview: no bearer means nothing to invalidate, so no request is made", async () => {
+  const h = preview({ hasBearer: false });
+  await h.run();
+  assert.equal(h.requests, 0);
+  assert.deepEqual(h.order, ["clear", "redirect"]);
+});
+
+test("preview: a stored bearer is still invalidated server-side", async () => {
+  const h = preview({ hasBearer: true });
+  await h.run();
+  assert.equal(h.requests, 1);
+});
+
+// ── Deployed ─────────────────────────────────────────────────────────────────
+// JS cannot delete the HttpOnly `__Host-` cookie and `cookieCache` keeps
+// serving the cached session, so an unconfirmed sign-out must NOT look like one.
+
+test("deployed: a confirmed sign-out clears the token, then redirects", async () => {
+  const h = deployed();
+  await h.run();
+  assert.deepEqual(h.order, ["clear", "redirect"]);
+});
+
+test("deployed: a sign-out that never settles throws and does NOT redirect", async () => {
+  const h = deployed({ requestSignOut: hangs });
+  await assert.rejects(h.run(), /still signed in/);
+  assert.deepEqual(h.order, [], "no redirect may claim a sign-out the server never made");
+});
+
+test("deployed: a rejected sign-out throws and does NOT redirect", async () => {
+  const h = deployed({ requestSignOut: rejects });
+  await assert.rejects(h.run(), /still signed in/);
+  assert.deepEqual(h.order, []);
+});
+
+test("deployed: the timeout is distinguishable from a rejection", async () => {
+  await assert.rejects(deployed({ requestSignOut: hangs }).run(), /timed out/);
+  await assert.rejects(deployed({ requestSignOut: rejects }).run(), /Sign-out failed/);
+});
+
+// ── Bounded wait (also used by `signIn`'s pre-sign-in session clear) ──────────
+
+test("settleWithin reports the outcome and never rejects", async () => {
+  assert.equal(await settleWithin(() => Promise.resolve(), TEST_TIMEOUT_MS), "ok");
+  assert.equal(await settleWithin(rejects, TEST_TIMEOUT_MS), "failed");
+  assert.equal(await settleWithin(hangs, TEST_TIMEOUT_MS), "timeout");
+});
+
+test("settleWithin waits its full window, then gives up rather than hanging", async (t) => {
+  t.mock.timers.enable({ apis: ["setTimeout"] });
+  let outcome = null;
+  const done = settleWithin(hangs, TEST_TIMEOUT_MS).then((o) => (outcome = o));
+
+  t.mock.timers.tick(TEST_TIMEOUT_MS - 1);
+  await flush();
+  assert.equal(outcome, null, "the request still has time left");
+
+  t.mock.timers.tick(1);
+  await done;
+  assert.equal(outcome, "timeout", "the caller is never left waiting on a wedged request");
+});
+
+// ── Pre-sign-in session clear (`signIn`) ─────────────────────────────────────
+// Same per-environment bound as sign-out, but best effort: it also runs when
+// there is no prior session, so a failure must never block sign-in.
+
+/** A pre-sign-in clear whose request never settles. */
+function preSignIn(livePreview, overrides = {}) {
+  let cleared = 0;
+  const done = runPreSignInSignOut({
+    livePreview,
+    hasBearer: true,
+    requestSignOut: hangs,
+    clearToken: () => (cleared += 1),
+    ...overrides,
+  });
+  return {
+    done,
+    get cleared() {
+      return cleared;
+    },
+  };
+}
+
+test("pre-sign-in: the preview clear gives up at the preview bound", async (t) => {
+  t.mock.timers.enable({ apis: ["setTimeout"] });
+  const h = preSignIn(true);
+
+  t.mock.timers.tick(PREVIEW_SIGN_OUT_TIMEOUT_MS - 1);
+  await flush();
+  assert.equal(h.cleared, 0);
+
+  t.mock.timers.tick(1);
+  await h.done;
+  assert.equal(h.cleared, 1);
+});
+
+test("pre-sign-in: a deployed session gets the deployed window, not the preview one", async (t) => {
+  t.mock.timers.enable({ apis: ["setTimeout"] });
+  const h = preSignIn(false);
+
+  t.mock.timers.tick(PREVIEW_SIGN_OUT_TIMEOUT_MS);
+  await flush();
+  assert.equal(
+    h.cleared,
+    0,
+    "only the server can end a deployed session — do not start OAuth while it is still live",
+  );
+
+  t.mock.timers.tick(DEPLOYED_SIGN_OUT_TIMEOUT_MS - PREVIEW_SIGN_OUT_TIMEOUT_MS);
+  await h.done;
+  assert.equal(h.cleared, 1);
+});
+
+test("pre-sign-in: a failed clear never blocks sign-in", async () => {
+  // Best effort by design: this also runs with no prior session to clear.
+  await preSignIn(false, { requestSignOut: rejects, timeoutMs: TEST_TIMEOUT_MS }).done;
+  await preSignIn(true, { requestSignOut: rejects, timeoutMs: TEST_TIMEOUT_MS }).done;
+});
+
+test("pre-sign-in: the preview skips the request when there is no bearer", async () => {
+  let requests = 0;
+  const h = preSignIn(true, {
+    hasBearer: false,
+    requestSignOut: () => {
+      requests += 1;
+      return hangs();
+    },
+  });
+  await h.done;
+  assert.equal(requests, 0);
+  assert.equal(h.cleared, 1);
+});
+
+test("every sign-out bound comes from one rule", () => {
+  assert.equal(signOutTimeoutMs(true), PREVIEW_SIGN_OUT_TIMEOUT_MS);
+  assert.equal(signOutTimeoutMs(false), DEPLOYED_SIGN_OUT_TIMEOUT_MS);
+});
+
+test("the defaults are bounded, and deployed waits longer than preview", async (t) => {
+  assert.ok(PREVIEW_SIGN_OUT_TIMEOUT_MS > 0 && PREVIEW_SIGN_OUT_TIMEOUT_MS <= 2000);
+  assert.ok(DEPLOYED_SIGN_OUT_TIMEOUT_MS > PREVIEW_SIGN_OUT_TIMEOUT_MS);
+  assert.ok(DEPLOYED_SIGN_OUT_TIMEOUT_MS <= 30_000);
+
+  t.mock.timers.enable({ apis: ["setTimeout"] });
+  const h = preview({ requestSignOut: hangs, timeoutMs: undefined });
+  const done = h.run();
+  t.mock.timers.tick(PREVIEW_SIGN_OUT_TIMEOUT_MS);
+  await done;
+  assert.deepEqual(h.order, ["clear", "redirect"]);
+});

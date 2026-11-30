@@ -1,1 +1,102 @@
-aW1wb3J0IHsgTGluayB9IGZyb20gIkB0YW5zdGFjay9yZWFjdC1yb3V0ZXIiOwppbXBvcnQgeyBhc3NldHMgfSBmcm9tICJAL2RhdGEvY2F0YWxvZyI7CmltcG9ydCB7IEZyYW1lIH0gZnJvbSAiQC9jb21wb25lbnRzL3NpdGUvRnJhbWUiOwppbXBvcnQgeyBicmwsIGttIH0gZnJvbSAiQC9saWIvZm9ybWF0IjsKaW1wb3J0IHsgdXNlUHJlZnMgfSBmcm9tICJAL2xpYi9wcmVmcyI7CgpleHBvcnQgZnVuY3Rpb24gQ29tcGFyZVZpZXcoKSB7CiAgY29uc3QgaWRzID0gdXNlUHJlZnMoKHN0YXRlKSA9PiBzdGF0ZS5jb21wYXJlKTsKICBjb25zdCBoeWRyYXRlZCA9IHVzZVByZWZzKChzdGF0ZSkgPT4gc3RhdGUuaHlkcmF0ZWQpOwogIGNvbnN0IGNsZWFyID0gdXNlUHJlZnMoKHN0YXRlKSA9PiBzdGF0ZS5jbGVhckNvbXBhcmUpOwogIGNvbnN0IHNlbGVjdGVkID0gaWRzLm1hcCgoaWQpID0+IGFzc2V0cy5maW5kKChhc3NldCkgPT4gYXNzZXQuaWQgPT09IGlkKSkuZmlsdGVyKChhc3NldCkgPT4gYXNzZXQgIT0gbnVsbCk7CgogIGNvbnN0IHJvd3M6IHsgbGFiZWw6IHN0cmluZzsgY2VsbHM6IHN0cmluZ1tdIH1bXSA9IFsKICAgIHsgbGFiZWw6ICJQcmXDp28iLCBjZWxsczogc2VsZWN0ZWQubWFwKChhc3NldCkgPT4gYnJsKGFzc2V0LnByaWNlKSkgfSwKICAgIHsgbGFiZWw6ICJBbHVndWVsIiwgY2VsbHM6IHNlbGVjdGVkLm1hcCgoYXNzZXQpID0+IChhc3NldC5yZW50UHJpY2UgPyBicmwoYXNzZXQucmVudFByaWNlKSA6ICLigJQiKSkgfSwKICAgIHsgbGFiZWw6ICJDaWRhZGUiLCBjZWxsczogc2VsZWN0ZWQubWFwKChhc3NldCkgPT4gYCR7YXNzZXQubmVpZ2hib3Job29kfSwgJHthc3NldC5jaXR5fWApIH0sCiAgICB7CiAgICAgIGxhYmVsOiAiTWVkaWRhIiwKICAgICAgY2VsbHM6IHNlbGVjdGVkLm1hcCgoYXNzZXQpID0+CiAgICAgICAgYXNzZXQua2luZCA9PT0gImltb3ZlbCIgPyAoYXNzZXQuYXJlYSA/IGAke2Fzc2V0LmFyZWF9IG3CsmAgOiAi4oCUIikgOiBhc3NldC55ZWFyID8gU3RyaW5nKGFzc2V0LnllYXIpIDogIuKAlCIsCiAgICAgICksCiAgICB9LAogICAgewogICAgICBsYWJlbDogIlVzbyIsCiAgICAgIGNlbGxzOiBzZWxlY3RlZC5tYXAoKGFzc2V0KSA9PgogICAgICAgIGFzc2V0LmtpbmQgPT09ICJpbW92ZWwiCiAgICAgICAgICA/IGFzc2V0LmJlZHJvb21zCiAgICAgICAgICAgID8gYCR7YXNzZXQuYmVkcm9vbXN9IHF1YXJ0b3NgCiAgICAgICAgICAgIDogKGFzc2V0LnByb3BlcnR5VHlwZSA/PyAi4oCUIikKICAgICAgICAgIDogYXNzZXQubWlsZWFnZQogICAgICAgICAgICA/IGttKGFzc2V0Lm1pbGVhZ2UpCiAgICAgICAgICAgIDogIuKAlCIsCiAgICAgICksCiAgICB9LAogICAgewogICAgICBsYWJlbDogIkV4dHJhIiwKICAgICAgY2VsbHM6IHNlbGVjdGVkLm1hcCgoYXNzZXQpID0+CiAgICAgICAgYXNzZXQua2luZCA9PT0gImltb3ZlbCIKICAgICAgICAgID8gW2Fzc2V0LmNvbmRvRmVlID8gYENvbmQuICR7YnJsKGFzc2V0LmNvbmRvRmVlKX1gIDogbnVsbCwgYXNzZXQucGFya2luZyA/IGAke2Fzc2V0LnBhcmtpbmd9IHZhZ2FzYCA6IG51bGxdLmZpbHRlcihCb29sZWFuKS5qb2luKCIgwrcgIikgfHwgIuKAlCIKICAgICAgICAgIDogW2Fzc2V0LmZ1ZWwsIGFzc2V0LnRyYW5zbWlzc2lvbl0uZmlsdGVyKEJvb2xlYW4pLmpvaW4oIiDCtyAiKSB8fCAi4oCUIiwKICAgICAgKSwKICAgIH0sCiAgXTsKCiAgcmV0dXJuICgKICAgIDxGcmFtZT4KICAgICAgPG1haW4gY2xhc3NOYW1lPSJteC1hdXRvIG1heC13LTZ4bCBweC00IHB0LTI4IHBiLTE2Ij4KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBmbGV4LXdyYXAgaXRlbXMtZW5kIGp1c3RpZnktYmV0d2VlbiBnYXAtMyI+CiAgICAgICAgICA8ZGl2PgogICAgICAgICAgICA8cCBjbGFzc05hbWU9InRleHQtc20gZm9udC1zZW1pYm9sZCB0cmFja2luZy13aWRlc3QgdGV4dC1hY2NlbnQgdXBwZXJjYXNlIj5MYWRvIGEgbGFkbzwvcD4KICAgICAgICAgICAgPGgxIGNsYXNzTmFtZT0ibXQtMSBmb250LWRpc3BsYXkgdGV4dC01eGwgZm9udC1zZW1pYm9sZCB0ZXh0LXByaW1hcnkiPkNvbXBhcmFyPC9oMT4KICAgICAgICAgIDwvZGl2PgogICAgICAgICAge3NlbGVjdGVkLmxlbmd0aCA+IDAgJiYgKAogICAgICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgb25DbGljaz17Y2xlYXJ9IGNsYXNzTmFtZT0iaC0xMSB0ZXh0LXNtIGZvbnQtc2VtaWJvbGQgdGV4dC1wcmltYXJ5Ij4KICAgICAgICAgICAgICBMaW1wYXIKICAgICAgICAgICAgPC9idXR0b24+CiAgICAgICAgICApfQogICAgICAgIDwvZGl2PgogICAgICAgIDxwIGNsYXNzTmFtZT0ibXQtMiB0ZXh0LW11dGVkIj5BdMOpIHRyw6pzIGFuw7puY2lvcy4gVXNlIG8gw61jb25lIGRlIGJhbGFuw6dhIG5vIGNhcmQuPC9wPgoKICAgICAgICB7IWh5ZHJhdGVkID8gKAogICAgICAgICAgPHAgY2xhc3NOYW1lPSJtdC0xMCB0ZXh0LW11dGVkIj5DYXJyZWdhbmRvLi4uPC9wPgogICAgICAgICkgOiBzZWxlY3RlZC5sZW5ndGggPT09IDAgPyAoCiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibXQtMTAgcm91bmRlZC1jYXJkIGJvcmRlciBib3JkZXItZGFzaGVkIGJvcmRlci1saW5lIGJnLXN1cmZhY2UgcHgtNiBweS0xNiB0ZXh0LWNlbnRlciI+CiAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0iZm9udC1kaXNwbGF5IHRleHQtM3hsIGZvbnQtc2VtaWJvbGQiPk5hZGEgcGFyYSBjb21wYXJhcjwvcD4KICAgICAgICAgICAgPExpbmsgdG89Ii9pbW92ZWlzIiBjbGFzc05hbWU9Im10LTUgaW5saW5lLWZsZXggaC0xMiBpdGVtcy1jZW50ZXIgcm91bmRlZC14bCBiZy1wcmltYXJ5IHB4LTUgZm9udC1zZW1pYm9sZCB0ZXh0LW9uLXByaW1hcnkiPgogICAgICAgICAgICAgIEVzY29saGVyIGltw7N2ZWlzCiAgICAgICAgICAgIDwvTGluaz4KICAgICAgICAgIDwvZGl2PgogICAgICAgICkgOiAoCiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibXQtOCBvdmVyZmxvdy14LWF1dG8gcm91bmRlZC1jYXJkIGJvcmRlciBib3JkZXItbGluZSBiZy1zdXJmYWNlIj4KICAgICAgICAgICAgPHRhYmxlIGNsYXNzTmFtZT0idy1mdWxsIG1pbi13LVs0MHJlbV0gdGV4dC1sZWZ0IHRleHQtc20iPgogICAgICAgICAgICAgIDx0aGVhZD4KICAgICAgICAgICAgICAgIDx0cj4KICAgICAgICAgICAgICAgICAgPHRoIGNsYXNzTmFtZT0icC00IiAvPgogICAgICAgICAgICAgICAgICB7c2VsZWN0ZWQubWFwKChhc3NldCkgPT4gKAogICAgICAgICAgICAgICAgICAgIDx0aCBrZXk9e2Fzc2V0LmlkfSBjbGFzc05hbWU9InAtNCBhbGlnbi10b3AgZm9udC1ub3JtYWwiPgogICAgICAgICAgICAgICAgICAgICAgPExpbmsgdG89Ii9hdGl2by8kaWQiIHBhcmFtcz17eyBpZDogYXNzZXQuaWQgfX0+CiAgICAgICAgICAgICAgICAgICAgICAgIDxpbWcgc3JjPXthc3NldC5pbWFnZXNbMF19IGFsdD0iIiBjbGFzc05hbWU9ImgtMjggdy1mdWxsIHJvdW5kZWQtbGcgb2JqZWN0LWNvdmVyIiAvPgogICAgICAgICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9Im10LTMgYmxvY2sgZm9udC1kaXNwbGF5IHRleHQtMnhsIGZvbnQtc2VtaWJvbGQiPnthc3NldC50aXRsZX08L3NwYW4+CiAgICAgICAgICAgICAgICAgICAgICA8L0xpbms+CiAgICAgICAgICAgICAgICAgICAgPC90aD4KICAgICAgICAgICAgICAgICAgKSl9CiAgICAgICAgICAgICAgICA8L3RyPgogICAgICAgICAgICAgIDwvdGhlYWQ+CiAgICAgICAgICAgICAgPHRib2R5PgogICAgICAgICAgICAgICAge3Jvd3MubWFwKChyb3cpID0+ICgKICAgICAgICAgICAgICAgICAgPHRyIGtleT17cm93LmxhYmVsfSBjbGFzc05hbWU9ImJvcmRlci10IGJvcmRlci1saW5lIj4KICAgICAgICAgICAgICAgICAgICA8dGggY2xhc3NOYW1lPSJwLTQgZm9udC1zZW1pYm9sZCB0ZXh0LW11dGVkIj57cm93LmxhYmVsfTwvdGg+CiAgICAgICAgICAgICAgICAgICAge3Jvdy5jZWxscy5tYXAoKGNlbGwsIGluZGV4KSA9PiAoCiAgICAgICAgICAgICAgICAgICAgICA8dGQga2V5PXtgJHtyb3cubGFiZWx9LSR7aW5kZXh9YH0gY2xhc3NOYW1lPSJwLTQiPntjZWxsfTwvdGQ+CiAgICAgICAgICAgICAgICAgICAgKSl9CiAgICAgICAgICAgICAgICAgIDwvdHI+CiAgICAgICAgICAgICAgICApKX0KICAgICAgICAgICAgICA8L3Rib2R5PgogICAgICAgICAgICA8L3RhYmxlPgogICAgICAgICAgPC9kaXY+CiAgICAgICAgKX0KICAgICAgPC9tYWluPgogICAgPC9GcmFtZT4KICApOwp9Cg==
+import { Link } from "@tanstack/react-router";
+import { assets } from "@/data/catalog";
+import { Frame } from "@/components/site/Frame";
+import { brl, km } from "@/lib/format";
+import { usePrefs } from "@/lib/prefs";
+
+export function CompareView() {
+  const ids = usePrefs((state) => state.compare);
+  const hydrated = usePrefs((state) => state.hydrated);
+  const clear = usePrefs((state) => state.clearCompare);
+  const selected = ids.map((id) => assets.find((asset) => asset.id === id)).filter((asset) => asset != null);
+
+  const rows: { label: string; cells: string[] }[] = [
+    { label: "Preço", cells: selected.map((asset) => brl(asset.price)) },
+    { label: "Aluguel", cells: selected.map((asset) => (asset.rentPrice ? brl(asset.rentPrice) : "—")) },
+    { label: "Cidade", cells: selected.map((asset) => `${asset.neighborhood}, ${asset.city}`) },
+    {
+      label: "Medida",
+      cells: selected.map((asset) =>
+        asset.kind === "imovel" ? (asset.area ? `${asset.area} m²` : "—") : asset.year ? String(asset.year) : "—",
+      ),
+    },
+    {
+      label: "Uso",
+      cells: selected.map((asset) =>
+        asset.kind === "imovel"
+          ? asset.bedrooms
+            ? `${asset.bedrooms} quartos`
+            : (asset.propertyType ?? "—")
+          : asset.mileage
+            ? km(asset.mileage)
+            : "—",
+      ),
+    },
+    {
+      label: "Extra",
+      cells: selected.map((asset) =>
+        asset.kind === "imovel"
+          ? [asset.condoFee ? `Cond. ${brl(asset.condoFee)}` : null, asset.parking ? `${asset.parking} vagas` : null].filter(Boolean).join(" · ") || "—"
+          : [asset.fuel, asset.transmission].filter(Boolean).join(" · ") || "—",
+      ),
+    },
+  ];
+
+  return (
+    <Frame>
+      <main className="mx-auto max-w-6xl px-4 pt-28 pb-16">
+        <div className="flex flex-wrap items-end justify-between gap-3">
+          <div>
+            <p className="text-sm font-semibold tracking-widest text-accent uppercase">Lado a lado</p>
+            <h1 className="mt-1 font-display text-5xl font-semibold text-primary">Comparar</h1>
+          </div>
+          {selected.length > 0 && (
+            <button type="button" onClick={clear} className="h-11 text-sm font-semibold text-primary">
+              Limpar
+            </button>
+          )}
+        </div>
+        <p className="mt-2 text-muted">Até três anúncios. Use o ícone de balança no card.</p>
+
+        {!hydrated ? (
+          <p className="mt-10 text-muted">Carregando...</p>
+        ) : selected.length === 0 ? (
+          <div className="mt-10 rounded-card border border-dashed border-line bg-surface px-6 py-16 text-center">
+            <p className="font-display text-3xl font-semibold">Nada para comparar</p>
+            <Link to="/imoveis" className="mt-5 inline-flex h-12 items-center rounded-xl bg-primary px-5 font-semibold text-on-primary">
+              Escolher imóveis
+            </Link>
+          </div>
+        ) : (
+          <div className="mt-8 overflow-x-auto rounded-card border border-line bg-surface">
+            <table className="w-full min-w-[40rem] text-left text-sm">
+              <thead>
+                <tr>
+                  <th className="p-4" />
+                  {selected.map((asset) => (
+                    <th key={asset.id} className="p-4 align-top font-normal">
+                      <Link to="/ativo/$id" params={{ id: asset.id }}>
+                        <img src={asset.images[0]} alt="" className="h-28 w-full rounded-lg object-cover" />
+                        <span className="mt-3 block font-display text-2xl font-semibold">{asset.title}</span>
+                      </Link>
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {rows.map((row) => (
+                  <tr key={row.label} className="border-t border-line">
+                    <th className="p-4 font-semibold text-muted">{row.label}</th>
+                    {row.cells.map((cell, index) => (
+                      <td key={`${row.label}-${index}`} className="p-4">{cell}</td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+      </main>
+    </Frame>
+  );
+}

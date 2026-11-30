@@ -1,1 +1,13 @@
-ZGVjbGFyZSBtb2R1bGUgInZpcnR1YWw6Z3Jvay1vZy1pZGVudGl0eSIgewogIGV4cG9ydCBjb25zdCBncm9rT2dJZGVudGl0eTogewogICAgc2l0ZTogewogICAgICB0aXRsZT86IHN0cmluZzsKICAgICAgZGVzY3JpcHRpb24/OiBzdHJpbmc7CiAgICAgIHR5cGU/OiBzdHJpbmc7CiAgICAgIGNhcmQ/OiBzdHJpbmc7CiAgICAgIGltYWdlPzogc3RyaW5nOwogICAgICBiYW5uZXI/OiBzdHJpbmc7CiAgICAgIGNvbG9yPzogc3RyaW5nOwogICAgfTsKICB9Owp9Cg==
+declare module "virtual:grok-og-identity" {
+  export const grokOgIdentity: {
+    site: {
+      title?: string;
+      description?: string;
+      type?: string;
+      card?: string;
+      image?: string;
+      banner?: string;
+      color?: string;
+    };
+  };
+}

@@ -1,1 +1,22 @@
-aW1wb3J0IHsgY3JlYXRlRmlsZVJvdXRlLCB1c2VOYXZpZ2F0ZSB9IGZyb20gIkB0YW5zdGFjay9yZWFjdC1yb3V0ZXIiOwppbXBvcnQgeyBMaXN0aW5nVmlldyB9IGZyb20gIkAvY29tcG9uZW50cy9saXN0aW5nL0xpc3RpbmdWaWV3IjsKaW1wb3J0IHsgcGFyc2VMaXN0aW5nU2VhcmNoIH0gZnJvbSAiQC9saWIvc2VhcmNoIjsKCmV4cG9ydCBjb25zdCBSb3V0ZSA9IGNyZWF0ZUZpbGVSb3V0ZSgiL2ltb3ZlaXMiKSh7CiAgdmFsaWRhdGVTZWFyY2g6IHBhcnNlTGlzdGluZ1NlYXJjaCwKICBjb21wb25lbnQ6IFBhZ2UsCn0pOwoKZnVuY3Rpb24gUGFnZSgpIHsKICBjb25zdCBzZWFyY2ggPSBSb3V0ZS51c2VTZWFyY2goKTsKICBjb25zdCBuYXZpZ2F0ZSA9IHVzZU5hdmlnYXRlKHsgZnJvbTogIi9pbW92ZWlzIiB9KTsKICByZXR1cm4gKAogICAgPExpc3RpbmdWaWV3CiAgICAgIGtpbmQ9Imltb3ZlbCIKICAgICAgc2VhcmNoPXtzZWFyY2h9CiAgICAgIG9uU2VhcmNoPXsobmV4dCkgPT4gewogICAgICAgIHZvaWQgbmF2aWdhdGUoeyBzZWFyY2g6IG5leHQsIHJlcGxhY2U6IHRydWUgfSk7CiAgICAgIH19CiAgICAvPgogICk7Cn0K
+import { createFileRoute, useNavigate } from "@tanstack/react-router";
+import { ListingView } from "@/components/listing/ListingView";
+import { parseListingSearch } from "@/lib/search";
+
+export const Route = createFileRoute("/imoveis")({
+  validateSearch: parseListingSearch,
+  component: Page,
+});
+
+function Page() {
+  const search = Route.useSearch();
+  const navigate = useNavigate({ from: "/imoveis" });
+  return (
+    <ListingView
+      kind="imovel"
+      search={search}
+      onSearch={(next) => {
+        void navigate({ search: next, replace: true });
+      }}
+    />
+  );
+}

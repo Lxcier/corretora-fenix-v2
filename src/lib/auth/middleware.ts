@@ -1,1 +1,47 @@
-aW1wb3J0IHsgY3JlYXRlTWlkZGxld2FyZSB9IGZyb20gIkB0YW5zdGFjay9yZWFjdC1zdGFydCI7CgovKioKICogQXV0aCBtaWRkbGV3YXJlIGZvciBzZXJ2ZXIgZnVuY3Rpb25zIOKAlCB0aGUgc3RhbmRhcmQgd2F5IHRvIGdldCB0aGUgY2FsbGVyJ3MKICogdmVyaWZpZWQgdXNlciBpZC4gV2hlbiBkZXBsb3llZCB0aGUgc2Vzc2lvbiBjb29raWUgaXMgc2FtZS1vcmlnaW4gYW5kIHJpZGVzCiAqIGFsb25nIGF1dG9tYXRpY2FsbHkuIEluIHRoZSBsaXZlIHByZXZpZXcgdGhlIGNsaWVudCBhbHNvIGZvcndhcmRzIHRoZSBiZWFyZXIKICogdG9rZW4gKHBhcnRpdGlvbmVkIGNvb2tpZXMpIHZpYSB0aGUgYC5jbGllbnRgIGhvb2sgYmVsb3cg4oCUIGNhbGwgc2l0ZXMgZG8gbm90CiAqIHRocmVhZCBpdCB0aGVtc2VsdmVzLgogKgogKiAgIGltcG9ydCB7IGNyZWF0ZVNlcnZlckZuIH0gZnJvbSAiQHRhbnN0YWNrL3JlYWN0LXN0YXJ0IjsKICogICBpbXBvcnQgeyBnZXRTcWwgfSBmcm9tICJAL2xpYi9kYiI7CiAqICAgaW1wb3J0IHsgYXV0aE1pZGRsZXdhcmUgfSBmcm9tICJAL2xpYi9hdXRoL21pZGRsZXdhcmUiOwogKgogKiAgIGV4cG9ydCBjb25zdCBsaXN0VG9kb3MgPSBjcmVhdGVTZXJ2ZXJGbih7IG1ldGhvZDogIkdFVCIgfSkKICogICAgIC5taWRkbGV3YXJlKFthdXRoTWlkZGxld2FyZV0pCiAqICAgICAuaGFuZGxlcihhc3luYyAoeyBjb250ZXh0IH0pID0+IHsKICogICAgICAgY29uc3Qgc3FsID0gYXdhaXQgZ2V0U3FsKCk7CiAqICAgICAgIHJldHVybiBzcWxgc2VsZWN0ICogZnJvbSB0b2RvcyB3aGVyZSB1c2VyX2lkID0gJHtjb250ZXh0LnVzZXJJZH1gOwogKiAgICAgfSk7CiAqCiAqIFNpZ25lZCBvdXQgd2l0aCBhdXRoIG9uIChsaXZlIHByZXZpZXcgaW5jbHVkZWQpIC0+IHRocm93cyBgVW5hdXRob3JpemVkRXJyb3JgCiAqIChzZWUgYHZlcmlmeS5zZXJ2ZXIudHNgKS4gV2l0aCBhdXRoIGRpc2FibGVkIChgVklURV9BVVRIX0VOQUJMRUQ9ZmFsc2VgLCB0aGUKICogc2hpcHBlZCBkZWZhdWx0KSBpdCByZXNvbHZlcyB0aGUgc2hhcmVkIGRldiB1c2VyIOKAlCBidXQgdGhyb3dzIGluc3RlYWQgd2hlbiBhCiAqIGBEQVRBQkFTRV9VUkxgIGlzIGFsc28gc2V0LCBzbyBhbiBhcHAgd2l0aG91dCBzaWduLWluIG11c3Qgbm90IHVzZSB0aGlzIGF0CiAqIGFsbC4gT24gdGhlIGF1dGgtb24gcGF0aCwgdXNlIGl0IG9uIGV2ZXJ5IHNlcnZlciBmdW5jdGlvbiB0aGF0IHRvdWNoZXMKICogcGVyLXVzZXIgZGF0YSBhbmQgc2NvcGUgZXZlcnkgcXVlcnkgYnkgYGNvbnRleHQudXNlcklkYC4KICovCmV4cG9ydCBjb25zdCBhdXRoTWlkZGxld2FyZSA9IGNyZWF0ZU1pZGRsZXdhcmUoeyB0eXBlOiAiZnVuY3Rpb24iIH0pCiAgLmNsaWVudChhc3luYyAoeyBuZXh0IH0pID0+IHsKICAgIC8vIExpdmUgcHJldmlldyAocGFydGl0aW9uZWQgaWZyYW1lKTogdGhlIHNlc3Npb24gcmlkZXMgYSBiZWFyZXIgdG9rZW4sIG5vdCBhCiAgICAvLyBjb29raWUsIHNvIGZvcndhcmQgaXQgdG8gdGhlIHNlcnZlci4gTnVsbCB3aGVuIGRlcGxveWVkIChjb29raWUgYXV0aCksIHNvCiAgICAvLyB0aGlzIGlzIGEgbm8tb3AgdGhlcmUuCiAgICBjb25zdCB7IGdldEJlYXJlclRva2VuIH0gPSBhd2FpdCBpbXBvcnQoIi4vY2xpZW50Iik7CiAgICByZXR1cm4gbmV4dCh7IHNlbmRDb250ZXh0OiB7IGJlYXJlclRva2VuOiBnZXRCZWFyZXJUb2tlbigpID8/IHVuZGVmaW5lZCB9IH0pOwogIH0pCiAgLnNlcnZlcihhc3luYyAoeyBuZXh0LCBjb250ZXh0IH0pID0+IHsKICAgIC8vIE9OTFkgaW1wb3J0IGAqLnNlcnZlcmAgbW9kdWxlcyBoZXJlLiBUaGlzIGZpbGUgaXMgZHVhbCBjbGllbnQvc2VydmVyCiAgICAvLyAoYmVhcmVyIGhvb2sgb24gdGhlIGNsaWVudCkuIEEgcGxhaW4gYC4vaXNvbGF0aW9uYCBwYXRoIHdhcyByZW5hbWVkIHRvCiAgICAvLyBgaXNvbGF0aW9uLnNlcnZlci50c2Ag4oCUIGtlZXAgdGhpcyBpbXBvcnQgaW4gc3luYyBzbyBpbWFnZSBgdHNjYCByZXNvbHZlcwogICAgLy8gaXQsIGFuZCBzbyBWaXRlIGRvZXMgbm90IHNoaXAgYEB0YW5zdGFjay9yZWFjdC1zdGFydC9zZXJ2ZXJgIHRvIHRoZSBicm93c2VyLgogICAgY29uc3QgeyBhc3NlcnRTYW1lU2l0ZVJlcXVlc3QgfSA9IGF3YWl0IGltcG9ydCgiLi9pc29sYXRpb24uc2VydmVyIik7CiAgICBjb25zdCB7IHJlcXVpcmVVc2VySWQgfSA9IGF3YWl0IGltcG9ydCgiLi92ZXJpZnkuc2VydmVyIik7CiAgICAvLyBSZWplY3Qgc2NyaXB0ZWQgY3Jvc3Mtc2l0ZS9zaWJsaW5nIHJlcXVlc3RzIGJlZm9yZSB0b3VjaGluZyBwZXItdXNlciBkYXRhLgogICAgYXNzZXJ0U2FtZVNpdGVSZXF1ZXN0KCk7CiAgICBjb25zdCB1c2VySWQgPSBhd2FpdCByZXF1aXJlVXNlcklkKGNvbnRleHQuYmVhcmVyVG9rZW4pOwogICAgcmV0dXJuIG5leHQoeyBjb250ZXh0OiB7IHVzZXJJZCB9IH0pOwogIH0pOwo=
+import { createMiddleware } from "@tanstack/react-start";
+
+/**
+ * Auth middleware for server functions — the standard way to get the caller's
+ * verified user id. When deployed the session cookie is same-origin and rides
+ * along automatically. In the live preview the client also forwards the bearer
+ * token (partitioned cookies) via the `.client` hook below — call sites do not
+ * thread it themselves.
+ *
+ *   import { createServerFn } from "@tanstack/react-start";
+ *   import { getSql } from "@/lib/db";
+ *   import { authMiddleware } from "@/lib/auth/middleware";
+ *
+ *   export const listTodos = createServerFn({ method: "GET" })
+ *     .middleware([authMiddleware])
+ *     .handler(async ({ context }) => {
+ *       const sql = await getSql();
+ *       return sql`select * from todos where user_id = ${context.userId}`;
+ *     });
+ *
+ * Signed out with auth on (live preview included) -> throws `UnauthorizedError`
+ * (see `verify.server.ts`). With auth disabled (`VITE_AUTH_ENABLED=false`, the
+ * shipped default) it resolves the shared dev user — but throws instead when a
+ * `DATABASE_URL` is also set, so an app without sign-in must not use this at
+ * all. On the auth-on path, use it on every server function that touches
+ * per-user data and scope every query by `context.userId`.
+ */
+export const authMiddleware = createMiddleware({ type: "function" })
+  .client(async ({ next }) => {
+    // Live preview (partitioned iframe): the session rides a bearer token, not a
+    // cookie, so forward it to the server. Null when deployed (cookie auth), so
+    // this is a no-op there.
+    const { getBearerToken } = await import("./client");
+    return next({ sendContext: { bearerToken: getBearerToken() ?? undefined } });
+  })
+  .server(async ({ next, context }) => {
+    // ONLY import `*.server` modules here. This file is dual client/server
+    // (bearer hook on the client). A plain `./isolation` path was renamed to
+    // `isolation.server.ts` — keep this import in sync so image `tsc` resolves
+    // it, and so Vite does not ship `@tanstack/react-start/server` to the browser.
+    const { assertSameSiteRequest } = await import("./isolation.server");
+    const { requireUserId } = await import("./verify.server");
+    // Reject scripted cross-site/sibling requests before touching per-user data.
+    assertSameSiteRequest();
+    const userId = await requireUserId(context.bearerToken);
+    return next({ context: { userId } });
+  });

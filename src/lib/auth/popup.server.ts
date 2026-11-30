@@ -1,1 +1,178 @@
-LyoqCiAqIExpdmUtcHJldmlldyBzaWduLWluIHBvcHVwIOKAlCBzZXJ2ZXItb25seSAoTkVWRVIgaW1wb3J0IGZyb20gdGhlIGNsaWVudCkuCiAqCiAqIFRoZSBzYW5kYm94IHByZXZpZXcgcnVucyB0aGUgYXBwIGluIGEgcGFydGl0aW9uZWQgaWZyYW1lLCBzbyBPQXV0aCBtdXN0IGhhcHBlbgogKiBpbiBhIHRvcC1sZXZlbCBwb3B1cCAoZmlyc3QtcGFydHkgY29va2llcykuIFRoaXMgaGFuZGxlciBpcyB0aGUgRU5USVJFIHBvcHVwCiAqIGRvY3VtZW50IOKAlCBubyBSZWFjdCBzaGVsbDoKICoKICogICBQaGFzZSAxIChgP3Byb3ZpZGVySWQ94oCmYCk6IHN0YXJ0IE9BdXRoIHNlcnZlci1zaWRlIGFuZCAzMDIgc3RyYWlnaHQgdG8gdGhlCiAqICAgICBicm9rZXIgLyB1cHN0cmVhbSBsb2dpbiBwYWdlLiBUaGUgcG9wdXAgbmV2ZXIgcGFpbnRzIHRoZSBhcHAuCiAqICAgUGhhc2UgMiAoYD9kb25lPTFgKTogYWZ0ZXIgdGhlIGJyb2tlciByb3VuZC10cmlwLCBlbWl0IGEgdGlueSBIVE1MIHBhZ2UgdGhhdAogKiAgICAgcG9zdHMgdGhlIHNlc3Npb24gdG9rZW4gdG8gdGhlIG9wZW5lciBhbmQgY2xvc2VzLiBObyBTUEEgaHlkcmF0ZSwgbm8KICogICAgIHNlcnZlci1mbiByb3VuZC10cmlwLgogKgogKiBXaXJlZCBhdXRvbWF0aWNhbGx5IGJ5IHRoZSBWaXRlIGBhdXRoUG9wdXBQbHVnaW5gIGluIGB2aXRlLmNvbmZpZy50c2AgZHVyaW5nCiAqIGBucG0gcnVuIGRldmAgKGxpdmUgcHJldmlldykuIERvIE5PVCBjcmVhdGUgYHNyYy9yb3V0ZXMvYXV0aC9wb3B1cC50c3hgIOKAlCBhCiAqIFJlYWN0IHJvdXRlIGhlcmUgcGFpbnRzIHRoZSBmdWxsIGFwcCBzaGVsbCBpbiB0aGUgcG9wdXAuIFRoZSBvcGVuZXIgbGl2ZXMgaW4KICogYGNsaWVudC50c2AgKGBzaWduSW5gIOKGkiBgb3BlblNpZ25JblBvcHVwYCkuCiAqLwppbXBvcnQgeyBhdXRoLCBTRVNTSU9OX1RPS0VOX0NPT0tJRSB9IGZyb20gIi4vc2VydmVyIjsKCi8qKiBNZXNzYWdlIHNoYXBlIHRoZSBwb3B1cCBwb3N0cyB0byB0aGUgb3BlbmVyIChtdXN0IG1hdGNoIGBjbGllbnQudHNgKS4gKi8KdHlwZSBQb3B1cE1lc3NhZ2UgPSB7CiAgc291cmNlOiAiZ3Jvay1hdXRoLXBvcHVwIjsKICB0b2tlbjogc3RyaW5nIHwgbnVsbDsKICBlcnJvcj86IHN0cmluZzsKfTsKCi8qKgogKiBIYW5kbGUgYEdFVCAvYXV0aC9wb3B1cGAuIEludm9rZWQgYnkgdGhlIFZpdGUgYGF1dGhQb3B1cFBsdWdpbmAgKGRldiAvIGxpdmUKICogcHJldmlldykuIERvIG5vdCByZS1leHBvcnQgdGhpcyBmcm9tIGEgUmVhY3Qgcm91dGUgZmlsZS4KICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBoYW5kbGVBdXRoUG9wdXBSZXF1ZXN0KHJlcXVlc3Q6IFJlcXVlc3QpOiBQcm9taXNlPFJlc3BvbnNlPiB7CiAgY29uc3QgdXJsID0gbmV3IFVSTChyZXF1ZXN0LnVybCk7CiAgY29uc3QgZG9uZSA9IHVybC5zZWFyY2hQYXJhbXMuZ2V0KCJkb25lIikgPT09ICIxIjsKCiAgaWYgKGRvbmUpIHsKICAgIGNvbnN0IGVycm9yZWQgPSB1cmwuc2VhcmNoUGFyYW1zLmhhcygiZXJyb3IiKTsKICAgIGNvbnN0IHRva2VuID0gZXJyb3JlZCA/IG51bGwgOiByZWFkQ29va2llKHJlcXVlc3QsIFNFU1NJT05fVE9LRU5fQ09PS0lFKTsKICAgIGNvbnN0IG1lc3NhZ2U6IFBvcHVwTWVzc2FnZSA9IHsKICAgICAgc291cmNlOiAiZ3Jvay1hdXRoLXBvcHVwIiwKICAgICAgdG9rZW4sCiAgICAgIC4uLihlcnJvcmVkID8geyBlcnJvcjogdXJsLnNlYXJjaFBhcmFtcy5nZXQoImVycm9yIikgPz8gInNpZ25faW5fZmFpbGVkIiB9IDoge30pLAogICAgfTsKICAgIHJldHVybiBuZXcgUmVzcG9uc2UoY29tcGxldGlvbkh0bWwobWVzc2FnZSksIHsKICAgICAgc3RhdHVzOiAyMDAsCiAgICAgIGhlYWRlcnM6IHsKICAgICAgICAiY29udGVudC10eXBlIjogInRleHQvaHRtbDsgY2hhcnNldD11dGYtOCIsCiAgICAgICAgLy8gTmV2ZXIgY2FjaGUgYSBwYWdlIHRoYXQgZW1iZWRzIGEgc2Vzc2lvbiB0b2tlbi4KICAgICAgICAiY2FjaGUtY29udHJvbCI6ICJuby1zdG9yZSIsCiAgICAgIH0sCiAgICB9KTsKICB9CgogIGNvbnN0IHByb3ZpZGVySWQgPSB1cmwuc2VhcmNoUGFyYW1zLmdldCgicHJvdmlkZXJJZCIpPy50cmltKCk7CiAgaWYgKCFwcm92aWRlcklkKSB7CiAgICByZXR1cm4gbmV3IFJlc3BvbnNlKCJNaXNzaW5nIHByb3ZpZGVySWQiLCB7CiAgICAgIHN0YXR1czogNDAwLAogICAgICBoZWFkZXJzOiB7ICJjb250ZW50LXR5cGUiOiAidGV4dC9wbGFpbjsgY2hhcnNldD11dGYtOCIgfSwKICAgIH0pOwogIH0KCiAgLy8gU3RheSBmaXJzdC1wYXJ0eSBmb3IgdGhlIGNhbGxiYWNrIHNvIHRoZSBzZXNzaW9uIGNvb2tpZSBsYW5kcyBpbiBUSElTIHBvcHVwLgogIGNvbnN0IGJhY2sgPSBgJHt1cmwub3JpZ2lufS9hdXRoL3BvcHVwP2RvbmU9MWA7CiAgdHJ5IHsKICAgIGNvbnN0IGFwaVJlcyA9IGF3YWl0IGF1dGguYXBpLnNpZ25JbldpdGhPQXV0aDIoewogICAgICBib2R5OiB7CiAgICAgICAgcHJvdmlkZXJJZCwKICAgICAgICBjYWxsYmFja1VSTDogYmFjaywKICAgICAgICBlcnJvckNhbGxiYWNrVVJMOiBgJHtiYWNrfSZlcnJvcj0xYCwKICAgICAgfSwKICAgICAgLy8gRm9yd2FyZCB0aGUgcHJldmlldyBob3N0IHNvIEJldHRlciBBdXRoIGRlcml2ZXMgdGhlIGNvcnJlY3QgYmFzZVVSTCAvCiAgICAgIC8vIHJlZGlyZWN0X3VyaSBmb3IgdGhlIGR5bmFtaWMgYCouZ3Jvay1zYW5kYm94LmNvbWAgb3JpZ2luLgogICAgICBoZWFkZXJzOiByZXF1ZXN0LmhlYWRlcnMsCiAgICAgIGFzUmVzcG9uc2U6IHRydWUsCiAgICB9KTsKCiAgICBpZiAoIWFwaVJlcy5vaykgewogICAgICBjb25zdCBkZXRhaWwgPSBhd2FpdCBhcGlSZXMudGV4dCgpLmNhdGNoKCgpID0+ICIiKTsKICAgICAgcmV0dXJuIGNvbXBsZXRpb25SZXNwb25zZSh7CiAgICAgICAgc291cmNlOiAiZ3Jvay1hdXRoLXBvcHVwIiwKICAgICAgICB0b2tlbjogbnVsbCwKICAgICAgICBlcnJvcjogZGV0YWlsIHx8IGBvYXV0aF9pbml0X2ZhaWxlZF8ke2FwaVJlcy5zdGF0dXN9YCwKICAgICAgfSk7CiAgICB9CgogICAgY29uc3QgYm9keSA9IChhd2FpdCBhcGlSZXMuanNvbigpLmNhdGNoKCgpID0+IG51bGwpKSBhcyB7CiAgICAgIHVybD86IHN0cmluZzsKICAgIH0gfCBudWxsOwogICAgY29uc3QgbG9jYXRpb24gPSBib2R5Py51cmw7CiAgICBpZiAoIWxvY2F0aW9uKSB7CiAgICAgIHJldHVybiBjb21wbGV0aW9uUmVzcG9uc2UoewogICAgICAgIHNvdXJjZTogImdyb2stYXV0aC1wb3B1cCIsCiAgICAgICAgdG9rZW46IG51bGwsCiAgICAgICAgZXJyb3I6ICJvYXV0aF9pbml0X21pc3NpbmdfdXJsIiwKICAgICAgfSk7CiAgICB9CgogICAgLy8gMzAyIHRvIHRoZSBicm9rZXIgKHdoaWNoIGhlYWRsZXNzbHkgZm9yd2FyZHMgdG8gR29vZ2xlL1gpLiBGb3J3YXJkIGFueQogICAgLy8gU2V0LUNvb2tpZSAoT0F1dGggc3RhdGUgLyBQS0NFKSBzbyB0aGUgY2FsbGJhY2sgY2FuIGNvbXBsZXRlIGluIHRoaXMgcG9wdXAuCiAgICBjb25zdCBoZWFkZXJzID0gbmV3IEhlYWRlcnMoeyBsb2NhdGlvbiwgImNhY2hlLWNvbnRyb2wiOiAibm8tc3RvcmUiIH0pOwogICAgZm9yIChjb25zdCBjb29raWUgb2YgYXBpUmVzLmhlYWRlcnMuZ2V0U2V0Q29va2llKCkpIHsKICAgICAgaGVhZGVycy5hcHBlbmQoInNldC1jb29raWUiLCBjb29raWUpOwogICAgfQogICAgcmV0dXJuIG5ldyBSZXNwb25zZShudWxsLCB7IHN0YXR1czogMzAyLCBoZWFkZXJzIH0pOwogIH0gY2F0Y2ggKGVycikgewogICAgY29uc3QgbWVzc2FnZSA9IGVyciBpbnN0YW5jZW9mIEVycm9yID8gZXJyLm1lc3NhZ2UgOiAib2F1dGhfaW5pdF90aHJldyI7CiAgICByZXR1cm4gY29tcGxldGlvblJlc3BvbnNlKHsKICAgICAgc291cmNlOiAiZ3Jvay1hdXRoLXBvcHVwIiwKICAgICAgdG9rZW46IG51bGwsCiAgICAgIGVycm9yOiBtZXNzYWdlLAogICAgfSk7CiAgfQp9CgpmdW5jdGlvbiBjb21wbGV0aW9uUmVzcG9uc2UobWVzc2FnZTogUG9wdXBNZXNzYWdlKTogUmVzcG9uc2UgewogIHJldHVybiBuZXcgUmVzcG9uc2UoY29tcGxldGlvbkh0bWwobWVzc2FnZSksIHsKICAgIHN0YXR1czogMjAwLAogICAgaGVhZGVyczogewogICAgICAiY29udGVudC10eXBlIjogInRleHQvaHRtbDsgY2hhcnNldD11dGYtOCIsCiAgICAgICJjYWNoZS1jb250cm9sIjogIm5vLXN0b3JlIiwKICAgIH0sCiAgfSk7Cn0KCi8qKiBNaW5pbWFsIEhUTUw6IHBvc3RNZXNzYWdlIHRoZSB0b2tlbiB0byB0aGUgb3BlbmVyIGFuZCBjbG9zZS4gTm8gUmVhY3QuICovCmZ1bmN0aW9uIGNvbXBsZXRpb25IdG1sKG1lc3NhZ2U6IFBvcHVwTWVzc2FnZSk6IHN0cmluZyB7CiAgLy8gSlNPTiBpcyBzYWZlIGluc2lkZSBhIDxzY3JpcHQgdHlwZT0iYXBwbGljYXRpb24vanNvbiI+IGJsb2NrOyB0aGUgaW5saW5lCiAgLy8gc2NyaXB0IG9ubHkgcmVhZHMgaXQuIEF2b2lkcyBlc2NhcGluZyBwaXRmYWxscyBvZiBlbWJlZGRpbmcgaW4gSlMgc291cmNlLgogIGNvbnN0IHBheWxvYWQgPSBKU09OLnN0cmluZ2lmeShtZXNzYWdlKS5yZXBsYWNlKC88L2csICJcXHUwMDNjIik7CiAgcmV0dXJuIGA8IWRvY3R5cGUgaHRtbD4KPGh0bWwgbGFuZz0iZW4iPgo8aGVhZD4KPG1ldGEgY2hhcnNldD0idXRmLTgiIC8+CjxtZXRhIG5hbWU9InZpZXdwb3J0IiBjb250ZW50PSJ3aWR0aD1kZXZpY2Utd2lkdGgsIGluaXRpYWwtc2NhbGU9MSIgLz4KPHRpdGxlPlNpZ25pbmcgaW7igKY8L3RpdGxlPgo8c3R5bGU+CiAgaHRtbCxib2R5e21hcmdpbjowO21pbi1oZWlnaHQ6MTAwJTtiYWNrZ3JvdW5kOiMwYjBiMGM7Y29sb3I6I2ExYTFhYTsKICAgIGZvbnQ6MTRweC8xLjUgLWFwcGxlLXN5c3RlbSxCbGlua01hY1N5c3RlbUZvbnQsIlNlZ29lIFVJIixSb2JvdG8sSGVsdmV0aWNhLEFyaWFsLHNhbnMtc2VyaWZ9CiAgbWFpbnttaW4taGVpZ2h0OjEwMHZoO2Rpc3BsYXk6Z3JpZDtwbGFjZS1pdGVtczpjZW50ZXI7cGFkZGluZzoxLjVyZW07dGV4dC1hbGlnbjpjZW50ZXJ9Cjwvc3R5bGU+CjwvaGVhZD4KPGJvZHk+CjxtYWluPjxwPlNpZ25pbmcgeW91IGlu4oCmPC9wPjwvbWFpbj4KPHNjcmlwdCB0eXBlPSJhcHBsaWNhdGlvbi9qc29uIiBpZD0iZ3Jvay1hdXRoLXBvcHVwLW1zZyI+JHtwYXlsb2FkfTwvc2NyaXB0Pgo8c2NyaXB0PgooZnVuY3Rpb24gKCkgewogIHZhciBlbCA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJncm9rLWF1dGgtcG9wdXAtbXNnIik7CiAgdmFyIG1zZyA9IHsgc291cmNlOiAiZ3Jvay1hdXRoLXBvcHVwIiwgdG9rZW46IG51bGwgfTsKICB0cnkgeyBpZiAoZWwgJiYgZWwudGV4dENvbnRlbnQpIG1zZyA9IEpTT04ucGFyc2UoZWwudGV4dENvbnRlbnQpOyB9IGNhdGNoIChlKSB7fQogIHRyeSB7CiAgICBpZiAod2luZG93Lm9wZW5lcikgd2luZG93Lm9wZW5lci5wb3N0TWVzc2FnZShtc2csIHdpbmRvdy5sb2NhdGlvbi5vcmlnaW4pOwogIH0gY2F0Y2ggKGUpIHt9CiAgdHJ5IHsgd2luZG93LmNsb3NlKCk7IH0gY2F0Y2ggKGUpIHt9Cn0pKCk7Cjwvc2NyaXB0Pgo8L2JvZHk+CjwvaHRtbD5gOwp9CgovKiogUmVhZCBhIHNpbmdsZSBjb29raWUgdmFsdWUgZnJvbSB0aGUgcmVxdWVzdCAoaGFuZGxlcyBgPWAgaW5zaWRlIHZhbHVlcykuICovCmZ1bmN0aW9uIHJlYWRDb29raWUocmVxdWVzdDogUmVxdWVzdCwgbmFtZTogc3RyaW5nKTogc3RyaW5nIHwgbnVsbCB7CiAgY29uc3QgaGVhZGVyID0gcmVxdWVzdC5oZWFkZXJzLmdldCgiY29va2llIik7CiAgaWYgKCFoZWFkZXIpIHJldHVybiBudWxsOwogIGZvciAoY29uc3QgcGFydCBvZiBoZWFkZXIuc3BsaXQoIjsiKSkgewogICAgY29uc3QgdHJpbW1lZCA9IHBhcnQudHJpbSgpOwogICAgaWYgKCF0cmltbWVkKSBjb250aW51ZTsKICAgIGNvbnN0IGVxID0gdHJpbW1lZC5pbmRleE9mKCI9Iik7CiAgICBpZiAoZXEgPD0gMCkgY29udGludWU7CiAgICBpZiAodHJpbW1lZC5zbGljZSgwLCBlcSkgIT09IG5hbWUpIGNvbnRpbnVlOwogICAgY29uc3QgcmF3ID0gdHJpbW1lZC5zbGljZShlcSArIDEpOwogICAgdHJ5IHsKICAgICAgcmV0dXJuIGRlY29kZVVSSUNvbXBvbmVudChyYXcpOwogICAgfSBjYXRjaCB7CiAgICAgIHJldHVybiByYXc7CiAgICB9CiAgfQogIHJldHVybiBudWxsOwp9Cg==
+/**
+ * Live-preview sign-in popup — server-only (NEVER import from the client).
+ *
+ * The sandbox preview runs the app in a partitioned iframe, so OAuth must happen
+ * in a top-level popup (first-party cookies). This handler is the ENTIRE popup
+ * document — no React shell:
+ *
+ *   Phase 1 (`?providerId=…`): start OAuth server-side and 302 straight to the
+ *     broker / upstream login page. The popup never paints the app.
+ *   Phase 2 (`?done=1`): after the broker round-trip, emit a tiny HTML page that
+ *     posts the session token to the opener and closes. No SPA hydrate, no
+ *     server-fn round-trip.
+ *
+ * Wired automatically by the Vite `authPopupPlugin` in `vite.config.ts` during
+ * `npm run dev` (live preview). Do NOT create `src/routes/auth/popup.tsx` — a
+ * React route here paints the full app shell in the popup. The opener lives in
+ * `client.ts` (`signIn` → `openSignInPopup`).
+ */
+import { auth, SESSION_TOKEN_COOKIE } from "./server";
+
+/** Message shape the popup posts to the opener (must match `client.ts`). */
+type PopupMessage = {
+  source: "grok-auth-popup";
+  token: string | null;
+  error?: string;
+};
+
+/**
+ * Handle `GET /auth/popup`. Invoked by the Vite `authPopupPlugin` (dev / live
+ * preview). Do not re-export this from a React route file.
+ */
+export async function handleAuthPopupRequest(request: Request): Promise<Response> {
+  const url = new URL(request.url);
+  const done = url.searchParams.get("done") === "1";
+
+  if (done) {
+    const errored = url.searchParams.has("error");
+    const token = errored ? null : readCookie(request, SESSION_TOKEN_COOKIE);
+    const message: PopupMessage = {
+      source: "grok-auth-popup",
+      token,
+      ...(errored ? { error: url.searchParams.get("error") ?? "sign_in_failed" } : {}),
+    };
+    return new Response(completionHtml(message), {
+      status: 200,
+      headers: {
+        "content-type": "text/html; charset=utf-8",
+        // Never cache a page that embeds a session token.
+        "cache-control": "no-store",
+      },
+    });
+  }
+
+  const providerId = url.searchParams.get("providerId")?.trim();
+  if (!providerId) {
+    return new Response("Missing providerId", {
+      status: 400,
+      headers: { "content-type": "text/plain; charset=utf-8" },
+    });
+  }
+
+  // Stay first-party for the callback so the session cookie lands in THIS popup.
+  const back = `${url.origin}/auth/popup?done=1`;
+  try {
+    const apiRes = await auth.api.signInWithOAuth2({
+      body: {
+        providerId,
+        callbackURL: back,
+        errorCallbackURL: `${back}&error=1`,
+      },
+      // Forward the preview host so Better Auth derives the correct baseURL /
+      // redirect_uri for the dynamic `*.grok-sandbox.com` origin.
+      headers: request.headers,
+      asResponse: true,
+    });
+
+    if (!apiRes.ok) {
+      const detail = await apiRes.text().catch(() => "");
+      return completionResponse({
+        source: "grok-auth-popup",
+        token: null,
+        error: detail || `oauth_init_failed_${apiRes.status}`,
+      });
+    }
+
+    const body = (await apiRes.json().catch(() => null)) as {
+      url?: string;
+    } | null;
+    const location = body?.url;
+    if (!location) {
+      return completionResponse({
+        source: "grok-auth-popup",
+        token: null,
+        error: "oauth_init_missing_url",
+      });
+    }
+
+    // 302 to the broker (which headlessly forwards to Google/X). Forward any
+    // Set-Cookie (OAuth state / PKCE) so the callback can complete in this popup.
+    const headers = new Headers({ location, "cache-control": "no-store" });
+    for (const cookie of apiRes.headers.getSetCookie()) {
+      headers.append("set-cookie", cookie);
+    }
+    return new Response(null, { status: 302, headers });
+  } catch (err) {
+    const message = err instanceof Error ? err.message : "oauth_init_threw";
+    return completionResponse({
+      source: "grok-auth-popup",
+      token: null,
+      error: message,
+    });
+  }
+}
+
+function completionResponse(message: PopupMessage): Response {
+  return new Response(completionHtml(message), {
+    status: 200,
+    headers: {
+      "content-type": "text/html; charset=utf-8",
+      "cache-control": "no-store",
+    },
+  });
+}
+
+/** Minimal HTML: postMessage the token to the opener and close. No React. */
+function completionHtml(message: PopupMessage): string {
+  // JSON is safe inside a <script type="application/json"> block; the inline
+  // script only reads it. Avoids escaping pitfalls of embedding in JS source.
+  const payload = JSON.stringify(message).replace(/</g, "\\u003c");
+  return `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Signing in…</title>
+<style>
+  html,body{margin:0;min-height:100%;background:#0b0b0c;color:#a1a1aa;
+    font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  main{min-height:100vh;display:grid;place-items:center;padding:1.5rem;text-align:center}
+</style>
+</head>
+<body>
+<main><p>Signing you in…</p></main>
+<script type="application/json" id="grok-auth-popup-msg">${payload}</script>
+<script>
+(function () {
+  var el = document.getElementById("grok-auth-popup-msg");
+  var msg = { source: "grok-auth-popup", token: null };
+  try { if (el && el.textContent) msg = JSON.parse(el.textContent); } catch (e) {}
+  try {
+    if (window.opener) window.opener.postMessage(msg, window.location.origin);
+  } catch (e) {}
+  try { window.close(); } catch (e) {}
+})();
+</script>
+</body>
+</html>`;
+}
+
+/** Read a single cookie value from the request (handles `=` inside values). */
+function readCookie(request: Request, name: string): string | null {
+  const header = request.headers.get("cookie");
+  if (!header) return null;
+  for (const part of header.split(";")) {
+    const trimmed = part.trim();
+    if (!trimmed) continue;
+    const eq = trimmed.indexOf("=");
+    if (eq <= 0) continue;
+    if (trimmed.slice(0, eq) !== name) continue;
+    const raw = trimmed.slice(eq + 1);
+    try {
+      return decodeURIComponent(raw);
+    } catch {
+      return raw;
+    }
+  }
+  return null;
+}

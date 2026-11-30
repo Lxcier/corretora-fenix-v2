@@ -1,1 +1,44 @@
-ZXhwb3J0IHR5cGUgSW50ZW50aW9uID0gInZlbmRhIiB8ICJhbHVndWVsIjsKZXhwb3J0IHR5cGUgU29ydEtleSA9ICJyZWNlbnRlcyIgfCAibWVub3IiIHwgIm1haW9yIjsKCmV4cG9ydCB0eXBlIExpc3RpbmdTZWFyY2ggPSB7CiAgcT86IHN0cmluZzsKICBpbnRlbmNhbz86IEludGVudGlvbjsKICBjaWRhZGU/OiBzdHJpbmc7CiAgb3JkZW0/OiBTb3J0S2V5OwogIG1pbj86IG51bWJlcjsKICBtYXg/OiBudW1iZXI7CiAgcXVhcnRvcz86IG51bWJlcjsKICBzdWJ0aXBvPzogc3RyaW5nOwp9OwoKZnVuY3Rpb24gbnVtKHZhbHVlOiB1bmtub3duKSB7CiAgaWYgKHR5cGVvZiB2YWx1ZSA9PT0gIm51bWJlciIgJiYgTnVtYmVyLmlzRmluaXRlKHZhbHVlKSkgcmV0dXJuIHZhbHVlOwogIGlmICh0eXBlb2YgdmFsdWUgPT09ICJzdHJpbmciICYmIHZhbHVlLnRyaW0oKSAhPT0gIiIpIHsKICAgIGNvbnN0IHBhcnNlZCA9IE51bWJlcih2YWx1ZSk7CiAgICBpZiAoTnVtYmVyLmlzRmluaXRlKHBhcnNlZCkpIHJldHVybiBwYXJzZWQ7CiAgfQogIHJldHVybiB1bmRlZmluZWQ7Cn0KCmZ1bmN0aW9uIHRleHQodmFsdWU6IHVua25vd24pIHsKICByZXR1cm4gdHlwZW9mIHZhbHVlID09PSAic3RyaW5nIiAmJiB2YWx1ZS50cmltKCkgPyB2YWx1ZS50cmltKCkgOiB1bmRlZmluZWQ7Cn0KCmV4cG9ydCBmdW5jdGlvbiBwYXJzZUxpc3RpbmdTZWFyY2goc2VhcmNoOiBSZWNvcmQ8c3RyaW5nLCB1bmtub3duPik6IExpc3RpbmdTZWFyY2ggewogIGNvbnN0IGludGVuY2FvID0gc2VhcmNoLmludGVuY2FvID09PSAidmVuZGEiIHx8IHNlYXJjaC5pbnRlbmNhbyA9PT0gImFsdWd1ZWwiID8gc2VhcmNoLmludGVuY2FvIDogdW5kZWZpbmVkOwogIGNvbnN0IG9yZGVtID0KICAgIHNlYXJjaC5vcmRlbSA9PT0gIm1lbm9yIiB8fCBzZWFyY2gub3JkZW0gPT09ICJtYWlvciIgfHwgc2VhcmNoLm9yZGVtID09PSAicmVjZW50ZXMiCiAgICAgID8gc2VhcmNoLm9yZGVtCiAgICAgIDogdW5kZWZpbmVkOwogIHJldHVybiB7CiAgICBxOiB0ZXh0KHNlYXJjaC5xKSwKICAgIGludGVuY2FvLAogICAgY2lkYWRlOiB0ZXh0KHNlYXJjaC5jaWRhZGUpLAogICAgb3JkZW0sCiAgICBtaW46IG51bShzZWFyY2gubWluKSwKICAgIG1heDogbnVtKHNlYXJjaC5tYXgpLAogICAgcXVhcnRvczogbnVtKHNlYXJjaC5xdWFydG9zKSwKICAgIHN1YnRpcG86IHRleHQoc2VhcmNoLnN1YnRpcG8pLAogIH07Cn0K
+export type Intention = "venda" | "aluguel";
+export type SortKey = "recentes" | "menor" | "maior";
+
+export type ListingSearch = {
+  q?: string;
+  intencao?: Intention;
+  cidade?: string;
+  ordem?: SortKey;
+  min?: number;
+  max?: number;
+  quartos?: number;
+  subtipo?: string;
+};
+
+function num(value: unknown) {
+  if (typeof value === "number" && Number.isFinite(value)) return value;
+  if (typeof value === "string" && value.trim() !== "") {
+    const parsed = Number(value);
+    if (Number.isFinite(parsed)) return parsed;
+  }
+  return undefined;
+}
+
+function text(value: unknown) {
+  return typeof value === "string" && value.trim() ? value.trim() : undefined;
+}
+
+export function parseListingSearch(search: Record<string, unknown>): ListingSearch {
+  const intencao = search.intencao === "venda" || search.intencao === "aluguel" ? search.intencao : undefined;
+  const ordem =
+    search.ordem === "menor" || search.ordem === "maior" || search.ordem === "recentes"
+      ? search.ordem
+      : undefined;
+  return {
+    q: text(search.q),
+    intencao,
+    cidade: text(search.cidade),
+    ordem,
+    min: num(search.min),
+    max: num(search.max),
+    quartos: num(search.quartos),
+    subtipo: text(search.subtipo),
+  };
+}

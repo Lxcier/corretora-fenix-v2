@@ -1,1 +1,6 @@
-aW1wb3J0IHsgY3JlYXRlRmlsZVJvdXRlIH0gZnJvbSAiQHRhbnN0YWNrL3JlYWN0LXJvdXRlciI7CmltcG9ydCB7IENvbmZpcm1WaWV3IH0gZnJvbSAiQC9jb21wb25lbnRzL2NvbmZpcm0vQ29uZmlybVZpZXciOwoKZXhwb3J0IGNvbnN0IFJvdXRlID0gY3JlYXRlRmlsZVJvdXRlKCIvY29uZmlybWFjYW8iKSh7CiAgY29tcG9uZW50OiBDb25maXJtVmlldywKfSk7Cg==
+import { createFileRoute } from "@tanstack/react-router";
+import { ConfirmView } from "@/components/confirm/ConfirmView";
+
+export const Route = createFileRoute("/confirmacao")({
+  component: ConfirmView,
+});

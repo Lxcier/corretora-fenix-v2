@@ -1,1 +1,29 @@
-aW1wb3J0IHR5cGUgeyBFcnJvckNvbXBvbmVudFByb3BzIH0gZnJvbSAiQHRhbnN0YWNrL3JlYWN0LXJvdXRlciI7CmltcG9ydCB7IFRyaWFuZ2xlQWxlcnQgfSBmcm9tICJsdWNpZGUtcmVhY3QiOwoKY29uc3QgRkFMTEJBQ0tfTUVTU0FHRSA9ICJBbiB1bmV4cGVjdGVkIGVycm9yIG9jY3VycmVkLiBUcnkgcmVsb2FkaW5nIHRoZSBwYWdlLiI7CgpmdW5jdGlvbiBlcnJvck1lc3NhZ2UoZXJyb3I6IHVua25vd24pOiBzdHJpbmcgewogIGlmIChlcnJvciBpbnN0YW5jZW9mIEVycm9yICYmIGVycm9yLm1lc3NhZ2UpIHJldHVybiBlcnJvci5tZXNzYWdlOwogIGlmICh0eXBlb2YgZXJyb3IgPT09ICJzdHJpbmciICYmIGVycm9yKSByZXR1cm4gZXJyb3I7CiAgcmV0dXJuIEZBTExCQUNLX01FU1NBR0U7Cn0KCmV4cG9ydCBmdW5jdGlvbiBBcHBFcnJvckNvbXBvbmVudCh7IGVycm9yIH06IEVycm9yQ29tcG9uZW50UHJvcHMpIHsKICByZXR1cm4gKAogICAgPG1haW4KICAgICAgY2xhc3NOYW1lPXsKICAgICAgICAiZmxleCBtaW4taC1zY3JlZW4gZmxleC1jb2wgaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyIGdhcC0zIHB4LTYgdGV4dC1jZW50ZXIgIiArCiAgICAgICAgImJnLXppbmMtNTAgdGV4dC16aW5jLTkwMCBkYXJrOmJnLXppbmMtOTUwIGRhcms6dGV4dC16aW5jLTUwIgogICAgICB9CiAgICA+CiAgICAgIDxzcGFuIGNsYXNzTmFtZT0idGV4dC1yZWQtNTAwIiBhcmlhLWhpZGRlbj0idHJ1ZSI+CiAgICAgICAgPFRyaWFuZ2xlQWxlcnQgY2xhc3NOYW1lPSJzaXplLTEwIiBzdHJva2VXaWR0aD17Mn0gLz4KICAgICAgPC9zcGFuPgogICAgICA8aDEgY2xhc3NOYW1lPSJ0ZXh0LWxnIGZvbnQtc2VtaWJvbGQiPlNvbWV0aGluZyB3ZW50IHdyb25nPC9oMT4KICAgICAgPHAgY2xhc3NOYW1lPSJtYXgtdy1tZCB0ZXh0LXNtIGJyZWFrLXdvcmRzIHRleHQtemluYy01MDAgZGFyazp0ZXh0LXppbmMtNDAwIj4KICAgICAgICB7ZXJyb3JNZXNzYWdlKGVycm9yKX0KICAgICAgPC9wPgogICAgPC9tYWluPgogICk7Cn0K
+import type { ErrorComponentProps } from "@tanstack/react-router";
+import { TriangleAlert } from "lucide-react";
+
+const FALLBACK_MESSAGE = "An unexpected error occurred. Try reloading the page.";
+
+function errorMessage(error: unknown): string {
+  if (error instanceof Error && error.message) return error.message;
+  if (typeof error === "string" && error) return error;
+  return FALLBACK_MESSAGE;
+}
+
+export function AppErrorComponent({ error }: ErrorComponentProps) {
+  return (
+    <main
+      className={
+        "flex min-h-screen flex-col items-center justify-center gap-3 px-6 text-center " +
+        "bg-zinc-50 text-zinc-900 dark:bg-zinc-950 dark:text-zinc-50"
+      }
+    >
+      <span className="text-red-500" aria-hidden="true">
+        <TriangleAlert className="size-10" strokeWidth={2} />
+      </span>
+      <h1 className="text-lg font-semibold">Something went wrong</h1>
+      <p className="max-w-md text-sm break-words text-zinc-500 dark:text-zinc-400">
+        {errorMessage(error)}
+      </p>
+    </main>
+  );
+}

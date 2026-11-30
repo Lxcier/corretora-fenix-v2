@@ -1,1 +1,307 @@
-LyoqCiAqIEd1ZXN0IHNpZGUgb2YgdGhlIGdyb2std2ViIOKGlCBzYW5kYm94IHByZXZpZXcgcG9zdE1lc3NhZ2UgYnJpZGdlLgogKgogKiBBY3RpdmF0ZXMgb25seSB3aGVuIHRoaXMgcGFnZSBpcyBmcmFtZWQgYnkgYW4gYWxsb3dsaXN0ZWQgR3JvayBlbWJlZGRlci4KICogVG9wLWxldmVsIHJ1bnMgKGRvd25sb2FkL2V4cG9ydCwgbG9jYWwgYG5wbSBydW4gZGV2YCwgZGVwbG95ZWQgc2l0ZXMpIG5vb3AuCiAqLwoKaW1wb3J0IHsgeiB9IGZyb20gInpvZCI7CmltcG9ydCB7IENPTk5FQ1RPUl9UT0tFTl9SRUFEWV9FVkVOVCB9IGZyb20gIi4vYXBwLWRhdGEvdHlwZXMiOwppbXBvcnQgeyByZXNvbHZlUGFyZW50RW1iZWRkZXJPcmlnaW4gfSBmcm9tICIuL3ByZXZpZXctZW1iZWRkZXItb3JpZ2luIjsKCmV4cG9ydCB7CiAgaXNHcm9rRW1iZWRkZXJPcmlnaW4sCiAgaXNTYW5kYm94UHJldmlld0d1ZXN0SG9zdCwKICByZXNvbHZlUGFyZW50RW1iZWRkZXJPcmlnaW4sCn0gZnJvbSAiLi9wcmV2aWV3LWVtYmVkZGVyLW9yaWdpbiI7CgpleHBvcnQgY29uc3QgUFJFVklFV19CUklER0VfQ0hBTk5FTCA9ICJncm9rLXByZXZpZXctYnJpZGdlIiBhcyBjb25zdDsKZXhwb3J0IGNvbnN0IFBSRVZJRVdfQlJJREdFX1ZFUlNJT04gPSAxIGFzIGNvbnN0OwoKY29uc3QgRW52ZWxvcGVTY2hlbWEgPSB6Lm9iamVjdCh7CiAgY2hhbm5lbDogei5saXRlcmFsKFBSRVZJRVdfQlJJREdFX0NIQU5ORUwpLAogIHZlcnNpb246IHoubnVtYmVyKCkuaW50KCkucG9zaXRpdmUoKSwKICB0eXBlOiB6LnN0cmluZygpLm1pbigxKSwKfSk7Cgpjb25zdCBIZWxsb1NjaGVtYSA9IEVudmVsb3BlU2NoZW1hLmV4dGVuZCh7CiAgdHlwZTogei5saXRlcmFsKCJoZWxsbyIpLAp9KTsKCmNvbnN0IE5hdmlnYXRlU2NoZW1hID0gRW52ZWxvcGVTY2hlbWEuZXh0ZW5kKHsKICB0eXBlOiB6LmxpdGVyYWwoIm5hdmlnYXRlIiksCiAgcGF0aDogei5zdHJpbmcoKS5taW4oMSksCn0pOwoKY29uc3QgSGlzdG9yeVNjaGVtYSA9IEVudmVsb3BlU2NoZW1hLmV4dGVuZCh7CiAgdHlwZTogei5saXRlcmFsKCJoaXN0b3J5IiksCiAgZGVsdGE6IHoudW5pb24oW3oubGl0ZXJhbCgtMSksIHoubGl0ZXJhbCgxKV0pLAp9KTsKCmNvbnN0IENvbm5lY3RvclRva2VuUmVhZHlTY2hlbWEgPSBFbnZlbG9wZVNjaGVtYS5leHRlbmQoewogIHR5cGU6IHoubGl0ZXJhbCgiY29ubmVjdG9yLXRva2VuLXJlYWR5IiksCn0pOwoKZXhwb3J0IHR5cGUgUHJldmlld0hvc3RCcmlkZ2VPcHRpb25zID0gewogIC8qKiBQcmVmZXIgdGhlIGFwcCByb3V0ZXIgd2hlbiBhdmFpbGFibGU7IGZhbGxzIGJhY2sgdG8gaGlzdG9yeS5wdXNoU3RhdGUuICovCiAgbmF2aWdhdGU/OiAocGF0aDogc3RyaW5nKSA9PiB2b2lkOwogIC8qKiBCZXN0LWVmZm9ydCByZWdpc3RlcmVkIHBhdGhzIGZvciBob3N0IGF1dG9zdWdnZXN0IChtYXkgYmUgZW1wdHkpLiAqLwogIGdldFJvdXRlUGF0aHM/OiAoKSA9PiBzdHJpbmdbXTsKfTsKCmV4cG9ydCBmdW5jdGlvbiBpc1NhZmVCcmlkZ2VQYXRoKHBhdGg6IHN0cmluZyk6IGJvb2xlYW4gewogIGlmICghcGF0aC5zdGFydHNXaXRoKCIvIikgfHwgcGF0aC5zdGFydHNXaXRoKCIvLyIpIHx8IHBhdGguaW5jbHVkZXMoIlxcIikpIHsKICAgIHJldHVybiBmYWxzZTsKICB9CiAgdHJ5IHsKICAgIGNvbnN0IHJlc29sdmVkID0gbmV3IFVSTChwYXRoLCAiaHR0cHM6Ly9wcmV2aWV3LmludmFsaWQiKTsKICAgIHJldHVybiByZXNvbHZlZC5vcmlnaW4gPT09ICJodHRwczovL3ByZXZpZXcuaW52YWxpZCI7CiAgfSBjYXRjaCB7CiAgICByZXR1cm4gZmFsc2U7CiAgfQp9CgovKioKICogT3JpZ2luIG9mIHRoZSBHcm9rIGVtYmVkZGVyIGZyYW1pbmcgdGhpcyBwYWdlLCBvciBudWxsIHdoZW4gdGhlIHBhZ2UgcnVucwogKiB0b3AtbGV2ZWwgKGRvd25sb2FkL2V4cG9ydCwgbG9jYWwgYG5wbSBydW4gZGV2YCwgZGVwbG95ZWQgc2l0ZXMpIG9yIHVuZGVyIGEKICogbm9uLUdyb2sgcGFyZW50LiBDbGllbnQtb25seTsgbnVsbCBkdXJpbmcgU1NSLgogKi8KZXhwb3J0IGZ1bmN0aW9uIHJlc29sdmVDdXJyZW50RW1iZWRkZXJPcmlnaW4oKTogc3RyaW5nIHwgbnVsbCB7CiAgaWYgKHR5cGVvZiB3aW5kb3cgPT09ICJ1bmRlZmluZWQiKSByZXR1cm4gbnVsbDsKICBjb25zdCBhbmNlc3Rvck9yaWdpbiA9CiAgICB0eXBlb2YgbG9jYXRpb24uYW5jZXN0b3JPcmlnaW5zICE9PSAndW5kZWZpbmVkJyAmJiBsb2NhdGlvbi5hbmNlc3Rvck9yaWdpbnMubGVuZ3RoID4gMAogICAgICA/IGxvY2F0aW9uLmFuY2VzdG9yT3JpZ2luc1swXQogICAgICA6IG51bGw7CiAgcmV0dXJuIHJlc29sdmVQYXJlbnRFbWJlZGRlck9yaWdpbigKICAgIHdpbmRvdy5wYXJlbnQgPT09IHdpbmRvdywKICAgIGRvY3VtZW50LnJlZmVycmVyLAogICAgYW5jZXN0b3JPcmlnaW4sCiAgICB3aW5kb3cubG9jYXRpb24uaG9zdG5hbWUsCiAgKTsKfQoKLyoqCiAqIEluc3RhbGwgaG9zdOKGlGd1ZXN0IG1lc3NhZ2luZy4gUmV0dXJucyBhIGRpc3Bvc2UgZnVuY3Rpb24uCiAqIE5vb3BzIChyZXR1cm5zIGEgbm8tb3AgZGlzcG9zZSkgd2hlbiBub3QgZW1iZWRkZWQgdW5kZXIgYSBHcm9rIHBhcmVudC4KICovCmV4cG9ydCBmdW5jdGlvbiBpbnN0YWxsUHJldmlld0hvc3RCcmlkZ2UoCiAgb3B0aW9uczogUHJldmlld0hvc3RCcmlkZ2VPcHRpb25zID0ge30sCik6ICgpID0+IHZvaWQgewogIGNvbnN0IHBhcmVudE9yaWdpbiA9IHJlc29sdmVDdXJyZW50RW1iZWRkZXJPcmlnaW4oKTsKICBpZiAocGFyZW50T3JpZ2luID09PSBudWxsKSByZXR1cm4gKCkgPT4ge307CgogIGNvbnN0IFJPT1RfU1RBVEVfS0VZID0gIl9fZ3Jva1ByZXZpZXdCcmlkZ2VSb290IjsKICBjb25zdCBvcmlnaW5hbFB1c2hTdGF0ZSA9IHdpbmRvdy5oaXN0b3J5LnB1c2hTdGF0ZS5iaW5kKHdpbmRvdy5oaXN0b3J5KTsKICBjb25zdCBvcmlnaW5hbFJlcGxhY2VTdGF0ZSA9IHdpbmRvdy5oaXN0b3J5LnJlcGxhY2VTdGF0ZS5iaW5kKHdpbmRvdy5oaXN0b3J5KTsKCiAgY29uc3QgaXNBdEhpc3RvcnlSb290ID0gKCkgPT4gewogICAgY29uc3Qgc3RhdGUgPSB3aW5kb3cuaGlzdG9yeS5zdGF0ZTsKICAgIHJldHVybiBCb29sZWFuKAogICAgICBzdGF0ZSAmJiB0eXBlb2Ygc3RhdGUgPT09ICJvYmplY3QiICYmIHN0YXRlW1JPT1RfU1RBVEVfS0VZXSA9PT0gdHJ1ZSwKICAgICk7CiAgfTsKCiAgLy8gRmxvb3IgZm9yIGNocm9tZSBCYWNrOiBvbmx5IHRoZSBmaXJzdCBpbnN0YWxsIGluIGEgZnJlc2ggaGlzdG9yeSBzdGFjayBpcwogIC8vIHJvb3QuIEZ1bGwgZG9jdW1lbnQgbmF2aWdhdGlvbnMgcmVpbnN0YWxsIHRoaXMgYnJpZGdlIG9uIGEgZGVlcCBVUkw7IGlmIHdlCiAgLy8gcmUtc3RhbXBlZCB0aGF0IGVudHJ5IGFzIHJvb3QsIEJhY2sgd291bGQgbm8tb3Agd2hpbGUgZWFybGllciBpbi1wcmV2aWV3CiAgLy8gaGlzdG9yeSBzdGlsbCBleGlzdHMuIFByZXNlcnZlIGFuIGV4aXN0aW5nIHRhZyAoYmZjYWNoZSAvIFNQQSByZW1vdW50KS4KICB0cnkgewogICAgY29uc3QgY3VycmVudCA9IHdpbmRvdy5oaXN0b3J5LnN0YXRlOwogICAgY29uc3QgYWxyZWFkeVRhZ2dlZCA9CiAgICAgIGN1cnJlbnQgIT09IG51bGwgJiYKICAgICAgdHlwZW9mIGN1cnJlbnQgPT09ICJvYmplY3QiICYmCiAgICAgIE9iamVjdC5wcm90b3R5cGUuaGFzT3duUHJvcGVydHkuY2FsbChjdXJyZW50LCBST09UX1NUQVRFX0tFWSk7CiAgICBpZiAoIWFscmVhZHlUYWdnZWQpIHsKICAgICAgY29uc3QgaXNSb290ID0gd2luZG93Lmhpc3RvcnkubGVuZ3RoIDw9IDE7CiAgICAgIGNvbnN0IG1hcmtlZCA9CiAgICAgICAgY3VycmVudCAmJiB0eXBlb2YgY3VycmVudCA9PT0gIm9iamVjdCIKICAgICAgICAgID8geyAuLi5jdXJyZW50LCBbUk9PVF9TVEFURV9LRVldOiBpc1Jvb3QgfQogICAgICAgICAgOiB7IFtST09UX1NUQVRFX0tFWV06IGlzUm9vdCB9OwogICAgICBvcmlnaW5hbFJlcGxhY2VTdGF0ZShtYXJrZWQsICIiLCB3aW5kb3cubG9jYXRpb24uaHJlZik7CiAgICB9CiAgfSBjYXRjaCB7CiAgICAvLyBpZ25vcmUgaWYgdGhlIGRvY3VtZW50IGNhbm5vdCBiZSBtYXJrZWQKICB9CgogIGNvbnN0IHBvc3QgPSAobWVzc2FnZTogb2JqZWN0KSA9PiB7CiAgICB3aW5kb3cucGFyZW50LnBvc3RNZXNzYWdlKG1lc3NhZ2UsIHBhcmVudE9yaWdpbik7CiAgfTsKCiAgY29uc3QgcmVwb3J0TG9jYXRpb24gPSAoKSA9PiB7CiAgICBwb3N0KHsKICAgICAgY2hhbm5lbDogUFJFVklFV19CUklER0VfQ0hBTk5FTCwKICAgICAgdmVyc2lvbjogUFJFVklFV19CUklER0VfVkVSU0lPTiwKICAgICAgdHlwZTogImxvY2F0aW9uIiwKICAgICAgcGF0aDogd2luZG93LmxvY2F0aW9uLnBhdGhuYW1lIHx8ICIvIiwKICAgICAgc2VhcmNoOiB3aW5kb3cubG9jYXRpb24uc2VhcmNoLAogICAgICBoYXNoOiB3aW5kb3cubG9jYXRpb24uaGFzaCwKICAgIH0pOwogIH07CgogIGNvbnN0IHJlcG9ydFJvdXRlcyA9ICgpID0+IHsKICAgIGNvbnN0IHBhdGhzID0gb3B0aW9ucy5nZXRSb3V0ZVBhdGhzPy4oKSA/PyBbXTsKICAgIHBvc3QoewogICAgICBjaGFubmVsOiBQUkVWSUVXX0JSSURHRV9DSEFOTkVMLAogICAgICB2ZXJzaW9uOiBQUkVWSUVXX0JSSURHRV9WRVJTSU9OLAogICAgICB0eXBlOiAicm91dGVzIiwKICAgICAgcGF0aHMsCiAgICB9KTsKICB9OwoKICBjb25zdCBkZWZhdWx0TmF2aWdhdGUgPSAocGF0aDogc3RyaW5nKSA9PiB7CiAgICBpZiAoIWlzU2FmZUJyaWRnZVBhdGgocGF0aCkpIHJldHVybjsKICAgIHRyeSB7CiAgICAgIGNvbnN0IHVybCA9IG5ldyBVUkwocGF0aCwgd2luZG93LmxvY2F0aW9uLm9yaWdpbik7CiAgICAgIGlmICh1cmwub3JpZ2luICE9PSB3aW5kb3cubG9jYXRpb24ub3JpZ2luKSByZXR1cm47CiAgICAgIGNvbnN0IG5leHQgPSBgJHt1cmwucGF0aG5hbWV9JHt1cmwuc2VhcmNofSR7dXJsLmhhc2h9YDsKICAgICAgd2luZG93Lmhpc3RvcnkucHVzaFN0YXRlKHdpbmRvdy5oaXN0b3J5LnN0YXRlLCAiIiwgbmV4dCk7CiAgICAgIHdpbmRvdy5kaXNwYXRjaEV2ZW50KG5ldyBQb3BTdGF0ZUV2ZW50KCJwb3BzdGF0ZSIsIHsgc3RhdGU6IHdpbmRvdy5oaXN0b3J5LnN0YXRlIH0pKTsKICAgIH0gY2F0Y2ggewogICAgICAvLyBpZ25vcmUgbWFsZm9ybWVkIHBhdGhzCiAgICB9CiAgfTsKCiAgY29uc3QgbmF2aWdhdGUgPSAocGF0aDogc3RyaW5nKSA9PiB7CiAgICBpZiAoIWlzU2FmZUJyaWRnZVBhdGgocGF0aCkpIHJldHVybjsKICAgIGlmIChvcHRpb25zLm5hdmlnYXRlKSB7CiAgICAgIG9wdGlvbnMubmF2aWdhdGUocGF0aCk7CiAgICAgIHJldHVybjsKICAgIH0KICAgIGRlZmF1bHROYXZpZ2F0ZShwYXRoKTsKICB9OwoKICBjb25zdCBhbm5vdW5jZSA9ICgpID0+IHsKICAgIHJlcG9ydExvY2F0aW9uKCk7CiAgICByZXBvcnRSb3V0ZXMoKTsKICAgIHBvc3QoewogICAgICBjaGFubmVsOiBQUkVWSUVXX0JSSURHRV9DSEFOTkVMLAogICAgICB2ZXJzaW9uOiBQUkVWSUVXX0JSSURHRV9WRVJTSU9OLAogICAgICB0eXBlOiAicmVhZHkiLAogICAgfSk7CiAgfTsKCiAgLy8gSG9zdCByZS1oYW5kc2hha2U6IGl0IG1heSBoYXZlIChyZSltb3VudGVkIGFmdGVyIG91ciBpbnN0YWxsLXRpbWUKICAvLyBhbm5vdW5jZSwgb3IgYXNrZWQgYmVmb3JlIHdlIGh5ZHJhdGVkLiBBbm5vdW5jZSBhZ2Fpbi4KICBjb25zdCBvbkhlbGxvID0gKGRhdGE6IHVua25vd24pID0+IHsKICAgIGlmICghSGVsbG9TY2hlbWEuc2FmZVBhcnNlKGRhdGEpLnN1Y2Nlc3MpIHJldHVybjsKICAgIGFubm91bmNlKCk7CiAgfTsKCiAgY29uc3Qgb25OYXZpZ2F0ZSA9IChkYXRhOiB1bmtub3duKSA9PiB7CiAgICBjb25zdCBwYXJzZWQgPSBOYXZpZ2F0ZVNjaGVtYS5zYWZlUGFyc2UoZGF0YSk7CiAgICBpZiAoIXBhcnNlZC5zdWNjZXNzKSByZXR1cm47CiAgICBuYXZpZ2F0ZShwYXJzZWQuZGF0YS5wYXRoKTsKICAgIC8vIFJvdXRlciBuYXZpZ2F0aW9ucyBvZnRlbiB1cGRhdGUgbG9jYXRpb24gYXN5bmNocm9ub3VzbHk7IHJlcG9ydCBhZnRlciBhIHRpY2suCiAgICBxdWV1ZU1pY3JvdGFzayhyZXBvcnRMb2NhdGlvbik7CiAgfTsKCiAgY29uc3Qgb25IaXN0b3J5ID0gKGRhdGE6IHVua25vd24pID0+IHsKICAgIGNvbnN0IHBhcnNlZCA9IEhpc3RvcnlTY2hlbWEuc2FmZVBhcnNlKGRhdGEpOwogICAgaWYgKCFwYXJzZWQuc3VjY2VzcykgcmV0dXJuOwogICAgLy8gRG8gbm90IGhpc3RvcnkuZ28oLTEpIG9mZiB0aGUgZmlyc3QgZW50cnkg4oCUIHRoYXQgbGVhdmVzIHRoZSBwcmV2aWV3LgogICAgaWYgKHBhcnNlZC5kYXRhLmRlbHRhID09PSAtMSAmJiBpc0F0SGlzdG9yeVJvb3QoKSkgcmV0dXJuOwogICAgLy8gTG9jYXRpb24gc3luYyBjb21lcyBmcm9tIHRoZSBwb3BzdGF0ZSBsaXN0ZW5lciBvbmNlIGhpc3Rvcnkgc2V0dGxlcy4KICAgIHdpbmRvdy5oaXN0b3J5LmdvKHBhcnNlZC5kYXRhLmRlbHRhKTsKICB9OwoKICBjb25zdCBvbkNvbm5lY3RvclRva2VuUmVhZHkgPSAoZGF0YTogdW5rbm93bikgPT4gewogICAgaWYgKCFDb25uZWN0b3JUb2tlblJlYWR5U2NoZW1hLnNhZmVQYXJzZShkYXRhKS5zdWNjZXNzKSByZXR1cm47CiAgICB3aW5kb3cuZGlzcGF0Y2hFdmVudChuZXcgRXZlbnQoQ09OTkVDVE9SX1RPS0VOX1JFQURZX0VWRU5UKSk7CiAgfTsKCiAgY29uc3QgaG9zdE1lc3NhZ2VIYW5kbGVycyA9IG5ldyBNYXA8c3RyaW5nLCAoZGF0YTogdW5rbm93bikgPT4gdm9pZD4oWwogICAgWyJoZWxsbyIsIG9uSGVsbG9dLAogICAgWyJuYXZpZ2F0ZSIsIG9uTmF2aWdhdGVdLAogICAgWyJoaXN0b3J5Iiwgb25IaXN0b3J5XSwKICAgIFsiY29ubmVjdG9yLXRva2VuLXJlYWR5Iiwgb25Db25uZWN0b3JUb2tlblJlYWR5XSwKICBdKTsKCiAgY29uc3Qgb25NZXNzYWdlID0gKGV2ZW50OiBNZXNzYWdlRXZlbnQpID0+IHsKICAgIGlmIChldmVudC5zb3VyY2UgIT09IHdpbmRvdy5wYXJlbnQpIHJldHVybjsKICAgIGlmIChldmVudC5vcmlnaW4gIT09IHBhcmVudE9yaWdpbikgcmV0dXJuOwoKICAgIGNvbnN0IGVudmVsb3BlID0gRW52ZWxvcGVTY2hlbWEuc2FmZVBhcnNlKGV2ZW50LmRhdGEpOwogICAgaWYgKCFlbnZlbG9wZS5zdWNjZXNzIHx8IGVudmVsb3BlLmRhdGEudmVyc2lvbiAhPT0gUFJFVklFV19CUklER0VfVkVSU0lPTikgcmV0dXJuOwogICAgaG9zdE1lc3NhZ2VIYW5kbGVycy5nZXQoZW52ZWxvcGUuZGF0YS50eXBlKT8uKGV2ZW50LmRhdGEpOwogIH07CgogIGNvbnN0IG9uUG9wU3RhdGUgPSAoKSA9PiB7CiAgICByZXBvcnRMb2NhdGlvbigpOwogIH07CgogIC8vIFNhbWUtZG9jdW1lbnQgYCNgIG5hdmlnYXRpb25zIGZpcmUgaGFzaGNoYW5nZSwgbm90IHBvcHN0YXRlIC8gcHVzaFN0YXRlLgogIGNvbnN0IG9uSGFzaENoYW5nZSA9ICgpID0+IHsKICAgIHJlcG9ydExvY2F0aW9uKCk7CiAgfTsKCiAgLy8gUGF0Y2ggaGlzdG9yeSBzbyBpbi1hcHAgU1BBIG5hdmlnYXRpb25zIHN5bmMgdGhlIGhvc3QgYWRkcmVzcyBiYXIuCiAgd2luZG93Lmhpc3RvcnkucHVzaFN0YXRlID0gKGRhdGEsIHVudXNlZCwgdXJsKSA9PiB7CiAgICBjb25zdCBuZXh0ID0KICAgICAgZGF0YSAmJiB0eXBlb2YgZGF0YSA9PT0gIm9iamVjdCIKICAgICAgICA/IHsgLi4uZGF0YSwgW1JPT1RfU1RBVEVfS0VZXTogZmFsc2UgfQogICAgICAgIDogZGF0YTsKICAgIG9yaWdpbmFsUHVzaFN0YXRlKG5leHQsIHVudXNlZCwgdXJsKTsKICAgIHJlcG9ydExvY2F0aW9uKCk7CiAgfTsKICB3aW5kb3cuaGlzdG9yeS5yZXBsYWNlU3RhdGUgPSAoZGF0YSwgdW51c2VkLCB1cmwpID0+IHsKICAgIGNvbnN0IG5leHQgPQogICAgICBpc0F0SGlzdG9yeVJvb3QoKQogICAgICAgID8gewogICAgICAgICAgICAuLi4oZGF0YSAmJiB0eXBlb2YgZGF0YSA9PT0gIm9iamVjdCIgPyBkYXRhIDoge30pLAogICAgICAgICAgICBbUk9PVF9TVEFURV9LRVldOiB0cnVlLAogICAgICAgICAgfQogICAgICAgIDogZGF0YTsKICAgIG9yaWdpbmFsUmVwbGFjZVN0YXRlKG5leHQsIHVudXNlZCwgdXJsKTsKICAgIHJlcG9ydExvY2F0aW9uKCk7CiAgfTsKCiAgd2luZG93LmFkZEV2ZW50TGlzdGVuZXIoIm1lc3NhZ2UiLCBvbk1lc3NhZ2UpOwogIHdpbmRvdy5hZGRFdmVudExpc3RlbmVyKCJwb3BzdGF0ZSIsIG9uUG9wU3RhdGUpOwogIHdpbmRvdy5hZGRFdmVudExpc3RlbmVyKCJoYXNoY2hhbmdlIiwgb25IYXNoQ2hhbmdlKTsKCiAgYW5ub3VuY2UoKTsKCiAgcmV0dXJuICgpID0+IHsKICAgIHdpbmRvdy5yZW1vdmVFdmVudExpc3RlbmVyKCJtZXNzYWdlIiwgb25NZXNzYWdlKTsKICAgIHdpbmRvdy5yZW1vdmVFdmVudExpc3RlbmVyKCJwb3BzdGF0ZSIsIG9uUG9wU3RhdGUpOwogICAgd2luZG93LnJlbW92ZUV2ZW50TGlzdGVuZXIoImhhc2hjaGFuZ2UiLCBvbkhhc2hDaGFuZ2UpOwogICAgd2luZG93Lmhpc3RvcnkucHVzaFN0YXRlID0gb3JpZ2luYWxQdXNoU3RhdGU7CiAgICB3aW5kb3cuaGlzdG9yeS5yZXBsYWNlU3RhdGUgPSBvcmlnaW5hbFJlcGxhY2VTdGF0ZTsKICB9Owp9CgovKiogQ29sbGVjdCBzdGF0aWMgcGF0aCBwYXR0ZXJucyBmcm9tIGEgVGFuU3RhY2sgcm91dGUgdHJlZSAoYmVzdC1lZmZvcnQpLiAqLwpleHBvcnQgZnVuY3Rpb24gY29sbGVjdFJvdXRlUGF0aHNGcm9tVHJlZShyb3V0ZVRyZWU6IHVua25vd24pOiBzdHJpbmdbXSB7CiAgY29uc3QgcGF0aHMgPSBuZXcgU2V0PHN0cmluZz4oKTsKCiAgY29uc3Qgd2FsayA9IChub2RlOiB1bmtub3duKSA9PiB7CiAgICBpZiAoIW5vZGUgfHwgdHlwZW9mIG5vZGUgIT09ICJvYmplY3QiKSByZXR1cm47CiAgICBjb25zdCByZWNvcmQgPSBub2RlIGFzIHsKICAgICAgZnVsbFBhdGg/OiB1bmtub3duOwogICAgICBwYXRoPzogdW5rbm93bjsKICAgICAgY2hpbGRyZW4/OiB1bmtub3duOwogICAgfTsKICAgIGNvbnN0IGZ1bGwgPQogICAgICB0eXBlb2YgcmVjb3JkLmZ1bGxQYXRoID09PSAic3RyaW5nIgogICAgICAgID8gcmVjb3JkLmZ1bGxQYXRoCiAgICAgICAgOiB0eXBlb2YgcmVjb3JkLnBhdGggPT09ICJzdHJpbmciCiAgICAgICAgICA/IHJlY29yZC5wYXRoCiAgICAgICAgICA6IG51bGw7CiAgICBpZiAoZnVsbCAhPT0gbnVsbCAmJiBmdWxsICE9PSAiIikgewogICAgICBwYXRocy5hZGQoZnVsbC5zdGFydHNXaXRoKCIvIikgPyBmdWxsIDogYC8ke2Z1bGx9YCk7CiAgICB9IGVsc2UgaWYgKGZ1bGwgPT09ICIiKSB7CiAgICAgIHBhdGhzLmFkZCgiLyIpOwogICAgfQogICAgY29uc3QgY2hpbGRyZW4gPSByZWNvcmQuY2hpbGRyZW47CiAgICBpZiAoQXJyYXkuaXNBcnJheShjaGlsZHJlbikpIHsKICAgICAgZm9yIChjb25zdCBjaGlsZCBvZiBjaGlsZHJlbikgd2FsayhjaGlsZCk7CiAgICB9IGVsc2UgaWYgKGNoaWxkcmVuICYmIHR5cGVvZiBjaGlsZHJlbiA9PT0gIm9iamVjdCIpIHsKICAgICAgZm9yIChjb25zdCBjaGlsZCBvZiBPYmplY3QudmFsdWVzKGNoaWxkcmVuIGFzIFJlY29yZDxzdHJpbmcsIHVua25vd24+KSkgewogICAgICAgIHdhbGsoY2hpbGQpOwogICAgICB9CiAgICB9CiAgfTsKCiAgd2Fsayhyb3V0ZVRyZWUpOwogIHJldHVybiBbLi4ucGF0aHNdOwp9Cg==
+/**
+ * Guest side of the grok-web ↔ sandbox preview postMessage bridge.
+ *
+ * Activates only when this page is framed by an allowlisted Grok embedder.
+ * Top-level runs (download/export, local `npm run dev`, deployed sites) noop.
+ */
+
+import { z } from "zod";
+import { CONNECTOR_TOKEN_READY_EVENT } from "./app-data/types";
+import { resolveParentEmbedderOrigin } from "./preview-embedder-origin";
+
+export {
+  isGrokEmbedderOrigin,
+  isSandboxPreviewGuestHost,
+  resolveParentEmbedderOrigin,
+} from "./preview-embedder-origin";
+
+export const PREVIEW_BRIDGE_CHANNEL = "grok-preview-bridge" as const;
+export const PREVIEW_BRIDGE_VERSION = 1 as const;
+
+const EnvelopeSchema = z.object({
+  channel: z.literal(PREVIEW_BRIDGE_CHANNEL),
+  version: z.number().int().positive(),
+  type: z.string().min(1),
+});
+
+const HelloSchema = EnvelopeSchema.extend({
+  type: z.literal("hello"),
+});
+
+const NavigateSchema = EnvelopeSchema.extend({
+  type: z.literal("navigate"),
+  path: z.string().min(1),
+});
+
+const HistorySchema = EnvelopeSchema.extend({
+  type: z.literal("history"),
+  delta: z.union([z.literal(-1), z.literal(1)]),
+});
+
+const ConnectorTokenReadySchema = EnvelopeSchema.extend({
+  type: z.literal("connector-token-ready"),
+});
+
+export type PreviewHostBridgeOptions = {
+  /** Prefer the app router when available; falls back to history.pushState. */
+  navigate?: (path: string) => void;
+  /** Best-effort registered paths for host autosuggest (may be empty). */
+  getRoutePaths?: () => string[];
+};
+
+export function isSafeBridgePath(path: string): boolean {
+  if (!path.startsWith("/") || path.startsWith("//") || path.includes("\\")) {
+    return false;
+  }
+  try {
+    const resolved = new URL(path, "https://preview.invalid");
+    return resolved.origin === "https://preview.invalid";
+  } catch {
+    return false;
+  }
+}
+
+/**
+ * Origin of the Grok embedder framing this page, or null when the page runs
+ * top-level (download/export, local `npm run dev`, deployed sites) or under a
+ * non-Grok parent. Client-only; null during SSR.
+ */
+export function resolveCurrentEmbedderOrigin(): string | null {
+  if (typeof window === "undefined") return null;
+  const ancestorOrigin =
+    typeof location.ancestorOrigins !== 'undefined' && location.ancestorOrigins.length > 0
+      ? location.ancestorOrigins[0]
+      : null;
+  return resolveParentEmbedderOrigin(
+    window.parent === window,
+    document.referrer,
+    ancestorOrigin,
+    window.location.hostname,
+  );
+}
+
+/**
+ * Install host↔guest messaging. Returns a dispose function.
+ * Noops (returns a no-op dispose) when not embedded under a Grok parent.
+ */
+export function installPreviewHostBridge(
+  options: PreviewHostBridgeOptions = {},
+): () => void {
+  const parentOrigin = resolveCurrentEmbedderOrigin();
+  if (parentOrigin === null) return () => {};
+
+  const ROOT_STATE_KEY = "__grokPreviewBridgeRoot";
+  const originalPushState = window.history.pushState.bind(window.history);
+  const originalReplaceState = window.history.replaceState.bind(window.history);
+
+  const isAtHistoryRoot = () => {
+    const state = window.history.state;
+    return Boolean(
+      state && typeof state === "object" && state[ROOT_STATE_KEY] === true,
+    );
+  };
+
+  // Floor for chrome Back: only the first install in a fresh history stack is
+  // root. Full document navigations reinstall this bridge on a deep URL; if we
+  // re-stamped that entry as root, Back would no-op while earlier in-preview
+  // history still exists. Preserve an existing tag (bfcache / SPA remount).
+  try {
+    const current = window.history.state;
+    const alreadyTagged =
+      current !== null &&
+      typeof current === "object" &&
+      Object.prototype.hasOwnProperty.call(current, ROOT_STATE_KEY);
+    if (!alreadyTagged) {
+      const isRoot = window.history.length <= 1;
+      const marked =
+        current && typeof current === "object"
+          ? { ...current, [ROOT_STATE_KEY]: isRoot }
+          : { [ROOT_STATE_KEY]: isRoot };
+      originalReplaceState(marked, "", window.location.href);
+    }
+  } catch {
+    // ignore if the document cannot be marked
+  }
+
+  const post = (message: object) => {
+    window.parent.postMessage(message, parentOrigin);
+  };
+
+  const reportLocation = () => {
+    post({
+      channel: PREVIEW_BRIDGE_CHANNEL,
+      version: PREVIEW_BRIDGE_VERSION,
+      type: "location",
+      path: window.location.pathname || "/",
+      search: window.location.search,
+      hash: window.location.hash,
+    });
+  };
+
+  const reportRoutes = () => {
+    const paths = options.getRoutePaths?.() ?? [];
+    post({
+      channel: PREVIEW_BRIDGE_CHANNEL,
+      version: PREVIEW_BRIDGE_VERSION,
+      type: "routes",
+      paths,
+    });
+  };
+
+  const defaultNavigate = (path: string) => {
+    if (!isSafeBridgePath(path)) return;
+    try {
+      const url = new URL(path, window.location.origin);
+      if (url.origin !== window.location.origin) return;
+      const next = `${url.pathname}${url.search}${url.hash}`;
+      window.history.pushState(window.history.state, "", next);
+      window.dispatchEvent(new PopStateEvent("popstate", { state: window.history.state }));
+    } catch {
+      // ignore malformed paths
+    }
+  };
+
+  const navigate = (path: string) => {
+    if (!isSafeBridgePath(path)) return;
+    if (options.navigate) {
+      options.navigate(path);
+      return;
+    }
+    defaultNavigate(path);
+  };
+
+  const announce = () => {
+    reportLocation();
+    reportRoutes();
+    post({
+      channel: PREVIEW_BRIDGE_CHANNEL,
+      version: PREVIEW_BRIDGE_VERSION,
+      type: "ready",
+    });
+  };
+
+  // Host re-handshake: it may have (re)mounted after our install-time
+  // announce, or asked before we hydrated. Announce again.
+  const onHello = (data: unknown) => {
+    if (!HelloSchema.safeParse(data).success) return;
+    announce();
+  };
+
+  const onNavigate = (data: unknown) => {
+    const parsed = NavigateSchema.safeParse(data);
+    if (!parsed.success) return;
+    navigate(parsed.data.path);
+    // Router navigations often update location asynchronously; report after a tick.
+    queueMicrotask(reportLocation);
+  };
+
+  const onHistory = (data: unknown) => {
+    const parsed = HistorySchema.safeParse(data);
+    if (!parsed.success) return;
+    // Do not history.go(-1) off the first entry — that leaves the preview.
+    if (parsed.data.delta === -1 && isAtHistoryRoot()) return;
+    // Location sync comes from the popstate listener once history settles.
+    window.history.go(parsed.data.delta);
+  };
+
+  const onConnectorTokenReady = (data: unknown) => {
+    if (!ConnectorTokenReadySchema.safeParse(data).success) return;
+    window.dispatchEvent(new Event(CONNECTOR_TOKEN_READY_EVENT));
+  };
+
+  const hostMessageHandlers = new Map<string, (data: unknown) => void>([
+    ["hello", onHello],
+    ["navigate", onNavigate],
+    ["history", onHistory],
+    ["connector-token-ready", onConnectorTokenReady],
+  ]);
+
+  const onMessage = (event: MessageEvent) => {
+    if (event.source !== window.parent) return;
+    if (event.origin !== parentOrigin) return;
+
+    const envelope = EnvelopeSchema.safeParse(event.data);
+    if (!envelope.success || envelope.data.version !== PREVIEW_BRIDGE_VERSION) return;
+    hostMessageHandlers.get(envelope.data.type)?.(event.data);
+  };
+
+  const onPopState = () => {
+    reportLocation();
+  };
+
+  // Same-document `#` navigations fire hashchange, not popstate / pushState.
+  const onHashChange = () => {
+    reportLocation();
+  };
+
+  // Patch history so in-app SPA navigations sync the host address bar.
+  window.history.pushState = (data, unused, url) => {
+    const next =
+      data && typeof data === "object"
+        ? { ...data, [ROOT_STATE_KEY]: false }
+        : data;
+    originalPushState(next, unused, url);
+    reportLocation();
+  };
+  window.history.replaceState = (data, unused, url) => {
+    const next =
+      isAtHistoryRoot()
+        ? {
+            ...(data && typeof data === "object" ? data : {}),
+            [ROOT_STATE_KEY]: true,
+          }
+        : data;
+    originalReplaceState(next, unused, url);
+    reportLocation();
+  };
+
+  window.addEventListener("message", onMessage);
+  window.addEventListener("popstate", onPopState);
+  window.addEventListener("hashchange", onHashChange);
+
+  announce();
+
+  return () => {
+    window.removeEventListener("message", onMessage);
+    window.removeEventListener("popstate", onPopState);
+    window.removeEventListener("hashchange", onHashChange);
+    window.history.pushState = originalPushState;
+    window.history.replaceState = originalReplaceState;
+  };
+}
+
+/** Collect static path patterns from a TanStack route tree (best-effort). */
+export function collectRoutePathsFromTree(routeTree: unknown): string[] {
+  const paths = new Set<string>();
+
+  const walk = (node: unknown) => {
+    if (!node || typeof node !== "object") return;
+    const record = node as {
+      fullPath?: unknown;
+      path?: unknown;
+      children?: unknown;
+    };
+    const full =
+      typeof record.fullPath === "string"
+        ? record.fullPath
+        : typeof record.path === "string"
+          ? record.path
+          : null;
+    if (full !== null && full !== "") {
+      paths.add(full.startsWith("/") ? full : `/${full}`);
+    } else if (full === "") {
+      paths.add("/");
+    }
+    const children = record.children;
+    if (Array.isArray(children)) {
+      for (const child of children) walk(child);
+    } else if (children && typeof children === "object") {
+      for (const child of Object.values(children as Record<string, unknown>)) {
+        walk(child);
+      }
+    }
+  };
+
+  walk(routeTree);
+  return [...paths];
+}

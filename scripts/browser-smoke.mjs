@@ -1,1 +1,177 @@
-IyEvdXNyL2Jpbi9lbnYgbm9kZQppbXBvcnQgeyBta2RpclN5bmMsIHJlYWRGaWxlU3luYywgcmVhbHBhdGhTeW5jLCBzdGF0U3luYywgd3JpdGVGaWxlU3luYyB9IGZyb20gIm5vZGU6ZnMiOwppbXBvcnQgeyBkaXJuYW1lIH0gZnJvbSAibm9kZTpwYXRoIjsKaW1wb3J0IHsgY2hyb21pdW0gfSBmcm9tICJwbGF5d3JpZ2h0IjsKaW1wb3J0IHsgY2hlY2tlZE91dHB1dFBhdGgsIGNoZWNrZWRVcmwgfSBmcm9tICIuL2Jyb3dzZXItZ3VhcmQubWpzIjsKaW1wb3J0IHsgY29tcHV0ZUJyYW5kV2FybmluZ3MgfSBmcm9tICIuL2JyYW5kLWNoZWNrLm1qcyI7CmltcG9ydCB7CiAgYXV0aEludmFyaWFudFdhcm5pbmdzLAogIGJ1aWxkQXV0aEVuYWJsZWQsCiAgY29tcGFyZUF1dGhJbnZhcmlhbnQsCiAgcHJvYmVEZXZBdXRoRW5hYmxlZCwKfSBmcm9tICIuL2NoZWNrLWF1dGgtaW52YXJpYW50Lm1qcyI7CmltcG9ydCB7CiAgYmFzZWxpbmVDb21wYXJpc29uLAogIGJvZHlUZXh0UHJlZml4LAogIGRlcml2ZWRQYXRocywKICBleGl0Q29kZUZvciwKICBub3JtYWxpemVCb2R5VGV4dCwKICBub3JtYWxpemVkQm9keVRleHRIYXNoLAogIHBhcnNlU21va2VBcmdzLAp9IGZyb20gIi4vYnJvd3Nlci1zbW9rZS12ZXJkaWN0Lm1qcyI7Cgpjb25zdCBhcmdzID0gcGFyc2VTbW9rZUFyZ3MocHJvY2Vzcy5hcmd2LnNsaWNlKDIpLCBwcm9jZXNzLmVudik7CmlmIChhcmdzLmVycm9yKSB7CiAgY29uc29sZS5lcnJvcihKU09OLnN0cmluZ2lmeSh7IG9rOiBmYWxzZSwgZXJyb3I6IGFyZ3MuZXJyb3IgfSwgbnVsbCwgMikpOwogIHByb2Nlc3MuZXhpdCgxKTsKfQoKY29uc3QgdXJsID0gY2hlY2tlZFVybChhcmdzLnVybCk7CmNvbnN0IG91dFBuZyA9IGNoZWNrZWRPdXRwdXRQYXRoKGFyZ3Mub3V0UG5nLCBbIi93b3Jrc3BhY2UiXSk7CmNvbnN0IGRlcml2ZWQgPSBkZXJpdmVkUGF0aHMob3V0UG5nKTsKY29uc3QgbW9iaWxlUG5nID0gY2hlY2tlZE91dHB1dFBhdGgoZGVyaXZlZC5tb2JpbGVQbmcsIFsiL3dvcmtzcGFjZSJdKTsKY29uc3Qgb3V0SnNvbiA9IGNoZWNrZWRPdXRwdXRQYXRoKGRlcml2ZWQudmVyZGljdEpzb24sIFsiL3dvcmtzcGFjZSJdLCAidmVyZGljdCBKU09OIik7Cgpjb25zdCBNQVhfQkFTRUxJTkVfQllURVMgPSAxMDI0ICogMTAyNDsKY29uc3QgYmFzZWxpbmVSZXF1ZXN0ZWQgPSBCb29sZWFuKGFyZ3MuYmFzZWxpbmUpOwpsZXQgYmFzZWxpbmVQYXRoID0gbnVsbDsKbGV0IGJhc2VsaW5lUmVzb2x2ZUVycm9yID0gbnVsbDsKaWYgKGJhc2VsaW5lUmVxdWVzdGVkKSB7CiAgdHJ5IHsKICAgIGJhc2VsaW5lUGF0aCA9IGNoZWNrZWRPdXRwdXRQYXRoKHJlYWxwYXRoU3luYyhhcmdzLmJhc2VsaW5lKSwgWyIvd29ya3NwYWNlIl0sICJiYXNlbGluZSIpOwogIH0gY2F0Y2ggKGVycikgewogICAgYmFzZWxpbmVSZXNvbHZlRXJyb3IgPSBlcnI/LmNvZGUgPz8gInVucmVzb2x2YWJsZSBwYXRoIjsKICB9CiAgaWYgKGJhc2VsaW5lUGF0aCA9PT0gb3V0SnNvbikgewogICAgY29uc29sZS5lcnJvcigKICAgICAgSlNPTi5zdHJpbmdpZnkoCiAgICAgICAgewogICAgICAgICAgb2s6IGZhbHNlLAogICAgICAgICAgZXJyb3I6CiAgICAgICAgICAgIGAtLWJhc2VsaW5lICR7YXJncy5iYXNlbGluZX0gaXMgdGhpcyBydW4ncyBvd24gdmVyZGljdCBvdXRwdXQ7IGAgKwogICAgICAgICAgICAicGFzcyBhIGRpc3RpbmN0IG91dHB1dCBQTkcgKGUuZy4gYXBwLWJ1aWxkZXItYnVpbHQucG5nKSBzbyB0aGUgYmFzZWxpbmUgaXMgbm90IG92ZXJ3cml0dGVuIiwKICAgICAgICB9LAogICAgICAgIG51bGwsCiAgICAgICAgMiwKICAgICAgKSwKICAgICk7CiAgICBwcm9jZXNzLmV4aXQoMSk7CiAgfQp9Cgpjb25zdCB0aW1lb3V0TXMgPSBOdW1iZXIocHJvY2Vzcy5lbnYuQlJPV1NFUl9TTU9LRV9USU1FT1VUX01TIHx8IDQ1MDAwKTsKCmNvbnN0IFZJRVdQT1JUUyA9IFsKICB7IG5hbWU6ICJkZXNrdG9wIiwgd2lkdGg6IDEyODAsIGhlaWdodDogODAwLCBzY3JlZW5zaG90OiBvdXRQbmcgfSwKICB7IG5hbWU6ICJtb2JpbGUiLCB3aWR0aDogMzkwLCBoZWlnaHQ6IDg0NCwgc2NyZWVuc2hvdDogbW9iaWxlUG5nIH0sCl07Cgpta2RpclN5bmMoZGlybmFtZShvdXRQbmcpLCB7IHJlY3Vyc2l2ZTogdHJ1ZSB9KTsKCmZ1bmN0aW9uIGNvbXBhcmVBZ2FpbnN0QmFzZWxpbmUodmVyZGljdCkgewogIGlmICghYmFzZWxpbmVQYXRoKSB7CiAgICByZXR1cm4gewogICAgICBkaXZlcmdlc0Zyb21CYXNlbGluZTogdHJ1ZSwKICAgICAgcmVhc29uczogW2BiYXNlbGluZSB1bnJlYWRhYmxlOiAke2Jhc2VsaW5lUmVzb2x2ZUVycm9yID8/ICJ1bnJlc29sdmFibGUgcGF0aCJ9YF0sCiAgICB9OwogIH0KICB0cnkgewogICAgaWYgKHN0YXRTeW5jKGJhc2VsaW5lUGF0aCkuc2l6ZSA+IE1BWF9CQVNFTElORV9CWVRFUykgewogICAgICByZXR1cm4geyBkaXZlcmdlc0Zyb21CYXNlbGluZTogdHJ1ZSwgcmVhc29uczogWyJiYXNlbGluZSB1bnJlYWRhYmxlOiB0b28gbGFyZ2UiXSB9OwogICAgfQogICAgcmV0dXJuIGJhc2VsaW5lQ29tcGFyaXNvbih2ZXJkaWN0LCByZWFkRmlsZVN5bmMoYmFzZWxpbmVQYXRoLCAidXRmOCIpKTsKICB9IGNhdGNoIChlcnIpIHsKICAgIHJldHVybiB7CiAgICAgIGRpdmVyZ2VzRnJvbUJhc2VsaW5lOiB0cnVlLAogICAgICByZWFzb25zOiBbYGJhc2VsaW5lIHVucmVhZGFibGU6ICR7ZXJyPy5jb2RlID8/ICJyZWFkIGVycm9yIn1gXSwKICAgIH07CiAgfQp9CgpsZXQgYnJvd3NlciA9IG51bGw7CnRyeSB7CiAgYnJvd3NlciA9IGF3YWl0IGNocm9taXVtLmxhdW5jaCh7CiAgICBoZWFkbGVzczogdHJ1ZSwKICAgIGFyZ3M6IFsiLS1uby1zYW5kYm94IiwgIi0tZGlzYWJsZS1kZXYtc2htLXVzYWdlIl0sCiAgfSk7CgogIGNvbnN0IHZpZXdwb3J0cyA9IHt9OwogIGZvciAoY29uc3QgdnAgb2YgVklFV1BPUlRTKSB7CiAgICBjb25zdCBlcnJvcnMgPSB7IGNvbnNvbGVFcnJvcnM6IFtdLCBwYWdlRXJyb3JzOiBbXSB9OwogICAgY29uc3QgcGFnZSA9IGF3YWl0IGJyb3dzZXIubmV3UGFnZSh7CiAgICAgIHZpZXdwb3J0OiB7IHdpZHRoOiB2cC53aWR0aCwgaGVpZ2h0OiB2cC5oZWlnaHQgfSwKICAgIH0pOwogICAgcGFnZS5vbigiY29uc29sZSIsIChtc2cpID0+IHsKICAgICAgaWYgKG1zZy50eXBlKCkgPT09ICJlcnJvciIpIGVycm9ycy5jb25zb2xlRXJyb3JzLnB1c2gobXNnLnRleHQoKSk7CiAgICB9KTsKICAgIHBhZ2Uub24oInBhZ2VlcnJvciIsIChlcnIpID0+IGVycm9ycy5wYWdlRXJyb3JzLnB1c2goU3RyaW5nKGVycj8ubWVzc2FnZSB8fCBlcnIpKSk7CiAgICAvLyBgZG9tY29udGVudGxvYWRlZGAsIG5vdCBgbmV0d29ya2lkbGVgOiBWaXRlIGtlZXBzIGFuIEhNUiB3ZWJzb2NrZXQgb3Blbiwgc28KICAgIC8vIG5ldHdvcmtpZGxlIG5ldmVyIHNldHRsZXMgYW5kIHdvdWxkIGJ1cm4gdGhlIHdob2xlIHRpbWVvdXQuCiAgICBjb25zdCByZXNwID0gYXdhaXQgcGFnZS5nb3RvKHVybCwgeyB3YWl0VW50aWw6ICJkb21jb250ZW50bG9hZGVkIiwgdGltZW91dDogdGltZW91dE1zIH0pOwogICAgY29uc3Qgc3RhdHVzID0gcmVzcD8uc3RhdHVzKCkgPz8gMDsKICAgIGF3YWl0IHBhZ2Uud2FpdEZvclRpbWVvdXQoMTAwMCk7CgogICAgY29uc3QgdGl0bGUgPSBhd2FpdCBwYWdlLnRpdGxlKCk7CiAgICBjb25zdCBoYXNDYW52YXMgPSAoYXdhaXQgcGFnZS5sb2NhdG9yKCJjYW52YXMiKS5jb3VudCgpKSA+IDA7CiAgICBjb25zdCBib2R5VGV4dCA9IGF3YWl0IHBhZ2UKICAgICAgLmxvY2F0b3IoImJvZHkiKQogICAgICAuaW5uZXJUZXh0KCkKICAgICAgLmNhdGNoKCgpID0+ICIiKTsKICAgIGNvbnN0IGhvcml6b250YWxPdmVyZmxvdyA9IGF3YWl0IHBhZ2UuZXZhbHVhdGUoKCkgPT4gewogICAgICBjb25zdCBlbCA9IGRvY3VtZW50LmRvY3VtZW50RWxlbWVudDsKICAgICAgcmV0dXJuIGVsLnNjcm9sbFdpZHRoID4gZWwuY2xpZW50V2lkdGggKyAxOwogICAgfSk7CiAgICBhd2FpdCBwYWdlLnNjcmVlbnNob3QoeyBwYXRoOiB2cC5zY3JlZW5zaG90LCBmdWxsUGFnZTogZmFsc2UgfSk7CiAgICBhd2FpdCBwYWdlLmNsb3NlKCk7CgogICAgdmlld3BvcnRzW3ZwLm5hbWVdID0gewogICAgICB3aWR0aDogdnAud2lkdGgsCiAgICAgIGhlaWdodDogdnAuaGVpZ2h0LAogICAgICBzdGF0dXMsCiAgICAgIHRpdGxlLAogICAgICBoYXNDYW52YXMsCiAgICAgIGJvZHlUZXh0TGVuOiBub3JtYWxpemVCb2R5VGV4dChib2R5VGV4dCkubGVuZ3RoLAogICAgICBib2R5VGV4dEhhc2g6IG5vcm1hbGl6ZWRCb2R5VGV4dEhhc2goYm9keVRleHQpLAogICAgICBib2R5VGV4dFByZWZpeDogYm9keVRleHRQcmVmaXgoYm9keVRleHQpLAogICAgICBob3Jpem9udGFsT3ZlcmZsb3csCiAgICAgIGNvbnNvbGVFcnJvcnM6IGVycm9ycy5jb25zb2xlRXJyb3JzLAogICAgICBwYWdlRXJyb3JzOiBlcnJvcnMucGFnZUVycm9ycywKICAgICAgc2NyZWVuc2hvdDogdnAuc2NyZWVuc2hvdCwKICAgIH07CiAgfQoKICBjb25zdCBicmFuZFdhcm5pbmdzID0gY29tcHV0ZUJyYW5kV2FybmluZ3MoeyBoYXNDYW52YXM6IHZpZXdwb3J0cy5kZXNrdG9wLmhhc0NhbnZhcyB9KTsKICAvLyBPbmx5IGEgZGV2IHNlcnZlciBhbnN3ZXJzIC9fX2FwcC1lbnYsIHNvIHNtb2tpbmcgdGhlIGJ1aWx0IG91dHB1dCByZWFkcyBhcwogIC8vIGluZGV0ZXJtaW5hdGUg4oCUIHJlcG9ydCBhIGRpdmVyZ2VuY2UsIG5ldmVyIHRoZSBhYnNlbmNlIG9mIGFuIG9ic2VydmF0aW9uLgogIGNvbnN0IGF1dGhXYXJuaW5ncyA9IGF1dGhJbnZhcmlhbnRXYXJuaW5ncygKICAgIGNvbXBhcmVBdXRoSW52YXJpYW50KHsKICAgICAgZGV2QXV0aEVuYWJsZWQ6IGF3YWl0IHByb2JlRGV2QXV0aEVuYWJsZWQodXJsKSwKICAgICAgYnVpbGRBdXRoRW5hYmxlZDogYnVpbGRBdXRoRW5hYmxlZCgpLAogICAgfSksCiAgKTsKICBjb25zdCB2ZXJkaWN0ID0geyB1cmwsIHZpZXdwb3J0cywgYnJhbmRXYXJuaW5ncywgYXV0aFdhcm5pbmdzLCB2ZXJkaWN0RmlsZTogb3V0SnNvbiB9OwogIGlmIChiYXNlbGluZVJlcXVlc3RlZCkgewogICAgY29uc3QgeyBkaXZlcmdlc0Zyb21CYXNlbGluZSwgcmVhc29ucyB9ID0gY29tcGFyZUFnYWluc3RCYXNlbGluZSh2ZXJkaWN0KTsKICAgIHZlcmRpY3QuZGl2ZXJnZXNGcm9tQmFzZWxpbmUgPSBkaXZlcmdlc0Zyb21CYXNlbGluZTsKICAgIHZlcmRpY3QuYmFzZWxpbmVSZWFzb25zID0gcmVhc29uczsKICB9CgogIHdyaXRlRmlsZVN5bmMob3V0SnNvbiwgSlNPTi5zdHJpbmdpZnkodmVyZGljdCwgbnVsbCwgMikpOwogIGNvbnNvbGUubG9nKEpTT04uc3RyaW5naWZ5KHZlcmRpY3QsIG51bGwsIDIpKTsKICBmb3IgKGNvbnN0IHcgb2YgWy4uLmJyYW5kV2FybmluZ3MsIC4uLmF1dGhXYXJuaW5nc10pIGNvbnNvbGUuZXJyb3Iodyk7CiAgLy8gU2V0IHRoZSBjb2RlIHJhdGhlciB0aGFuIGFib3J0aW5nIHRoZSBwcm9jZXNzIHNvIHRoZSBgZmluYWxseWAgYnJvd3NlcgogIC8vIHRlYXJkb3duIGFsd2F5cyBydW5zIChhZ2VudHMgdHlwaWNhbGx5IHNtb2tlIHR3aWNlIHBlciB0dXJuOyBsZWFraW5nCiAgLy8gQ2hyb21pdW0gYWNjdW11bGF0ZXMgYWNyb3NzIHJldHJpZXMpLgogIHByb2Nlc3MuZXhpdENvZGUgPSBleGl0Q29kZUZvcih2aWV3cG9ydHMpOwp9IGNhdGNoIChlcnIpIHsKICBjb25zdCBmYWlsdXJlID0geyBvazogZmFsc2UsIHVybCwgZXJyb3I6IFN0cmluZyhlcnI/Lm1lc3NhZ2UgfHwgZXJyKSB9OwogIHRyeSB7CiAgICB3cml0ZUZpbGVTeW5jKG91dEpzb24sIEpTT04uc3RyaW5naWZ5KGZhaWx1cmUsIG51bGwsIDIpKTsKICB9IGNhdGNoICh3cml0ZUVycikgewogICAgZmFpbHVyZS52ZXJkaWN0V3JpdGVFcnJvciA9IFN0cmluZyh3cml0ZUVycj8ubWVzc2FnZSB8fCB3cml0ZUVycik7CiAgfQogIGNvbnNvbGUuZXJyb3IoSlNPTi5zdHJpbmdpZnkoZmFpbHVyZSwgbnVsbCwgMikpOwogIHByb2Nlc3MuZXhpdENvZGUgPSAxOwp9IGZpbmFsbHkgewogIGF3YWl0IGJyb3dzZXI/LmNsb3NlKCk7Cn0K
+#!/usr/bin/env node
+import { mkdirSync, readFileSync, realpathSync, statSync, writeFileSync } from "node:fs";
+import { dirname } from "node:path";
+import { chromium } from "playwright";
+import { checkedOutputPath, checkedUrl } from "./browser-guard.mjs";
+import { computeBrandWarnings } from "./brand-check.mjs";
+import {
+  authInvariantWarnings,
+  buildAuthEnabled,
+  compareAuthInvariant,
+  probeDevAuthEnabled,
+} from "./check-auth-invariant.mjs";
+import {
+  baselineComparison,
+  bodyTextPrefix,
+  derivedPaths,
+  exitCodeFor,
+  normalizeBodyText,
+  normalizedBodyTextHash,
+  parseSmokeArgs,
+} from "./browser-smoke-verdict.mjs";
+
+const args = parseSmokeArgs(process.argv.slice(2), process.env);
+if (args.error) {
+  console.error(JSON.stringify({ ok: false, error: args.error }, null, 2));
+  process.exit(1);
+}
+
+const url = checkedUrl(args.url);
+const outPng = checkedOutputPath(args.outPng, ["/workspace"]);
+const derived = derivedPaths(outPng);
+const mobilePng = checkedOutputPath(derived.mobilePng, ["/workspace"]);
+const outJson = checkedOutputPath(derived.verdictJson, ["/workspace"], "verdict JSON");
+
+const MAX_BASELINE_BYTES = 1024 * 1024;
+const baselineRequested = Boolean(args.baseline);
+let baselinePath = null;
+let baselineResolveError = null;
+if (baselineRequested) {
+  try {
+    baselinePath = checkedOutputPath(realpathSync(args.baseline), ["/workspace"], "baseline");
+  } catch (err) {
+    baselineResolveError = err?.code ?? "unresolvable path";
+  }
+  if (baselinePath === outJson) {
+    console.error(
+      JSON.stringify(
+        {
+          ok: false,
+          error:
+            `--baseline ${args.baseline} is this run's own verdict output; ` +
+            "pass a distinct output PNG (e.g. app-builder-built.png) so the baseline is not overwritten",
+        },
+        null,
+        2,
+      ),
+    );
+    process.exit(1);
+  }
+}
+
+const timeoutMs = Number(process.env.BROWSER_SMOKE_TIMEOUT_MS || 45000);
+
+const VIEWPORTS = [
+  { name: "desktop", width: 1280, height: 800, screenshot: outPng },
+  { name: "mobile", width: 390, height: 844, screenshot: mobilePng },
+];
+
+mkdirSync(dirname(outPng), { recursive: true });
+
+function compareAgainstBaseline(verdict) {
+  if (!baselinePath) {
+    return {
+      divergesFromBaseline: true,
+      reasons: [`baseline unreadable: ${baselineResolveError ?? "unresolvable path"}`],
+    };
+  }
+  try {
+    if (statSync(baselinePath).size > MAX_BASELINE_BYTES) {
+      return { divergesFromBaseline: true, reasons: ["baseline unreadable: too large"] };
+    }
+    return baselineComparison(verdict, readFileSync(baselinePath, "utf8"));
+  } catch (err) {
+    return {
+      divergesFromBaseline: true,
+      reasons: [`baseline unreadable: ${err?.code ?? "read error"}`],
+    };
+  }
+}
+
+let browser = null;
+try {
+  browser = await chromium.launch({
+    headless: true,
+    args: ["--no-sandbox", "--disable-dev-shm-usage"],
+  });
+
+  const viewports = {};
+  for (const vp of VIEWPORTS) {
+    const errors = { consoleErrors: [], pageErrors: [] };
+    const page = await browser.newPage({
+      viewport: { width: vp.width, height: vp.height },
+    });
+    page.on("console", (msg) => {
+      if (msg.type() === "error") errors.consoleErrors.push(msg.text());
+    });
+    page.on("pageerror", (err) => errors.pageErrors.push(String(err?.message || err)));
+    // `domcontentloaded`, not `networkidle`: Vite keeps an HMR websocket open, so
+    // networkidle never settles and would burn the whole timeout.
+    const resp = await page.goto(url, { waitUntil: "domcontentloaded", timeout: timeoutMs });
+    const status = resp?.status() ?? 0;
+    await page.waitForTimeout(1000);
+
+    const title = await page.title();
+    const hasCanvas = (await page.locator("canvas").count()) > 0;
+    const bodyText = await page
+      .locator("body")
+      .innerText()
+      .catch(() => "");
+    const horizontalOverflow = await page.evaluate(() => {
+      const el = document.documentElement;
+      return el.scrollWidth > el.clientWidth + 1;
+    });
+    await page.screenshot({ path: vp.screenshot, fullPage: false });
+    await page.close();
+
+    viewports[vp.name] = {
+      width: vp.width,
+      height: vp.height,
+      status,
+      title,
+      hasCanvas,
+      bodyTextLen: normalizeBodyText(bodyText).length,
+      bodyTextHash: normalizedBodyTextHash(bodyText),
+      bodyTextPrefix: bodyTextPrefix(bodyText),
+      horizontalOverflow,
+      consoleErrors: errors.consoleErrors,
+      pageErrors: errors.pageErrors,
+      screenshot: vp.screenshot,
+    };
+  }
+
+  const brandWarnings = computeBrandWarnings({ hasCanvas: viewports.desktop.hasCanvas });
+  // Only a dev server answers /__app-env, so smoking the built output reads as
+  // indeterminate — report a divergence, never the absence of an observation.
+  const authWarnings = authInvariantWarnings(
+    compareAuthInvariant({
+      devAuthEnabled: await probeDevAuthEnabled(url),
+      buildAuthEnabled: buildAuthEnabled(),
+    }),
+  );
+  const verdict = { url, viewports, brandWarnings, authWarnings, verdictFile: outJson };
+  if (baselineRequested) {
+    const { divergesFromBaseline, reasons } = compareAgainstBaseline(verdict);
+    verdict.divergesFromBaseline = divergesFromBaseline;
+    verdict.baselineReasons = reasons;
+  }
+
+  writeFileSync(outJson, JSON.stringify(verdict, null, 2));
+  console.log(JSON.stringify(verdict, null, 2));
+  for (const w of [...brandWarnings, ...authWarnings]) console.error(w);
+  // Set the code rather than aborting the process so the `finally` browser
+  // teardown always runs (agents typically smoke twice per turn; leaking
+  // Chromium accumulates across retries).
+  process.exitCode = exitCodeFor(viewports);
+} catch (err) {
+  const failure = { ok: false, url, error: String(err?.message || err) };
+  try {
+    writeFileSync(outJson, JSON.stringify(failure, null, 2));
+  } catch (writeErr) {
+    failure.verdictWriteError = String(writeErr?.message || writeErr);
+  }
+  console.error(JSON.stringify(failure, null, 2));
+  process.exitCode = 1;
+} finally {
+  await browser?.close();
+}

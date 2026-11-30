@@ -1,1 +1,81 @@
-ZXhwb3J0IGRlY2xhcmUgY29uc3QgREVGQVVMVF9BUFBfTkFNRTogc3RyaW5nOwpleHBvcnQgZGVjbGFyZSBjb25zdCBPR19TRVJWSUNFX1VSTF9ERUZBVUxUOiBzdHJpbmc7CmV4cG9ydCBkZWNsYXJlIGNvbnN0IE9HX1NJVEVfUkVMX1BBVEg6IHN0cmluZzsKZXhwb3J0IGRlY2xhcmUgZnVuY3Rpb24gZXNjYXBlSHRtbCh2YWx1ZTogdW5rbm93bik6IHN0cmluZzsKZXhwb3J0IGRlY2xhcmUgZnVuY3Rpb24gYXBwTmFtZUZyb21Ib3N0KGhvc3RIZWFkZXI6IHN0cmluZyB8IG51bGwgfCB1bmRlZmluZWQpOiBzdHJpbmc7CmV4cG9ydCBkZWNsYXJlIGZ1bmN0aW9uIHB1YmxpY0FwcEhvc3QoaG9zdEhlYWRlcjogc3RyaW5nIHwgbnVsbCB8IHVuZGVmaW5lZCk6IHN0cmluZzsKZXhwb3J0IGRlY2xhcmUgZnVuY3Rpb24gcmVzb2x2ZVB1YmxpY0hvc3QoaG9zdEhlYWRlcjogc3RyaW5nIHwgbnVsbCB8IHVuZGVmaW5lZCk6IHN0cmluZzsKZXhwb3J0IGRlY2xhcmUgZnVuY3Rpb24gaXNJbnN0YWxsUXVlcnkodXJsOiBzdHJpbmcgfCBudWxsIHwgdW5kZWZpbmVkKTogYm9vbGVhbjsKZXhwb3J0IGRlY2xhcmUgZnVuY3Rpb24gaXNEb2N1bWVudFBhdGgocGF0aG5hbWU6IHN0cmluZyB8IG51bGwgfCB1bmRlZmluZWQpOiBib29sZWFuOwpleHBvcnQgZGVjbGFyZSBmdW5jdGlvbiBhY2NlcHRzSHRtbChhY2NlcHQ6IHN0cmluZyB8IG51bGwgfCB1bmRlZmluZWQpOiBib29sZWFuOwpleHBvcnQgZGVjbGFyZSBmdW5jdGlvbiBzdHJpcEluc3RhbGxQYXJhbXModXJsOiBzdHJpbmcgfCBudWxsIHwgdW5kZWZpbmVkKTogc3RyaW5nOwpleHBvcnQgZGVjbGFyZSBmdW5jdGlvbiByZW5kZXJJbnN0YWxsUGFnZUh0bWwoCiAgdGVtcGxhdGU6IHN0cmluZywKICBjb250ZXh0PzogeyBob3N0Pzogc3RyaW5nIHwgbnVsbDsgdXJsPzogc3RyaW5nIHwgbnVsbCB9LAopOiBzdHJpbmc7CmV4cG9ydCBkZWNsYXJlIGZ1bmN0aW9uIHJlbmRlcldlYk1hbmlmZXN0KGhvc3RIZWFkZXI6IHN0cmluZyB8IG51bGwgfCB1bmRlZmluZWQpOiBzdHJpbmc7CmV4cG9ydCBkZWNsYXJlIGZ1bmN0aW9uIGdyb2tQd2FIZWFkVGFncyhhcHBOYW1lPzogc3RyaW5nKTogQXJyYXk8W3N0cmluZywgc3RyaW5nXT47CmV4cG9ydCBkZWNsYXJlIGNvbnN0IEdST0tfRVhURU5TSU9OU19TQ1JJUFRfU1JDOiBzdHJpbmc7CmV4cG9ydCBkZWNsYXJlIGZ1bmN0aW9uIHJlYWRHcm9rUHJvamVjdElkKCk6IHN0cmluZzsKZXhwb3J0IGRlY2xhcmUgZnVuY3Rpb24gcmVhZEdyb2tFeHRlbnNpb25zRW5hYmxlZCgpOiBib29sZWFuOwpleHBvcnQgZGVjbGFyZSBmdW5jdGlvbiByZWFkWENyZWF0b3IoKTogc3RyaW5nOwpleHBvcnQgZGVjbGFyZSBmdW5jdGlvbiByZWFkWENyZWF0b3JJZCgpOiBzdHJpbmc7CmV4cG9ydCBkZWNsYXJlIGZ1bmN0aW9uIGdyb2tYQ3JlYXRvckhlYWRUYWdzKGNyZWF0b3I/OiBzdHJpbmcsIGNyZWF0b3JJZD86IHN0cmluZyk6IHN0cmluZ1tdOwpleHBvcnQgZGVjbGFyZSBmdW5jdGlvbiBncm9rRXh0ZW5zaW9uc0hlYWRUYWdzKHByb2plY3RJZD86IHN0cmluZyk6IHN0cmluZ1tdOwoKZXhwb3J0IHR5cGUgT2dTaXRlID0gewogIHRpdGxlPzogc3RyaW5nOwogIGRlc2NyaXB0aW9uPzogc3RyaW5nOwogIHR5cGU/OiBzdHJpbmc7CiAgY2FyZD86IHN0cmluZzsKICBpbWFnZT86IHN0cmluZzsKICBiYW5uZXI/OiBzdHJpbmc7CiAgY29sb3I/OiBzdHJpbmc7Cn07CgpleHBvcnQgdHlwZSBHcm9rSGVhZENvbnRleHQgPSB7CiAgYXBwTmFtZT86IHN0cmluZzsKICBwcm9qZWN0SWQ/OiBzdHJpbmc7CiAgY3JlYXRvcj86IHN0cmluZzsKICBjcmVhdG9ySWQ/OiBzdHJpbmc7CiAgaG9zdD86IHN0cmluZyB8IG51bGw7CiAgY3dkPzogc3RyaW5nOwogIHNpdGU/OiBPZ1NpdGU7Cn07CgpleHBvcnQgZGVjbGFyZSBmdW5jdGlvbiByZWFkT2dTaXRlKGN3ZD86IHN0cmluZyk6IE9nU2l0ZTsKZXhwb3J0IGRlY2xhcmUgZnVuY3Rpb24gb2dDYXJkUHVibGljUGF0aChjd2Q/OiBzdHJpbmcpOiBzdHJpbmc7CmV4cG9ydCBkZWNsYXJlIGZ1bmN0aW9uIHNuYXBzaG90T2dJZGVudGl0eShjd2Q/OiBzdHJpbmcpOiB7IHNpdGU6IE9nU2l0ZSB9OwpleHBvcnQgZGVjbGFyZSBmdW5jdGlvbiBjdXN0b21PZ0Fzc2V0UGF0aChjd2Q/OiBzdHJpbmcpOiBzdHJpbmc7CmV4cG9ydCBkZWNsYXJlIGZ1bmN0aW9uIHJlc29sdmVPZ0NhcmRBc3NldChzaXRlPzogT2dTaXRlLCBjd2Q/OiBzdHJpbmcpOiBzdHJpbmc7CmV4cG9ydCBkZWNsYXJlIGZ1bmN0aW9uIG9nU2VydmljZVVybCgpOiBzdHJpbmc7CmV4cG9ydCBkZWNsYXJlIGZ1bmN0aW9uIHRpdGxlRnJvbURvY3VtZW50KGh0bWw6IHN0cmluZyk6IHN0cmluZzsKZXhwb3J0IGRlY2xhcmUgZnVuY3Rpb24gcmVzb2x2ZU9nVGl0bGUoCiAgc2l0ZT86IE9nU2l0ZSwKICBhcHBOYW1lPzogc3RyaW5nLAogIGhvc3Q/OiBzdHJpbmcsCiAgZG9jdW1lbnRUaXRsZT86IHN0cmluZywKKTogc3RyaW5nOwpleHBvcnQgZGVjbGFyZSBmdW5jdGlvbiBzaXRlSGFzQ3VzdG9tQ2FyZChzaXRlPzogT2dTaXRlKTogYm9vbGVhbjsKZXhwb3J0IGRlY2xhcmUgZnVuY3Rpb24gZ3Jva09nSGVhZFRhZ3MoY3R4PzogewogIGhvc3Q/OiBzdHJpbmc7CiAgYXBwTmFtZT86IHN0cmluZzsKICBzaXRlPzogT2dTaXRlOwogIGRvY3VtZW50VGl0bGU/OiBzdHJpbmc7CiAgY3dkPzogc3RyaW5nOwp9KTogc3RyaW5nW107CmV4cG9ydCBkZWNsYXJlIGZ1bmN0aW9uIHN0cmlwU2hhcmVNZXRhVGFncyhodG1sOiBzdHJpbmcpOiBzdHJpbmc7CmV4cG9ydCBkZWNsYXJlIGZ1bmN0aW9uIG5vcm1hbGl6ZUhlYWRDb250ZXh0KGN0eD86IEdyb2tIZWFkQ29udGV4dCk6IHsKICBhcHBOYW1lOiBzdHJpbmc7CiAgcHJvamVjdElkOiBzdHJpbmc7CiAgY3JlYXRvcjogc3RyaW5nOwogIGNyZWF0b3JJZDogc3RyaW5nOwogIGhvc3Q6IHN0cmluZzsKICBjd2Q6IHN0cmluZzsKICBzaXRlOiBPZ1NpdGU7Cn07CmV4cG9ydCBkZWNsYXJlIGZ1bmN0aW9uIGluamVjdEdyb2tQd2FIZWFkKGh0bWw6IHN0cmluZywgY3R4PzogR3Jva0hlYWRDb250ZXh0KTogc3RyaW5nOwpleHBvcnQgZGVjbGFyZSBmdW5jdGlvbiBjcmVhdGVIZWFkSW5qZWN0b3IoY3R4PzogR3Jva0hlYWRDb250ZXh0KTogewogIHB1c2goY2h1bms6IFVpbnQ4QXJyYXkgfCBzdHJpbmcpOiBVaW50OEFycmF5W107CiAgZmx1c2goKTogVWludDhBcnJheVtdOwp9Owo=
+export declare const DEFAULT_APP_NAME: string;
+export declare const OG_SERVICE_URL_DEFAULT: string;
+export declare const OG_SITE_REL_PATH: string;
+export declare function escapeHtml(value: unknown): string;
+export declare function appNameFromHost(hostHeader: string | null | undefined): string;
+export declare function publicAppHost(hostHeader: string | null | undefined): string;
+export declare function resolvePublicHost(hostHeader: string | null | undefined): string;
+export declare function isInstallQuery(url: string | null | undefined): boolean;
+export declare function isDocumentPath(pathname: string | null | undefined): boolean;
+export declare function acceptsHtml(accept: string | null | undefined): boolean;
+export declare function stripInstallParams(url: string | null | undefined): string;
+export declare function renderInstallPageHtml(
+  template: string,
+  context?: { host?: string | null; url?: string | null },
+): string;
+export declare function renderWebManifest(hostHeader: string | null | undefined): string;
+export declare function grokPwaHeadTags(appName?: string): Array<[string, string]>;
+export declare const GROK_EXTENSIONS_SCRIPT_SRC: string;
+export declare function readGrokProjectId(): string;
+export declare function readGrokExtensionsEnabled(): boolean;
+export declare function readXCreator(): string;
+export declare function readXCreatorId(): string;
+export declare function grokXCreatorHeadTags(creator?: string, creatorId?: string): string[];
+export declare function grokExtensionsHeadTags(projectId?: string): string[];
+
+export type OgSite = {
+  title?: string;
+  description?: string;
+  type?: string;
+  card?: string;
+  image?: string;
+  banner?: string;
+  color?: string;
+};
+
+export type GrokHeadContext = {
+  appName?: string;
+  projectId?: string;
+  creator?: string;
+  creatorId?: string;
+  host?: string | null;
+  cwd?: string;
+  site?: OgSite;
+};
+
+export declare function readOgSite(cwd?: string): OgSite;
+export declare function ogCardPublicPath(cwd?: string): string;
+export declare function snapshotOgIdentity(cwd?: string): { site: OgSite };
+export declare function customOgAssetPath(cwd?: string): string;
+export declare function resolveOgCardAsset(site?: OgSite, cwd?: string): string;
+export declare function ogServiceUrl(): string;
+export declare function titleFromDocument(html: string): string;
+export declare function resolveOgTitle(
+  site?: OgSite,
+  appName?: string,
+  host?: string,
+  documentTitle?: string,
+): string;
+export declare function siteHasCustomCard(site?: OgSite): boolean;
+export declare function grokOgHeadTags(ctx?: {
+  host?: string;
+  appName?: string;
+  site?: OgSite;
+  documentTitle?: string;
+  cwd?: string;
+}): string[];
+export declare function stripShareMetaTags(html: string): string;
+export declare function normalizeHeadContext(ctx?: GrokHeadContext): {
+  appName: string;
+  projectId: string;
+  creator: string;
+  creatorId: string;
+  host: string;
+  cwd: string;
+  site: OgSite;
+};
+export declare function injectGrokPwaHead(html: string, ctx?: GrokHeadContext): string;
+export declare function createHeadInjector(ctx?: GrokHeadContext): {
+  push(chunk: Uint8Array | string): Uint8Array[];
+  flush(): Uint8Array[];
+};

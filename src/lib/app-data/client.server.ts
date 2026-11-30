@@ -1,1 +1,427 @@
-aW1wb3J0IHsgY3JlYXRlSGFzaCB9IGZyb20gIm5vZGU6Y3J5cHRvIjsKaW1wb3J0IHsgZ2V0UmVxdWVzdCB9IGZyb20gIkB0YW5zdGFjay9yZWFjdC1zdGFydC9zZXJ2ZXIiOwppbXBvcnQgewogIGFzc2VydFNhbWVTaXRlUmVxdWVzdCwKICBDcm9zc1NpdGVSZXF1ZXN0RXJyb3IsCn0gZnJvbSAiLi4vYXV0aC9pc29sYXRpb24uc2VydmVyLnRzIjsKaW1wb3J0IHsgZW52LCBpc1dvcmtzcGFjZVByZXZpZXcgfSBmcm9tICIuLi9lbnYuc2VydmVyLnRzIjsKaW1wb3J0IHsgYXNzZXJ0QXBwRGF0YVNlcnZlck9ubHkgfSBmcm9tICIuL3NlcnZlci1vbmx5LnRzIjsKaW1wb3J0IHsKICBDT05ORUNUT1JfVE9LRU5fSEVBREVSLAogIENPTk5FQ1RPUl9UT0tFTl9QRU5ESU5HX0NPREUsCiAgQ29ubmVjdG9yVHlwZSwKICB0eXBlIENhbGxUb29sT3B0aW9ucywKICB0eXBlIENhbGxUb29sUmVzdWx0LAogIHR5cGUgVG9vbEFyZ3MsCn0gZnJvbSAiLi90eXBlcy50cyI7Cgphc3NlcnRBcHBEYXRhU2VydmVyT25seSgiYXBwLWRhdGEvY2xpZW50LnNlcnZlciIpOwoKZXhwb3J0IGNvbnN0IENPTk5FQ1RPUlNfSE9TVF9TVEFHSU5HID0gImNvbm5lY3RvcnMuYXBwLWJ1aWxkZXItdGVzdGluZy5jb20iOwpleHBvcnQgY29uc3QgQ09OTkVDVE9SU19IT1NUX1BST0QgPSAiY29ubmVjdG9ycy5ncm9rLm1lIjsKCmZ1bmN0aW9uIGlzTG9vcGJhY2tIb3N0KGhvc3Q6IHN0cmluZyk6IGJvb2xlYW4gewogIHJldHVybiBob3N0ID09PSAibG9jYWxob3N0IiB8fCBob3N0ID09PSAiMTI3LjAuMC4xIiB8fCBob3N0ID09PSAiWzo6MV0iOwp9Cgp0eXBlIEluYm91bmRDb250ZXh0ID0gewogIHRva2VuOiBzdHJpbmcgfCBudWxsOwogIHB1YmxpY0hvc3Q6IHN0cmluZyB8IG51bGw7CiAgY29ubmVjdG9yc0Jhc2U6IHN0cmluZyB8IG51bGw7Cn07CgpmdW5jdGlvbiBjb25uZWN0b3JzQmFzZUZvcihwdWJsaWNIb3N0OiBzdHJpbmcgfCBudWxsKTogc3RyaW5nIHwgbnVsbCB7CiAgY29uc3QgZXhwbGljaXQgPSBlbnYoIkdST0tfQ09OTkVDVE9SU19VUkwiKTsKICBpZiAoZXhwbGljaXQpIHJldHVybiBleHBsaWNpdC5yZXBsYWNlKC9cLyskLywgIiIpOwoKICBjb25zdCBob3N0ID0gcHVibGljSG9zdD8udG9Mb3dlckNhc2UoKTsKICBpZiAoIWhvc3QgfHwgaXNMb29wYmFja0hvc3QoaG9zdCkpIHJldHVybiBudWxsOwogIGlmICgKICAgIGhvc3QgPT09ICJhcHAtYnVpbGRlci10ZXN0aW5nLmNvbSIgfHwKICAgIGhvc3QuZW5kc1dpdGgoIi5hcHAtYnVpbGRlci10ZXN0aW5nLmNvbSIpCiAgKSB7CiAgICByZXR1cm4gYGh0dHBzOi8vJHtDT05ORUNUT1JTX0hPU1RfU1RBR0lOR31gOwogIH0KICBpZiAoaG9zdCA9PT0gImdyb2subWUiIHx8IGhvc3QuZW5kc1dpdGgoIi5ncm9rLm1lIikpIHsKICAgIHJldHVybiBgaHR0cHM6Ly8ke0NPTk5FQ1RPUlNfSE9TVF9QUk9EfWA7CiAgfQogIHJldHVybiBudWxsOwp9CgpmdW5jdGlvbiB0cnlHZXRSZXF1ZXN0KCk6IFJlcXVlc3QgfCBudWxsIHsKICB0cnkgewogICAgcmV0dXJuIGdldFJlcXVlc3QoKSA/PyBudWxsOwogIH0gY2F0Y2ggewogICAgcmV0dXJuIG51bGw7CiAgfQp9CgpmdW5jdGlvbiBpbmJvdW5kQ29udGV4dCgpOiBJbmJvdW5kQ29udGV4dCB7CiAgY29uc3QgcmVxID0gdHJ5R2V0UmVxdWVzdCgpOwogIGNvbnN0IHhmID0gcmVxPy5oZWFkZXJzLmdldCgieC1mb3J3YXJkZWQtaG9zdCIpPy5zcGxpdCgiLCIpWzBdPy50cmltKCk7CiAgY29uc3QgcHVibGljSG9zdCA9CiAgICAoeGYgfHwgcmVxPy5oZWFkZXJzLmdldCgiaG9zdCIpIHx8ICIiKS5zcGxpdCgiOiIpWzBdPy50cmltKCkgfHwgbnVsbDsKICBjb25zdCBoZWFkZXJUb2tlbiA9IHJlcT8uaGVhZGVycy5nZXQoQ09OTkVDVE9SX1RPS0VOX0hFQURFUik/LnRyaW0oKSB8fCBudWxsOwogIGNvbnN0IGVudlRva2VuID0KICAgIHByb2Nlc3MuZW52Lk5PREVfRU5WID09PSAicHJvZHVjdGlvbiIKICAgICAgPyBudWxsCiAgICAgIDogKGVudigiR1JPS19DT05ORUNUT1JfQUNDRVNTX1RPS0VOIikgPz8gbnVsbCk7CiAgcmV0dXJuIHsKICAgIHRva2VuOiBoZWFkZXJUb2tlbiA/PyBlbnZUb2tlbiwKICAgIHB1YmxpY0hvc3QsCiAgICBjb25uZWN0b3JzQmFzZTogY29ubmVjdG9yc0Jhc2VGb3IocHVibGljSG9zdCksCiAgfTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHJlc29sdmVHYXRlQXBwRGF0YUJhc2UoKTogc3RyaW5nIHwgbnVsbCB7CiAgcmV0dXJuIGluYm91bmRDb250ZXh0KCkuY29ubmVjdG9yc0Jhc2U7Cn0KCmV4cG9ydCBmdW5jdGlvbiBnZXRDb25uZWN0b3JBY2Nlc3NUb2tlbigpOiBzdHJpbmcgfCBudWxsIHsKICByZXR1cm4gaW5ib3VuZENvbnRleHQoKS50b2tlbjsKfQoKZXhwb3J0IHsgaXNXb3Jrc3BhY2VQcmV2aWV3IH0gZnJvbSAiLi4vZW52LnNlcnZlci50cyI7CgovLyBEaWdlc3Qgb2YgdGhlIGxhc3QgcHJldmlldyB0b2tlbiB0aGUgZ2F0ZSBhbnN3ZXJlZCA0MDEgZm9yLiBUaGUgcmVhZGluZXNzCi8vIHByb2JlIHJlcG9ydHMgIm5vdCByZWFkeSIgd2hpbGUgdGhhdCBleGFjdCB0b2tlbiBpcyBzdGlsbCB0aGUgb25lIG9uIHRoZQovLyByZXF1ZXN0LCBzbyB0aGUgY2xpZW50IHdhaXRzIGZvciB0aGUgcHJldmlldyBwYW5lbCB0byBwdXNoIGEgZnJlc2ggdG9rZW4KLy8gaW5zdGVhZCBvZiByZS1jYWxsaW5nIHRoZSBnYXRlIHdpdGggYSB0b2tlbiBhbHJlYWR5IGtub3duIHRvIGJlIHJlamVjdGVkLgpsZXQgcmVqZWN0ZWRUb2tlbkRpZ2VzdDogc3RyaW5nIHwgbnVsbCA9IG51bGw7CgpmdW5jdGlvbiB0b2tlbkRpZ2VzdCh0b2tlbjogc3RyaW5nKTogc3RyaW5nIHsKICByZXR1cm4gY3JlYXRlSGFzaCgic2hhMjU2IikudXBkYXRlKHRva2VuKS5kaWdlc3QoImJhc2U2NHVybCIpOwp9CgpmdW5jdGlvbiBub3RlVG9rZW5SZWplY3RlZCh0b2tlbjogc3RyaW5nKTogdm9pZCB7CiAgcmVqZWN0ZWRUb2tlbkRpZ2VzdCA9IHRva2VuRGlnZXN0KHRva2VuKTsKfQoKZnVuY3Rpb24gbm90ZVRva2VuQWNjZXB0ZWQodG9rZW46IHN0cmluZyk6IHZvaWQgewogIGlmIChyZWplY3RlZFRva2VuRGlnZXN0ID09PSB0b2tlbkRpZ2VzdCh0b2tlbikpIHJlamVjdGVkVG9rZW5EaWdlc3QgPSBudWxsOwp9CgovKioKICogVHJ1ZSB3aGVuIHRoZSBpbmJvdW5kIHJlcXVlc3QgY2FycmllcyBhIGNvbm5lY3RvciB0b2tlbiB0aGUgZ2F0ZSBoYXMgbm90CiAqIHJlamVjdGVkLiBUaGlzIGlzIHdoYXQgdGhlIHByZXZpZXcgcmVhZGluZXNzIHByb2JlIHJlcG9ydHM7IGl0IG5ldmVyIGNhbGxzCiAqIHRoZSBnYXRlLgogKi8KZXhwb3J0IGZ1bmN0aW9uIGlzQ29ubmVjdG9yVG9rZW5SZWFkeSgpOiBib29sZWFuIHsKICBjb25zdCB0b2tlbiA9IGluYm91bmRDb250ZXh0KCkudG9rZW47CiAgcmV0dXJuIHRva2VuICE9PSBudWxsICYmIHRva2VuRGlnZXN0KHRva2VuKSAhPT0gcmVqZWN0ZWRUb2tlbkRpZ2VzdDsKfQoKdHlwZSBHYXRlSnNvbiA9IHsKICBvaz86IGJvb2xlYW47CiAgZGF0YT86IHVua25vd247CiAgZXJyb3JNZXNzYWdlPzogc3RyaW5nOwogIGxvZ2luVXJsPzogc3RyaW5nOwp9OwoKYXN5bmMgZnVuY3Rpb24gZ2F0ZVBvc3QoCiAgY3R4OiBJbmJvdW5kQ29udGV4dCwKICBib2R5OiBSZWNvcmQ8c3RyaW5nLCB1bmtub3duPiwKICB0b2tlbjogc3RyaW5nLAopOiBQcm9taXNlPHsgc3RhdHVzOiBudW1iZXI7IGpzb246IEdhdGVKc29uIH0+IHsKICBjb25zdCBiYXNlID0gY3R4LmNvbm5lY3RvcnNCYXNlOwogIGlmICghYmFzZSkgewogICAgdGhyb3cgbmV3IEVycm9yKAogICAgICAiY2Fubm90IHJlc29sdmUgZ2F0ZSBob3N0IChtaXNzaW5nIHgtZm9yd2FyZGVkLWhvc3QvaG9zdCBvbiB0aGUgc2VydmVyIHJlcXVlc3QpOyAiICsKICAgICAgICAib3BlbiB0aGUgYXBwIHRocm91Z2ggdGhlIGdhdGVkIHB1YmxpYyBVUkwgc28gdGhlIGdhdGUgY2FuIHByb3h5IGFuZCBpbmplY3QgY3JlZGVudGlhbHMiLAogICAgKTsKICB9CgogIGlmICghL15odHRwcz86XC9cLy9pLnRlc3QoYmFzZSkpIHsKICAgIHRocm93IG5ldyBFcnJvcigKICAgICAgYGdhdGUgYmFzZSBtdXN0IGJlIGFic29sdXRlIGh0dHAocykgVVJMIChnb3QgJHtiYXNlfSk7IHJlZnVzaW5nIHJlbGF0aXZlIGZldGNoYCwKICAgICk7CiAgfQoKICBjb25zdCBoZWFkZXJzOiBSZWNvcmQ8c3RyaW5nLCBzdHJpbmc+ID0gewogICAgImNvbnRlbnQtdHlwZSI6ICJhcHBsaWNhdGlvbi9qc29uIiwKICAgIGFjY2VwdDogImFwcGxpY2F0aW9uL2pzb24iLAogICAgYXV0aG9yaXphdGlvbjogYEJlYXJlciAke3Rva2VufWAsCiAgfTsKICBpZiAoY3R4LnB1YmxpY0hvc3QpIHsKICAgIGhlYWRlcnNbIngtZm9yd2FyZGVkLWhvc3QiXSA9IGN0eC5wdWJsaWNIb3N0OwogIH0KCiAgY29uc3QgcmVzID0gYXdhaXQgZmV0Y2goYCR7YmFzZX0vY2FsbC10b29sYCwgewogICAgbWV0aG9kOiAiUE9TVCIsCiAgICBoZWFkZXJzLAogICAgYm9keTogSlNPTi5zdHJpbmdpZnkoYm9keSksCiAgICByZWRpcmVjdDogIm1hbnVhbCIsCiAgfSk7CgogIGxldCBqc29uOiBHYXRlSnNvbiA9IHt9OwogIGNvbnN0IHRleHQgPSBhd2FpdCByZXMudGV4dCgpOwogIGlmICh0ZXh0KSB7CiAgICB0cnkgewogICAgICBqc29uID0gSlNPTi5wYXJzZSh0ZXh0KSBhcyBHYXRlSnNvbjsKICAgIH0gY2F0Y2ggewogICAgICBqc29uID0gewogICAgICAgIG9rOiBmYWxzZSwKICAgICAgICBlcnJvck1lc3NhZ2U6IGBnYXRlIG5vbi1KU09OIHJlc3BvbnNlIChIVFRQICR7cmVzLnN0YXR1c30pOiAke3RleHQuc2xpY2UoMCwgMjAwKX1gLAogICAgICB9OwogICAgfQogIH0KCiAgcmV0dXJuIHsgc3RhdHVzOiByZXMuc3RhdHVzLCBqc29uIH07Cn0KCmZ1bmN0aW9uIGdhdGVTaWduaW5VcmwoY3R4OiBJbmJvdW5kQ29udGV4dCk6IHN0cmluZyB8IHVuZGVmaW5lZCB7CiAgY29uc3QgYmFzZSA9IGN0eC5jb25uZWN0b3JzQmFzZTsKICBpZiAoIWJhc2UpIHJldHVybiB1bmRlZmluZWQ7CiAgdHJ5IHsKICAgIGNvbnN0IGNvbm5lY3RvcnNIb3N0ID0gbmV3IFVSTChiYXNlKS5ob3N0LnRvTG93ZXJDYXNlKCk7CiAgICBjb25zdCBnYXRlSG9zdCA9IGNvbm5lY3RvcnNIb3N0LnJlcGxhY2UoL15jb25uZWN0b3JzXC4vLCAiZ2F0ZS4iKTsKICAgIGlmIChnYXRlSG9zdCA9PT0gY29ubmVjdG9yc0hvc3QpIHJldHVybiB1bmRlZmluZWQ7CiAgICBjb25zdCBwdWJsaWNIb3N0ID0gY3R4LnB1YmxpY0hvc3Q/LnRvTG93ZXJDYXNlKCk7CiAgICBjb25zdCBnYXRlZCA9CiAgICAgIHB1YmxpY0hvc3QgJiYgIWlzTG9vcGJhY2tIb3N0KHB1YmxpY0hvc3QpCiAgICAgICAgPyBgaHR0cHM6Ly8ke3B1YmxpY0hvc3R9YAogICAgICAgIDogdW5kZWZpbmVkOwogICAgY29uc3Qgc2lnbmluID0gYGh0dHBzOi8vJHtnYXRlSG9zdH0vX19nYXRlL3NpZ25pbmA7CiAgICByZXR1cm4gZ2F0ZWQKICAgICAgPyBgJHtzaWduaW59P3JldHVybl90bz0ke2VuY29kZVVSSUNvbXBvbmVudChnYXRlZCl9YAogICAgICA6IHNpZ25pbjsKICB9IGNhdGNoIHsKICAgIHJldHVybiB1bmRlZmluZWQ7CiAgfQp9Cgpjb25zdCBQRU5ESU5HX1RPS0VOX01JU1NJTkcgPQogICJ0aGUgcHJldmlldyBoYXMgbm90IHJlY2VpdmVkIHRoZSBjb25uZWN0b3IgdG9rZW4geWV0OyBpdCBhcnJpdmVzIG9uY2UgIiArCiAgInRoZSBjb25uZWN0b3IgZ3JhbnQgaXMgYXBwcm92ZWQiOwpjb25zdCBQRU5ESU5HX1RPS0VOX1JFSkVDVEVEID0KICAidGhlIGdhdGUgcmVqZWN0ZWQgdGhlIGN1cnJlbnQgcHJldmlldyB0b2tlbjsgdGhlIHByZXZpZXcgcGFuZWwgcHVzaGVzIGEgIiArCiAgImZyZXNoIG9uZSBvbiBpdHMgb3duIHNjaGVkdWxlIjsKCmZ1bmN0aW9uIHBlbmRpbmdUb2tlblJlc3VsdChyZWFzb246IHN0cmluZyk6IENhbGxUb29sUmVzdWx0IHsKICByZXR1cm4gewogICAgb2s6IGZhbHNlLAogICAgZGF0YTogbnVsbCwKICAgIHBlbmRpbmc6IHRydWUsCiAgICBlcnJvck1lc3NhZ2U6IGAke0NPTk5FQ1RPUl9UT0tFTl9QRU5ESU5HX0NPREV9OiAke3JlYXNvbn1gLAogIH07Cn0KCi8vIERlcGxveWVkIGFwcHMgb25seSByZWFjaCBoZXJlIHdoZW4gdGhlIHJlcXVlc3QgYnlwYXNzZWQgdGhlIGdhdGUgKHRoZSBnYXRlCi8vIGluamVjdHMgdGhlIHRva2VuIG9uIGV2ZXJ5IHByb3hpZWQgcmVxdWVzdCksIHNvIGEgc2lnbi1pbiByZWRpcmVjdCBjYW5ub3QKLy8gZml4IGl0OiBubyBsb2dpblJlcXVpcmVkIC8gbG9naW5VcmwuCmZ1bmN0aW9uIG1pc3NpbmdBdXRoUmVzdWx0KCk6IENhbGxUb29sUmVzdWx0IHsKICBpZiAoaXNXb3Jrc3BhY2VQcmV2aWV3KCkpIHJldHVybiBwZW5kaW5nVG9rZW5SZXN1bHQoUEVORElOR19UT0tFTl9NSVNTSU5HKTsKICByZXR1cm4gewogICAgb2s6IGZhbHNlLAogICAgZGF0YTogbnVsbCwKICAgIGVycm9yTWVzc2FnZToKICAgICAgIm1pc3NpbmdfY29ubmVjdG9yX3Rva2VuOiBvcGVuIHRoaXMgYXBwIHRocm91Z2ggdGhlIGVkZ2UgZ2F0ZSAiICsKICAgICAgIih0aGUgc2VydmVyIG11c3QgcmVjZWl2ZSB4LWNvbm5lY3Rvci1hY2Nlc3MtdG9rZW4gb24gdGhlIGluYm91bmQgcmVxdWVzdCkiLAogIH07Cn0KCmZ1bmN0aW9uIHVuYXV0aG9yaXplZFJlc3VsdCgKICBjdHg6IEluYm91bmRDb250ZXh0LAogIGpzb246IEdhdGVKc29uLAogIHRva2VuOiBzdHJpbmcsCik6IENhbGxUb29sUmVzdWx0IHsKICBpZiAoaXNXb3Jrc3BhY2VQcmV2aWV3KCkpIHsKICAgIG5vdGVUb2tlblJlamVjdGVkKHRva2VuKTsKICAgIHJldHVybiBwZW5kaW5nVG9rZW5SZXN1bHQoUEVORElOR19UT0tFTl9SRUpFQ1RFRCk7CiAgfQogIGNvbnN0IGxvZ2luVXJsID0KICAgIGdhdGVTaWduaW5VcmwoY3R4KSA/PwogICAgKHR5cGVvZiBqc29uLmxvZ2luVXJsID09PSAic3RyaW5nIiAmJiBqc29uLmxvZ2luVXJsCiAgICAgID8ganNvbi5sb2dpblVybAogICAgICA6IHVuZGVmaW5lZCk7CiAgcmV0dXJuIHsKICAgIG9rOiBmYWxzZSwKICAgIGRhdGE6IG51bGwsCiAgICBsb2dpblJlcXVpcmVkOiB0cnVlLAogICAgZXJyb3JNZXNzYWdlOiBqc29uLmVycm9yTWVzc2FnZSA/PyAibG9naW4gcmVxdWlyZWQiLAogICAgLi4uKGxvZ2luVXJsID8geyBsb2dpblVybCB9IDoge30pLAogIH07Cn0KCmZ1bmN0aW9uIGNyb3NzU2l0ZUJsb2NrZWRSZXN1bHQoKTogQ2FsbFRvb2xSZXN1bHQgfCBudWxsIHsKICB0cnkgewogICAgYXNzZXJ0U2FtZVNpdGVSZXF1ZXN0KCk7CiAgICByZXR1cm4gbnVsbDsKICB9IGNhdGNoIChlKSB7CiAgICBpZiAoZSBpbnN0YW5jZW9mIENyb3NzU2l0ZVJlcXVlc3RFcnJvcikgewogICAgICByZXR1cm4geyBvazogZmFsc2UsIGRhdGE6IG51bGwsIGVycm9yTWVzc2FnZTogZS5tZXNzYWdlIH07CiAgICB9CiAgICByZXR1cm4gbnVsbDsKICB9Cn0KCmNvbnN0IEZBSUxVUkVfTUVNT19UVExfTVMgPSA1XzAwMDsKY29uc3QgZmFpbHVyZU1lbW8gPSBuZXcgTWFwPHN0cmluZywgeyBhdDogbnVtYmVyOyByZXN1bHQ6IENhbGxUb29sUmVzdWx0IH0+KCk7CgpmdW5jdGlvbiB0b2tlbklkZW50aXR5S2V5KHRva2VuOiBzdHJpbmcpOiBzdHJpbmcgewogIGNvbnN0IHBheWxvYWQgPSB0b2tlbi5zcGxpdCgiLiIpWzFdOwogIGlmIChwYXlsb2FkKSB7CiAgICB0cnkgewogICAgICBjb25zdCBjbGFpbXM6IHVua25vd24gPSBKU09OLnBhcnNlKAogICAgICAgIEJ1ZmZlci5mcm9tKHBheWxvYWQsICJiYXNlNjR1cmwiKS50b1N0cmluZygidXRmOCIpLAogICAgICApOwogICAgICBpZiAoY2xhaW1zICYmIHR5cGVvZiBjbGFpbXMgPT09ICJvYmplY3QiICYmICFBcnJheS5pc0FycmF5KGNsYWltcykpIHsKICAgICAgICBjb25zdCB7IHN1YiwgdGVhbV9pZDogdGVhbUlkIH0gPSBjbGFpbXMgYXMgewogICAgICAgICAgc3ViPzogdW5rbm93bjsKICAgICAgICAgIHRlYW1faWQ/OiB1bmtub3duOwogICAgICAgIH07CiAgICAgICAgaWYgKHR5cGVvZiBzdWIgPT09ICJzdHJpbmciICYmIHN1YikgewogICAgICAgICAgcmV0dXJuIGNyZWF0ZUhhc2goInNoYTI1NiIpCiAgICAgICAgICAgIC51cGRhdGUoCiAgICAgICAgICAgICAgSlNPTi5zdHJpbmdpZnkoW3N1YiwgdHlwZW9mIHRlYW1JZCA9PT0gInN0cmluZyIgPyB0ZWFtSWQgOiBudWxsXSksCiAgICAgICAgICAgICkKICAgICAgICAgICAgLmRpZ2VzdCgiYmFzZTY0dXJsIik7CiAgICAgICAgfQogICAgICB9CiAgICB9IGNhdGNoIHt9CiAgfQogIHJldHVybiBjcmVhdGVIYXNoKCJzaGEyNTYiKS51cGRhdGUodG9rZW4pLmRpZ2VzdCgiYmFzZTY0dXJsIik7Cn0KCmZ1bmN0aW9uIG1lbW9pemVkRmFpbHVyZShrZXk6IHN0cmluZyB8IG51bGwpOiBDYWxsVG9vbFJlc3VsdCB8IG51bGwgewogIGlmICgha2V5KSByZXR1cm4gbnVsbDsKICBjb25zdCBoaXQgPSBmYWlsdXJlTWVtby5nZXQoa2V5KTsKICBpZiAoIWhpdCkgcmV0dXJuIG51bGw7CiAgaWYgKERhdGUubm93KCkgLSBoaXQuYXQgPiBGQUlMVVJFX01FTU9fVFRMX01TKSB7CiAgICBmYWlsdXJlTWVtby5kZWxldGUoa2V5KTsKICAgIHJldHVybiBudWxsOwogIH0KICByZXR1cm4gaGl0LnJlc3VsdDsKfQoKZnVuY3Rpb24gbWVtb2l6ZUZhaWx1cmUoCiAga2V5OiBzdHJpbmcgfCBudWxsLAogIHJlc3VsdDogQ2FsbFRvb2xSZXN1bHQsCik6IENhbGxUb29sUmVzdWx0IHsKICBpZiAoIWtleSkgcmV0dXJuIHJlc3VsdDsKICBjb25zdCBub3cgPSBEYXRlLm5vdygpOwogIGZvciAoY29uc3QgW3N0YWxlS2V5LCBlbnRyeV0gb2YgZmFpbHVyZU1lbW8pIHsKICAgIGlmIChub3cgLSBlbnRyeS5hdCA+IEZBSUxVUkVfTUVNT19UVExfTVMpIGZhaWx1cmVNZW1vLmRlbGV0ZShzdGFsZUtleSk7CiAgfQogIGZhaWx1cmVNZW1vLnNldChrZXksIHsgYXQ6IG5vdywgcmVzdWx0IH0pOwogIHJldHVybiByZXN1bHQ7Cn0KCmV4cG9ydCBmdW5jdGlvbiBmYWlsdXJlTWVtb1NpemUoKTogbnVtYmVyIHsKICByZXR1cm4gZmFpbHVyZU1lbW8uc2l6ZTsKfQoKZnVuY3Rpb24gc2FmZU1lbW9LZXkocGFydHM6IHVua25vd25bXSk6IHN0cmluZyB8IG51bGwgewogIHRyeSB7CiAgICByZXR1cm4gSlNPTi5zdHJpbmdpZnkocGFydHMpOwogIH0gY2F0Y2ggewogICAgcmV0dXJuIG51bGw7CiAgfQp9CgpmdW5jdGlvbiBub25Qb3N0QmxvY2tlZFJlc3VsdCgpOiBDYWxsVG9vbFJlc3VsdCB8IG51bGwgewogIGNvbnN0IHJlcSA9IHRyeUdldFJlcXVlc3QoKTsKICBpZiAoIXJlcSB8fCByZXEubWV0aG9kID09PSAiUE9TVCIpIHJldHVybiBudWxsOwogIHJldHVybiB7CiAgICBvazogZmFsc2UsCiAgICBkYXRhOiBudWxsLAogICAgZXJyb3JNZXNzYWdlOgogICAgICBgYmxvY2tlZCAke3JlcS5tZXRob2R9IGluYm91bmQgcmVxdWVzdDogY29ubmVjdG9yIGNhbGxzIG11c3QgcnVuIGluc2lkZSBgICsKICAgICAgJ2EgY3JlYXRlU2VydmVyRm4oeyBtZXRob2Q6ICJQT1NUIiB9KSBoYW5kbGVyJywKICB9Owp9CgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gY2FsbFRvb2woCiAgdG9vbE5hbWU6IHN0cmluZywKICBhcmdzOiBUb29sQXJncywKICBvcHRpb25zOiBDYWxsVG9vbE9wdGlvbnMsCik6IFByb21pc2U8Q2FsbFRvb2xSZXN1bHQ+IHsKICBjb25zdCBibG9ja2VkID0gY3Jvc3NTaXRlQmxvY2tlZFJlc3VsdCgpID8/IG5vblBvc3RCbG9ja2VkUmVzdWx0KCk7CiAgaWYgKGJsb2NrZWQpIHJldHVybiBibG9ja2VkOwoKICBjb25zdCBjdHggPSBpbmJvdW5kQ29udGV4dCgpOwogIGNvbnN0IHRva2VuID0gb3B0aW9ucy50b2tlbiA/PyBjdHgudG9rZW47CiAgaWYgKCF0b2tlbikgewogICAgcmV0dXJuIG1pc3NpbmdBdXRoUmVzdWx0KCk7CiAgfQoKICBjb25zdCBjb25uZWN0b3JUeXBlID0gb3B0aW9ucy5jb25uZWN0b3JUeXBlOwogIGlmICghY29ubmVjdG9yVHlwZSkgewogICAgcmV0dXJuIHsKICAgICAgb2s6IGZhbHNlLAogICAgICBkYXRhOiBudWxsLAogICAgICBlcnJvck1lc3NhZ2U6CiAgICAgICAgImNvbm5lY3RvclR5cGUgaXMgcmVxdWlyZWQ6IHBhc3MgdGhlIGNvbm5lY3RvciB0eXBlIGdyYW50ZWQgdG8gdGhpcyBhcHAgIiArCiAgICAgICAgIihlLmcuIHsgY29ubmVjdG9yVHlwZTogQ29ubmVjdG9yVHlwZS5Hb29nbGVEcml2ZSB9KSIsCiAgICB9OwogIH0KCiAgY29uc3QgbWVtb0tleSA9IHNhZmVNZW1vS2V5KFsKICAgIHRvb2xOYW1lLAogICAgYXJncywKICAgIGNvbm5lY3RvclR5cGUsCiAgICBvcHRpb25zPy5jb25uZWN0b3JDYXRhbG9nSWQgPz8gbnVsbCwKICAgIHRva2VuSWRlbnRpdHlLZXkodG9rZW4pLAogIF0pOwogIGNvbnN0IG1lbW9pemVkID0gbWVtb2l6ZWRGYWlsdXJlKG1lbW9LZXkpOwogIGlmIChtZW1vaXplZCkgewogICAgcmV0dXJuIG1lbW9pemVkOwogIH0KICBjb25zdCBmYWlsID0gKGVycm9yTWVzc2FnZTogc3RyaW5nKTogQ2FsbFRvb2xSZXN1bHQgPT4KICAgIG1lbW9pemVGYWlsdXJlKG1lbW9LZXksIHsgb2s6IGZhbHNlLCBkYXRhOiBudWxsLCBlcnJvck1lc3NhZ2UgfSk7CiAgaWYgKGNvbm5lY3RvclR5cGUgPT09IENvbm5lY3RvclR5cGUuTWNwICYmICFvcHRpb25zPy5jb25uZWN0b3JDYXRhbG9nSWQpIHsKICAgIHJldHVybiB7CiAgICAgIG9rOiBmYWxzZSwKICAgICAgZGF0YTogbnVsbCwKICAgICAgZXJyb3JNZXNzYWdlOiAiY29ubmVjdG9yQ2F0YWxvZ0lkIGlzIHJlcXVpcmVkIHdoZW4gY29ubmVjdG9yVHlwZSBpcyBNY3AiLAogICAgfTsKICB9CgogIHRyeSB7CiAgICBjb25zdCB7IHN0YXR1cywganNvbiB9ID0gYXdhaXQgZ2F0ZVBvc3QoCiAgICAgIGN0eCwKICAgICAgewogICAgICAgIGhvc3Q6IGN0eC5wdWJsaWNIb3N0ID8/IHVuZGVmaW5lZCwKICAgICAgICBjb25uZWN0b3JfdHlwZTogY29ubmVjdG9yVHlwZSwKICAgICAgICB0b29sX25hbWU6IHRvb2xOYW1lLAogICAgICAgIGFyZ3VtZW50czogYXJncywKICAgICAgICBjb25uZWN0b3JfY2F0YWxvZ19pZDogb3B0aW9ucy5jb25uZWN0b3JDYXRhbG9nSWQsCiAgICAgIH0sCiAgICAgIHRva2VuLAogICAgKTsKCiAgICBpZiAoc3RhdHVzID09PSA0MDEpIHsKICAgICAgcmV0dXJuIHVuYXV0aG9yaXplZFJlc3VsdChjdHgsIGpzb24sIHRva2VuKTsKICAgIH0KICAgIG5vdGVUb2tlbkFjY2VwdGVkKHRva2VuKTsKICAgIGlmIChzdGF0dXMgPT09IDQwMykgewogICAgICByZXR1cm4gZmFpbChqc29uLmVycm9yTWVzc2FnZSA/PyAiYWNjZXNzX2RlbmllZCIpOwogICAgfQogICAgaWYgKGpzb24uZXJyb3JNZXNzYWdlICYmIGpzb24ub2sgPT09IGZhbHNlKSB7CiAgICAgIHJldHVybiBmYWlsKGpzb24uZXJyb3JNZXNzYWdlKTsKICAgIH0KICAgIGlmIChzdGF0dXMgPj0gNDAwICYmIGpzb24ub2sgIT09IHRydWUpIHsKICAgICAgcmV0dXJuIGZhaWwoanNvbi5lcnJvck1lc3NhZ2UgPz8gYEhUVFAgJHtzdGF0dXN9YCk7CiAgICB9CiAgICBpZiAoanNvbi5vayA9PT0gZmFsc2UpIHsKICAgICAgcmV0dXJuIGZhaWwoanNvbi5lcnJvck1lc3NhZ2UgPz8gInRvb2wgZXJyb3IiKTsKICAgIH0KICAgIHJldHVybiB7IG9rOiB0cnVlLCBkYXRhOiBqc29uLmRhdGEgPz8gbnVsbCB9OwogIH0gY2F0Y2ggKGUpIHsKICAgIHJldHVybiBmYWlsKGUgaW5zdGFuY2VvZiBFcnJvciA/IGUubWVzc2FnZSA6IFN0cmluZyhlKSk7CiAgfQp9CgpleHBvcnQgewogIENvbm5lY3RvclR5cGUsCiAgR29vZ2xlQ2FsZW5kYXJUb29scywKICBHb29nbGVEcml2ZVRvb2xzLAogIENPTk5FQ1RPUl9UT0tFTl9IRUFERVIsCn0gZnJvbSAiLi90eXBlcy50cyI7CmV4cG9ydCB0eXBlIHsKICBDYWxsVG9vbFJlc3VsdCwKICBDYWxsVG9vbE9wdGlvbnMsCiAgVG9vbEFyZ3MsCiAgQ29ubmVjdG9yVHlwZU5hbWUsCn0gZnJvbSAiLi90eXBlcy50cyI7CmV4cG9ydCB7IGlzTG9naW5SZXF1aXJlZCwgcmVkaXJlY3RUb0xvZ2luSWZSZXF1aXJlZCB9IGZyb20gIi4vbG9naW4udHMiOwo=
+import { createHash } from "node:crypto";
+import { getRequest } from "@tanstack/react-start/server";
+import {
+  assertSameSiteRequest,
+  CrossSiteRequestError,
+} from "../auth/isolation.server.ts";
+import { env, isWorkspacePreview } from "../env.server.ts";
+import { assertAppDataServerOnly } from "./server-only.ts";
+import {
+  CONNECTOR_TOKEN_HEADER,
+  CONNECTOR_TOKEN_PENDING_CODE,
+  ConnectorType,
+  type CallToolOptions,
+  type CallToolResult,
+  type ToolArgs,
+} from "./types.ts";
+
+assertAppDataServerOnly("app-data/client.server");
+
+export const CONNECTORS_HOST_STAGING = "connectors.app-builder-testing.com";
+export const CONNECTORS_HOST_PROD = "connectors.grok.me";
+
+function isLoopbackHost(host: string): boolean {
+  return host === "localhost" || host === "127.0.0.1" || host === "[::1]";
+}
+
+type InboundContext = {
+  token: string | null;
+  publicHost: string | null;
+  connectorsBase: string | null;
+};
+
+function connectorsBaseFor(publicHost: string | null): string | null {
+  const explicit = env("GROK_CONNECTORS_URL");
+  if (explicit) return explicit.replace(/\/+$/, "");
+
+  const host = publicHost?.toLowerCase();
+  if (!host || isLoopbackHost(host)) return null;
+  if (
+    host === "app-builder-testing.com" ||
+    host.endsWith(".app-builder-testing.com")
+  ) {
+    return `https://${CONNECTORS_HOST_STAGING}`;
+  }
+  if (host === "grok.me" || host.endsWith(".grok.me")) {
+    return `https://${CONNECTORS_HOST_PROD}`;
+  }
+  return null;
+}
+
+function tryGetRequest(): Request | null {
+  try {
+    return getRequest() ?? null;
+  } catch {
+    return null;
+  }
+}
+
+function inboundContext(): InboundContext {
+  const req = tryGetRequest();
+  const xf = req?.headers.get("x-forwarded-host")?.split(",")[0]?.trim();
+  const publicHost =
+    (xf || req?.headers.get("host") || "").split(":")[0]?.trim() || null;
+  const headerToken = req?.headers.get(CONNECTOR_TOKEN_HEADER)?.trim() || null;
+  const envToken =
+    process.env.NODE_ENV === "production"
+      ? null
+      : (env("GROK_CONNECTOR_ACCESS_TOKEN") ?? null);
+  return {
+    token: headerToken ?? envToken,
+    publicHost,
+    connectorsBase: connectorsBaseFor(publicHost),
+  };
+}
+
+export function resolveGateAppDataBase(): string | null {
+  return inboundContext().connectorsBase;
+}
+
+export function getConnectorAccessToken(): string | null {
+  return inboundContext().token;
+}
+
+export { isWorkspacePreview } from "../env.server.ts";
+
+// Digest of the last preview token the gate answered 401 for. The readiness
+// probe reports "not ready" while that exact token is still the one on the
+// request, so the client waits for the preview panel to push a fresh token
+// instead of re-calling the gate with a token already known to be rejected.
+let rejectedTokenDigest: string | null = null;
+
+function tokenDigest(token: string): string {
+  return createHash("sha256").update(token).digest("base64url");
+}
+
+function noteTokenRejected(token: string): void {
+  rejectedTokenDigest = tokenDigest(token);
+}
+
+function noteTokenAccepted(token: string): void {
+  if (rejectedTokenDigest === tokenDigest(token)) rejectedTokenDigest = null;
+}
+
+/**
+ * True when the inbound request carries a connector token the gate has not
+ * rejected. This is what the preview readiness probe reports; it never calls
+ * the gate.
+ */
+export function isConnectorTokenReady(): boolean {
+  const token = inboundContext().token;
+  return token !== null && tokenDigest(token) !== rejectedTokenDigest;
+}
+
+type GateJson = {
+  ok?: boolean;
+  data?: unknown;
+  errorMessage?: string;
+  loginUrl?: string;
+};
+
+async function gatePost(
+  ctx: InboundContext,
+  body: Record<string, unknown>,
+  token: string,
+): Promise<{ status: number; json: GateJson }> {
+  const base = ctx.connectorsBase;
+  if (!base) {
+    throw new Error(
+      "cannot resolve gate host (missing x-forwarded-host/host on the server request); " +
+        "open the app through the gated public URL so the gate can proxy and inject credentials",
+    );
+  }
+
+  if (!/^https?:\/\//i.test(base)) {
+    throw new Error(
+      `gate base must be absolute http(s) URL (got ${base}); refusing relative fetch`,
+    );
+  }
+
+  const headers: Record<string, string> = {
+    "content-type": "application/json",
+    accept: "application/json",
+    authorization: `Bearer ${token}`,
+  };
+  if (ctx.publicHost) {
+    headers["x-forwarded-host"] = ctx.publicHost;
+  }
+
+  const res = await fetch(`${base}/call-tool`, {
+    method: "POST",
+    headers,
+    body: JSON.stringify(body),
+    redirect: "manual",
+  });
+
+  let json: GateJson = {};
+  const text = await res.text();
+  if (text) {
+    try {
+      json = JSON.parse(text) as GateJson;
+    } catch {
+      json = {
+        ok: false,
+        errorMessage: `gate non-JSON response (HTTP ${res.status}): ${text.slice(0, 200)}`,
+      };
+    }
+  }
+
+  return { status: res.status, json };
+}
+
+function gateSigninUrl(ctx: InboundContext): string | undefined {
+  const base = ctx.connectorsBase;
+  if (!base) return undefined;
+  try {
+    const connectorsHost = new URL(base).host.toLowerCase();
+    const gateHost = connectorsHost.replace(/^connectors\./, "gate.");
+    if (gateHost === connectorsHost) return undefined;
+    const publicHost = ctx.publicHost?.toLowerCase();
+    const gated =
+      publicHost && !isLoopbackHost(publicHost)
+        ? `https://${publicHost}`
+        : undefined;
+    const signin = `https://${gateHost}/__gate/signin`;
+    return gated
+      ? `${signin}?return_to=${encodeURIComponent(gated)}`
+      : signin;
+  } catch {
+    return undefined;
+  }
+}
+
+const PENDING_TOKEN_MISSING =
+  "the preview has not received the connector token yet; it arrives once " +
+  "the connector grant is approved";
+const PENDING_TOKEN_REJECTED =
+  "the gate rejected the current preview token; the preview panel pushes a " +
+  "fresh one on its own schedule";
+
+function pendingTokenResult(reason: string): CallToolResult {
+  return {
+    ok: false,
+    data: null,
+    pending: true,
+    errorMessage: `${CONNECTOR_TOKEN_PENDING_CODE}: ${reason}`,
+  };
+}
+
+// Deployed apps only reach here when the request bypassed the gate (the gate
+// injects the token on every proxied request), so a sign-in redirect cannot
+// fix it: no loginRequired / loginUrl.
+function missingAuthResult(): CallToolResult {
+  if (isWorkspacePreview()) return pendingTokenResult(PENDING_TOKEN_MISSING);
+  return {
+    ok: false,
+    data: null,
+    errorMessage:
+      "missing_connector_token: open this app through the edge gate " +
+      "(the server must receive x-connector-access-token on the inbound request)",
+  };
+}
+
+function unauthorizedResult(
+  ctx: InboundContext,
+  json: GateJson,
+  token: string,
+): CallToolResult {
+  if (isWorkspacePreview()) {
+    noteTokenRejected(token);
+    return pendingTokenResult(PENDING_TOKEN_REJECTED);
+  }
+  const loginUrl =
+    gateSigninUrl(ctx) ??
+    (typeof json.loginUrl === "string" && json.loginUrl
+      ? json.loginUrl
+      : undefined);
+  return {
+    ok: false,
+    data: null,
+    loginRequired: true,
+    errorMessage: json.errorMessage ?? "login required",
+    ...(loginUrl ? { loginUrl } : {}),
+  };
+}
+
+function crossSiteBlockedResult(): CallToolResult | null {
+  try {
+    assertSameSiteRequest();
+    return null;
+  } catch (e) {
+    if (e instanceof CrossSiteRequestError) {
+      return { ok: false, data: null, errorMessage: e.message };
+    }
+    return null;
+  }
+}
+
+const FAILURE_MEMO_TTL_MS = 5_000;
+const failureMemo = new Map<string, { at: number; result: CallToolResult }>();
+
+function tokenIdentityKey(token: string): string {
+  const payload = token.split(".")[1];
+  if (payload) {
+    try {
+      const claims: unknown = JSON.parse(
+        Buffer.from(payload, "base64url").toString("utf8"),
+      );
+      if (claims && typeof claims === "object" && !Array.isArray(claims)) {
+        const { sub, team_id: teamId } = claims as {
+          sub?: unknown;
+          team_id?: unknown;
+        };
+        if (typeof sub === "string" && sub) {
+          return createHash("sha256")
+            .update(
+              JSON.stringify([sub, typeof teamId === "string" ? teamId : null]),
+            )
+            .digest("base64url");
+        }
+      }
+    } catch {}
+  }
+  return createHash("sha256").update(token).digest("base64url");
+}
+
+function memoizedFailure(key: string | null): CallToolResult | null {
+  if (!key) return null;
+  const hit = failureMemo.get(key);
+  if (!hit) return null;
+  if (Date.now() - hit.at > FAILURE_MEMO_TTL_MS) {
+    failureMemo.delete(key);
+    return null;
+  }
+  return hit.result;
+}
+
+function memoizeFailure(
+  key: string | null,
+  result: CallToolResult,
+): CallToolResult {
+  if (!key) return result;
+  const now = Date.now();
+  for (const [staleKey, entry] of failureMemo) {
+    if (now - entry.at > FAILURE_MEMO_TTL_MS) failureMemo.delete(staleKey);
+  }
+  failureMemo.set(key, { at: now, result });
+  return result;
+}
+
+export function failureMemoSize(): number {
+  return failureMemo.size;
+}
+
+function safeMemoKey(parts: unknown[]): string | null {
+  try {
+    return JSON.stringify(parts);
+  } catch {
+    return null;
+  }
+}
+
+function nonPostBlockedResult(): CallToolResult | null {
+  const req = tryGetRequest();
+  if (!req || req.method === "POST") return null;
+  return {
+    ok: false,
+    data: null,
+    errorMessage:
+      `blocked ${req.method} inbound request: connector calls must run inside ` +
+      'a createServerFn({ method: "POST" }) handler',
+  };
+}
+
+export async function callTool(
+  toolName: string,
+  args: ToolArgs,
+  options: CallToolOptions,
+): Promise<CallToolResult> {
+  const blocked = crossSiteBlockedResult() ?? nonPostBlockedResult();
+  if (blocked) return blocked;
+
+  const ctx = inboundContext();
+  const token = options.token ?? ctx.token;
+  if (!token) {
+    return missingAuthResult();
+  }
+
+  const connectorType = options.connectorType;
+  if (!connectorType) {
+    return {
+      ok: false,
+      data: null,
+      errorMessage:
+        "connectorType is required: pass the connector type granted to this app " +
+        "(e.g. { connectorType: ConnectorType.GoogleDrive })",
+    };
+  }
+
+  const memoKey = safeMemoKey([
+    toolName,
+    args,
+    connectorType,
+    options?.connectorCatalogId ?? null,
+    tokenIdentityKey(token),
+  ]);
+  const memoized = memoizedFailure(memoKey);
+  if (memoized) {
+    return memoized;
+  }
+  const fail = (errorMessage: string): CallToolResult =>
+    memoizeFailure(memoKey, { ok: false, data: null, errorMessage });
+  if (connectorType === ConnectorType.Mcp && !options?.connectorCatalogId) {
+    return {
+      ok: false,
+      data: null,
+      errorMessage: "connectorCatalogId is required when connectorType is Mcp",
+    };
+  }
+
+  try {
+    const { status, json } = await gatePost(
+      ctx,
+      {
+        host: ctx.publicHost ?? undefined,
+        connector_type: connectorType,
+        tool_name: toolName,
+        arguments: args,
+        connector_catalog_id: options.connectorCatalogId,
+      },
+      token,
+    );
+
+    if (status === 401) {
+      return unauthorizedResult(ctx, json, token);
+    }
+    noteTokenAccepted(token);
+    if (status === 403) {
+      return fail(json.errorMessage ?? "access_denied");
+    }
+    if (json.errorMessage && json.ok === false) {
+      return fail(json.errorMessage);
+    }
+    if (status >= 400 && json.ok !== true) {
+      return fail(json.errorMessage ?? `HTTP ${status}`);
+    }
+    if (json.ok === false) {
+      return fail(json.errorMessage ?? "tool error");
+    }
+    return { ok: true, data: json.data ?? null };
+  } catch (e) {
+    return fail(e instanceof Error ? e.message : String(e));
+  }
+}
+
+export {
+  ConnectorType,
+  GoogleCalendarTools,
+  GoogleDriveTools,
+  CONNECTOR_TOKEN_HEADER,
+} from "./types.ts";
+export type {
+  CallToolResult,
+  CallToolOptions,
+  ToolArgs,
+  ConnectorTypeName,
+} from "./types.ts";
+export { isLoginRequired, redirectToLoginIfRequired } from "./login.ts";

@@ -1,1 +1,190 @@
-LyoqCiAqIERldi9wcmV2aWV3IChWaXRlKSBoYWxmIG9mIHRoZSBwbGF0Zm9ybSBQV0EgY2hyb21lOiBzZXJ2ZXMgdGhlID9pbnN0YWxsPTEKICogdHV0b3JpYWwgYW5kIHRoZSBwZXItYXBwIG1hbmlmZXN0LCBhbmQgaW5qZWN0cyBtaXNzaW5nIFBXQSBoZWFkIHRhZ3MgaW50bwogKiBhcHAgZG9jdW1lbnRzLiBUaGUgZGVwbG95ZWQtYXBwIGhhbGYgbGl2ZXMgaW4gc2VydmVyL21pZGRsZXdhcmUvZ3Jvay1wd2EudHM7CiAqIGJvdGggc2hhcmUgc2NyaXB0cy9ncm9rLXB3YS1zaGFyZWQubWpzLgogKi8KaW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAibm9kZTpmcyI7CmltcG9ydCB7IGRpcm5hbWUsIGpvaW4gfSBmcm9tICJub2RlOnBhdGgiOwppbXBvcnQgeyBmaWxlVVJMVG9QYXRoIH0gZnJvbSAibm9kZTp1cmwiOwppbXBvcnQgewogIGFjY2VwdHNIdG1sLAogIGNyZWF0ZUhlYWRJbmplY3RvciwKICBpbmplY3RHcm9rUHdhSGVhZCwKICBpc0RvY3VtZW50UGF0aCwKICBpc0luc3RhbGxRdWVyeSwKICByZW5kZXJJbnN0YWxsUGFnZUh0bWwsCiAgcmVuZGVyV2ViTWFuaWZlc3QsCiAgc25hcHNob3RPZ0lkZW50aXR5LAp9IGZyb20gIi4vZ3Jvay1wd2Etc2hhcmVkLm1qcyI7CgpleHBvcnQgY29uc3QgR1JPS19PR19JREVOVElUWV9JRCA9ICJ2aXJ0dWFsOmdyb2stb2ctaWRlbnRpdHkiOwoKY29uc3QgSU5TVEFMTF9QQUdFX1BBVEggPSBqb2luKGRpcm5hbWUoZmlsZVVSTFRvUGF0aChpbXBvcnQubWV0YS51cmwpKSwgImluc3RhbGwtcGFnZS5odG1sIik7CgpmdW5jdGlvbiByZXF1ZXN0SG9zdChyZXEpIHsKICBjb25zdCBmb3J3YXJkZWQgPSByZXEuaGVhZGVyc1sieC1mb3J3YXJkZWQtaG9zdCJdOwogIGNvbnN0IGhvc3QgPSBmb3J3YXJkZWQgPz8gcmVxLmhlYWRlcnMuaG9zdCA/PyByZXEuaGVhZGVyc1siOmF1dGhvcml0eSJdOwogIHJldHVybiBBcnJheS5pc0FycmF5KGhvc3QpID8gaG9zdFswXSA6IGhvc3Q7Cn0KCmV4cG9ydCBmdW5jdGlvbiByZW5kZXJJbnN0YWxsUGFnZShob3N0SGVhZGVyLCB1cmwgPSAiLyIpIHsKICBjb25zdCB0ZW1wbGF0ZSA9IHJlYWRGaWxlU3luYyhJTlNUQUxMX1BBR0VfUEFUSCwgInV0ZjgiKTsKICByZXR1cm4gcmVuZGVySW5zdGFsbFBhZ2VIdG1sKHRlbXBsYXRlLCB7IGhvc3Q6IGhvc3RIZWFkZXIsIHVybCB9KTsKfQoKZnVuY3Rpb24gc2VuZEh0bWwocmVzLCBodG1sKSB7CiAgY29uc3QgYm9keSA9IEJ1ZmZlci5mcm9tKGh0bWwsICJ1dGY4Iik7CiAgcmVzLnN0YXR1c0NvZGUgPSAyMDA7CiAgcmVzLnNldEhlYWRlcigiY29udGVudC10eXBlIiwgInRleHQvaHRtbDsgY2hhcnNldD11dGYtOCIpOwogIHJlcy5zZXRIZWFkZXIoImNhY2hlLWNvbnRyb2wiLCAibm8tY2FjaGUiKTsKICByZXMuc2V0SGVhZGVyKCJjb250ZW50LWxlbmd0aCIsIFN0cmluZyhib2R5LmJ5dGVMZW5ndGgpKTsKICByZXMuZW5kKGJvZHkpOwp9CgpmdW5jdGlvbiBzZXJ2ZUdyb2tQd2EobWlkZGxld2FyZXMpIHsKICBtaWRkbGV3YXJlcy51c2UoKHJlcSwgcmVzLCBuZXh0KSA9PiB7CiAgICBjb25zdCByYXdVcmwgPSByZXEudXJsID8/ICIiOwogICAgY29uc3QgcGF0aE9ubHkgPSByYXdVcmwuc3BsaXQoIj8iLCAxKVswXSA/PyAiIjsKICAgIGNvbnN0IG1ldGhvZCA9IChyZXEubWV0aG9kID8/ICJHRVQiKS50b1VwcGVyQ2FzZSgpOwogICAgaWYgKG1ldGhvZCAhPT0gIkdFVCIpIHsKICAgICAgbmV4dCgpOwogICAgICByZXR1cm47CiAgICB9CgogICAgaWYgKHBhdGhPbmx5ID09PSAiL19fZ3Jvay9tYW5pZmVzdC53ZWJtYW5pZmVzdCIgfHwgcGF0aE9ubHkgPT09ICIvX19ncm9rL21hbmlmZXN0Lmpzb24iKSB7CiAgICAgIGNvbnN0IGJvZHkgPSBCdWZmZXIuZnJvbShyZW5kZXJXZWJNYW5pZmVzdChyZXF1ZXN0SG9zdChyZXEpKSwgInV0ZjgiKTsKICAgICAgcmVzLnN0YXR1c0NvZGUgPSAyMDA7CiAgICAgIHJlcy5zZXRIZWFkZXIoImNvbnRlbnQtdHlwZSIsICJhcHBsaWNhdGlvbi9tYW5pZmVzdCtqc29uOyBjaGFyc2V0PXV0Zi04Iik7CiAgICAgIHJlcy5zZXRIZWFkZXIoImNhY2hlLWNvbnRyb2wiLCAibm8tY2FjaGUiKTsKICAgICAgcmVzLnNldEhlYWRlcigiY29udGVudC1sZW5ndGgiLCBTdHJpbmcoYm9keS5ieXRlTGVuZ3RoKSk7CiAgICAgIHJlcy5lbmQoYm9keSk7CiAgICAgIHJldHVybjsKICAgIH0KCiAgICBpZiAoaXNJbnN0YWxsUXVlcnkocmF3VXJsKSAmJiBpc0RvY3VtZW50UGF0aChwYXRoT25seSkgJiYgYWNjZXB0c0h0bWwocmVxLmhlYWRlcnMuYWNjZXB0KSkgewogICAgICB0cnkgewogICAgICAgIHNlbmRIdG1sKHJlcywgcmVuZGVySW5zdGFsbFBhZ2UocmVxdWVzdEhvc3QocmVxKSwgcmF3VXJsKSk7CiAgICAgIH0gY2F0Y2ggKGVycikgewogICAgICAgIGNvbnNvbGUuZXJyb3IoIlthcHAtYnVpbGRlcl0gaW5zdGFsbCBwYWdlIG1pc3Npbmc6IiwgZXJyKTsKICAgICAgICByZXMuc3RhdHVzQ29kZSA9IDUwMDsKICAgICAgICByZXMuZW5kKCJpbnN0YWxsIHBhZ2UgdW5hdmFpbGFibGUiKTsKICAgICAgfQogICAgICByZXR1cm47CiAgICB9CgogICAgbmV4dCgpOwogIH0pOwp9CgovKioKICogV3JhcCByZXMud3JpdGUvcmVzLmVuZCBvbiBhcHAtZG9jdW1lbnQgcmVxdWVzdHMgdG8gaW5qZWN0IG1pc3NpbmcgUFdBIGhlYWQKICogdGFncyBhdCB0aGUgYDwvaGVhZD5gIGJvdW5kYXJ5IGFzIGNodW5rcyBzdHJlYW0gdGhyb3VnaCAobm8gZnVsbC1kb2N1bWVudAogKiBidWZmZXJpbmcsIHNvIHN0cmVhbWluZyBTU1Iga2VlcHMgaXRzIGVhcmx5IGZsdXNoKS4gU2tpcHMgYW55dGhpbmcgYWxyZWFkeQogKiBjb250ZW50LWVuY29kZWQ6IHVuZGVyIGB2aXRlIHByZXZpZXdgIHRoZSBjb21wcmVzc2lvbiBtaWRkbGV3YXJlIGNhbiBoYW5kCiAqIHRoaXMgd3JhcHBlciBnemlwcGVkIGJ5dGVzLCB3aGljaCBtdXN0IHBhc3MgdGhyb3VnaCB1bnRvdWNoZWQuCiAqLwpmdW5jdGlvbiB3cmFwSHRtbFJlc3BvbnNlcyhtaWRkbGV3YXJlcywgY3dkKSB7CiAgbWlkZGxld2FyZXMudXNlKChyZXEsIHJlcywgbmV4dCkgPT4gewogICAgY29uc3QgcmF3VXJsID0gcmVxLnVybCA/PyAiIjsKICAgIGNvbnN0IHBhdGhPbmx5ID0gcmF3VXJsLnNwbGl0KCI/IiwgMSlbMF0gPz8gIiI7CiAgICBjb25zdCBtZXRob2QgPSAocmVxLm1ldGhvZCA/PyAiR0VUIikudG9VcHBlckNhc2UoKTsKICAgIGNvbnN0IGxvb2tzTGlrZURvY3VtZW50ID0KICAgICAgbWV0aG9kID09PSAiR0VUIiAmJgogICAgICBTdHJpbmcocmVxLmhlYWRlcnMuYWNjZXB0ID8/ICIiKS5pbmNsdWRlcygidGV4dC9odG1sIikgJiYKICAgICAgIWlzSW5zdGFsbFF1ZXJ5KHJhd1VybCkgJiYKICAgICAgaXNEb2N1bWVudFBhdGgocGF0aE9ubHkpOwogICAgaWYgKCFsb29rc0xpa2VEb2N1bWVudCkgewogICAgICBuZXh0KCk7CiAgICAgIHJldHVybjsKICAgIH0KCiAgICBjb25zdCBvcmlnaW5hbFdyaXRlID0gcmVzLndyaXRlLmJpbmQocmVzKTsKICAgIGNvbnN0IG9yaWdpbmFsRW5kID0gcmVzLmVuZC5iaW5kKHJlcyk7CiAgICBjb25zdCBob3N0ID0gcmVxdWVzdEhvc3QocmVxKTsKICAgIGNvbnN0IGluamVjdG9yID0gY3JlYXRlSGVhZEluamVjdG9yKHsKICAgICAgaG9zdCwKICAgICAgY3dkLAogICAgfSk7CiAgICBsZXQgbW9kZSA9IG51bGw7IC8vIG51bGwgPSB1bmRlY2lkZWQsICJpbmplY3QiIHwgInBhc3N0aHJvdWdoIgoKICAgIGNvbnN0IGRlY2lkZU1vZGUgPSAoKSA9PiB7CiAgICAgIGlmIChtb2RlKSByZXR1cm4gbW9kZTsKICAgICAgY29uc3QgaXNIdG1sID0gU3RyaW5nKHJlcy5nZXRIZWFkZXIoImNvbnRlbnQtdHlwZSIpID8/ICIiKS5pbmNsdWRlcygidGV4dC9odG1sIik7CiAgICAgIGNvbnN0IGVuY29kZWQgPSBCb29sZWFuKHJlcy5nZXRIZWFkZXIoImNvbnRlbnQtZW5jb2RpbmciKSk7CiAgICAgIG1vZGUgPSBpc0h0bWwgJiYgIWVuY29kZWQgPyAiaW5qZWN0IiA6ICJwYXNzdGhyb3VnaCI7CiAgICAgIC8vIFN0cmVhbWluZyBTU1IgZmx1c2hlcyBoZWFkZXJzIGJlZm9yZSB0aGUgZmlyc3QgYm9keSBjaHVuaywgc28gdGhlCiAgICAgIC8vIGhlYWRlciBtYXkgbm8gbG9uZ2VyIGJlIHJlbW92YWJsZSDigJQgY2h1bmtlZCByZXNwb25zZXMgZG9uJ3QgY2Fycnkgb25lLgogICAgICBpZiAobW9kZSA9PT0gImluamVjdCIgJiYgIXJlcy5oZWFkZXJzU2VudCkgcmVzLnJlbW92ZUhlYWRlcigiY29udGVudC1sZW5ndGgiKTsKICAgICAgcmV0dXJuIG1vZGU7CiAgICB9OwoKICAgIGNvbnN0IHRvQnVmZmVyID0gKGNodW5rLCBlbmNvZGluZykgPT4gewogICAgICBpZiAoQnVmZmVyLmlzQnVmZmVyKGNodW5rKSkgcmV0dXJuIGNodW5rOwogICAgICBpZiAodHlwZW9mIGNodW5rID09PSAic3RyaW5nIikgewogICAgICAgIHJldHVybiBCdWZmZXIuZnJvbShjaHVuaywgdHlwZW9mIGVuY29kaW5nID09PSAic3RyaW5nIiA/IGVuY29kaW5nIDogInV0ZjgiKTsKICAgICAgfQogICAgICByZXR1cm4gQnVmZmVyLmZyb20oY2h1bmspOwogICAgfTsKCiAgICByZXMud3JpdGUgPSAoY2h1bmssIGVuY29kaW5nLCBjYikgPT4gewogICAgICBpZiAoZGVjaWRlTW9kZSgpID09PSAicGFzc3Rocm91Z2giKSByZXR1cm4gb3JpZ2luYWxXcml0ZShjaHVuaywgZW5jb2RpbmcsIGNiKTsKICAgICAgY29uc3QgZG9uZSA9IHR5cGVvZiBlbmNvZGluZyA9PT0gImZ1bmN0aW9uIiA/IGVuY29kaW5nIDogY2I7CiAgICAgIGlmIChjaHVuaykgewogICAgICAgIGZvciAoY29uc3Qgb3V0IG9mIGluamVjdG9yLnB1c2godG9CdWZmZXIoY2h1bmssIGVuY29kaW5nKSkpIG9yaWdpbmFsV3JpdGUob3V0KTsKICAgICAgfQogICAgICBpZiAodHlwZW9mIGRvbmUgPT09ICJmdW5jdGlvbiIpIGRvbmUoKTsKICAgICAgcmV0dXJuIHRydWU7CiAgICB9OwoKICAgIHJlcy5lbmQgPSAoY2h1bmssIGVuY29kaW5nLCBjYikgPT4gewogICAgICBjb25zdCBkb25lID0gdHlwZW9mIGVuY29kaW5nID09PSAiZnVuY3Rpb24iID8gZW5jb2RpbmcgOiBjYjsKICAgICAgaWYgKGRlY2lkZU1vZGUoKSA9PT0gInBhc3N0aHJvdWdoIikgcmV0dXJuIG9yaWdpbmFsRW5kKGNodW5rLCBlbmNvZGluZywgY2IpOwogICAgICBpZiAoY2h1bmspIHsKICAgICAgICBmb3IgKGNvbnN0IG91dCBvZiBpbmplY3Rvci5wdXNoKHRvQnVmZmVyKGNodW5rLCBlbmNvZGluZykpKSBvcmlnaW5hbFdyaXRlKG91dCk7CiAgICAgIH0KICAgICAgZm9yIChjb25zdCBvdXQgb2YgaW5qZWN0b3IuZmx1c2goKSkgb3JpZ2luYWxXcml0ZShvdXQpOwogICAgICByZXR1cm4gb3JpZ2luYWxFbmQodW5kZWZpbmVkLCB1bmRlZmluZWQsIGRvbmUpOwogICAgfTsKCiAgICBuZXh0KCk7CiAgfSk7Cn0KCmV4cG9ydCBmdW5jdGlvbiBncm9rUHdhUGx1Z2luKCkgewogIGxldCByb290ID0gcHJvY2Vzcy5jd2QoKTsKICByZXR1cm4gewogICAgbmFtZTogImFwcC1idWlsZGVyOmdyb2stcHdhIiwKICAgIGNvbmZpZ1Jlc29sdmVkKGNvbmZpZykgewogICAgICByb290ID0gY29uZmlnLnJvb3Q7CiAgICB9LAogICAgcmVzb2x2ZUlkKGlkKSB7CiAgICAgIGlmIChpZCA9PT0gR1JPS19PR19JREVOVElUWV9JRCkgcmV0dXJuIGBcMCR7R1JPS19PR19JREVOVElUWV9JRH1gOwogICAgfSwKICAgIGxvYWQoaWQpIHsKICAgICAgaWYgKGlkICE9PSBgXDAke0dST0tfT0dfSURFTlRJVFlfSUR9YCkgcmV0dXJuOwogICAgICByZXR1cm4gYGV4cG9ydCBjb25zdCBncm9rT2dJZGVudGl0eSA9ICR7SlNPTi5zdHJpbmdpZnkoc25hcHNob3RPZ0lkZW50aXR5KHJvb3QpKX07YDsKICAgIH0sCiAgICB0cmFuc2Zvcm1JbmRleEh0bWwoaHRtbCkgewogICAgICByZXR1cm4gaW5qZWN0R3Jva1B3YUhlYWQoaHRtbCwgewogICAgICAgIGhvc3Q6IHByb2Nlc3MuZW52LlZJVEVfUFVCTElDX0hPU1ROQU1FID8/ICIiLAogICAgICAgIGN3ZDogcm9vdCwKICAgICAgfSk7CiAgICB9LAogICAgY29uZmlndXJlU2VydmVyKHNlcnZlcikgewogICAgICAvLyBSZWdpc3RlcmVkIGRpcmVjdGx5IChub3QgaW4gYSByZXR1cm5lZCBwb3N0LWhvb2spIHNvIGJvdGggcnVuIEJFRk9SRQogICAgICAvLyBUYW5TdGFjayBTdGFydCdzIFNTUiBtaWRkbGV3YXJlLCBsaWtlIHRoZSBhdXRoLXBvcHVwIHBsdWdpbi4KICAgICAgc2VydmVHcm9rUHdhKHNlcnZlci5taWRkbGV3YXJlcyk7CiAgICAgIHdyYXBIdG1sUmVzcG9uc2VzKHNlcnZlci5taWRkbGV3YXJlcywgcm9vdCk7CiAgICB9LAogICAgY29uZmlndXJlUHJldmlld1NlcnZlcihzZXJ2ZXIpIHsKICAgICAgc2VydmVHcm9rUHdhKHNlcnZlci5taWRkbGV3YXJlcyk7CiAgICAgIC8vIFBvc3QtaG9vazogcHJldmlldyByZWdpc3RlcnMgY29tcHJlc3Npb24gYmV0d2VlbiB0aGUgZGlyZWN0IGhvb2tzIGFuZAogICAgICAvLyB0aGUgcG9zdC1ob29rcywgYW5kIHRoZSBpbmplY3RvciBtdXN0IHdyYXAgQUZURVIgY29tcHJlc3Npb24gc28gaXQKICAgICAgLy8gc2VlcyBwbGFpbnRleHQgSFRNTCAoY29tcHJlc3Npb24gdGhlbiBjb21wcmVzc2VzIHRoZSBpbmplY3RlZCBvdXRwdXQpLgogICAgICByZXR1cm4gKCkgPT4gewogICAgICAgIHdyYXBIdG1sUmVzcG9uc2VzKHNlcnZlci5taWRkbGV3YXJlcywgcm9vdCk7CiAgICAgIH07CiAgICB9LAogIH07Cn0K
+/**
+ * Dev/preview (Vite) half of the platform PWA chrome: serves the ?install=1
+ * tutorial and the per-app manifest, and injects missing PWA head tags into
+ * app documents. The deployed-app half lives in server/middleware/grok-pwa.ts;
+ * both share scripts/grok-pwa-shared.mjs.
+ */
+import { readFileSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+import {
+  acceptsHtml,
+  createHeadInjector,
+  injectGrokPwaHead,
+  isDocumentPath,
+  isInstallQuery,
+  renderInstallPageHtml,
+  renderWebManifest,
+  snapshotOgIdentity,
+} from "./grok-pwa-shared.mjs";
+
+export const GROK_OG_IDENTITY_ID = "virtual:grok-og-identity";
+
+const INSTALL_PAGE_PATH = join(dirname(fileURLToPath(import.meta.url)), "install-page.html");
+
+function requestHost(req) {
+  const forwarded = req.headers["x-forwarded-host"];
+  const host = forwarded ?? req.headers.host ?? req.headers[":authority"];
+  return Array.isArray(host) ? host[0] : host;
+}
+
+export function renderInstallPage(hostHeader, url = "/") {
+  const template = readFileSync(INSTALL_PAGE_PATH, "utf8");
+  return renderInstallPageHtml(template, { host: hostHeader, url });
+}
+
+function sendHtml(res, html) {
+  const body = Buffer.from(html, "utf8");
+  res.statusCode = 200;
+  res.setHeader("content-type", "text/html; charset=utf-8");
+  res.setHeader("cache-control", "no-cache");
+  res.setHeader("content-length", String(body.byteLength));
+  res.end(body);
+}
+
+function serveGrokPwa(middlewares) {
+  middlewares.use((req, res, next) => {
+    const rawUrl = req.url ?? "";
+    const pathOnly = rawUrl.split("?", 1)[0] ?? "";
+    const method = (req.method ?? "GET").toUpperCase();
+    if (method !== "GET") {
+      next();
+      return;
+    }
+
+    if (pathOnly === "/__grok/manifest.webmanifest" || pathOnly === "/__grok/manifest.json") {
+      const body = Buffer.from(renderWebManifest(requestHost(req)), "utf8");
+      res.statusCode = 200;
+      res.setHeader("content-type", "application/manifest+json; charset=utf-8");
+      res.setHeader("cache-control", "no-cache");
+      res.setHeader("content-length", String(body.byteLength));
+      res.end(body);
+      return;
+    }
+
+    if (isInstallQuery(rawUrl) && isDocumentPath(pathOnly) && acceptsHtml(req.headers.accept)) {
+      try {
+        sendHtml(res, renderInstallPage(requestHost(req), rawUrl));
+      } catch (err) {
+        console.error("[app-builder] install page missing:", err);
+        res.statusCode = 500;
+        res.end("install page unavailable");
+      }
+      return;
+    }
+
+    next();
+  });
+}
+
+/**
+ * Wrap res.write/res.end on app-document requests to inject missing PWA head
+ * tags at the `</head>` boundary as chunks stream through (no full-document
+ * buffering, so streaming SSR keeps its early flush). Skips anything already
+ * content-encoded: under `vite preview` the compression middleware can hand
+ * this wrapper gzipped bytes, which must pass through untouched.
+ */
+function wrapHtmlResponses(middlewares, cwd) {
+  middlewares.use((req, res, next) => {
+    const rawUrl = req.url ?? "";
+    const pathOnly = rawUrl.split("?", 1)[0] ?? "";
+    const method = (req.method ?? "GET").toUpperCase();
+    const looksLikeDocument =
+      method === "GET" &&
+      String(req.headers.accept ?? "").includes("text/html") &&
+      !isInstallQuery(rawUrl) &&
+      isDocumentPath(pathOnly);
+    if (!looksLikeDocument) {
+      next();
+      return;
+    }
+
+    const originalWrite = res.write.bind(res);
+    const originalEnd = res.end.bind(res);
+    const host = requestHost(req);
+    const injector = createHeadInjector({
+      host,
+      cwd,
+    });
+    let mode = null; // null = undecided, "inject" | "passthrough"
+
+    const decideMode = () => {
+      if (mode) return mode;
+      const isHtml = String(res.getHeader("content-type") ?? "").includes("text/html");
+      const encoded = Boolean(res.getHeader("content-encoding"));
+      mode = isHtml && !encoded ? "inject" : "passthrough";
+      // Streaming SSR flushes headers before the first body chunk, so the
+      // header may no longer be removable — chunked responses don't carry one.
+      if (mode === "inject" && !res.headersSent) res.removeHeader("content-length");
+      return mode;
+    };
+
+    const toBuffer = (chunk, encoding) => {
+      if (Buffer.isBuffer(chunk)) return chunk;
+      if (typeof chunk === "string") {
+        return Buffer.from(chunk, typeof encoding === "string" ? encoding : "utf8");
+      }
+      return Buffer.from(chunk);
+    };
+
+    res.write = (chunk, encoding, cb) => {
+      if (decideMode() === "passthrough") return originalWrite(chunk, encoding, cb);
+      const done = typeof encoding === "function" ? encoding : cb;
+      if (chunk) {
+        for (const out of injector.push(toBuffer(chunk, encoding))) originalWrite(out);
+      }
+      if (typeof done === "function") done();
+      return true;
+    };
+
+    res.end = (chunk, encoding, cb) => {
+      const done = typeof encoding === "function" ? encoding : cb;
+      if (decideMode() === "passthrough") return originalEnd(chunk, encoding, cb);
+      if (chunk) {
+        for (const out of injector.push(toBuffer(chunk, encoding))) originalWrite(out);
+      }
+      for (const out of injector.flush()) originalWrite(out);
+      return originalEnd(undefined, undefined, done);
+    };
+
+    next();
+  });
+}
+
+export function grokPwaPlugin() {
+  let root = process.cwd();
+  return {
+    name: "app-builder:grok-pwa",
+    configResolved(config) {
+      root = config.root;
+    },
+    resolveId(id) {
+      if (id === GROK_OG_IDENTITY_ID) return `\0${GROK_OG_IDENTITY_ID}`;
+    },
+    load(id) {
+      if (id !== `\0${GROK_OG_IDENTITY_ID}`) return;
+      return `export const grokOgIdentity = ${JSON.stringify(snapshotOgIdentity(root))};`;
+    },
+    transformIndexHtml(html) {
+      return injectGrokPwaHead(html, {
+        host: process.env.VITE_PUBLIC_HOSTNAME ?? "",
+        cwd: root,
+      });
+    },
+    configureServer(server) {
+      // Registered directly (not in a returned post-hook) so both run BEFORE
+      // TanStack Start's SSR middleware, like the auth-popup plugin.
+      serveGrokPwa(server.middlewares);
+      wrapHtmlResponses(server.middlewares, root);
+    },
+    configurePreviewServer(server) {
+      serveGrokPwa(server.middlewares);
+      // Post-hook: preview registers compression between the direct hooks and
+      // the post-hooks, and the injector must wrap AFTER compression so it
+      // sees plaintext HTML (compression then compresses the injected output).
+      return () => {
+        wrapHtmlResponses(server.middlewares, root);
+      };
+    },
+  };
+}

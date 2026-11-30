@@ -1,1 +1,128 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgeyBleGVjRmlsZSB9IGZyb20gIm5vZGU6Y2hpbGRfcHJvY2VzcyI7CmltcG9ydCB7IG1rZGlyU3luYywgbWtkdGVtcFN5bmMsIHN5bWxpbmtTeW5jLCB3cml0ZUZpbGVTeW5jIH0gZnJvbSAibm9kZTpmcyI7CmltcG9ydCB7IHRtcGRpciB9IGZyb20gIm5vZGU6b3MiOwppbXBvcnQgeyBqb2luIH0gZnJvbSAibm9kZTpwYXRoIjsKaW1wb3J0IHsgdGVzdCB9IGZyb20gIm5vZGU6dGVzdCI7CmltcG9ydCB7IHByb21pc2lmeSB9IGZyb20gIm5vZGU6dXRpbCI7CmltcG9ydCB7CiAgQVBQX0VOVl9SRUxfUEFUSCwKICBtZXJnZUFwcEVudiwKICBwYXJzZUFwcEVudiwKICBwcm9qZWN0Um9vdCwKICByZWFkQXBwRW52LAp9IGZyb20gIi4vd2l0aC1hcHAtZW52Lm1qcyI7Cgpjb25zdCBleGVjRmlsZUFzeW5jID0gcHJvbWlzaWZ5KGV4ZWNGaWxlKTsKY29uc3QgV1JBUFBFUiA9IGpvaW4ocHJvamVjdFJvb3QoKSwgInNjcmlwdHMvd2l0aC1hcHAtZW52Lm1qcyIpOwpjb25zdCBQUklOVF9GTEFHID0gInByb2Nlc3Muc3Rkb3V0LndyaXRlKFN0cmluZyhwcm9jZXNzLmVudi5WSVRFX0FVVEhfRU5BQkxFRCkpOyI7CgpmdW5jdGlvbiBtYWtlV29ya3NwYWNlKGFwcEVudkpzb24pIHsKICBjb25zdCByb290ID0gbWtkdGVtcFN5bmMoam9pbih0bXBkaXIoKSwgImFwcC1lbnYtIikpOwogIGlmIChhcHBFbnZKc29uICE9PSB1bmRlZmluZWQpIHsKICAgIG1rZGlyU3luYyhqb2luKHJvb3QsICIuZ3JvayIpLCB7IHJlY3Vyc2l2ZTogdHJ1ZSB9KTsKICAgIHdyaXRlRmlsZVN5bmMoam9pbihyb290LCBBUFBfRU5WX1JFTF9QQVRIKSwgYXBwRW52SnNvbik7CiAgfQogIHJldHVybiByb290Owp9Cgp0ZXN0KCJrZWVwcyBWSVRFXy1wcmVmaXhlZCBzdHJpbmcgZW50cmllcyIsICgpID0+IHsKICBhc3NlcnQuZGVlcEVxdWFsKHBhcnNlQXBwRW52KCd7IlZJVEVfQVVUSF9FTkFCTEVEIjoiZmFsc2UifScpLCB7CiAgICBWSVRFX0FVVEhfRU5BQkxFRDogImZhbHNlIiwKICB9KTsKfSk7Cgp0ZXN0KCJkcm9wcyBub24tVklURSBrZXlzLCBub24tc3RyaW5nIHZhbHVlcyBhbmQgbWFsZm9ybWVkIGRvY3VtZW50cyIsICgpID0+IHsKICBhc3NlcnQuZGVlcEVxdWFsKHBhcnNlQXBwRW52KCd7IkRBVEFCQVNFX1VSTCI6InBvc3RncmVzOi8veCIsIlZJVEVfTiI6MSwiVklURV9PSyI6InkifScpLCB7CiAgICBWSVRFX09LOiAieSIsCiAgfSk7CiAgYXNzZXJ0LmRlZXBFcXVhbChwYXJzZUFwcEVudigibm90IGpzb24iKSwge30pOwogIGFzc2VydC5kZWVwRXF1YWwocGFyc2VBcHBFbnYoJ1siVklURV9BVVRIX0VOQUJMRUQiXScpLCB7fSk7CiAgYXNzZXJ0LmRlZXBFcXVhbChwYXJzZUFwcEVudigibnVsbCIpLCB7fSk7Cn0pOwoKdGVzdCgiYSBtaXNzaW5nIGFwcC1lbnYuanNvbiBpcyBhIGNsZWFuIG5vLW9wIiwgKCkgPT4gewogIGFzc2VydC5kZWVwRXF1YWwocmVhZEFwcEVudihtYWtlV29ya3NwYWNlKCkpLCB7fSk7Cn0pOwoKdGVzdCgicmVhZHMgdGhlIGFwcCBlbnYgZnJvbSBhIHdvcmtzcGFjZSIsICgpID0+IHsKICBjb25zdCByb290ID0gbWFrZVdvcmtzcGFjZSgneyJWSVRFX0FVVEhfRU5BQkxFRCI6ImZhbHNlIn0nKTsKICBhc3NlcnQuZGVlcEVxdWFsKHJlYWRBcHBFbnYocm9vdCksIHsgVklURV9BVVRIX0VOQUJMRUQ6ICJmYWxzZSIgfSk7Cn0pOwoKdGVzdCgiYW4gZXhwbGljaXQgcHJvY2Vzcy1lbnYgb3ZlcnJpZGUgd2lucyBvdmVyIHRoZSBmaWxlIiwgKCkgPT4gewogIGNvbnN0IG1lcmdlZCA9IG1lcmdlQXBwRW52KAogICAgeyBWSVRFX0FVVEhfRU5BQkxFRDogImZhbHNlIiB9LAogICAgeyBWSVRFX0FVVEhfRU5BQkxFRDogInRydWUiLCBQQVRIOiAiL3Vzci9iaW4iIH0sCiAgKTsKICBhc3NlcnQuZXF1YWwobWVyZ2VkLlZJVEVfQVVUSF9FTkFCTEVELCAidHJ1ZSIpOwogIGFzc2VydC5lcXVhbChtZXJnZWQuUEFUSCwgIi91c3IvYmluIik7Cn0pOwoKdGVzdCgidGhlIHRlbXBsYXRlIHNoaXBzIGF1dGggb2ZmIiwgKCkgPT4gewogIGFzc2VydC5kZWVwRXF1YWwocmVhZEFwcEVudihwcm9qZWN0Um9vdCgpKSwgeyBWSVRFX0FVVEhfRU5BQkxFRDogImZhbHNlIiB9KTsKfSk7Cgp0ZXN0KCJ2aXRlIGxvYWRFbnYgcmVzb2x2ZXMgdGhlIHdyYXBwZWQgdmFsdWUiLCAoKSA9PiB7CiAgLy8gV2hhdCBgaW1wb3J0Lm1ldGEuZW52LlZJVEVfQVVUSF9FTkFCTEVEYCBiZWNvbWVzOiBsb2FkRW52IHByZWZpeC1tYXRjaGVzCiAgLy8gcHJvY2Vzcy5lbnYsIHNvIHRoZSB3cmFwcGVyJ3MgbWVyZ2UgaGFzIHRvIGxhbmQgYmVmb3JlIFZpdGUgc3RhcnRzLgogIC8vIERvIG5vdCBgaW1wb3J0IHsgbG9hZEVudiB9IGZyb20gInZpdGUiYCBoZXJlIOKAlCBWaXRlIDggbG9hZHMgcm9sbGRvd24KICAvLyBuYXRpdmUgYmluZGluZ3MgdGhhdCBTSUdTRUdWIHRoZSB0ZXN0IHdvcmtlciB1bmRlciBxZW11LXVzZXIuCiAgY29uc3Qgcm9vdCA9IG1ha2VXb3Jrc3BhY2UoJ3siVklURV9BVVRIX0VOQUJMRUQiOiJmYWxzZSJ9Jyk7CiAgY29uc3QgbWVyZ2VkID0gbWVyZ2VBcHBFbnYocmVhZEFwcEVudihyb290KSwgeyBQQVRIOiAiL3Vzci9iaW4iIH0pOwogIGFzc2VydC5lcXVhbChtZXJnZWQuVklURV9BVVRIX0VOQUJMRUQsICJmYWxzZSIpOwp9KTsKCnRlc3QoInRoZSB3cmFwcGVkIGNvbW1hbmQgcnVucyB3aXRoIHRoZSBhcHAgZW52IGFwcGxpZWQiLCBhc3luYyAoKSA9PiB7CiAgY29uc3QgeyBzdGRvdXQgfSA9IGF3YWl0IGV4ZWNGaWxlQXN5bmMocHJvY2Vzcy5leGVjUGF0aCwgWwogICAgV1JBUFBFUiwKICAgIHByb2Nlc3MuZXhlY1BhdGgsCiAgICAiLWUiLAogICAgUFJJTlRfRkxBRywKICBdKTsKICBhc3NlcnQuZXF1YWwoc3Rkb3V0LCAiZmFsc2UiKTsKfSk7Cgp0ZXN0KCJ0aGUgd3JhcHBlZCBjb21tYW5kIHNlZXMgYW4gZXhwbGljaXQgb3ZlcnJpZGUsIG5vdCB0aGUgZmlsZSB2YWx1ZSIsIGFzeW5jICgpID0+IHsKICBjb25zdCB7IHN0ZG91dCB9ID0gYXdhaXQgZXhlY0ZpbGVBc3luYygKICAgIHByb2Nlc3MuZXhlY1BhdGgsCiAgICBbV1JBUFBFUiwgcHJvY2Vzcy5leGVjUGF0aCwgIi1lIiwgUFJJTlRfRkxBR10sCiAgICB7IGVudjogeyAuLi5wcm9jZXNzLmVudiwgVklURV9BVVRIX0VOQUJMRUQ6ICJ0cnVlIiB9IH0sCiAgKTsKICBhc3NlcnQuZXF1YWwoc3Rkb3V0LCAidHJ1ZSIpOwp9KTsKCnRlc3QoInRoZSB3cmFwcGVyIHByb3BhZ2F0ZXMgdGhlIGNvbW1hbmQncyBleGl0IGNvZGUiLCBhc3luYyAoKSA9PiB7CiAgYXdhaXQgYXNzZXJ0LnJlamVjdHMoCiAgICBleGVjRmlsZUFzeW5jKHByb2Nlc3MuZXhlY1BhdGgsIFtXUkFQUEVSLCBwcm9jZXNzLmV4ZWNQYXRoLCAiLWUiLCAicHJvY2Vzcy5leGl0KDMpIl0pLAogICAgKGVycikgPT4gZXJyLmNvZGUgPT09IDMsCiAgKTsKfSk7Cgp0ZXN0KCJhIHNpZ25hbC1raWxsZWQgY29tbWFuZCBpcyBuZXZlciByZXBvcnRlZCBhcyBzdWNjZXNzIiwgYXN5bmMgKCkgPT4gewogIC8vIFRoZSB3cmFwcGVyJ3Mgb3duIFNJR1RFUk0gaGFuZGxlciBtdXN0IG5vdCBzd2FsbG93IHRoZSByZS1yYWlzZWQgc2lnbmFsOgogIC8vIGEgY2FuY2VsbGVkIGJ1aWxkIHJlcG9ydGluZyBleGl0IDAgaXMgYSBzaWxlbnRseSBwYXNzaW5nIGdhdGUuCiAgYXdhaXQgYXNzZXJ0LnJlamVjdHMoCiAgICBleGVjRmlsZUFzeW5jKHByb2Nlc3MuZXhlY1BhdGgsIFsKICAgICAgV1JBUFBFUiwKICAgICAgcHJvY2Vzcy5leGVjUGF0aCwKICAgICAgIi1lIiwKICAgICAgInByb2Nlc3Mua2lsbChwcm9jZXNzLnBpZCwgJ1NJR1RFUk0nKTtzZXRUaW1lb3V0KCgpID0+IHt9LCAxMDAwKTsiLAogICAgXSksCiAgICAoZXJyKSA9PiBlcnIuc2lnbmFsID09PSAiU0lHVEVSTSIgfHwgZXJyLmNvZGUgIT09IDAsCiAgKTsKfSk7Cgp0ZXN0KCJ0aGUgQ0xJIHN0aWxsIHJ1bnMgd2hlbiBpbnZva2VkIHRocm91Z2ggYSBzeW1saW5rZWQgcGF0aCIsIGFzeW5jICgpID0+IHsKICAvLyBub2RlIHJlYWxwYXRocyBpbXBvcnQubWV0YS51cmwgYnV0IG5vdCBwcm9jZXNzLmFyZ3ZbMV0sIHNvIGEgcmF3IGNvbXBhcmlzb24KICAvLyB0dXJucyB0aGUgd3JhcHBlciBpbnRvIGEgbm8tb3AgdGhhdCBleGl0cyAwIHdpdGhvdXQgc3RhcnRpbmcgYW55dGhpbmcuCiAgY29uc3QgbGluayA9IGpvaW4obWtkdGVtcFN5bmMoam9pbih0bXBkaXIoKSwgImFwcC1lbnYtbGluay0iKSksICJzY3JpcHRzIik7CiAgc3ltbGlua1N5bmMoam9pbihwcm9qZWN0Um9vdCgpLCAic2NyaXB0cyIpLCBsaW5rKTsKICBjb25zdCB7IHN0ZG91dCB9ID0gYXdhaXQgZXhlY0ZpbGVBc3luYyhwcm9jZXNzLmV4ZWNQYXRoLCBbCiAgICBqb2luKGxpbmssICJ3aXRoLWFwcC1lbnYubWpzIiksCiAgICBwcm9jZXNzLmV4ZWNQYXRoLAogICAgIi1lIiwKICAgIFBSSU5UX0ZMQUcsCiAgXSk7CiAgYXNzZXJ0LmVxdWFsKHN0ZG91dCwgImZhbHNlIik7Cn0pOwo=
+import assert from "node:assert/strict";
+import { execFile } from "node:child_process";
+import { mkdirSync, mkdtempSync, symlinkSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { test } from "node:test";
+import { promisify } from "node:util";
+import {
+  APP_ENV_REL_PATH,
+  mergeAppEnv,
+  parseAppEnv,
+  projectRoot,
+  readAppEnv,
+} from "./with-app-env.mjs";
+
+const execFileAsync = promisify(execFile);
+const WRAPPER = join(projectRoot(), "scripts/with-app-env.mjs");
+const PRINT_FLAG = "process.stdout.write(String(process.env.VITE_AUTH_ENABLED));";
+
+function makeWorkspace(appEnvJson) {
+  const root = mkdtempSync(join(tmpdir(), "app-env-"));
+  if (appEnvJson !== undefined) {
+    mkdirSync(join(root, ".grok"), { recursive: true });
+    writeFileSync(join(root, APP_ENV_REL_PATH), appEnvJson);
+  }
+  return root;
+}
+
+test("keeps VITE_-prefixed string entries", () => {
+  assert.deepEqual(parseAppEnv('{"VITE_AUTH_ENABLED":"false"}'), {
+    VITE_AUTH_ENABLED: "false",
+  });
+});
+
+test("drops non-VITE keys, non-string values and malformed documents", () => {
+  assert.deepEqual(parseAppEnv('{"DATABASE_URL":"postgres://x","VITE_N":1,"VITE_OK":"y"}'), {
+    VITE_OK: "y",
+  });
+  assert.deepEqual(parseAppEnv("not json"), {});
+  assert.deepEqual(parseAppEnv('["VITE_AUTH_ENABLED"]'), {});
+  assert.deepEqual(parseAppEnv("null"), {});
+});
+
+test("a missing app-env.json is a clean no-op", () => {
+  assert.deepEqual(readAppEnv(makeWorkspace()), {});
+});
+
+test("reads the app env from a workspace", () => {
+  const root = makeWorkspace('{"VITE_AUTH_ENABLED":"false"}');
+  assert.deepEqual(readAppEnv(root), { VITE_AUTH_ENABLED: "false" });
+});
+
+test("an explicit process-env override wins over the file", () => {
+  const merged = mergeAppEnv(
+    { VITE_AUTH_ENABLED: "false" },
+    { VITE_AUTH_ENABLED: "true", PATH: "/usr/bin" },
+  );
+  assert.equal(merged.VITE_AUTH_ENABLED, "true");
+  assert.equal(merged.PATH, "/usr/bin");
+});
+
+test("the template ships auth off", () => {
+  assert.deepEqual(readAppEnv(projectRoot()), { VITE_AUTH_ENABLED: "false" });
+});
+
+test("vite loadEnv resolves the wrapped value", () => {
+  // What `import.meta.env.VITE_AUTH_ENABLED` becomes: loadEnv prefix-matches
+  // process.env, so the wrapper's merge has to land before Vite starts.
+  // Do not `import { loadEnv } from "vite"` here — Vite 8 loads rolldown
+  // native bindings that SIGSEGV the test worker under qemu-user.
+  const root = makeWorkspace('{"VITE_AUTH_ENABLED":"false"}');
+  const merged = mergeAppEnv(readAppEnv(root), { PATH: "/usr/bin" });
+  assert.equal(merged.VITE_AUTH_ENABLED, "false");
+});
+
+test("the wrapped command runs with the app env applied", async () => {
+  const { stdout } = await execFileAsync(process.execPath, [
+    WRAPPER,
+    process.execPath,
+    "-e",
+    PRINT_FLAG,
+  ]);
+  assert.equal(stdout, "false");
+});
+
+test("the wrapped command sees an explicit override, not the file value", async () => {
+  const { stdout } = await execFileAsync(
+    process.execPath,
+    [WRAPPER, process.execPath, "-e", PRINT_FLAG],
+    { env: { ...process.env, VITE_AUTH_ENABLED: "true" } },
+  );
+  assert.equal(stdout, "true");
+});
+
+test("the wrapper propagates the command's exit code", async () => {
+  await assert.rejects(
+    execFileAsync(process.execPath, [WRAPPER, process.execPath, "-e", "process.exit(3)"]),
+    (err) => err.code === 3,
+  );
+});
+
+test("a signal-killed command is never reported as success", async () => {
+  // The wrapper's own SIGTERM handler must not swallow the re-raised signal:
+  // a cancelled build reporting exit 0 is a silently passing gate.
+  await assert.rejects(
+    execFileAsync(process.execPath, [
+      WRAPPER,
+      process.execPath,
+      "-e",
+      "process.kill(process.pid, 'SIGTERM');setTimeout(() => {}, 1000);",
+    ]),
+    (err) => err.signal === "SIGTERM" || err.code !== 0,
+  );
+});
+
+test("the CLI still runs when invoked through a symlinked path", async () => {
+  // node realpaths import.meta.url but not process.argv[1], so a raw comparison
+  // turns the wrapper into a no-op that exits 0 without starting anything.
+  const link = join(mkdtempSync(join(tmpdir(), "app-env-link-")), "scripts");
+  symlinkSync(join(projectRoot(), "scripts"), link);
+  const { stdout } = await execFileAsync(process.execPath, [
+    join(link, "with-app-env.mjs"),
+    process.execPath,
+    "-e",
+    PRINT_FLAG,
+  ]);
+  assert.equal(stdout, "false");
+});

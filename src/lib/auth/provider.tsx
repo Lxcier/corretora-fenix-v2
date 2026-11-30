@@ -1,1 +1,15 @@
-aW1wb3J0IHR5cGUgeyBSZWFjdE5vZGUgfSBmcm9tICJyZWFjdCI7CgovKioKICogQXBwLXdpZGUgY2xpZW50IHByb3ZpZGVyIG1vdW50ZWQgb25jZSBuZWFyIHRoZSByb290IChpbiBgc3JjL3JvdXRlcy9fX3Jvb3QudHN4YCk6CiAqCiAqICAgPEF1dGhQcm92aWRlcj48T3V0bGV0IC8+PC9BdXRoUHJvdmlkZXI+CiAqCiAqIEJldHRlciBBdXRoJ3MgUmVhY3QgY2xpZW50IChgQC9saWIvYXV0aC9jbGllbnRgKSBuZWVkcyBOTyBjb250ZXh0IHByb3ZpZGVyIOKAlAogKiBpdHMgYHVzZVNlc3Npb24oKWAgd29ya3Mgc3RhbmRhbG9uZSDigJQgc28gdGhpcyBpcyBhIHBhc3N0aHJvdWdoIHRvZGF5LiBJdCdzCiAqIGtlcHQgYXMgdGhlIHNpbmdsZSwgc3RhYmxlIG1vdW50IHBvaW50IGZvciBhbnkgZnV0dXJlIGNsaWVudC1zaWRlIHByb3ZpZGVycwogKiAoZS5nLiBhIHRvYXN0IG9yIHRoZW1lIHByb3ZpZGVyKSB3aXRob3V0IGNodXJuaW5nIHRoZSByb290IHNoZWxsLgogKi8KZXhwb3J0IGZ1bmN0aW9uIEF1dGhQcm92aWRlcih7IGNoaWxkcmVuIH06IHsgY2hpbGRyZW46IFJlYWN0Tm9kZSB9KSB7CiAgcmV0dXJuIDw+e2NoaWxkcmVufTwvPjsKfQo=
+import type { ReactNode } from "react";
+
+/**
+ * App-wide client provider mounted once near the root (in `src/routes/__root.tsx`):
+ *
+ *   <AuthProvider><Outlet /></AuthProvider>
+ *
+ * Better Auth's React client (`@/lib/auth/client`) needs NO context provider —
+ * its `useSession()` works standalone — so this is a passthrough today. It's
+ * kept as the single, stable mount point for any future client-side providers
+ * (e.g. a toast or theme provider) without churning the root shell.
+ */
+export function AuthProvider({ children }: { children: ReactNode }) {
+  return <>{children}</>;
+}

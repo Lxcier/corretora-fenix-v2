@@ -1,1 +1,23 @@
-ZXhwb3J0IHR5cGUgTGVhZCA9IHsKICBmbHV4bzogImNvbnRhdG8iIHwgInZpc2l0YSIgfCAicHJvcG9zdGEiIHwgImVuY29tZW5kYSIgfCAic2ltdWxhY2FvIjsKICB0aXR1bG86IHN0cmluZzsKICBkZXRhbGhlOiBzdHJpbmc7CiAgbm9tZT86IHN0cmluZzsKICBjb250YXRvPzogc3RyaW5nOwp9OwoKY29uc3QgS0VZID0gImZlbml4LWxlYWQiOwoKZXhwb3J0IGZ1bmN0aW9uIHNhdmVMZWFkKGxlYWQ6IExlYWQpIHsKICBzZXNzaW9uU3RvcmFnZS5zZXRJdGVtKEtFWSwgSlNPTi5zdHJpbmdpZnkobGVhZCkpOwp9CgpleHBvcnQgZnVuY3Rpb24gcmVhZExlYWQoKTogTGVhZCB8IG51bGwgewogIHRyeSB7CiAgICBjb25zdCByYXcgPSBzZXNzaW9uU3RvcmFnZS5nZXRJdGVtKEtFWSk7CiAgICBpZiAoIXJhdykgcmV0dXJuIG51bGw7CiAgICByZXR1cm4gSlNPTi5wYXJzZShyYXcpIGFzIExlYWQ7CiAgfSBjYXRjaCB7CiAgICByZXR1cm4gbnVsbDsKICB9Cn0K
+export type Lead = {
+  fluxo: "contato" | "visita" | "proposta" | "encomenda" | "simulacao";
+  titulo: string;
+  detalhe: string;
+  nome?: string;
+  contato?: string;
+};
+
+const KEY = "fenix-lead";
+
+export function saveLead(lead: Lead) {
+  sessionStorage.setItem(KEY, JSON.stringify(lead));
+}
+
+export function readLead(): Lead | null {
+  try {
+    const raw = sessionStorage.getItem(KEY);
+    if (!raw) return null;
+    return JSON.parse(raw) as Lead;
+  } catch {
+    return null;
+  }
+}

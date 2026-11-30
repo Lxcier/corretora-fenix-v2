@@ -1,1 +1,97 @@
-aW1wb3J0IHsgTGluayB9IGZyb20gIkB0YW5zdGFjay9yZWFjdC1yb3V0ZXIiOwppbXBvcnQgeyBNYWlsLCBNZXNzYWdlQ2lyY2xlIH0gZnJvbSAibHVjaWRlLXJlYWN0IjsKaW1wb3J0IHsgYXNzZXRzIH0gZnJvbSAiQC9kYXRhL2NhdGFsb2ciOwppbXBvcnQgeyBFTUFJTCwgUEhPTkVfRElTUExBWSwgd2FMaW5rIH0gZnJvbSAiQC9saWIvY29udGFjdCI7Cgpjb25zdCBxdWljayA9IFsKICB7IHRvOiAiLyIsIGxhYmVsOiAiSW7DrWNpbyIgfSwKICB7IHRvOiAiL2ltb3ZlaXMiLCBsYWJlbDogIkltw7N2ZWlzIiB9LAogIHsgdG86ICIvdmVpY3Vsb3MiLCBsYWJlbDogIlZlw61jdWxvcyIgfSwKICB7IHRvOiAiL2ZpbmFuY2lhbWVudG8iLCBsYWJlbDogIkZpbmFuY2lhbWVudG8iIH0sCiAgeyB0bzogIi9uZWdvY2lhY2FvIiwgbGFiZWw6ICJOZWdvY2lhw6fDo28iIH0sCiAgeyB0bzogIi9lbmNvbWVuZGFyIiwgbGFiZWw6ICJFbmNvbWVuZGFyIiB9LApdIGFzIGNvbnN0OwoKZXhwb3J0IGZ1bmN0aW9uIEZvb3RlcigpIHsKICBjb25zdCBob21lcyA9IGFzc2V0cy5maWx0ZXIoKGFzc2V0KSA9PiBhc3NldC5raW5kID09PSAiaW1vdmVsIiAmJiBhc3NldC5oaWdobGlnaHQpLnNsaWNlKDAsIDMpOwogIGNvbnN0IGNhcnMgPSBhc3NldHMuZmlsdGVyKChhc3NldCkgPT4gYXNzZXQua2luZCA9PT0gInZlaWN1bG8iICYmIGFzc2V0LmhpZ2hsaWdodCkuc2xpY2UoMCwgMyk7CgogIHJldHVybiAoCiAgICA8Zm9vdGVyIGNsYXNzTmFtZT0iYmctZGVlcCB0ZXh0LW9uLWRhcmsiPgogICAgICA8ZGl2IGNsYXNzTmFtZT0ibXgtYXV0byBncmlkIG1heC13LTZ4bCBnYXAtMTAgcHgtNCBweS0xNCBzbTpncmlkLWNvbHMtMiBsZzpncmlkLWNvbHMtNCI+CiAgICAgICAgPGRpdj4KICAgICAgICAgIDxwIGNsYXNzTmFtZT0iZm9udC1kaXNwbGF5IHRleHQtM3hsIGZvbnQtc2VtaWJvbGQiPgogICAgICAgICAgICBDb3JyZXRvcmEgPHNwYW4gY2xhc3NOYW1lPSJ0ZXh0LWFjY2VudCI+RsOqbml4PC9zcGFuPgogICAgICAgICAgPC9wPgogICAgICAgICAgPHAgY2xhc3NOYW1lPSJtdC0zIHRleHQtc20gbGVhZGluZy1yZWxheGVkIHRleHQtb24tZGFyay1tdXRlZCI+CiAgICAgICAgICAgIEltw7N2ZWlzIGUgdmXDrWN1bG9zIGVtIEZlaXJhIGRlIFNhbnRhbmEgKEJBKS4gQWRtaW5pc3RyYcOnw6NvIGRpcmV0YSwgZG8gcHJpbWVpcm8gY29udGF0byDDoCBlc2NyaXR1cmEuCiAgICAgICAgICA8L3A+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibXQtNSBmbGV4IGdhcC0zIj4KICAgICAgICAgICAgPGEKICAgICAgICAgICAgICBocmVmPXt3YUxpbmsoIk9sw6EsIHZpbSBwZWxvIHNpdGUgZGEgQ29ycmV0b3JhIEbDqm5peC4iKX0KICAgICAgICAgICAgICBjbGFzc05hbWU9ImdyaWQgaC0xMSB3LTExIHBsYWNlLWl0ZW1zLWNlbnRlciByb3VuZGVkLWZ1bGwgYmctcHJpbWFyeSB0ZXh0LW9uLXByaW1hcnkgaG92ZXI6YmctcHJpbWFyeS1kYXJrIgogICAgICAgICAgICAgIGFyaWEtbGFiZWw9IldoYXRzQXBwIgogICAgICAgICAgICA+CiAgICAgICAgICAgICAgPE1lc3NhZ2VDaXJjbGUgY2xhc3NOYW1lPSJzaXplLTUiIC8+CiAgICAgICAgICAgIDwvYT4KICAgICAgICAgICAgPGEKICAgICAgICAgICAgICBocmVmPXtgbWFpbHRvOiR7RU1BSUx9YH0KICAgICAgICAgICAgICBjbGFzc05hbWU9ImdyaWQgaC0xMSB3LTExIHBsYWNlLWl0ZW1zLWNlbnRlciByb3VuZGVkLWZ1bGwgYm9yZGVyIGJvcmRlci13aGl0ZS8yMCBob3Zlcjpib3JkZXItYWNjZW50IGhvdmVyOnRleHQtYWNjZW50IgogICAgICAgICAgICAgIGFyaWEtbGFiZWw9IkUtbWFpbCIKICAgICAgICAgICAgPgogICAgICAgICAgICAgIDxNYWlsIGNsYXNzTmFtZT0ic2l6ZS01IiAvPgogICAgICAgICAgICA8L2E+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDxwIGNsYXNzTmFtZT0ibXQtNCB0ZXh0LXNtIHRleHQtb24tZGFyay1tdXRlZCI+e1BIT05FX0RJU1BMQVl9PC9wPgogICAgICAgIDwvZGl2PgogICAgICAgIDxkaXY+CiAgICAgICAgICA8aDIgY2xhc3NOYW1lPSJmb250LWRpc3BsYXkgdGV4dC0yeGwgZm9udC1zZW1pYm9sZCI+TGlua3M8L2gyPgogICAgICAgICAgPHVsIGNsYXNzTmFtZT0ibXQtNCBzcGFjZS15LTIgdGV4dC1zbSI+CiAgICAgICAgICAgIHtxdWljay5tYXAoKGxpbmspID0+ICgKICAgICAgICAgICAgICA8bGkga2V5PXtsaW5rLnRvfT4KICAgICAgICAgICAgICAgIDxMaW5rIHRvPXtsaW5rLnRvfSBjbGFzc05hbWU9InRleHQtb24tZGFyay1tdXRlZCBob3Zlcjp0ZXh0LWFjY2VudCI+CiAgICAgICAgICAgICAgICAgIHtsaW5rLmxhYmVsfQogICAgICAgICAgICAgICAgPC9MaW5rPgogICAgICAgICAgICAgIDwvbGk+CiAgICAgICAgICAgICkpfQogICAgICAgICAgPC91bD4KICAgICAgICA8L2Rpdj4KICAgICAgICA8ZGl2PgogICAgICAgICAgPGgyIGNsYXNzTmFtZT0iZm9udC1kaXNwbGF5IHRleHQtMnhsIGZvbnQtc2VtaWJvbGQiPkltw7N2ZWlzPC9oMj4KICAgICAgICAgIDx1bCBjbGFzc05hbWU9Im10LTQgc3BhY2UteS0yIHRleHQtc20iPgogICAgICAgICAgICB7aG9tZXMubWFwKChhc3NldCkgPT4gKAogICAgICAgICAgICAgIDxsaSBrZXk9e2Fzc2V0LmlkfT4KICAgICAgICAgICAgICAgIDxMaW5rIHRvPSIvYXRpdm8vJGlkIiBwYXJhbXM9e3sgaWQ6IGFzc2V0LmlkIH19IGNsYXNzTmFtZT0idGV4dC1vbi1kYXJrLW11dGVkIGhvdmVyOnRleHQtYWNjZW50Ij4KICAgICAgICAgICAgICAgICAge2Fzc2V0LnRpdGxlfQogICAgICAgICAgICAgICAgPC9MaW5rPgogICAgICAgICAgICAgIDwvbGk+CiAgICAgICAgICAgICkpfQogICAgICAgICAgPC91bD4KICAgICAgICA8L2Rpdj4KICAgICAgICA8ZGl2PgogICAgICAgICAgPGgyIGNsYXNzTmFtZT0iZm9udC1kaXNwbGF5IHRleHQtMnhsIGZvbnQtc2VtaWJvbGQiPlZlw61jdWxvczwvaDI+CiAgICAgICAgICA8dWwgY2xhc3NOYW1lPSJtdC00IHNwYWNlLXktMiB0ZXh0LXNtIj4KICAgICAgICAgICAge2NhcnMubWFwKChhc3NldCkgPT4gKAogICAgICAgICAgICAgIDxsaSBrZXk9e2Fzc2V0LmlkfT4KICAgICAgICAgICAgICAgIDxMaW5rIHRvPSIvYXRpdm8vJGlkIiBwYXJhbXM9e3sgaWQ6IGFzc2V0LmlkIH19IGNsYXNzTmFtZT0idGV4dC1vbi1kYXJrLW11dGVkIGhvdmVyOnRleHQtYWNjZW50Ij4KICAgICAgICAgICAgICAgICAge2Fzc2V0LnRpdGxlfQogICAgICAgICAgICAgICAgPC9MaW5rPgogICAgICAgICAgICAgIDwvbGk+CiAgICAgICAgICAgICkpfQogICAgICAgICAgPC91bD4KICAgICAgICA8L2Rpdj4KICAgICAgPC9kaXY+CiAgICAgIDxkaXYgY2xhc3NOYW1lPSJib3JkZXItdCBib3JkZXItd2hpdGUvMTAgcHktNSB0ZXh0LWNlbnRlciB0ZXh0LXNtIHRleHQtb24tZGFyay1tdXRlZCI+CiAgICAgICAgwqkge25ldyBEYXRlKCkuZ2V0RnVsbFllYXIoKX0gQ29ycmV0b3JhIEbDqm5peCDCtyBGZWlyYSBkZSBTYW50YW5hL0JBLgogICAgICA8L2Rpdj4KICAgICAgPGRpdiBjbGFzc05hbWU9ImJvcmRlci10IGJvcmRlci13aGl0ZS8xMCBweS00Ij4KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibXgtYXV0byBmbGV4IG1heC13LTZ4bCBmbGV4LWNvbCBpdGVtcy1jZW50ZXIganVzdGlmeS1jZW50ZXIgZ2FwLTMgcHgtNCBzbTpmbGV4LXJvdyI+CiAgICAgICAgICA8aW1nIHNyYz0iL2JyYW5kL2NpZXItbG9nby5wbmciIGFsdD0iQ0lFUiDigJQgU2l0ZXMsIElkZW50aWRhZGUgVmlzdWFsIGUgSW50ZXJmYWNlcyIgY2xhc3NOYW1lPSJoLTggdy1hdXRvIG9iamVjdC1jb250YWluIGJyaWdodG5lc3MtMCBpbnZlcnQiIC8+CiAgICAgICAgICA8cCBjbGFzc05hbWU9InRleHQtc20gdGV4dC1vbi1kYXJrLW11dGVkIj4KICAgICAgICAgICAgQ3JpYWRvIHBvciA8c3BhbiBjbGFzc05hbWU9ImZvbnQtc2VtaWJvbGQgdGV4dC1vbi1kYXJrIj5DSUVSPC9zcGFuPiDigJQgU2l0ZXMsIElkZW50aWRhZGUgVmlzdWFsIGUgSW50ZXJmYWNlcwogICAgICAgICAgPC9wPgogICAgICAgIDwvZGl2PgogICAgICA8L2Rpdj4KICAgIDwvZm9vdGVyPgogICk7Cn0K
+import { Link } from "@tanstack/react-router";
+import { Mail, MessageCircle } from "lucide-react";
+import { assets } from "@/data/catalog";
+import { EMAIL, PHONE_DISPLAY, waLink } from "@/lib/contact";
+
+const quick = [
+  { to: "/", label: "Início" },
+  { to: "/imoveis", label: "Imóveis" },
+  { to: "/veiculos", label: "Veículos" },
+  { to: "/financiamento", label: "Financiamento" },
+  { to: "/negociacao", label: "Negociação" },
+  { to: "/encomendar", label: "Encomendar" },
+] as const;
+
+export function Footer() {
+  const homes = assets.filter((asset) => asset.kind === "imovel" && asset.highlight).slice(0, 3);
+  const cars = assets.filter((asset) => asset.kind === "veiculo" && asset.highlight).slice(0, 3);
+
+  return (
+    <footer className="bg-deep text-on-dark">
+      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:grid-cols-2 lg:grid-cols-4">
+        <div>
+          <p className="font-display text-3xl font-semibold">
+            Corretora <span className="text-accent">Fênix</span>
+          </p>
+          <p className="mt-3 text-sm leading-relaxed text-on-dark-muted">
+            Imóveis e veículos em Feira de Santana (BA). Administração direta, do primeiro contato à escritura.
+          </p>
+          <div className="mt-5 flex gap-3">
+            <a
+              href={waLink("Olá, vim pelo site da Corretora Fênix.")}
+              className="grid h-11 w-11 place-items-center rounded-full bg-primary text-on-primary hover:bg-primary-dark"
+              aria-label="WhatsApp"
+            >
+              <MessageCircle className="size-5" />
+            </a>
+            <a
+              href={`mailto:${EMAIL}`}
+              className="grid h-11 w-11 place-items-center rounded-full border border-white/20 hover:border-accent hover:text-accent"
+              aria-label="E-mail"
+            >
+              <Mail className="size-5" />
+            </a>
+          </div>
+          <p className="mt-4 text-sm text-on-dark-muted">{PHONE_DISPLAY}</p>
+        </div>
+        <div>
+          <h2 className="font-display text-2xl font-semibold">Links</h2>
+          <ul className="mt-4 space-y-2 text-sm">
+            {quick.map((link) => (
+              <li key={link.to}>
+                <Link to={link.to} className="text-on-dark-muted hover:text-accent">
+                  {link.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div>
+          <h2 className="font-display text-2xl font-semibold">Imóveis</h2>
+          <ul className="mt-4 space-y-2 text-sm">
+            {homes.map((asset) => (
+              <li key={asset.id}>
+                <Link to="/ativo/$id" params={{ id: asset.id }} className="text-on-dark-muted hover:text-accent">
+                  {asset.title}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div>
+          <h2 className="font-display text-2xl font-semibold">Veículos</h2>
+          <ul className="mt-4 space-y-2 text-sm">
+            {cars.map((asset) => (
+              <li key={asset.id}>
+                <Link to="/ativo/$id" params={{ id: asset.id }} className="text-on-dark-muted hover:text-accent">
+                  {asset.title}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+      <div className="border-t border-white/10 py-5 text-center text-sm text-on-dark-muted">
+        © {new Date().getFullYear()} Corretora Fênix · Feira de Santana/BA.
+      </div>
+      <div className="border-t border-white/10 py-4">
+        <div className="mx-auto flex max-w-6xl flex-col items-center justify-center gap-3 px-4 sm:flex-row">
+          <img src="/brand/cier-logo.png" alt="CIER — Sites, Identidade Visual e Interfaces" className="h-8 w-auto object-contain brightness-0 invert" />
+          <p className="text-sm text-on-dark-muted">
+            Criado por <span className="font-semibold text-on-dark">CIER</span> — Sites, Identidade Visual e Interfaces
+          </p>
+        </div>
+      </div>
+    </footer>
+  );
+}

@@ -1,1 +1,132 @@
-aW1wb3J0IHsgdXNlU3RhdGUsIHVzZVN5bmNFeHRlcm5hbFN0b3JlLCB0eXBlIFJlYWN0Tm9kZSB9IGZyb20gInJlYWN0IjsKaW1wb3J0IHsgTmF2aWdhdGUgfSBmcm9tICJAdGFuc3RhY2svcmVhY3Qtcm91dGVyIjsKaW1wb3J0IHsgR1JPS19QUk9WSURFUlMsIGF1dGhFbmFibGVkLCBzaWduSW4sIHNpZ25PdXQgfSBmcm9tICIuL2NsaWVudCI7CmltcG9ydCB7IGhhc0dhdGVTZXNzaW9uTWFya2VyIH0gZnJvbSAiLi9nYXRlLXNlc3Npb24tbWFya2VyIjsKaW1wb3J0IHsgcmVzb2x2ZVNpZ25JbkdhdGVTdGF0ZSB9IGZyb20gIi4vc2lnbi1pbi1nYXRlIjsKaW1wb3J0IHsgdXNlQ3VycmVudFVzZXIsIHVzZUN1cnJlbnRVc2VyU3RhdGUgfSBmcm9tICIuL3VzZS1jdXJyZW50LXVzZXIiOwoKY29uc3Qgc3Vic2NyaWJlVG9Ob3RoaW5nID0gKCkgPT4gKCkgPT4ge307CmNvbnN0IG5vR2F0ZVNlc3Npb25PblNlcnZlciA9ICgpID0+IGZhbHNlOwoKLyoqCiAqIEF1dGggc3RhdGUgY29tcG9uZW50cyDigJQgcGxhaW4gd3JhcHBlcnMgYXJvdW5kIGB1c2VDdXJyZW50VXNlclN0YXRlKClgLgogKgogKiBXaXRoIGF1dGggb24sIHZpc2l0b3JzIGFyZSBzaWduZWQgb3V0IHVudGlsIHRoZXkgYXV0aGVudGljYXRlIOKAlCBpbiB0aGUgc2FuZGJveAogKiBsaXZlIHByZXZpZXcgdG9vLCB3aGljaCBkb2VzIHJlYWwgc2lnbi1pbi4gVGhlIHNoYXJlZCBkZXYgdXNlciBhcHBlYXJzIG9ubHkKICogd2hlbiBhdXRoIGlzIGRpc2FibGVkIChgVklURV9BVVRIX0VOQUJMRUQ9ZmFsc2VgLCB0aGUgc2hpcHBlZCBkZWZhdWx0KS4KICogV2hpbGUgdGhlIHNlc3Npb24gaXMgc3RpbGwgcmVzb2x2aW5nLCBnYXRlcyB0aGF0IGNhcmUgYWJvdXQgc2lnbmVkLW91dCBzdGF0ZQogKiByZW5kZXIgbm90aGluZyBzbyB0aGVyZSdzIG5vIHNpZ25lZC1vdXQgZmxhc2ggb24gaGFyZCByZWxvYWQuCiAqLwoKLyoqIFdoZXJlIGBSZWRpcmVjdFRvU2lnbkluYCBzZW5kcyBzaWduZWQtb3V0IHZpc2l0b3JzLiBDcmVhdGUgdGhpcyByb3V0ZS4gKi8KZXhwb3J0IGNvbnN0IFNJR05fSU5fUEFUSCA9ICIvbG9naW4iOwoKLyoqIFJlbmRlciBjaGlsZHJlbiBvbmx5IHdoZW4gYSB1c2VyIGlzIHByZXNlbnQgKHJlYWwgc2Vzc2lvbiwgb3IgdGhlIGRpc2FibGVkLWF1dGggZGV2IHVzZXIpLiAqLwpleHBvcnQgZnVuY3Rpb24gU2lnbmVkSW4oeyBjaGlsZHJlbiB9OiB7IGNoaWxkcmVuOiBSZWFjdE5vZGUgfSkgewogIGNvbnN0IHsgdXNlciB9ID0gdXNlQ3VycmVudFVzZXJTdGF0ZSgpOwogIHJldHVybiB1c2VyID8gPD57Y2hpbGRyZW59PC8+IDogbnVsbDsKfQoKLyoqCiAqIFJlbmRlciBjaGlsZHJlbiBvbmx5IG9uY2Ugd2UgS05PVyB0aGUgdmlzaXRvciBpcyBzaWduZWQgb3V0IChgaXNQZW5kaW5nYCBoYXMKICogY2xlYXJlZCBhbmQgdGhlcmUgaXMgbm8gdXNlcikuIEhpZGRlbiB3aGlsZSB0aGUgc2Vzc2lvbiBpcyBzdGlsbCBsb2FkaW5nLgogKi8KZXhwb3J0IGZ1bmN0aW9uIFNpZ25lZE91dCh7IGNoaWxkcmVuIH06IHsgY2hpbGRyZW46IFJlYWN0Tm9kZSB9KSB7CiAgY29uc3QgeyB1c2VyLCBpc1BlbmRpbmcgfSA9IHVzZUN1cnJlbnRVc2VyU3RhdGUoKTsKICBpZiAoaXNQZW5kaW5nIHx8IHVzZXIpIHJldHVybiBudWxsOwogIHJldHVybiA8PntjaGlsZHJlbn08Lz47Cn0KCi8qKgogKiBDbGllbnQtc2lkZSByZWRpcmVjdCB0byB0aGUgc2lnbi1pbiByb3V0ZSAoVGFuU3RhY2sgYDxOYXZpZ2F0ZT5gIOKAlCBOT1QgYSBmdWxsCiAqIGB3aW5kb3cubG9jYXRpb25gIHJlbG9hZCkuIEEgaGFyZCBuYXZpZ2F0aW9uIHJlLWJvb3RzdHJhcHMgdGhlIFNQQSBhbmQgcmUtcnVucwogKiBzZXNzaW9uIGxvYWRpbmcsIHdoaWNoIGZlZWxzIGxpa2UgYSBzZWNvbmQgIkxvYWRpbmfigKYiIG9uIC9sb2dpbi4KICoKICogR3VhcmQgcm91dGVzIGJ5IHdhaXRpbmcgb3V0IGBpc1BlbmRpbmdgIGZpcnN0IChzZWUgYHVzZS1jdXJyZW50LXVzZXJgKSwgdGhlbgogKiByZW5kZXIgdGhpcy4KICovCmV4cG9ydCBmdW5jdGlvbiBSZWRpcmVjdFRvU2lnbkluKHsgdG8gPSBTSUdOX0lOX1BBVEggfTogeyB0bz86IHN0cmluZyB9KSB7CiAgcmV0dXJuIDxOYXZpZ2F0ZSB0bz17dG99IC8+Owp9CgpleHBvcnQgZnVuY3Rpb24gU2lnbkluR2F0ZSh7CiAgY2hpbGRyZW4sCiAgZmFsbGJhY2ssCn06IHsKICBjaGlsZHJlbjogUmVhY3ROb2RlOwogIGZhbGxiYWNrPzogUmVhY3ROb2RlOwp9KSB7CiAgY29uc3QgeyB1c2VyLCBpc1BlbmRpbmcgfSA9IHVzZUN1cnJlbnRVc2VyU3RhdGUoKTsKICBjb25zdCBzdGF0ZSA9IHJlc29sdmVTaWduSW5HYXRlU3RhdGUoeyBpc1BlbmRpbmcsIGhhc1VzZXI6IHVzZXIgIT09IG51bGwgfSk7CiAgaWYgKHN0YXRlID09PSAicGVuZGluZyIpIHJldHVybiBudWxsOwogIGlmIChzdGF0ZSA9PT0gInNpZ25lZF9pbiIpIHJldHVybiA8PntjaGlsZHJlbn08Lz47CiAgcmV0dXJuIDw+e2ZhbGxiYWNrID8/IDxTaWduSW5CdXR0b25zIC8+fTwvPjsKfQoKZXhwb3J0IGZ1bmN0aW9uIFNpZ25JbkJ1dHRvbnMoKSB7CiAgcmV0dXJuICgKICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IHctZnVsbCBtYXgtdy1zbSBmbGV4LWNvbCBnYXAtMiI+CiAgICAgIHtHUk9LX1BST1ZJREVSUy5tYXAoKHApID0+ICgKICAgICAgICA8YnV0dG9uCiAgICAgICAgICBrZXk9e3AucHJvdmlkZXJJZH0KICAgICAgICAgIHR5cGU9ImJ1dHRvbiIKICAgICAgICAgIG9uQ2xpY2s9eygpID0+IHNpZ25JbihwLnByb3ZpZGVySWQsIHsgY2FsbGJhY2tVUkw6ICIvIiB9KX0KICAgICAgICAgIGNsYXNzTmFtZT0idy1mdWxsIGN1cnNvci1wb2ludGVyIHJvdW5kZWQtbWQgYm9yZGVyIGJvcmRlci1uZXV0cmFsLTMwMCBweC00IHB5LTIgaG92ZXI6YmctbmV1dHJhbC0xMDAgZGFyazpib3JkZXItbmV1dHJhbC03MDAgZGFyazpob3ZlcjpiZy1uZXV0cmFsLTkwMCIKICAgICAgICA+CiAgICAgICAgICBDb250aW51ZSB3aXRoIHtwLmxhYmVsfQogICAgICAgIDwvYnV0dG9uPgogICAgICApKX0KICAgIDwvZGl2PgogICk7Cn0KCi8qKgogKiBNaW5pbWFsIHNpZ25lZC1pbiBpZGVudGl0eSBjaGlwICsgc2lnbi1vdXQuIFJlc3R5bGUgZnJlZWx5IChzZWUgdGhlCiAqIGBkZXNpZ24tdWlgIHNraWxsKS4gU2lnbi1vdXQgaXMgb25seSBzaG93biB3aGVuIGF1dGggaXMgZW5hYmxlZCAodGhlCiAqIGRpc2FibGVkLWF1dGggZGV2IHVzZXIgaGFzIG5vdGhpbmcgdG8gc2lnbiBvdXQgb2YpIGFuZCB0aGUgc2Vzc2lvbiBpcyBub3QKICogZ2F0ZS1tYXRlcmlhbGl6ZWQg4oCUIGJlaGluZCB0aGUgZ2F0ZSB0aGUgbmV4dCByZXF1ZXN0IHNpZ25zIHRoZSB2aWV3ZXIKICogc3RyYWlnaHQgYmFjayBpbiwgc28gYSBzaWduLW91dCBjb250cm9sIHRoZXJlIGlzIGEgYnJva2VuIGxvb3AuCiAqLwpleHBvcnQgZnVuY3Rpb24gVXNlckJ1dHRvbigpIHsKICBjb25zdCB1c2VyID0gdXNlQ3VycmVudFVzZXIoKTsKICAvLyBTaWduLW91dCBjYW4gdGFrZSBhIG1vbWVudCAoYW5kIGNhbiBmYWlsIHdoZW4gZGVwbG95ZWQpLCBzbyB0aGUgY29udHJvbAogIC8vIHNob3dzIGl0IGlzIHdvcmtpbmcgYW5kIGNhbm5vdCBiZSBmaXJlZCB0d2ljZS4KICBjb25zdCBbc2lnbmluZ091dCwgc2V0U2lnbmluZ091dF0gPSB1c2VTdGF0ZShmYWxzZSk7CiAgY29uc3QgZ2F0ZVNlc3Npb24gPSB1c2VTeW5jRXh0ZXJuYWxTdG9yZSgKICAgIHN1YnNjcmliZVRvTm90aGluZywKICAgIGhhc0dhdGVTZXNzaW9uTWFya2VyLAogICAgbm9HYXRlU2Vzc2lvbk9uU2VydmVyLAogICk7CiAgaWYgKCF1c2VyKSByZXR1cm4gbnVsbDsKICBjb25zdCBsYWJlbCA9IHVzZXIuZGlzcGxheU5hbWUgPz8gdXNlci5wcmltYXJ5RW1haWwgPz8gIkFjY291bnQiOwogIHJldHVybiAoCiAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBpdGVtcy1jZW50ZXIgZ2FwLTIiPgogICAgICB7dXNlci5wcm9maWxlSW1hZ2VVcmwgPyAoCiAgICAgICAgPGltZwogICAgICAgICAgc3JjPXt1c2VyLnByb2ZpbGVJbWFnZVVybH0KICAgICAgICAgIGFsdD0iIgogICAgICAgICAgY2xhc3NOYW1lPSJoLTggdy04IHJvdW5kZWQtZnVsbCBvYmplY3QtY292ZXIiCiAgICAgICAgLz4KICAgICAgKSA6ICgKICAgICAgICA8c3BhbiBjbGFzc05hbWU9ImdyaWQgaC04IHctOCBwbGFjZS1pdGVtcy1jZW50ZXIgcm91bmRlZC1mdWxsIGJnLWJsYWNrLzEwIHRleHQtc20gZm9udC1tZWRpdW0gZGFyazpiZy13aGl0ZS8yMCI+CiAgICAgICAgICB7bGFiZWwuY2hhckF0KDApLnRvVXBwZXJDYXNlKCl9CiAgICAgICAgPC9zcGFuPgogICAgICApfQogICAgICA8c3BhbiBjbGFzc05hbWU9InRleHQtc20gZm9udC1tZWRpdW0iPntsYWJlbH08L3NwYW4+CiAgICAgIHthdXRoRW5hYmxlZCAmJiAhZ2F0ZVNlc3Npb24gJiYgKAogICAgICAgIDxidXR0b24KICAgICAgICAgIHR5cGU9ImJ1dHRvbiIKICAgICAgICAgIGRpc2FibGVkPXtzaWduaW5nT3V0fQogICAgICAgICAgb25DbGljaz17KCkgPT4gewogICAgICAgICAgICBzZXRTaWduaW5nT3V0KHRydWUpOwogICAgICAgICAgICAvLyBTdWNjZXNzIG5hdmlnYXRlcyBhd2F5OyBvbiBmYWlsdXJlIHJlLWVuYWJsZSBzbyBpdCBjYW4gYmUgcmV0cmllZC4KICAgICAgICAgICAgdm9pZCBzaWduT3V0KCkuY2F0Y2goKCkgPT4gc2V0U2lnbmluZ091dChmYWxzZSkpOwogICAgICAgICAgfX0KICAgICAgICAgIGNsYXNzTmFtZT0iY3Vyc29yLXBvaW50ZXIgdGV4dC1zbSB1bmRlcmxpbmUtb2Zmc2V0LTQgb3BhY2l0eS03MCBob3Zlcjp1bmRlcmxpbmUgZGlzYWJsZWQ6Y3Vyc29yLXdhaXQgZGlzYWJsZWQ6bm8tdW5kZXJsaW5lIgogICAgICAgID4KICAgICAgICAgIHtzaWduaW5nT3V0ID8gIlNpZ25pbmcgb3V04oCmIiA6ICJTaWduIG91dCJ9CiAgICAgICAgPC9idXR0b24+CiAgICAgICl9CiAgICA8L2Rpdj4KICApOwp9Cg==
+import { useState, useSyncExternalStore, type ReactNode } from "react";
+import { Navigate } from "@tanstack/react-router";
+import { GROK_PROVIDERS, authEnabled, signIn, signOut } from "./client";
+import { hasGateSessionMarker } from "./gate-session-marker";
+import { resolveSignInGateState } from "./sign-in-gate";
+import { useCurrentUser, useCurrentUserState } from "./use-current-user";
+
+const subscribeToNothing = () => () => {};
+const noGateSessionOnServer = () => false;
+
+/**
+ * Auth state components — plain wrappers around `useCurrentUserState()`.
+ *
+ * With auth on, visitors are signed out until they authenticate — in the sandbox
+ * live preview too, which does real sign-in. The shared dev user appears only
+ * when auth is disabled (`VITE_AUTH_ENABLED=false`, the shipped default).
+ * While the session is still resolving, gates that care about signed-out state
+ * render nothing so there's no signed-out flash on hard reload.
+ */
+
+/** Where `RedirectToSignIn` sends signed-out visitors. Create this route. */
+export const SIGN_IN_PATH = "/login";
+
+/** Render children only when a user is present (real session, or the disabled-auth dev user). */
+export function SignedIn({ children }: { children: ReactNode }) {
+  const { user } = useCurrentUserState();
+  return user ? <>{children}</> : null;
+}
+
+/**
+ * Render children only once we KNOW the visitor is signed out (`isPending` has
+ * cleared and there is no user). Hidden while the session is still loading.
+ */
+export function SignedOut({ children }: { children: ReactNode }) {
+  const { user, isPending } = useCurrentUserState();
+  if (isPending || user) return null;
+  return <>{children}</>;
+}
+
+/**
+ * Client-side redirect to the sign-in route (TanStack `<Navigate>` — NOT a full
+ * `window.location` reload). A hard navigation re-bootstraps the SPA and re-runs
+ * session loading, which feels like a second "Loading…" on /login.
+ *
+ * Guard routes by waiting out `isPending` first (see `use-current-user`), then
+ * render this.
+ */
+export function RedirectToSignIn({ to = SIGN_IN_PATH }: { to?: string }) {
+  return <Navigate to={to} />;
+}
+
+export function SignInGate({
+  children,
+  fallback,
+}: {
+  children: ReactNode;
+  fallback?: ReactNode;
+}) {
+  const { user, isPending } = useCurrentUserState();
+  const state = resolveSignInGateState({ isPending, hasUser: user !== null });
+  if (state === "pending") return null;
+  if (state === "signed_in") return <>{children}</>;
+  return <>{fallback ?? <SignInButtons />}</>;
+}
+
+export function SignInButtons() {
+  return (
+    <div className="flex w-full max-w-sm flex-col gap-2">
+      {GROK_PROVIDERS.map((p) => (
+        <button
+          key={p.providerId}
+          type="button"
+          onClick={() => signIn(p.providerId, { callbackURL: "/" })}
+          className="w-full cursor-pointer rounded-md border border-neutral-300 px-4 py-2 hover:bg-neutral-100 dark:border-neutral-700 dark:hover:bg-neutral-900"
+        >
+          Continue with {p.label}
+        </button>
+      ))}
+    </div>
+  );
+}
+
+/**
+ * Minimal signed-in identity chip + sign-out. Restyle freely (see the
+ * `design-ui` skill). Sign-out is only shown when auth is enabled (the
+ * disabled-auth dev user has nothing to sign out of) and the session is not
+ * gate-materialized — behind the gate the next request signs the viewer
+ * straight back in, so a sign-out control there is a broken loop.
+ */
+export function UserButton() {
+  const user = useCurrentUser();
+  // Sign-out can take a moment (and can fail when deployed), so the control
+  // shows it is working and cannot be fired twice.
+  const [signingOut, setSigningOut] = useState(false);
+  const gateSession = useSyncExternalStore(
+    subscribeToNothing,
+    hasGateSessionMarker,
+    noGateSessionOnServer,
+  );
+  if (!user) return null;
+  const label = user.displayName ?? user.primaryEmail ?? "Account";
+  return (
+    <div className="flex items-center gap-2">
+      {user.profileImageUrl ? (
+        <img
+          src={user.profileImageUrl}
+          alt=""
+          className="h-8 w-8 rounded-full object-cover"
+        />
+      ) : (
+        <span className="grid h-8 w-8 place-items-center rounded-full bg-black/10 text-sm font-medium dark:bg-white/20">
+          {label.charAt(0).toUpperCase()}
+        </span>
+      )}
+      <span className="text-sm font-medium">{label}</span>
+      {authEnabled && !gateSession && (
+        <button
+          type="button"
+          disabled={signingOut}
+          onClick={() => {
+            setSigningOut(true);
+            // Success navigates away; on failure re-enable so it can be retried.
+            void signOut().catch(() => setSigningOut(false));
+          }}
+          className="cursor-pointer text-sm underline-offset-4 opacity-70 hover:underline disabled:cursor-wait disabled:no-underline"
+        >
+          {signingOut ? "Signing out…" : "Sign out"}
+        </button>
+      )}
+    </div>
+  );
+}

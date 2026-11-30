@@ -1,1 +1,6 @@
-aW1wb3J0IHsgY3JlYXRlRmlsZVJvdXRlIH0gZnJvbSAiQHRhbnN0YWNrL3JlYWN0LXJvdXRlciI7CmltcG9ydCB7IENvbXBhcmVWaWV3IH0gZnJvbSAiQC9jb21wb25lbnRzL2NvbXBhcmUvQ29tcGFyZVZpZXciOwoKZXhwb3J0IGNvbnN0IFJvdXRlID0gY3JlYXRlRmlsZVJvdXRlKCIvY29tcGFyYXIiKSh7CiAgY29tcG9uZW50OiBDb21wYXJlVmlldywKfSk7Cg==
+import { createFileRoute } from "@tanstack/react-router";
+import { CompareView } from "@/components/compare/CompareView";
+
+export const Route = createFileRoute("/comparar")({
+  component: CompareView,
+});

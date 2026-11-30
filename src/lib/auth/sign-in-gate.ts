@@ -1,1 +1,13 @@
-ZXhwb3J0IHR5cGUgU2lnbkluR2F0ZVN0YXRlID0gInBlbmRpbmciIHwgInNpZ25lZF9pbiIgfCAic2lnbmVkX291dCI7CgpleHBvcnQgdHlwZSBTaWduSW5HYXRlSW5wdXQgPSB7CiAgaXNQZW5kaW5nOiBib29sZWFuOwogIGhhc1VzZXI6IGJvb2xlYW47Cn07CgpleHBvcnQgZnVuY3Rpb24gcmVzb2x2ZVNpZ25JbkdhdGVTdGF0ZSgKICBpbnB1dDogU2lnbkluR2F0ZUlucHV0LAopOiBTaWduSW5HYXRlU3RhdGUgewogIGlmIChpbnB1dC5pc1BlbmRpbmcpIHJldHVybiAicGVuZGluZyI7CiAgcmV0dXJuIGlucHV0Lmhhc1VzZXIgPyAic2lnbmVkX2luIiA6ICJzaWduZWRfb3V0IjsKfQo=
+export type SignInGateState = "pending" | "signed_in" | "signed_out";
+
+export type SignInGateInput = {
+  isPending: boolean;
+  hasUser: boolean;
+};
+
+export function resolveSignInGateState(
+  input: SignInGateInput,
+): SignInGateState {
+  if (input.isPending) return "pending";
+  return input.hasUser ? "signed_in" : "signed_out";
+}

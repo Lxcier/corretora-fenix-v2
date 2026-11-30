@@ -1,1 +1,94 @@
-IyEvdXNyL2Jpbi9lbnYgbm9kZQovKioKICogSGFuZCBhIHN0YWdlZCBmaWxlIG92ZXIgdG8gYSBwYXRoIGFub3RoZXIgYWdlbnQgcmVhZHMsIGluIG9uZSBzdGVwLgogKgogKiAgIG5vZGUgc2NyaXB0cy93cml0ZS1hdG9taWMubWpzIC93b3Jrc3BhY2UvLmdyb2svb2cuanBnLnRtcCBwdWJsaWMvb2cuanBnCiAqCiAqIFRoZSBicmFuZC1hc3NldCB0YXNrIHdyaXRlcyBwdWJsaWMvb2cuanBnIGFuZCBzcmMvbGliL29nL3NpdGUuanNvbiB3aGlsZSB0aGUKICogcGFyZW50IG1heSBiZSBtaWQtYG5wbSBydW4gYnVpbGRgLCBzbyBhbiBpbi1wbGFjZSB3cml0ZSBjYW4gYmUgcmVhZAogKiBoYWxmLWZpbmlzaGVkLiByZW5hbWUoMikgaXMgYXRvbWljIHdpdGhpbiBvbmUgZmlsZXN5c3RlbTogYSByZWFkZXIgc2VlcyB0aGUKICogb2xkIGJ5dGVzIG9yIHRoZSBuZXcgb25lcy4gL3dvcmtzcGFjZSBpcyBvbmUgZmlsZXN5c3RlbSwgc28gYSBzdGFnZWQgZmlsZQogKiBmcm9tIGFueXdoZXJlIGVsc2UgKC90bXAgaXMgYSBzZXBhcmF0ZSBtb3VudCkgaXMgcmVmdXNlZCByYXRoZXIgdGhhbiBjb3BpZWQ6CiAqIGNvcHlpbmcgd291bGQgaGF2ZSB0byBsYW5kIGl0cyB0ZW1wIGluIHRoZSB0YXJnZXQncyBkaXJlY3RvcnksIHdoaWNoIGlzIHRoZQogKiBvbmUgdGhpbmcgYSBzdGFnZWQgcGF0aCBpcyBub3QgYWxsb3dlZCB0byBkby4KICovCmltcG9ydCB7IGV4aXN0c1N5bmMsIG1rZGlyU3luYywgcmVuYW1lU3luYyB9IGZyb20gIm5vZGU6ZnMiOwppbXBvcnQgeyBkaXJuYW1lLCBpc0Fic29sdXRlLCBqb2luLCByZWxhdGl2ZSwgcmVzb2x2ZSB9IGZyb20gIm5vZGU6cGF0aCI7CmltcG9ydCB7IGZpbGVVUkxUb1BhdGgsIHBhdGhUb0ZpbGVVUkwgfSBmcm9tICJub2RlOnVybCI7Cgpjb25zdCBST09UID0gam9pbihkaXJuYW1lKGZpbGVVUkxUb1BhdGgoaW1wb3J0Lm1ldGEudXJsKSksICIuLiIpOwoKZXhwb3J0IGZ1bmN0aW9uIHBhcnNlV3JpdGVBdG9taWNBcmdzKGFyZ3YpIHsKICBjb25zdCBbc3RhZ2VkLCB0YXJnZXQsIC4uLnJlc3RdID0gYXJndjsKICBpZiAoIXN0YWdlZCB8fCAhdGFyZ2V0KSB7CiAgICByZXR1cm4geyBlcnJvcjogInVzYWdlOiBub2RlIHNjcmlwdHMvd3JpdGUtYXRvbWljLm1qcyA8c3RhZ2VkLWZpbGU+IDx0YXJnZXQ+IiB9OwogIH0KICBpZiAocmVzdC5sZW5ndGggPiAwKSByZXR1cm4geyBlcnJvcjogYHVuZXhwZWN0ZWQgYXJndW1lbnQ6ICR7cmVzdFswXX1gIH07CiAgcmV0dXJuIHsgc3RhZ2VkLCB0YXJnZXQgfTsKfQoKZnVuY3Rpb24gaXNJbnNpZGUoZGlyLCBmaWxlKSB7CiAgY29uc3QgcmVsID0gcmVsYXRpdmUoZGlyLCBmaWxlKTsKICByZXR1cm4gcmVsICE9PSAiIiAmJiAhcmVsLnN0YXJ0c1dpdGgoIi4uIikgJiYgIWlzQWJzb2x1dGUocmVsKTsKfQoKLyoqCiAqIFdoeSBhIHN0YWdlZCBwYXRoIGNhbiBiZSByZWZ1c2VkOiBgdml0ZSBidWlsZGAgY29waWVzIHB1YmxpYy8gdmVyYmF0aW0gaW50bwogKiB0aGUgZGVwbG95ZWQgYXBwLCBzbyBhIHRlbXAgdGhhdCBsYW5kcyB0aGVyZSBzaGlwcyAoYW5kIGFuIGludGVycnVwdGVkIHJ1bgogKiBsZWF2ZXMgaXQgYmVoaW5kKS4KICovCmV4cG9ydCBmdW5jdGlvbiBzdGFnaW5nRXJyb3IoeyBzdGFnZWQsIHRhcmdldCwgcHVibGljRGlyIH0pIHsKICBpZiAoc3RhZ2VkID09PSB0YXJnZXQpIHJldHVybiBgc3RhZ2VkIGZpbGUgYW5kIHRhcmdldCBhcmUgdGhlIHNhbWUgcGF0aDogJHt0YXJnZXR9YDsKICBpZiAoaXNJbnNpZGUocHVibGljRGlyLCBzdGFnZWQpKSB7CiAgICByZXR1cm4gYHN0YWdlIG91dHNpZGUgJHtwdWJsaWNEaXJ9ICh2aXRlIGJ1aWxkIHNoaXBzIHRoYXQgZGlyZWN0b3J5IHZlcmJhdGltKTogJHtzdGFnZWR9YDsKICB9CiAgcmV0dXJuIG51bGw7Cn0KCi8qKgogKiBNb3ZlcyBgc3RhZ2VkYCBvbnRvIGB0YXJnZXRgLCBsZWF2aW5nIGB0YXJnZXRgIHVudG91Y2hlZCBpZiBhbnl0aGluZyBmYWlscy4KICogYHJlbmFtZWAgaXMgaW5qZWN0YWJsZSBiZWNhdXNlIEVYREVWIOKAlCB0aGUgcmVmdXNhbCB0aGUgInN0YWdlIHVuZGVyCiAqIC93b3Jrc3BhY2UvLmdyb2svIiBjb250cmFjdCByZXN0cyBvbiDigJQgY2Fubm90IGJlIHByb3Zva2VkIHBvcnRhYmx5LgogKi8KZXhwb3J0IGZ1bmN0aW9uIGhhbmRPdmVyKHN0YWdlZCwgdGFyZ2V0LCB7IHJlbmFtZSA9IHJlbmFtZVN5bmMgfSA9IHt9KSB7CiAgaWYgKCFleGlzdHNTeW5jKHN0YWdlZCkpIHsKICAgIHRocm93IE9iamVjdC5hc3NpZ24obmV3IEVycm9yKGBzdGFnZWQgZmlsZSBpcyBtaXNzaW5nOiAke3N0YWdlZH1gKSwgeyBjb2RlOiAiRU5PRU5UIiB9KTsKICB9CiAgbWtkaXJTeW5jKGRpcm5hbWUodGFyZ2V0KSwgeyByZWN1cnNpdmU6IHRydWUgfSk7CiAgdHJ5IHsKICAgIHJlbmFtZShzdGFnZWQsIHRhcmdldCk7CiAgfSBjYXRjaCAoZXJyKSB7CiAgICBpZiAoZXJyPy5jb2RlID09PSAiRVhERVYiKSB7CiAgICAgIHRocm93IG5ldyBFcnJvcigKICAgICAgICBgJHtzdGFnZWR9IGlzIG9uIGFub3RoZXIgZmlsZXN5c3RlbSB0aGFuICR7dGFyZ2V0fSwgc28gdGhlIGhhbmQtb3ZlciBjYW5ub3QgYmUgYSBgCiAgICAgICAgICArICJyZW5hbWUg4oCUIHN0YWdlIHVuZGVyIC93b3Jrc3BhY2UvLmdyb2svIGluc3RlYWQiLAogICAgICApOwogICAgfQogICAgdGhyb3cgZXJyOwogIH0KfQoKaWYgKHByb2Nlc3MuYXJndlsxXSAmJiBpbXBvcnQubWV0YS51cmwgPT09IHBhdGhUb0ZpbGVVUkwocHJvY2Vzcy5hcmd2WzFdKS5ocmVmKSB7CiAgY29uc3QgYXJncyA9IHBhcnNlV3JpdGVBdG9taWNBcmdzKHByb2Nlc3MuYXJndi5zbGljZSgyKSk7CiAgaWYgKGFyZ3MuZXJyb3IpIHsKICAgIGNvbnNvbGUuZXJyb3IoYFt3cml0ZS1hdG9taWNdICR7YXJncy5lcnJvcn1gKTsKICAgIHByb2Nlc3MuZXhpdCgxKTsKICB9CiAgLy8gUmVsYXRpdmUgcGF0aHMgZm9sbG93IHRoaXMgc2NyaXB0J3Mgcm9vdCwgbm90IHRoZSBjYWxsZXIncyBjd2Q6IHRoZSBicmFuZAogIC8vIHBhc3MgcnVucyBmcm9tIHdoZXJldmVyIGl0cyBzdWItc2hlbGwgbGVmdCBpdCwgYW5kIHRoZSBwdWJsaWMvIHJlZnVzYWwKICAvLyBiZWxvdyBpcyBkZWZpbmVkIGFnYWluc3QgdGhhdCBzYW1lIHJvb3QuCiAgY29uc3Qgc3RhZ2VkID0gcmVzb2x2ZShST09ULCBhcmdzLnN0YWdlZCk7CiAgY29uc3QgdGFyZ2V0ID0gcmVzb2x2ZShST09ULCBhcmdzLnRhcmdldCk7CiAgY29uc3QgcHJvYmxlbSA9IHN0YWdpbmdFcnJvcih7IHN0YWdlZCwgdGFyZ2V0LCBwdWJsaWNEaXI6IGpvaW4oUk9PVCwgInB1YmxpYyIpIH0pOwogIGlmIChwcm9ibGVtKSB7CiAgICBjb25zb2xlLmVycm9yKGBbd3JpdGUtYXRvbWljXSAke3Byb2JsZW19YCk7CiAgICBwcm9jZXNzLmV4aXQoMSk7CiAgfQogIHRyeSB7CiAgICBoYW5kT3ZlcihzdGFnZWQsIHRhcmdldCk7CiAgfSBjYXRjaCAoZXJyKSB7CiAgICBjb25zb2xlLmVycm9yKGBbd3JpdGUtYXRvbWljXSAke3N0YWdlZH0g4oaSICR7dGFyZ2V0fSBmYWlsZWQ6ICR7ZXJyPy5tZXNzYWdlIHx8IGVycn1gKTsKICAgIHByb2Nlc3MuZXhpdCgxKTsKICB9CiAgY29uc29sZS5sb2coYFt3cml0ZS1hdG9taWNdIHdyb3RlICR7dGFyZ2V0fWApOwp9Cg==
+#!/usr/bin/env node
+/**
+ * Hand a staged file over to a path another agent reads, in one step.
+ *
+ *   node scripts/write-atomic.mjs /workspace/.grok/og.jpg.tmp public/og.jpg
+ *
+ * The brand-asset task writes public/og.jpg and src/lib/og/site.json while the
+ * parent may be mid-`npm run build`, so an in-place write can be read
+ * half-finished. rename(2) is atomic within one filesystem: a reader sees the
+ * old bytes or the new ones. /workspace is one filesystem, so a staged file
+ * from anywhere else (/tmp is a separate mount) is refused rather than copied:
+ * copying would have to land its temp in the target's directory, which is the
+ * one thing a staged path is not allowed to do.
+ */
+import { existsSync, mkdirSync, renameSync } from "node:fs";
+import { dirname, isAbsolute, join, relative, resolve } from "node:path";
+import { fileURLToPath, pathToFileURL } from "node:url";
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
+
+export function parseWriteAtomicArgs(argv) {
+  const [staged, target, ...rest] = argv;
+  if (!staged || !target) {
+    return { error: "usage: node scripts/write-atomic.mjs <staged-file> <target>" };
+  }
+  if (rest.length > 0) return { error: `unexpected argument: ${rest[0]}` };
+  return { staged, target };
+}
+
+function isInside(dir, file) {
+  const rel = relative(dir, file);
+  return rel !== "" && !rel.startsWith("..") && !isAbsolute(rel);
+}
+
+/**
+ * Why a staged path can be refused: `vite build` copies public/ verbatim into
+ * the deployed app, so a temp that lands there ships (and an interrupted run
+ * leaves it behind).
+ */
+export function stagingError({ staged, target, publicDir }) {
+  if (staged === target) return `staged file and target are the same path: ${target}`;
+  if (isInside(publicDir, staged)) {
+    return `stage outside ${publicDir} (vite build ships that directory verbatim): ${staged}`;
+  }
+  return null;
+}
+
+/**
+ * Moves `staged` onto `target`, leaving `target` untouched if anything fails.
+ * `rename` is injectable because EXDEV — the refusal the "stage under
+ * /workspace/.grok/" contract rests on — cannot be provoked portably.
+ */
+export function handOver(staged, target, { rename = renameSync } = {}) {
+  if (!existsSync(staged)) {
+    throw Object.assign(new Error(`staged file is missing: ${staged}`), { code: "ENOENT" });
+  }
+  mkdirSync(dirname(target), { recursive: true });
+  try {
+    rename(staged, target);
+  } catch (err) {
+    if (err?.code === "EXDEV") {
+      throw new Error(
+        `${staged} is on another filesystem than ${target}, so the hand-over cannot be a `
+          + "rename — stage under /workspace/.grok/ instead",
+      );
+    }
+    throw err;
+  }
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const args = parseWriteAtomicArgs(process.argv.slice(2));
+  if (args.error) {
+    console.error(`[write-atomic] ${args.error}`);
+    process.exit(1);
+  }
+  // Relative paths follow this script's root, not the caller's cwd: the brand
+  // pass runs from wherever its sub-shell left it, and the public/ refusal
+  // below is defined against that same root.
+  const staged = resolve(ROOT, args.staged);
+  const target = resolve(ROOT, args.target);
+  const problem = stagingError({ staged, target, publicDir: join(ROOT, "public") });
+  if (problem) {
+    console.error(`[write-atomic] ${problem}`);
+    process.exit(1);
+  }
+  try {
+    handOver(staged, target);
+  } catch (err) {
+    console.error(`[write-atomic] ${staged} → ${target} failed: ${err?.message || err}`);
+    process.exit(1);
+  }
+  console.log(`[write-atomic] wrote ${target}`);
+}

@@ -1,1 +1,86 @@
-aW1wb3J0IHsgdXNlTWVtbyB9IGZyb20gInJlYWN0IjsKaW1wb3J0IHsgYXV0aENsaWVudCwgYXV0aEVuYWJsZWQgfSBmcm9tICIuL2NsaWVudCI7CgovKiogTm9ybWFsaXplZCB1c2VyIHNoYXBlIHVzZWQgYWNyb3NzIHRoZSBhcHAsIGF1dGggb24gb3Igb2ZmLiAqLwpleHBvcnQgdHlwZSBBcHBVc2VyID0gewogIGlkOiBzdHJpbmc7CiAgZGlzcGxheU5hbWU6IHN0cmluZyB8IG51bGw7CiAgcHJpbWFyeUVtYWlsOiBzdHJpbmcgfCBudWxsOwogIHByb2ZpbGVJbWFnZVVybDogc3RyaW5nIHwgbnVsbDsKICAvKiogVHJ1ZSB3aGVuIHRoaXMgaXMgdGhlIHNhbmRib3gvZGV2IGZhbGxiYWNrIChhdXRoIG5vdCBjb25maWd1cmVkKS4gKi8KICBpc0RldkZhbGxiYWNrOiBib29sZWFuOwp9OwoKLyoqCiAqIFN0YWJsZSBmYWxsYmFjayB1c2VyLCB1c2VkIE9OTFkgd2hlbiBhdXRoIGlzIGRpc2FibGVkCiAqIChgVklURV9BVVRIX0VOQUJMRUQ9ZmFsc2VgLCB0aGUgc2hpcHBlZCBkZWZhdWx0KS4gV2l0aCBhdXRoIG9uLCB0aGUgc2FuZGJveAogKiBsaXZlIHByZXZpZXcgZG9lcyByZWFsIHNpZ24taW4gdmlhIHRoZSBiYWtlZCBwcmV2aWV3IGNsaWVudC4gSXRzIGlkIGlzCiAqIGAiZGV2LXVzZXIiYCDigJQgdGhlIFNBTUUgaWQgYHZlcmlmeS5zZXJ2ZXIudHNgIHJldHVybnMgc2VydmVyLXNpZGUg4oCUIHNvIHBlci11c2VyCiAqIHJvd3Mgd3JpdHRlbiBpbiB0aGF0IG1vZGUgYmVsb25nIHRvIG9uZSBjb25zaXN0ZW50IG93bmVyLgogKi8KZXhwb3J0IGNvbnN0IERFVl9VU0VSOiBBcHBVc2VyID0gewogIGlkOiAiZGV2LXVzZXIiLAogIGRpc3BsYXlOYW1lOiAiRGV2IFVzZXIiLAogIHByaW1hcnlFbWFpbDogImRldkBleGFtcGxlLmNvbSIsCiAgcHJvZmlsZUltYWdlVXJsOiBudWxsLAogIGlzRGV2RmFsbGJhY2s6IHRydWUsCn07CgovKiogYHVzZUN1cnJlbnRVc2VyU3RhdGUoKWAgcmVzdWx0OiB0aGUgdXNlciBwbHVzIHRoZSBzZXNzaW9uLWxvYWRpbmcgZmxhZy4gKi8KZXhwb3J0IHR5cGUgQ3VycmVudFVzZXJTdGF0ZSA9IHsKICAvKiogVGhlIHVzZXIg4oCUIGBudWxsYCBCT1RIIHdoaWxlIHRoZSBzZXNzaW9uIGxvYWRzIGFuZCB3aGVuIHNpZ25lZCBvdXQuICovCiAgdXNlcjogQXBwVXNlciB8IG51bGw7CiAgLyoqIFRydWUgd2hpbGUgdGhlIHNlc3Npb24gaXMgc3RpbGwgcmVzb2x2aW5nIOKAlCBkb24ndCB0cmVhdCBgdXNlcjogbnVsbGAgYXMgc2lnbmVkIG91dCB5ZXQuICovCiAgaXNQZW5kaW5nOiBib29sZWFuOwp9OwoKY29uc3QgREVWX1NUQVRFOiBDdXJyZW50VXNlclN0YXRlID0geyB1c2VyOiBERVZfVVNFUiwgaXNQZW5kaW5nOiBmYWxzZSB9OwoKLyoqCiAqIEN1cnJlbnQgdXNlciArIGxvYWRpbmcgc3RhdGUuIFNhbWUgYmVoYXZpb3IgaW4gbGl2ZSBwcmV2aWV3IGFuZCB3aGVuIGRlcGxveWVkOgogKiAgIC0gQXV0aCBlbmFibGVkIC0+IHRoZSByZWFsIHNpZ25lZC1pbiB1c2VyOyBgdXNlcmAgaXMgYG51bGxgIHdoaWxlCiAqICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRoZSBzZXNzaW9uIHJlc29sdmVzIChgaXNQZW5kaW5nOiB0cnVlYCkgYW5kIHdoZW4KICogICAgICAgICAgICAgICAgICAgICAgICAgICAgc2lnbmVkIG91dCAoYGlzUGVuZGluZzogZmFsc2VgKS4gU2Vzc2lvbiBjb21lcyBmcm9tCiAqICAgICAgICAgICAgICAgICAgICAgICAgICAgIEJldHRlciBBdXRoIGB1c2VTZXNzaW9uKClgIOKGkiBgL2FwaS9hdXRoL2dldC1zZXNzaW9uYAogKiAgICAgICAgICAgICAgICAgICAgICAgICAgICAoY29va2llIHdoZW4gZGVwbG95ZWQ7IGJlYXJlciBpbiBsaXZlIHByZXZpZXcpLgogKiAgIC0gQXV0aCBkaXNhYmxlZCAoYFZJVEVfQVVUSF9FTkFCTEVEPWZhbHNlYCkgLT4gYERFVl9VU0VSYCwgbmV2ZXIgcGVuZGluZy4KICoKICogUHJvdGVjdCBhIHJvdXRlIGJ5IHdhaXRpbmcgb3V0IGBpc1BlbmRpbmdgIGJlZm9yZSBhY3Rpbmcgb24gYHVzZXJgIOKAlAogKiByZWRpcmVjdGluZyBvbiBgdXNlcjogbnVsbGAgYWxvbmUgYm91bmNlcyBzaWduZWQtaW4gdmlzaXRvcnMgdG8gc2lnbi1pbiBvbgogKiBldmVyeSBoYXJkIHJlbG9hZDoKICoKICogICBpbXBvcnQgeyBSZWRpcmVjdFRvU2lnbkluIH0gZnJvbSAiQC9saWIvYXV0aC9nYXRlcyI7CiAqICAgY29uc3QgeyB1c2VyLCBpc1BlbmRpbmcgfSA9IHVzZUN1cnJlbnRVc2VyU3RhdGUoKTsKICogICBpZiAoaXNQZW5kaW5nKSByZXR1cm4gbnVsbDsgICAgICAgICAgICAgIC8vIHN0aWxsIHJlc29sdmluZyDigJQgZG9uJ3QgcmVkaXJlY3QgeWV0CiAqICAgaWYgKCF1c2VyKSByZXR1cm4gPFJlZGlyZWN0VG9TaWduSW4gLz47ICAvLyBkZWZpbml0ZWx5IHNpZ25lZCBvdXQKICoKICogYGF1dGhFbmFibGVkYCBpcyBhIG1vZHVsZS1sZXZlbCBjb25zdGFudCBmaXhlZCBhdCBsb2FkLCBzbyB0aGUgZ3VhcmRlZCBob29rCiAqIGNhbGwga2VlcHMgYSBzdGFibGUgaG9vayBvcmRlciBhY3Jvc3MgZXZlcnkgcmVuZGVyIG9mIGEgZ2l2ZW4gY29tcG9uZW50LgogKi8KZXhwb3J0IGZ1bmN0aW9uIHVzZUN1cnJlbnRVc2VyU3RhdGUoKTogQ3VycmVudFVzZXJTdGF0ZSB7CiAgaWYgKCFhdXRoRW5hYmxlZCkgcmV0dXJuIERFVl9TVEFURTsKICAvLyBlc2xpbnQtZGlzYWJsZS1uZXh0LWxpbmUgcmVhY3QtaG9va3MvcnVsZXMtb2YtaG9va3MgLS0gYXV0aEVuYWJsZWQgaXMgY29uc3RhbnQgZm9yIHRoZSBhcHAncyBsaWZldGltZQogIHJldHVybiB1c2VTZXNzaW9uVXNlclN0YXRlKCk7Cn0KCmZ1bmN0aW9uIHVzZVNlc3Npb25Vc2VyU3RhdGUoKTogQ3VycmVudFVzZXJTdGF0ZSB7CiAgY29uc3QgeyBkYXRhLCBpc1BlbmRpbmcgfSA9IGF1dGhDbGllbnQudXNlU2Vzc2lvbigpOwogIGNvbnN0IGlkID0gZGF0YT8udXNlci5pZDsKICBjb25zdCBkaXNwbGF5TmFtZSA9IGRhdGE/LnVzZXIubmFtZSA/PyBudWxsOwogIGNvbnN0IHByaW1hcnlFbWFpbCA9IGRhdGE/LnVzZXIuZW1haWwgPz8gbnVsbDsKICBjb25zdCBwcm9maWxlSW1hZ2VVcmwgPSBkYXRhPy51c2VyLmltYWdlID8/IG51bGw7CiAgY29uc3QgdXNlciA9IHVzZU1lbW88QXBwVXNlciB8IG51bGw+KAogICAgKCkgPT4gKGlkID8geyBpZCwgZGlzcGxheU5hbWUsIHByaW1hcnlFbWFpbCwgcHJvZmlsZUltYWdlVXJsLCBpc0RldkZhbGxiYWNrOiBmYWxzZSB9IDogbnVsbCksCiAgICBbaWQsIGRpc3BsYXlOYW1lLCBwcmltYXJ5RW1haWwsIHByb2ZpbGVJbWFnZVVybF0sCiAgKTsKICByZXR1cm4gdXNlTWVtbygoKSA9PiAoeyB1c2VyLCBpc1BlbmRpbmcgfSksIFt1c2VyLCBpc1BlbmRpbmddKTsKfQoKLyoqCiAqIENvbnZlbmllbmNlIHZpZXcgb2YgYHVzZUN1cnJlbnRVc2VyU3RhdGUoKS51c2VyYCBmb3IgZGlzcGxheSAoZS5nLgogKiBgdXNlcj8uZGlzcGxheU5hbWUgPz8gIkd1ZXN0ImApLiBOT1RFOiBgbnVsbGAgbWVhbnMgKmxvYWRpbmcgT1Igc2lnbmVkIG91dCog4oCUCiAqIGZvciByZWRpcmVjdHMvZ3VhcmRzIHVzZSBgdXNlQ3VycmVudFVzZXJTdGF0ZSgpYCBhbmQgY2hlY2sgYGlzUGVuZGluZ2AuCiAqLwpleHBvcnQgZnVuY3Rpb24gdXNlQ3VycmVudFVzZXIoKTogQXBwVXNlciB8IG51bGwgewogIHJldHVybiB1c2VDdXJyZW50VXNlclN0YXRlKCkudXNlcjsKfQo=
+import { useMemo } from "react";
+import { authClient, authEnabled } from "./client";
+
+/** Normalized user shape used across the app, auth on or off. */
+export type AppUser = {
+  id: string;
+  displayName: string | null;
+  primaryEmail: string | null;
+  profileImageUrl: string | null;
+  /** True when this is the sandbox/dev fallback (auth not configured). */
+  isDevFallback: boolean;
+};
+
+/**
+ * Stable fallback user, used ONLY when auth is disabled
+ * (`VITE_AUTH_ENABLED=false`, the shipped default). With auth on, the sandbox
+ * live preview does real sign-in via the baked preview client. Its id is
+ * `"dev-user"` — the SAME id `verify.server.ts` returns server-side — so per-user
+ * rows written in that mode belong to one consistent owner.
+ */
+export const DEV_USER: AppUser = {
+  id: "dev-user",
+  displayName: "Dev User",
+  primaryEmail: "dev@example.com",
+  profileImageUrl: null,
+  isDevFallback: true,
+};
+
+/** `useCurrentUserState()` result: the user plus the session-loading flag. */
+export type CurrentUserState = {
+  /** The user — `null` BOTH while the session loads and when signed out. */
+  user: AppUser | null;
+  /** True while the session is still resolving — don't treat `user: null` as signed out yet. */
+  isPending: boolean;
+};
+
+const DEV_STATE: CurrentUserState = { user: DEV_USER, isPending: false };
+
+/**
+ * Current user + loading state. Same behavior in live preview and when deployed:
+ *   - Auth enabled -> the real signed-in user; `user` is `null` while
+ *                            the session resolves (`isPending: true`) and when
+ *                            signed out (`isPending: false`). Session comes from
+ *                            Better Auth `useSession()` → `/api/auth/get-session`
+ *                            (cookie when deployed; bearer in live preview).
+ *   - Auth disabled (`VITE_AUTH_ENABLED=false`) -> `DEV_USER`, never pending.
+ *
+ * Protect a route by waiting out `isPending` before acting on `user` —
+ * redirecting on `user: null` alone bounces signed-in visitors to sign-in on
+ * every hard reload:
+ *
+ *   import { RedirectToSignIn } from "@/lib/auth/gates";
+ *   const { user, isPending } = useCurrentUserState();
+ *   if (isPending) return null;              // still resolving — don't redirect yet
+ *   if (!user) return <RedirectToSignIn />;  // definitely signed out
+ *
+ * `authEnabled` is a module-level constant fixed at load, so the guarded hook
+ * call keeps a stable hook order across every render of a given component.
+ */
+export function useCurrentUserState(): CurrentUserState {
+  if (!authEnabled) return DEV_STATE;
+  // eslint-disable-next-line react-hooks/rules-of-hooks -- authEnabled is constant for the app's lifetime
+  return useSessionUserState();
+}
+
+function useSessionUserState(): CurrentUserState {
+  const { data, isPending } = authClient.useSession();
+  const id = data?.user.id;
+  const displayName = data?.user.name ?? null;
+  const primaryEmail = data?.user.email ?? null;
+  const profileImageUrl = data?.user.image ?? null;
+  const user = useMemo<AppUser | null>(
+    () => (id ? { id, displayName, primaryEmail, profileImageUrl, isDevFallback: false } : null),
+    [id, displayName, primaryEmail, profileImageUrl],
+  );
+  return useMemo(() => ({ user, isPending }), [user, isPending]);
+}
+
+/**
+ * Convenience view of `useCurrentUserState().user` for display (e.g.
+ * `user?.displayName ?? "Guest"`). NOTE: `null` means *loading OR signed out* —
+ * for redirects/guards use `useCurrentUserState()` and check `isPending`.
+ */
+export function useCurrentUser(): AppUser | null {
+  return useCurrentUserState().user;
+}

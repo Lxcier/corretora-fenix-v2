@@ -1,1 +1,34 @@
-LyoqCiAqIERldi1vbmx5IGAvX19hcHAtZW52YCBlbmRwb2ludDogdGhlIGNsaWVudCBlbnYgdGhlIHJ1bm5pbmcgVml0ZSBzZXJ2ZXIKICogcmVzb2x2ZWQsIGFzIEpTT04uCiAqCiAqIGBzY3JpcHRzL2NoZWNrLWF1dGgtaW52YXJpYW50Lm1qc2AgcmVhZHMgaXQgdG8gY29tcGFyZSB0aGUgbGl2ZSBkZXYgc2VydmVyJ3MKICogYFZJVEVfQVVUSF9FTkFCTEVEYCBhZ2FpbnN0IHRoZSB2YWx1ZSB0aGUgbmV4dCBidWlsZCB3aWxsIHJlc29sdmUuIFRoZQogKiBjb25maWcgaXMgbG9hZGVkIGV2ZW4gd2hlbiBWaXRlIGlzIHN0YXJ0ZWQgb3V0c2lkZSBgc2NyaXB0cy93aXRoLWFwcC1lbnYubWpzYAogKiDigJQgdGhlIGNhc2UgdGhhdCBjaGVjayBleGlzdHMgdG8gY2F0Y2guIFRoZXNlIGFyZSB0aGUgc2FtZSB2YWx1ZXMgVml0ZSBpbmxpbmVzCiAqIGludG8gdGhlIGNsaWVudCBidW5kbGUsIGFuZCBgYXBwbHk6ICJzZXJ2ZSJgIGtlZXBzIHRoZSByb3V0ZSBvdXQgb2YgZGVwbG95ZWQKICogYXBwcy4KICovCmV4cG9ydCBjb25zdCBBUFBfRU5WX1JPVVRFID0gIi9fX2FwcC1lbnYiOwoKZXhwb3J0IGZ1bmN0aW9uIGFwcEVudlBsdWdpbigpIHsKICByZXR1cm4gewogICAgbmFtZTogImFwcC1idWlsZGVyOmFwcC1lbnYiLAogICAgYXBwbHk6ICJzZXJ2ZSIsCiAgICBjb25maWd1cmVTZXJ2ZXIoc2VydmVyKSB7CiAgICAgIHNlcnZlci5taWRkbGV3YXJlcy51c2UoKHJlcSwgcmVzLCBuZXh0KSA9PiB7CiAgICAgICAgY29uc3QgcGF0aE9ubHkgPSAocmVxLnVybCA/PyAiIikuc3BsaXQoIj8iLCAxKVswXTsKICAgICAgICBpZiAocGF0aE9ubHkgIT09IEFQUF9FTlZfUk9VVEUgfHwgKHJlcS5tZXRob2QgPz8gIkdFVCIpLnRvVXBwZXJDYXNlKCkgIT09ICJHRVQiKSB7CiAgICAgICAgICBuZXh0KCk7CiAgICAgICAgICByZXR1cm47CiAgICAgICAgfQogICAgICAgIGNvbnN0IGJvZHkgPSBCdWZmZXIuZnJvbShKU09OLnN0cmluZ2lmeShzZXJ2ZXIuY29uZmlnLmVudiksICJ1dGY4Iik7CiAgICAgICAgcmVzLnN0YXR1c0NvZGUgPSAyMDA7CiAgICAgICAgcmVzLnNldEhlYWRlcigiY29udGVudC10eXBlIiwgImFwcGxpY2F0aW9uL2pzb247IGNoYXJzZXQ9dXRmLTgiKTsKICAgICAgICByZXMuc2V0SGVhZGVyKCJjYWNoZS1jb250cm9sIiwgIm5vLWNhY2hlIik7CiAgICAgICAgcmVzLnNldEhlYWRlcigiY29udGVudC1sZW5ndGgiLCBTdHJpbmcoYm9keS5ieXRlTGVuZ3RoKSk7CiAgICAgICAgcmVzLmVuZChib2R5KTsKICAgICAgfSk7CiAgICB9LAogIH07Cn0K
+/**
+ * Dev-only `/__app-env` endpoint: the client env the running Vite server
+ * resolved, as JSON.
+ *
+ * `scripts/check-auth-invariant.mjs` reads it to compare the live dev server's
+ * `VITE_AUTH_ENABLED` against the value the next build will resolve. The
+ * config is loaded even when Vite is started outside `scripts/with-app-env.mjs`
+ * — the case that check exists to catch. These are the same values Vite inlines
+ * into the client bundle, and `apply: "serve"` keeps the route out of deployed
+ * apps.
+ */
+export const APP_ENV_ROUTE = "/__app-env";
+
+export function appEnvPlugin() {
+  return {
+    name: "app-builder:app-env",
+    apply: "serve",
+    configureServer(server) {
+      server.middlewares.use((req, res, next) => {
+        const pathOnly = (req.url ?? "").split("?", 1)[0];
+        if (pathOnly !== APP_ENV_ROUTE || (req.method ?? "GET").toUpperCase() !== "GET") {
+          next();
+          return;
+        }
+        const body = Buffer.from(JSON.stringify(server.config.env), "utf8");
+        res.statusCode = 200;
+        res.setHeader("content-type", "application/json; charset=utf-8");
+        res.setHeader("cache-control", "no-cache");
+        res.setHeader("content-length", String(body.byteLength));
+        res.end(body);
+      });
+    },
+  };
+}

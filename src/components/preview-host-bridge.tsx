@@ -1,1 +1,26 @@
-LyoqCiAqIE1vdW50IG9uY2UgaW4gYF9fcm9vdC50c3hgIHNvIHRoZSBHcm9rIHByZXZpZXcgY2hyb21lIGNhbiBkcml2ZSBuYXZpZ2F0aW9uCiAqIChhbmQgbGF0ZXIgcmVjZWl2ZSByZWdpc3RlcmVkIHJvdXRlcykuIE5vb3BzIHdoZW4gdGhlIGFwcCBpcyBub3QgZW1iZWRkZWQuCiAqLwoKaW1wb3J0IHsgdXNlRWZmZWN0IH0gZnJvbSAicmVhY3QiOwppbXBvcnQgeyB1c2VSb3V0ZXIgfSBmcm9tICJAdGFuc3RhY2svcmVhY3Qtcm91dGVyIjsKaW1wb3J0IHsKICBjb2xsZWN0Um91dGVQYXRoc0Zyb21UcmVlLAogIGluc3RhbGxQcmV2aWV3SG9zdEJyaWRnZSwKfSBmcm9tICJAL2xpYi9wcmV2aWV3LWhvc3QtYnJpZGdlIjsKCmV4cG9ydCBmdW5jdGlvbiBQcmV2aWV3SG9zdEJyaWRnZSgpIHsKICBjb25zdCByb3V0ZXIgPSB1c2VSb3V0ZXIoKTsKCiAgdXNlRWZmZWN0KCgpID0+IHsKICAgIHJldHVybiBpbnN0YWxsUHJldmlld0hvc3RCcmlkZ2UoewogICAgICBuYXZpZ2F0ZTogKHBhdGgpID0+IHsKICAgICAgICByb3V0ZXIuaGlzdG9yeS5wdXNoKHBhdGgpOwogICAgICB9LAogICAgICBnZXRSb3V0ZVBhdGhzOiAoKSA9PiBjb2xsZWN0Um91dGVQYXRoc0Zyb21UcmVlKHJvdXRlci5yb3V0ZVRyZWUpLAogICAgfSk7CiAgfSwgW3JvdXRlcl0pOwoKICByZXR1cm4gbnVsbDsKfQo=
+/**
+ * Mount once in `__root.tsx` so the Grok preview chrome can drive navigation
+ * (and later receive registered routes). Noops when the app is not embedded.
+ */
+
+import { useEffect } from "react";
+import { useRouter } from "@tanstack/react-router";
+import {
+  collectRoutePathsFromTree,
+  installPreviewHostBridge,
+} from "@/lib/preview-host-bridge";
+
+export function PreviewHostBridge() {
+  const router = useRouter();
+
+  useEffect(() => {
+    return installPreviewHostBridge({
+      navigate: (path) => {
+        router.history.push(path);
+      },
+      getRoutePaths: () => collectRoutePathsFromTree(router.routeTree),
+    });
+  }, [router]);
+
+  return null;
+}

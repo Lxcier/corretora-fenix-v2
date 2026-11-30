@@ -1,1 +1,97 @@
-aW1wb3J0IHsgZ2V0UmVxdWVzdCB9IGZyb20gIkB0YW5zdGFjay9yZWFjdC1zdGFydC9zZXJ2ZXIiOwppbXBvcnQgeyBnYXRlSWRlbnRpdHlFbmFibGVkIH0gZnJvbSAiLi9nYXRlLWlkZW50aXR5LnNlcnZlciI7CmltcG9ydCB7IGF1dGgsIGF1dGhDb25maWd1cmVkIH0gZnJvbSAiLi9zZXJ2ZXIiOwoKLyoqCiAqIFNlcnZlci1zaWRlIHNlc3Npb24gcmVzb2x1dGlvbiAoc2VydmVyLW9ubHkpLgogKgogKiBCZWNhdXNlIHRoaXMgYXBwIHJ1bnMgaXRzIE9XTiBCZXR0ZXIgQXV0aCBhdCBzYW1lLW9yaWdpbiBgL2FwaS9hdXRoLypgLCB0aGUKICogc2Vzc2lvbiBjb29raWUgaXMgc2VudCB3aXRoIGV2ZXJ5IHJlcXVlc3QgdG8gdGhpcyBhcHAg4oCUIHNlcnZlciBmdW5jdGlvbnMgQU5ECiAqIFNTUiBsb2FkZXJzIGluY2x1ZGVkLiBTbyB3ZSByZXNvbHZlIHRoZSB1c2VyIHN0cmFpZ2h0IGZyb20gdGhlIHJlcXVlc3QgY29va2llcwogKiB2aWEgYGF1dGguYXBpLmdldFNlc3Npb25gIChubyBjbGllbnQtbWludGVkIEpXVCBuZWVkZWQpLiBOZXZlciB0cnVzdCBhCiAqIGNsaWVudC1zdXBwbGllZCB1c2VyIGlkIOKAlCBvbmx5IHRoZSByZXN1bHQgb2YgdGhpcyB2ZXJpZmljYXRpb24uCiAqLwoKLyoqIFRydWUgd2hlbiBhIHJlYWwgZGF0YWJhc2UgaXMgY29uZmlndXJlZCBzZXJ2ZXItc2lkZS4gKi8KY29uc3QgZGF0YWJhc2VDb25maWd1cmVkID0gQm9vbGVhbihwcm9jZXNzLmVudi5EQVRBQkFTRV9VUkw/LnRyaW0oKSk7CgovKiogUmUtZXhwb3J0IHNvIGNhbGxlcnMgY2FuIGJyYW5jaCBvbiBpdCB3aXRob3V0IGltcG9ydGluZyBgc2VydmVyLnRzYC4gKi8KZXhwb3J0IHsgYXV0aENvbmZpZ3VyZWQgfTsKCmlmIChkYXRhYmFzZUNvbmZpZ3VyZWQgJiYgIWF1dGhDb25maWd1cmVkKSB7CiAgY29uc29sZS5lcnJvcigKICAgICJbYXV0aF0gREFUQUJBU0VfVVJMIGlzIHNldCBidXQgYXV0aCBpcyBkaXNhYmxlZCAoVklURV9BVVRIX0VOQUJMRUQ9ZmFsc2UpICIgKwogICAgICAi4oCUIHJlcXVpcmVVc2VySWQoKSB3aWxsIHJlamVjdCBldmVyeSByZXF1ZXN0IChmYWlsIGNsb3NlZCkgcmF0aGVyIHRoYW4gIiArCiAgICAgICJzaGFyZSBvbmUgZGV2IHVzZXIgb24gYSByZWFsIGRhdGFiYXNlLiIsCiAgKTsKfQoKLyoqIERldiBmYWxsYmFjayB1c2VyIGlkLCB1c2VkIG9ubHkgd2hlbiBhdXRoIGlzIGRpc2FibGVkIChWSVRFX0FVVEhfRU5BQkxFRD1mYWxzZSkuICovCmV4cG9ydCBjb25zdCBERVZfVVNFUl9JRCA9ICJkZXYtdXNlciI7CgovKioKICogVGhyb3duIGJ5IGByZXF1aXJlVXNlcklkYCB3aGVuIHRoZSBjYWxsZXIgaGFzIG5vIHZhbGlkIHNlc3Npb24uIENhcnJpZXMKICogYHN0YXR1czogNDAxYDsgdGhlIG1lc3NhZ2UgaXMgYSBzdGFibGUgY29udHJhY3Qg4oCUIG1hdGNoCiAqIGBlcnIubWVzc2FnZSA9PT0gIlVuYXV0aG9yaXplZCJgIGNsaWVudC1zaWRlIHRvIHNlbmQgdGhlIHZpc2l0b3IgdG8gc2lnbi1pbi4KICovCmV4cG9ydCBjbGFzcyBVbmF1dGhvcml6ZWRFcnJvciBleHRlbmRzIEVycm9yIHsKICByZWFkb25seSBzdGF0dXMgPSA0MDE7CiAgY29uc3RydWN0b3IoKSB7CiAgICBzdXBlcigiVW5hdXRob3JpemVkIik7CiAgICB0aGlzLm5hbWUgPSAiVW5hdXRob3JpemVkRXJyb3IiOwogIH0KfQoKZXhwb3J0IHR5cGUgVmVyaWZpZWRVc2VyID0geyBpZDogc3RyaW5nOyBlbWFpbDogc3RyaW5nIHwgbnVsbCB9OwoKLyoqCiAqIFJlc29sdmUgdGhlIHNpZ25lZC1pbiB1c2VyIGZyb20gdGhlIGN1cnJlbnQgcmVxdWVzdCwgb3IgYG51bGxgIHdoZW4gYXV0aCBpc24ndAogKiBjb25maWd1cmVkIC8gbm9ib2R5IGlzIHNpZ25lZCBpbi4gU2FmZSB0byBjYWxsIGZyb20gc2VydmVyIGZ1bmN0aW9ucyBhbmQgU1NSCiAqIGxvYWRlcnMuCiAqCiAqIGBiZWFyZXJUb2tlbmAgaXMgZm9yIHRoZSBMSVZFIFBSRVZJRVc6IHRoZSBhcHAgcnVucyBpbiBhIHBhcnRpdGlvbmVkIGlmcmFtZQogKiB3aG9zZSBjb29raWVzIGRvbid0IHJlYWNoIHRoZSBzZXJ2ZXIsIHNvIGBhdXRoTWlkZGxld2FyZWAgZm9yd2FyZHMgdGhlIHNlc3Npb24KICogYXMgYSBiZWFyZXIgdG9rZW4sIHdoaWNoIHdlIHByZXNlbnQgYXMgYEF1dGhvcml6YXRpb246IEJlYXJlciDigKZgICh0aGUgYGJlYXJlcmAKICogcGx1Z2luIHJlc29sdmVzIGl0KS4gV2hlbiBkZXBsb3llZCBubyB0b2tlbiBpcyBwYXNzZWQgYW5kIHRoZSBjb29raWUgaXMgdXNlZC4KICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBnZXRTZXNzaW9uVXNlcigKICBiZWFyZXJUb2tlbj86IHN0cmluZywKKTogUHJvbWlzZTxWZXJpZmllZFVzZXIgfCBudWxsPiB7CiAgaWYgKCFhdXRoQ29uZmlndXJlZCAmJiAhZ2F0ZUlkZW50aXR5RW5hYmxlZCgpKSByZXR1cm4gbnVsbDsKICBjb25zdCByZXF1ZXN0ID0gZ2V0UmVxdWVzdCgpOwogIGlmICghcmVxdWVzdCkgcmV0dXJuIG51bGw7CiAgbGV0IGhlYWRlcnMgPSByZXF1ZXN0LmhlYWRlcnM7CiAgaWYgKGJlYXJlclRva2VuKSB7CiAgICBoZWFkZXJzID0gbmV3IEhlYWRlcnMocmVxdWVzdC5oZWFkZXJzKTsKICAgIGhlYWRlcnMuc2V0KCJBdXRob3JpemF0aW9uIiwgYEJlYXJlciAke2JlYXJlclRva2VufWApOwogIH0KICBjb25zdCBzZXNzaW9uID0gYXdhaXQgYXV0aC5hcGkuZ2V0U2Vzc2lvbih7IGhlYWRlcnMgfSk7CiAgaWYgKCFzZXNzaW9uPy51c2VyKSByZXR1cm4gbnVsbDsKICByZXR1cm4geyBpZDogc2Vzc2lvbi51c2VyLmlkLCBlbWFpbDogc2Vzc2lvbi51c2VyLmVtYWlsID8/IG51bGwgfTsKfQoKLyoqCiAqIFJlc29sdmUgdGhlIGN1cnJlbnQgdXNlciBpZCBmb3IgYSBzZXJ2ZXIgZnVuY3Rpb24sIG9yIHRocm93IHdoZW4gdW5hdXRob3JpemVkLgogKiBQcmVmZXIgYGF1dGhNaWRkbGV3YXJlYCAoYC4vbWlkZGxld2FyZWApLCB3aGljaCBjYWxscyB0aGlzIGZvciB5b3UuCiAqIC0gQXV0aCBlbmFibGVkIC0+IHRoZSB2ZXJpZmllZCBzZXNzaW9uIHVzZXIgaWQ7IHRocm93cwogKiAgIGBVbmF1dGhvcml6ZWRFcnJvcmAgd2hlbiBzaWduZWQgb3V0LiBXb3JrcyBpbiB0aGUgc2FuZGJveCBwcmV2aWV3IHRvbyAocmVhbAogKiAgIHNpZ24taW4gdmlhIHRoZSBiYWtlZCBwcmV2aWV3IGNsaWVudCkuCiAqIC0gQXV0aCBkaXNhYmxlZCAoYFZJVEVfQVVUSF9FTkFCTEVEPWZhbHNlYCkgKyBgREFUQUJBU0VfVVJMYCBzZXQgLT4gdGhyb3cgKGZhaWwKICogICBjbG9zZWQpOiBvbmUgc2hhcmVkIGRldiB1c2VyIG9uIGEgcmVhbCBkYXRhYmFzZSB3b3VsZCBsZXQgZXZlcnkgdmlzaXRvcgogKiAgIHJlYWQvd3JpdGUgZXZlcnlvbmUncyByb3dzLgogKiAtIEF1dGggZGlzYWJsZWQgKyBubyBkYXRhYmFzZSAtPiB0aGUgc2hhcmVkIGRldiB1c2VyIGlkLgogKi8KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIHJlcXVpcmVVc2VySWQoYmVhcmVyVG9rZW4/OiBzdHJpbmcpOiBQcm9taXNlPHN0cmluZz4gewogIGlmICghYXV0aENvbmZpZ3VyZWQgJiYgIWdhdGVJZGVudGl0eUVuYWJsZWQoKSkgewogICAgaWYgKGRhdGFiYXNlQ29uZmlndXJlZCkgewogICAgICB0aHJvdyBuZXcgRXJyb3IoCiAgICAgICAgIkF1dGggaXMgZGlzYWJsZWQgKFZJVEVfQVVUSF9FTkFCTEVEPWZhbHNlKSBidXQgREFUQUJBU0VfVVJMIGlzIHNldCDigJQgIiArCiAgICAgICAgICAicmVmdXNpbmcgdG8gZmFsbCBiYWNrIHRvIHRoZSBzaGFyZWQgZGV2IHVzZXIgYWdhaW5zdCBhIHJlYWwgZGF0YWJhc2UuIiwKICAgICAgKTsKICAgIH0KICAgIHJldHVybiBERVZfVVNFUl9JRDsKICB9CiAgY29uc3QgdXNlciA9IGF3YWl0IGdldFNlc3Npb25Vc2VyKGJlYXJlclRva2VuKTsKICBpZiAoIXVzZXIpIHRocm93IG5ldyBVbmF1dGhvcml6ZWRFcnJvcigpOwogIHJldHVybiB1c2VyLmlkOwp9Cg==
+import { getRequest } from "@tanstack/react-start/server";
+import { gateIdentityEnabled } from "./gate-identity.server";
+import { auth, authConfigured } from "./server";
+
+/**
+ * Server-side session resolution (server-only).
+ *
+ * Because this app runs its OWN Better Auth at same-origin `/api/auth/*`, the
+ * session cookie is sent with every request to this app — server functions AND
+ * SSR loaders included. So we resolve the user straight from the request cookies
+ * via `auth.api.getSession` (no client-minted JWT needed). Never trust a
+ * client-supplied user id — only the result of this verification.
+ */
+
+/** True when a real database is configured server-side. */
+const databaseConfigured = Boolean(process.env.DATABASE_URL?.trim());
+
+/** Re-export so callers can branch on it without importing `server.ts`. */
+export { authConfigured };
+
+if (databaseConfigured && !authConfigured) {
+  console.error(
+    "[auth] DATABASE_URL is set but auth is disabled (VITE_AUTH_ENABLED=false) " +
+      "— requireUserId() will reject every request (fail closed) rather than " +
+      "share one dev user on a real database.",
+  );
+}
+
+/** Dev fallback user id, used only when auth is disabled (VITE_AUTH_ENABLED=false). */
+export const DEV_USER_ID = "dev-user";
+
+/**
+ * Thrown by `requireUserId` when the caller has no valid session. Carries
+ * `status: 401`; the message is a stable contract — match
+ * `err.message === "Unauthorized"` client-side to send the visitor to sign-in.
+ */
+export class UnauthorizedError extends Error {
+  readonly status = 401;
+  constructor() {
+    super("Unauthorized");
+    this.name = "UnauthorizedError";
+  }
+}
+
+export type VerifiedUser = { id: string; email: string | null };
+
+/**
+ * Resolve the signed-in user from the current request, or `null` when auth isn't
+ * configured / nobody is signed in. Safe to call from server functions and SSR
+ * loaders.
+ *
+ * `bearerToken` is for the LIVE PREVIEW: the app runs in a partitioned iframe
+ * whose cookies don't reach the server, so `authMiddleware` forwards the session
+ * as a bearer token, which we present as `Authorization: Bearer …` (the `bearer`
+ * plugin resolves it). When deployed no token is passed and the cookie is used.
+ */
+export async function getSessionUser(
+  bearerToken?: string,
+): Promise<VerifiedUser | null> {
+  if (!authConfigured && !gateIdentityEnabled()) return null;
+  const request = getRequest();
+  if (!request) return null;
+  let headers = request.headers;
+  if (bearerToken) {
+    headers = new Headers(request.headers);
+    headers.set("Authorization", `Bearer ${bearerToken}`);
+  }
+  const session = await auth.api.getSession({ headers });
+  if (!session?.user) return null;
+  return { id: session.user.id, email: session.user.email ?? null };
+}
+
+/**
+ * Resolve the current user id for a server function, or throw when unauthorized.
+ * Prefer `authMiddleware` (`./middleware`), which calls this for you.
+ * - Auth enabled -> the verified session user id; throws
+ *   `UnauthorizedError` when signed out. Works in the sandbox preview too (real
+ *   sign-in via the baked preview client).
+ * - Auth disabled (`VITE_AUTH_ENABLED=false`) + `DATABASE_URL` set -> throw (fail
+ *   closed): one shared dev user on a real database would let every visitor
+ *   read/write everyone's rows.
+ * - Auth disabled + no database -> the shared dev user id.
+ */
+export async function requireUserId(bearerToken?: string): Promise<string> {
+  if (!authConfigured && !gateIdentityEnabled()) {
+    if (databaseConfigured) {
+      throw new Error(
+        "Auth is disabled (VITE_AUTH_ENABLED=false) but DATABASE_URL is set — " +
+          "refusing to fall back to the shared dev user against a real database.",
+      );
+    }
+    return DEV_USER_ID;
+  }
+  const user = await getSessionUser(bearerToken);
+  if (!user) throw new UnauthorizedError();
+  return user.id;
+}

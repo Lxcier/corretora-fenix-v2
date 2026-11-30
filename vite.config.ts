@@ -1,1 +1,183 @@
-aW1wb3J0IHsgcmVhZGRpclN5bmMgfSBmcm9tICJub2RlOmZzIjsKaW1wb3J0IHsgam9pbiB9IGZyb20gIm5vZGU6cGF0aCI7CmltcG9ydCB0eXBlIHsgUGx1Z2luIH0gZnJvbSAidml0ZSI7CmltcG9ydCB7IGRlZmluZUNvbmZpZyB9IGZyb20gInZpdGUiOwppbXBvcnQgeyB0YW5zdGFja1N0YXJ0IH0gZnJvbSAiQHRhbnN0YWNrL3JlYWN0LXN0YXJ0L3BsdWdpbi92aXRlIjsKaW1wb3J0IHZpdGVSZWFjdCBmcm9tICJAdml0ZWpzL3BsdWdpbi1yZWFjdCI7CmltcG9ydCB0YWlsd2luZGNzcyBmcm9tICJAdGFpbHdpbmRjc3Mvdml0ZSI7CmltcG9ydCB7IG5pdHJvIH0gZnJvbSAibml0cm8vdml0ZSI7Ci8vIEB0cy1leHBlY3QtZXJyb3IgSlMgcGx1Z2luIGFsb25nc2lkZSB0aGUgVFMgdml0ZSBjb25maWcKaW1wb3J0IHsgZ3Jva1B3YVBsdWdpbiB9IGZyb20gIi4vc2NyaXB0cy9ncm9rLXB3YS1wbHVnaW4ubWpzIjsKLy8gQHRzLWV4cGVjdC1lcnJvciBKUyBwbHVnaW4gYWxvbmdzaWRlIHRoZSBUUyB2aXRlIGNvbmZpZwppbXBvcnQgeyBhcHBFbnZQbHVnaW4gfSBmcm9tICIuL3NjcmlwdHMvYXBwLWVudi1wbHVnaW4ubWpzIjsKaW1wb3J0IHsgaXNNaWdyYXRpb25GaWxlIH0gZnJvbSAiLi9zY3JpcHRzL21pZ3JhdGlvbi1wbGFuLm1qcyI7CgovKiogVGhlIGZpbGVzIGBzcmMvbGliL2RiLnRzYCBnbG9icyDigJQgc2FtZSBkaXJlY3RvcnksIHNhbWUgbm9uLXJlY3Vyc2l2ZSBzY29wZS4gKi8KZnVuY3Rpb24gaGFzR2xvYmJlZE1pZ3JhdGlvbnMocm9vdDogc3RyaW5nKTogYm9vbGVhbiB7CiAgdHJ5IHsKICAgIHJldHVybiByZWFkZGlyU3luYyhqb2luKHJvb3QsICJtaWdyYXRpb25zIikpLnNvbWUoaXNNaWdyYXRpb25GaWxlKTsKICB9IGNhdGNoIHsKICAgIHJldHVybiBmYWxzZTsKICB9Cn0KCi8qKgogKiBGaW5pc2ggUEdMaXRlIGJvb3RzdHJhcCBkdXJpbmcgZGV2LXNlcnZlciBzZXR1cCAoYmVmb3JlIHRyYWZmaWMpLiBWaXRlIGF3YWl0cwogKiBhc3luYyBgY29uZmlndXJlU2VydmVyYCBob29rcy4gUHJvZHVjdGlvbjogYHNyYy9saWIvZGJgIGtpY2tzIGBlbnN1cmVEYlJlYWR5YAogKiBvbiBpbXBvcnQuCiAqCiAqIFZpdGUgYXdhaXRpbmcgdGhlIGhvb2sgcHV0cyB0aGlzIG9uIHRpbWUtdG8tZmlyc3QtcmVuZGVyLCBzbyBhbiBhcHAgd2l0aCBubwogKiBtaWdyYXRpb25zIOKAlCBubyBzY2hlbWEgdG8gYXBwbHkg4oCUIHNraXBzIGl0IGVudGlyZWx5IHJhdGhlciB0aGFuIHBheWluZyBmb3IgYQogKiBQR0xpdGUgaW5zdGFuY2UgaXQgbmV2ZXIgcXVlcmllcy4KICovCmZ1bmN0aW9uIHBnbGl0ZUJvb3RzdHJhcFBsdWdpbigpOiBQbHVnaW4gewogIHJldHVybiB7CiAgICBuYW1lOiAiYXBwLWJ1aWxkZXI6cGdsaXRlLWJvb3RzdHJhcCIsCiAgICBhcHBseTogInNlcnZlIiwKICAgIGFzeW5jIGNvbmZpZ3VyZVNlcnZlcihzZXJ2ZXIpIHsKICAgICAgaWYgKCFoYXNHbG9iYmVkTWlncmF0aW9ucyhzZXJ2ZXIuY29uZmlnLnJvb3QpKSByZXR1cm47CiAgICAgIHRyeSB7CiAgICAgICAgY29uc3QgbW9kID0gKGF3YWl0IHNlcnZlci5zc3JMb2FkTW9kdWxlKCIvc3JjL2xpYi9kYi50cyIpKSBhcyB7CiAgICAgICAgICBlbnN1cmVEYlJlYWR5PzogKCkgPT4gUHJvbWlzZTx2b2lkPjsKICAgICAgICB9OwogICAgICAgIGlmICh0eXBlb2YgbW9kLmVuc3VyZURiUmVhZHkgPT09ICJmdW5jdGlvbiIpIHsKICAgICAgICAgIGF3YWl0IG1vZC5lbnN1cmVEYlJlYWR5KCk7CiAgICAgICAgfQogICAgICB9IGNhdGNoIChlcnIpIHsKICAgICAgICBjb25zb2xlLmVycm9yKCJbYXBwLWJ1aWxkZXJdIERCIGJvb3RzdHJhcCBmYWlsZWQ6IiwgZXJyKTsKICAgICAgICB0aHJvdyBlcnI7CiAgICAgIH0KICAgIH0sCiAgfTsKfQoKLyoqCiAqIExpdmUtcHJldmlldyBPQXV0aCBwb3B1cCDigJQgaGFuZGxlZCBIRVJFIHNvIHRoZSBhZ2VudCBuZXZlciBoYXMgdG8gY3JlYXRlIGEKICogYC9hdXRoL3BvcHVwYCByb3V0ZSAoYW5kIGNhbm5vdCBicmVhayBpdCBieSBzY2FmZm9sZGluZyBhIFJlYWN0IHBhZ2UgdGhhdAogKiBwYWludHMgdGhlIGZ1bGwgYXBwIHNoZWxsIGluIHRoZSBwb3B1cCkuCiAqCiAqIGBzaWduSW5gIChjbGllbnQudHMpIG9wZW5zIGAvYXV0aC9wb3B1cD9wcm92aWRlcklkPeKApmAgaW4gYSB0b3AtbGV2ZWwgd2luZG93LgogKiBUaGlzIG1pZGRsZXdhcmUgcnVucyBiZWZvcmUgVGFuU3RhY2sgU3RhcnQsIGNhbGxzIGBoYW5kbGVBdXRoUG9wdXBSZXF1ZXN0YCwKICogYW5kIHJldHVybnMgdGhlIDMwMiAvIGNvbXBsZXRpb24gSFRNTC4gRGVwbG95ZWQgYXBwcyBkbyBub3QgdXNlIHRoZSBwb3B1cAogKiAoZnVsbC1wYWdlIE9BdXRoIHJlZGlyZWN0KSwgc28gYGFwcGx5OiAic2VydmUiYCBpcyBlbm91Z2guCiAqLwpmdW5jdGlvbiBhdXRoUG9wdXBQbHVnaW4oKTogUGx1Z2luIHsKICByZXR1cm4gewogICAgbmFtZTogImFwcC1idWlsZGVyOmF1dGgtcG9wdXAiLAogICAgYXBwbHk6ICJzZXJ2ZSIsCiAgICBjb25maWd1cmVTZXJ2ZXIoc2VydmVyKSB7CiAgICAgIC8vIFJlZ2lzdGVyIGltbWVkaWF0ZWx5IChub3QgaW4gYSByZXR1cm5lZCBwb3N0LWhvb2spIHNvIHdlIHJ1biBCRUZPUkUKICAgICAgLy8gVGFuU3RhY2sgU3RhcnQgLyB0aGUgU1BBIEhUTUwgZmFsbGJhY2suIEEgbW9kZWwtYXV0aG9yZWQKICAgICAgLy8gYHNyYy9yb3V0ZXMvYXV0aC9wb3B1cC50c3hgIFJlYWN0IHBhZ2UgbXVzdCBuZXZlciB3aW4gdGhpcyBwYXRoLgogICAgICBzZXJ2ZXIubWlkZGxld2FyZXMudXNlKGFzeW5jIChyZXEsIHJlcywgbmV4dCkgPT4gewogICAgICAgIHRyeSB7CiAgICAgICAgICBjb25zdCByYXdVcmwgPSByZXEudXJsID8/ICIiOwogICAgICAgICAgY29uc3QgcGF0aE9ubHkgPSByYXdVcmwuc3BsaXQoIj8iLCAxKVswXSA/PyAiIjsKICAgICAgICAgIGlmIChwYXRoT25seSAhPT0gIi9hdXRoL3BvcHVwIikgewogICAgICAgICAgICBuZXh0KCk7CiAgICAgICAgICAgIHJldHVybjsKICAgICAgICAgIH0KICAgICAgICAgIGlmICgocmVxLm1ldGhvZCA/PyAiR0VUIikudG9VcHBlckNhc2UoKSAhPT0gIkdFVCIpIHsKICAgICAgICAgICAgcmVzLnN0YXR1c0NvZGUgPSA0MDU7CiAgICAgICAgICAgIHJlcy5zZXRIZWFkZXIoImNvbnRlbnQtdHlwZSIsICJ0ZXh0L3BsYWluOyBjaGFyc2V0PXV0Zi04Iik7CiAgICAgICAgICAgIHJlcy5lbmQoIk1ldGhvZCBOb3QgQWxsb3dlZCIpOwogICAgICAgICAgICByZXR1cm47CiAgICAgICAgICB9CgogICAgICAgICAgY29uc3QgaG9zdCA9IFN0cmluZygKICAgICAgICAgICAgcmVxLmhlYWRlcnNbIngtZm9yd2FyZGVkLWhvc3QiXSA/PyByZXEuaGVhZGVycy5ob3N0ID8/ICJsb2NhbGhvc3Q6ODA4MCIsCiAgICAgICAgICApOwogICAgICAgICAgY29uc3QgcHJvdG8gPSBTdHJpbmcoCiAgICAgICAgICAgIHJlcS5oZWFkZXJzWyJ4LWZvcndhcmRlZC1wcm90byJdID8/CiAgICAgICAgICAgICAgKChyZXEuc29ja2V0IGFzIHsgZW5jcnlwdGVkPzogYm9vbGVhbiB9IHwgdW5kZWZpbmVkKT8uZW5jcnlwdGVkID8gImh0dHBzIiA6ICJodHRwIiksCiAgICAgICAgICApOwogICAgICAgICAgY29uc3QgcmVxdWVzdEhlYWRlcnMgPSBuZXcgSGVhZGVycygpOwogICAgICAgICAgZm9yIChjb25zdCBba2V5LCB2YWx1ZV0gb2YgT2JqZWN0LmVudHJpZXMocmVxLmhlYWRlcnMpKSB7CiAgICAgICAgICAgIGlmICh2YWx1ZSA9PT0gdW5kZWZpbmVkKSBjb250aW51ZTsKICAgICAgICAgICAgaWYgKEFycmF5LmlzQXJyYXkodmFsdWUpKSB7CiAgICAgICAgICAgICAgZm9yIChjb25zdCB2IG9mIHZhbHVlKSByZXF1ZXN0SGVhZGVycy5hcHBlbmQoa2V5LCB2KTsKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICByZXF1ZXN0SGVhZGVycy5zZXQoa2V5LCB2YWx1ZSk7CiAgICAgICAgICAgIH0KICAgICAgICAgIH0KICAgICAgICAgIC8vIEVuc3VyZSBIb3N0IGlzIHRoZSBwdWJsaWMgcHJldmlldyBob3N0IHNvIEJldHRlciBBdXRoJ3MgZHluYW1pYwogICAgICAgICAgLy8gYmFzZVVSTCAvIHJlZGlyZWN0X3VyaSBtYXRjaCB0aGUgcG9wdXAgb3JpZ2luLgogICAgICAgICAgaWYgKCFyZXF1ZXN0SGVhZGVycy5oYXMoImhvc3QiKSkgcmVxdWVzdEhlYWRlcnMuc2V0KCJob3N0IiwgaG9zdCk7CgogICAgICAgICAgY29uc3QgcmVxdWVzdCA9IG5ldyBSZXF1ZXN0KGAke3Byb3RvfTovLyR7aG9zdH0ke3Jhd1VybH1gLCB7CiAgICAgICAgICAgIG1ldGhvZDogIkdFVCIsCiAgICAgICAgICAgIGhlYWRlcnM6IHJlcXVlc3RIZWFkZXJzLAogICAgICAgICAgfSk7CgogICAgICAgICAgY29uc3QgbW9kID0gKGF3YWl0IHNlcnZlci5zc3JMb2FkTW9kdWxlKCIvc3JjL2xpYi9hdXRoL3BvcHVwLnNlcnZlci50cyIpKSBhcyB7CiAgICAgICAgICAgIGhhbmRsZUF1dGhQb3B1cFJlcXVlc3Q6IChyZXE6IFJlcXVlc3QpID0+IFByb21pc2U8UmVzcG9uc2U+OwogICAgICAgICAgfTsKICAgICAgICAgIGNvbnN0IHJlc3BvbnNlID0gYXdhaXQgbW9kLmhhbmRsZUF1dGhQb3B1cFJlcXVlc3QocmVxdWVzdCk7CgogICAgICAgICAgcmVzLnN0YXR1c0NvZGUgPSByZXNwb25zZS5zdGF0dXM7CiAgICAgICAgICAvLyBQcmVzZXJ2ZSBtdWx0aXBsZSBTZXQtQ29va2llIGhlYWRlcnMgKE9BdXRoIHN0YXRlICsgc2Vzc2lvbikuCiAgICAgICAgICBjb25zdCBzZXRDb29raWVzID0KICAgICAgICAgICAgdHlwZW9mIHJlc3BvbnNlLmhlYWRlcnMuZ2V0U2V0Q29va2llID09PSAiZnVuY3Rpb24iCiAgICAgICAgICAgICAgPyByZXNwb25zZS5oZWFkZXJzLmdldFNldENvb2tpZSgpCiAgICAgICAgICAgICAgOiBbXTsKICAgICAgICAgIHJlc3BvbnNlLmhlYWRlcnMuZm9yRWFjaCgodmFsdWUsIGtleSkgPT4gewogICAgICAgICAgICBpZiAoa2V5LnRvTG93ZXJDYXNlKCkgPT09ICJzZXQtY29va2llIikgcmV0dXJuOwogICAgICAgICAgICByZXMuc2V0SGVhZGVyKGtleSwgdmFsdWUpOwogICAgICAgICAgfSk7CiAgICAgICAgICBmb3IgKGNvbnN0IGNvb2tpZSBvZiBzZXRDb29raWVzKSB7CiAgICAgICAgICAgIHJlcy5hcHBlbmRIZWFkZXIoInNldC1jb29raWUiLCBjb29raWUpOwogICAgICAgICAgfQogICAgICAgICAgY29uc3QgYm9keSA9IEJ1ZmZlci5mcm9tKGF3YWl0IHJlc3BvbnNlLmFycmF5QnVmZmVyKCkpOwogICAgICAgICAgcmVzLmVuZChib2R5KTsKICAgICAgICB9IGNhdGNoIChlcnIpIHsKICAgICAgICAgIGNvbnNvbGUuZXJyb3IoIlthcHAtYnVpbGRlcl0gL2F1dGgvcG9wdXAgaGFuZGxlciBmYWlsZWQ6IiwgZXJyKTsKICAgICAgICAgIGlmICghcmVzLmhlYWRlcnNTZW50KSB7CiAgICAgICAgICAgIHJlcy5zdGF0dXNDb2RlID0gNTAwOwogICAgICAgICAgICByZXMuc2V0SGVhZGVyKCJjb250ZW50LXR5cGUiLCAidGV4dC9wbGFpbjsgY2hhcnNldD11dGYtOCIpOwogICAgICAgICAgICByZXMuZW5kKCJhdXRoIHBvcHVwIGZhaWxlZCIpOwogICAgICAgICAgfQogICAgICAgIH0KICAgICAgfSk7CiAgICB9LAogIH07Cn0KCi8vIGAwLjAuMC4wOjgwODBgIGlzIHRoZSBsaXZlLXByZXZpZXcgY29udHJhY3Qg4oCUIGRvbid0IGNoYW5nZSBob3N0L3BvcnQuCi8vIFRoZSBkZXYgc2VydmVyIHN0YXJ0cyBvbmNlIGBzcmMvcm91dGVyLnRzeGAgYW5kIGBzcmMvcm91dGVzL2AgZXhpc3Qg4oCUIHNlZQovLyBBR0VOVFMubWQgwqcgIkZpcnN0IHNjYWZmb2xkIi4KZXhwb3J0IGRlZmF1bHQgZGVmaW5lQ29uZmlnKCh7IGNvbW1hbmQsIGlzUHJldmlldyB9KSA9PiAoewogIHNlcnZlcjogewogICAgaG9zdDogIjAuMC4wLjAiLAogICAgcG9ydDogODA4MCwKICAgIHN0cmljdFBvcnQ6IHRydWUsCiAgfSwKICBwcmV2aWV3OiB7CiAgICBob3N0OiAiMTI3LjAuMC4xIiwKICAgIHBvcnQ6IDgwODEsCiAgICBzdHJpY3RQb3J0OiB0cnVlLAogIH0sCiAgcmVzb2x2ZTogeyB0c2NvbmZpZ1BhdGhzOiB0cnVlIH0sCiAgcGx1Z2luczogWwogICAgcGdsaXRlQm9vdHN0cmFwUGx1Z2luKCksCiAgICAvLyBCZWZvcmUgdGFuc3RhY2tTdGFydCBzbyAvYXV0aC9wb3B1cCBuZXZlciBmYWxscyB0aHJvdWdoIHRvIHRoZSBTUEEuCiAgICBhdXRoUG9wdXBQbHVnaW4oKSwKICAgIC8vIERldi1vbmx5IC9fX2FwcC1lbnYsIHJlYWQgYnkgc2NyaXB0cy9jaGVjay1hdXRoLWludmFyaWFudC5tanMuCiAgICBhcHBFbnZQbHVnaW4oKSwKICAgIC8vIFBXQSBoZWFkICsgP2luc3RhbGw9MSB0dXRvcmlhbCBwYWdlOyBydW5zIGJlZm9yZSBTdGFydC9OaXRyby4KICAgIGdyb2tQd2FQbHVnaW4oKSwKICAgIHRhaWx3aW5kY3NzKCksCiAgICB0YW5zdGFja1N0YXJ0KCksCiAgICAuLi4oY29tbWFuZCA9PT0gImJ1aWxkIiB8fCBpc1ByZXZpZXcKICAgICAgPyBbCiAgICAgICAgICBuaXRybyh7CiAgICAgICAgICAgIHByZXNldDogInZlcmNlbCIsCiAgICAgICAgICAgIC8vIEF1dG8tcmVnaXN0ZXJzIHNlcnZlci9taWRkbGV3YXJlLyogKHRoZSBQV0EgaW5zdGFsbCBwYWdlICsKICAgICAgICAgICAgLy8gbWFuaWZlc3QgKyBoZWFkLXRhZyBtaWRkbGV3YXJlKS4gTml0cm8gdjMgZGVmYXVsdHMgc2VydmVyRGlyIHRvCiAgICAgICAgICAgIC8vIGZhbHNlLCBzbyByZW1vdmluZyB0aGlzIHNpbGVudGx5IHVud2lyZXMgLz9pbnN0YWxsPTEgb24gZGVwbG95cy4KICAgICAgICAgICAgc2VydmVyRGlyOiAiLi9zZXJ2ZXIiLAogICAgICAgICAgfSksCiAgICAgICAgXQogICAgICA6IFtdKSwKICAgIHZpdGVSZWFjdCgpLAogIF0sCn0pKTsK
+import { readdirSync } from "node:fs";
+import { join } from "node:path";
+import type { Plugin } from "vite";
+import { defineConfig } from "vite";
+import { tanstackStart } from "@tanstack/react-start/plugin/vite";
+import viteReact from "@vitejs/plugin-react";
+import tailwindcss from "@tailwindcss/vite";
+import { nitro } from "nitro/vite";
+// @ts-expect-error JS plugin alongside the TS vite config
+import { grokPwaPlugin } from "./scripts/grok-pwa-plugin.mjs";
+// @ts-expect-error JS plugin alongside the TS vite config
+import { appEnvPlugin } from "./scripts/app-env-plugin.mjs";
+import { isMigrationFile } from "./scripts/migration-plan.mjs";
+
+/** The files `src/lib/db.ts` globs — same directory, same non-recursive scope. */
+function hasGlobbedMigrations(root: string): boolean {
+  try {
+    return readdirSync(join(root, "migrations")).some(isMigrationFile);
+  } catch {
+    return false;
+  }
+}
+
+/**
+ * Finish PGLite bootstrap during dev-server setup (before traffic). Vite awaits
+ * async `configureServer` hooks. Production: `src/lib/db` kicks `ensureDbReady`
+ * on import.
+ *
+ * Vite awaiting the hook puts this on time-to-first-render, so an app with no
+ * migrations — no schema to apply — skips it entirely rather than paying for a
+ * PGLite instance it never queries.
+ */
+function pgliteBootstrapPlugin(): Plugin {
+  return {
+    name: "app-builder:pglite-bootstrap",
+    apply: "serve",
+    async configureServer(server) {
+      if (!hasGlobbedMigrations(server.config.root)) return;
+      try {
+        const mod = (await server.ssrLoadModule("/src/lib/db.ts")) as {
+          ensureDbReady?: () => Promise<void>;
+        };
+        if (typeof mod.ensureDbReady === "function") {
+          await mod.ensureDbReady();
+        }
+      } catch (err) {
+        console.error("[app-builder] DB bootstrap failed:", err);
+        throw err;
+      }
+    },
+  };
+}
+
+/**
+ * Live-preview OAuth popup — handled HERE so the agent never has to create a
+ * `/auth/popup` route (and cannot break it by scaffolding a React page that
+ * paints the full app shell in the popup).
+ *
+ * `signIn` (client.ts) opens `/auth/popup?providerId=…` in a top-level window.
+ * This middleware runs before TanStack Start, calls `handleAuthPopupRequest`,
+ * and returns the 302 / completion HTML. Deployed apps do not use the popup
+ * (full-page OAuth redirect), so `apply: "serve"` is enough.
+ */
+function authPopupPlugin(): Plugin {
+  return {
+    name: "app-builder:auth-popup",
+    apply: "serve",
+    configureServer(server) {
+      // Register immediately (not in a returned post-hook) so we run BEFORE
+      // TanStack Start / the SPA HTML fallback. A model-authored
+      // `src/routes/auth/popup.tsx` React page must never win this path.
+      server.middlewares.use(async (req, res, next) => {
+        try {
+          const rawUrl = req.url ?? "";
+          const pathOnly = rawUrl.split("?", 1)[0] ?? "";
+          if (pathOnly !== "/auth/popup") {
+            next();
+            return;
+          }
+          if ((req.method ?? "GET").toUpperCase() !== "GET") {
+            res.statusCode = 405;
+            res.setHeader("content-type", "text/plain; charset=utf-8");
+            res.end("Method Not Allowed");
+            return;
+          }
+
+          const host = String(
+            req.headers["x-forwarded-host"] ?? req.headers.host ?? "localhost:8080",
+          );
+          const proto = String(
+            req.headers["x-forwarded-proto"] ??
+              ((req.socket as { encrypted?: boolean } | undefined)?.encrypted ? "https" : "http"),
+          );
+          const requestHeaders = new Headers();
+          for (const [key, value] of Object.entries(req.headers)) {
+            if (value === undefined) continue;
+            if (Array.isArray(value)) {
+              for (const v of value) requestHeaders.append(key, v);
+            } else {
+              requestHeaders.set(key, value);
+            }
+          }
+          // Ensure Host is the public preview host so Better Auth's dynamic
+          // baseURL / redirect_uri match the popup origin.
+          if (!requestHeaders.has("host")) requestHeaders.set("host", host);
+
+          const request = new Request(`${proto}://${host}${rawUrl}`, {
+            method: "GET",
+            headers: requestHeaders,
+          });
+
+          const mod = (await server.ssrLoadModule("/src/lib/auth/popup.server.ts")) as {
+            handleAuthPopupRequest: (req: Request) => Promise<Response>;
+          };
+          const response = await mod.handleAuthPopupRequest(request);
+
+          res.statusCode = response.status;
+          // Preserve multiple Set-Cookie headers (OAuth state + session).
+          const setCookies =
+            typeof response.headers.getSetCookie === "function"
+              ? response.headers.getSetCookie()
+              : [];
+          response.headers.forEach((value, key) => {
+            if (key.toLowerCase() === "set-cookie") return;
+            res.setHeader(key, value);
+          });
+          for (const cookie of setCookies) {
+            res.appendHeader("set-cookie", cookie);
+          }
+          const body = Buffer.from(await response.arrayBuffer());
+          res.end(body);
+        } catch (err) {
+          console.error("[app-builder] /auth/popup handler failed:", err);
+          if (!res.headersSent) {
+            res.statusCode = 500;
+            res.setHeader("content-type", "text/plain; charset=utf-8");
+            res.end("auth popup failed");
+          }
+        }
+      });
+    },
+  };
+}
+
+// `0.0.0.0:8080` is the live-preview contract — don't change host/port.
+// The dev server starts once `src/router.tsx` and `src/routes/` exist — see
+// AGENTS.md § "First scaffold".
+export default defineConfig(({ command, isPreview }) => ({
+  server: {
+    host: "0.0.0.0",
+    port: 8080,
+    strictPort: true,
+  },
+  preview: {
+    host: "127.0.0.1",
+    port: 8081,
+    strictPort: true,
+  },
+  resolve: { tsconfigPaths: true },
+  plugins: [
+    pgliteBootstrapPlugin(),
+    // Before tanstackStart so /auth/popup never falls through to the SPA.
+    authPopupPlugin(),
+    // Dev-only /__app-env, read by scripts/check-auth-invariant.mjs.
+    appEnvPlugin(),
+    // PWA head + ?install=1 tutorial page; runs before Start/Nitro.
+    grokPwaPlugin(),
+    tailwindcss(),
+    tanstackStart(),
+    ...(command === "build" || isPreview
+      ? [
+          nitro({
+            preset: "vercel",
+            // Auto-registers server/middleware/* (the PWA install page +
+            // manifest + head-tag middleware). Nitro v3 defaults serverDir to
+            // false, so removing this silently unwires /?install=1 on deploys.
+            serverDir: "./server",
+          }),
+        ]
+      : []),
+    viteReact(),
+  ],
+}));

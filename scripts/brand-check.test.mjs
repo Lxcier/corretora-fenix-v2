@@ -1,1 +1,373 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgeyBzcGF3blN5bmMgfSBmcm9tICJub2RlOmNoaWxkX3Byb2Nlc3MiOwppbXBvcnQgeyBta2R0ZW1wU3luYywgbWtkaXJTeW5jLCByZWFkRmlsZVN5bmMsIHV0aW1lc1N5bmMsIHdyaXRlRmlsZVN5bmMgfSBmcm9tICJub2RlOmZzIjsKaW1wb3J0IHsgdG1wZGlyIH0gZnJvbSAibm9kZTpvcyI7CmltcG9ydCB7IGRpcm5hbWUsIGpvaW4gfSBmcm9tICJub2RlOnBhdGgiOwppbXBvcnQgeyBmaWxlVVJMVG9QYXRoIH0gZnJvbSAibm9kZTp1cmwiOwppbXBvcnQgeyB0ZXN0IH0gZnJvbSAibm9kZTp0ZXN0IjsKaW1wb3J0IHsKICBNQVhfQ0FSRF9CWVRFUywKICBPR19QRU5ESU5HX01BWF9BR0VfTVMsCiAgT0dfUEVORElOR19SRUxfUEFUSCwKICBjb21wdXRlQnJhbmRXYXJuaW5ncywKICBvZ1BlbmRpbmdBY3RpdmUsCiAgcGFyc2VCcmFuZENoZWNrQXJncywKICBzaXRlRGVjbGFyZXNPZ1R5cGVHYW1lLAp9IGZyb20gIi4vYnJhbmQtY2hlY2subWpzIjsKCmNvbnN0IFRFTVBMQVRFX1JPT1QgPSBqb2luKGRpcm5hbWUoZmlsZVVSTFRvUGF0aChpbXBvcnQubWV0YS51cmwpKSwgIi4uIik7CmNvbnN0IFNDUklQVCA9IGpvaW4oVEVNUExBVEVfUk9PVCwgInNjcmlwdHMvYnJhbmQtY2hlY2subWpzIik7Cgpjb25zdCBHQU1FX1NJVEUgPSBKU09OLnN0cmluZ2lmeSh7IHRpdGxlOiAiV2lsZCBSYWNlIiwgdHlwZTogIng6Z2FtZSIsIGNhcmQ6ICJjdXN0b20iIH0pOwpjb25zdCBVVElMSVRZX1NJVEUgPSBKU09OLnN0cmluZ2lmeSh7IHRpdGxlOiAiSW52b2ljZSIgfSk7CmNvbnN0IFVUSUxJVFlfQ1VTVE9NX1NJVEUgPSBKU09OLnN0cmluZ2lmeSh7IHRpdGxlOiAiSW52b2ljZSIsIGNhcmQ6ICJjdXN0b20iIH0pOwoKZnVuY3Rpb24gbWFrZVdvcmtzcGFjZSh7CiAgc2l0ZUpzb24sCiAgY2FyZEZpbGUsCiAgbmFycm93RmlsZSwKICBjYXJkQnl0ZXMgPSAyMDAgKiAxMDI0LAogIG5hcnJvd0J5dGVzID0gMjAwICogMTAyNCwKICBwZW5kaW5nQWdlTXMsCn0gPSB7fSkgewogIGNvbnN0IHJvb3QgPSBta2R0ZW1wU3luYyhqb2luKHRtcGRpcigpLCAiYnJhbmQtY2hlY2stIikpOwogIG1rZGlyU3luYyhqb2luKHJvb3QsICJwdWJsaWMiKSwgeyByZWN1cnNpdmU6IHRydWUgfSk7CiAgbWtkaXJTeW5jKGpvaW4ocm9vdCwgInNyYy9saWIvb2ciKSwgeyByZWN1cnNpdmU6IHRydWUgfSk7CiAgbWtkaXJTeW5jKGpvaW4ocm9vdCwgIi5ncm9rIiksIHsgcmVjdXJzaXZlOiB0cnVlIH0pOwogIGlmIChwZW5kaW5nQWdlTXMgIT09IHVuZGVmaW5lZCkgewogICAgY29uc3QgbWFya2VyID0gam9pbihyb290LCBPR19QRU5ESU5HX1JFTF9QQVRIKTsKICAgIHdyaXRlRmlsZVN5bmMobWFya2VyLCAiIik7CiAgICBjb25zdCB3aGVuID0gbmV3IERhdGUoRGF0ZS5ub3coKSAtIHBlbmRpbmdBZ2VNcyk7CiAgICB1dGltZXNTeW5jKG1hcmtlciwgd2hlbiwgd2hlbik7CiAgfQogIGlmIChzaXRlSnNvbiAhPT0gdW5kZWZpbmVkKSB7CiAgICB3cml0ZUZpbGVTeW5jKGpvaW4ocm9vdCwgInNyYy9saWIvb2cvc2l0ZS5qc29uIiksIHNpdGVKc29uKTsKICB9CiAgaWYgKGNhcmRGaWxlICE9PSB1bmRlZmluZWQpIHsKICAgIHdyaXRlRmlsZVN5bmMoam9pbihyb290LCAicHVibGljIiwgY2FyZEZpbGUpLCBCdWZmZXIuYWxsb2MoY2FyZEJ5dGVzLCA3KSk7CiAgfQogIGlmIChuYXJyb3dGaWxlICE9PSB1bmRlZmluZWQpIHsKICAgIHdyaXRlRmlsZVN5bmMoam9pbihyb290LCAicHVibGljIiwgbmFycm93RmlsZSksIEJ1ZmZlci5hbGxvYyhuYXJyb3dCeXRlcywgNykpOwogIH0KICByZXR1cm4gcm9vdDsKfQoKdGVzdCgibm9uLWNhbnZhcyBhcHAgd2l0aCBubyBjdXN0b20gY2FyZCBnZXRzIGEgc29mdCBCUkFORCBOT1RFICh1dGlsaXR5IGV4Y2VwdGlvbikiLCAoKSA9PiB7CiAgY29uc3Qgcm9vdCA9IG1ha2VXb3Jrc3BhY2UoeyBzaXRlSnNvbjogVVRJTElUWV9TSVRFIH0pOwogIGNvbnN0IHdhcm5pbmdzID0gY29tcHV0ZUJyYW5kV2FybmluZ3MoeyBoYXNDYW52YXM6IGZhbHNlLCB3b3Jrc3BhY2VSb290OiByb290IH0pOwogIGFzc2VydC5lcXVhbCh3YXJuaW5ncy5sZW5ndGgsIDEpOwogIGFzc2VydC5tYXRjaCh3YXJuaW5nc1swXSwgL15CUkFORCBOT1RFOi8pOwogIGFzc2VydC5tYXRjaCh3YXJuaW5nc1swXSwgL3BsYWluIHV0aWxpdC8pOwogIGFzc2VydC5kb2VzTm90TWF0Y2god2FybmluZ3NbMF0sIC9eQlJBTkQgV0FSTklORzovKTsKfSk7Cgp0ZXN0KCJub24tY2FudmFzIGFwcCB3aXRoIGEgY29tcGxpYW50IGNhcmQgaXMgc2lsZW50IiwgKCkgPT4gewogIGNvbnN0IHJvb3QgPSBtYWtlV29ya3NwYWNlKHsgc2l0ZUpzb246IFVUSUxJVFlfQ1VTVE9NX1NJVEUsIGNhcmRGaWxlOiAib2cuanBnIiB9KTsKICBhc3NlcnQuZGVlcEVxdWFsKGNvbXB1dGVCcmFuZFdhcm5pbmdzKHsgaGFzQ2FudmFzOiBmYWxzZSwgd29ya3NwYWNlUm9vdDogcm9vdCB9KSwgW10pOwp9KTsKCnRlc3QoImNhcmQgZmlsZSB3aXRob3V0IHNpdGUuanNvbiBjYXJkPWN1c3RvbSB3YXJucyIsICgpID0+IHsKICBjb25zdCByb290ID0gbWFrZVdvcmtzcGFjZSh7IHNpdGVKc29uOiBVVElMSVRZX1NJVEUsIGNhcmRGaWxlOiAib2cuanBnIiB9KTsKICBjb25zdCB3YXJuaW5ncyA9IGNvbXB1dGVCcmFuZFdhcm5pbmdzKHsgaGFzQ2FudmFzOiBmYWxzZSwgd29ya3NwYWNlUm9vdDogcm9vdCB9KTsKICBhc3NlcnQuZXF1YWwod2FybmluZ3MubGVuZ3RoLCAxKTsKICBhc3NlcnQubWF0Y2god2FybmluZ3NbMF0sIC8iY2FyZCI6ICJjdXN0b20iLyk7Cn0pOwoKdGVzdCgiY2FyZCBmaWxlIHdpdGggbWlzc2luZyBzaXRlLmpzb24gd2FybnMgZm9yIGNhcmQ9Y3VzdG9tIiwgKCkgPT4gewogIGNvbnN0IHJvb3QgPSBtYWtlV29ya3NwYWNlKHsgY2FyZEZpbGU6ICJvZy5qcGciIH0pOwogIGNvbnN0IHdhcm5pbmdzID0gY29tcHV0ZUJyYW5kV2FybmluZ3MoeyBoYXNDYW52YXM6IGZhbHNlLCB3b3Jrc3BhY2VSb290OiByb290IH0pOwogIGFzc2VydC5lcXVhbCh3YXJuaW5ncy5sZW5ndGgsIDEpOwogIGFzc2VydC5tYXRjaCh3YXJuaW5nc1swXSwgLyJjYXJkIjogImN1c3RvbSIvKTsKfSk7Cgp0ZXN0KCJjYXJkIGZpbGUgd2l0aCBpbnZhbGlkIHNpdGUuanNvbiB3YXJucyBmb3IgY2FyZD1jdXN0b20iLCAoKSA9PiB7CiAgY29uc3Qgcm9vdCA9IG1ha2VXb3Jrc3BhY2UoeyBzaXRlSnNvbjogIntub3QtanNvbiIsIGNhcmRGaWxlOiAib2cuanBnIiB9KTsKICBjb25zdCB3YXJuaW5ncyA9IGNvbXB1dGVCcmFuZFdhcm5pbmdzKHsgaGFzQ2FudmFzOiBmYWxzZSwgd29ya3NwYWNlUm9vdDogcm9vdCB9KTsKICBhc3NlcnQuZXF1YWwod2FybmluZ3MubGVuZ3RoLCAxKTsKICBhc3NlcnQubWF0Y2god2FybmluZ3NbMF0sIC8iY2FyZCI6ICJjdXN0b20iLyk7Cn0pOwoKdGVzdCgib3ZlcnNpemVkIGNhcmQgd2FybnMgZm9yIG5vbi1jYW52YXMgYXBwcyB0b28iLCAoKSA9PiB7CiAgY29uc3Qgcm9vdCA9IG1ha2VXb3Jrc3BhY2UoewogICAgc2l0ZUpzb246IFVUSUxJVFlfQ1VTVE9NX1NJVEUsCiAgICBjYXJkRmlsZTogIm9nLmpwZyIsCiAgICBjYXJkQnl0ZXM6IE1BWF9DQVJEX0JZVEVTICsgMSwKICB9KTsKICBjb25zdCB3YXJuaW5ncyA9IGNvbXB1dGVCcmFuZFdhcm5pbmdzKHsgaGFzQ2FudmFzOiBmYWxzZSwgd29ya3NwYWNlUm9vdDogcm9vdCB9KTsKICBhc3NlcnQuZXF1YWwod2FybmluZ3MubGVuZ3RoLCAxKTsKICBhc3NlcnQubWF0Y2god2FybmluZ3NbMF0sIC9vdmVyIDYwMCBLQi8pOwp9KTsKCnRlc3QoImNhbnZhcyBhcHAgd2l0aCBubyBjYXJkIHdhcm5zICdtaXNzaW5nJyBhbmQgbWlzc2luZyBvZzp0eXBlIiwgKCkgPT4gewogIGNvbnN0IHJvb3QgPSBtYWtlV29ya3NwYWNlKHsgc2l0ZUpzb246IFVUSUxJVFlfU0lURSB9KTsKICBjb25zdCB3YXJuaW5ncyA9IGNvbXB1dGVCcmFuZFdhcm5pbmdzKHsgaGFzQ2FudmFzOiB0cnVlLCB3b3Jrc3BhY2VSb290OiByb290IH0pOwogIGFzc2VydC5lcXVhbCh3YXJuaW5ncy5sZW5ndGgsIDIpOwogIGFzc2VydC5tYXRjaCh3YXJuaW5nc1swXSwgL29nXC5qcGcuKmlzIG1pc3Npbmcvcyk7CiAgYXNzZXJ0Lm1hdGNoKHdhcm5pbmdzWzBdLCAvbm90IGRvbmUvKTsKICBhc3NlcnQubWF0Y2god2FybmluZ3NbMV0sIC9zaXRlXC5qc29uLyk7CiAgYXNzZXJ0Lm1hdGNoKHdhcm5pbmdzWzFdLCAvb2c6dHlwZXx4OmdhbWUvKTsKfSk7Cgp0ZXN0KCJjYW52YXMgY2FyZCB3aXRob3V0IHR5cGUgc3RpbGwgd2FybnMgZm9yIG9nOnR5cGUiLCAoKSA9PiB7CiAgY29uc3Qgcm9vdCA9IG1ha2VXb3Jrc3BhY2UoeyBzaXRlSnNvbjogVVRJTElUWV9DVVNUT01fU0lURSwgY2FyZEZpbGU6ICJvZy5qcGciIH0pOwogIGNvbnN0IHdhcm5pbmdzID0gY29tcHV0ZUJyYW5kV2FybmluZ3MoeyBoYXNDYW52YXM6IHRydWUsIHdvcmtzcGFjZVJvb3Q6IHJvb3QgfSk7CiAgYXNzZXJ0Lm1hdGNoKHdhcm5pbmdzLmpvaW4oIlxuIiksIC94OmdhbWUvKTsKICBhc3NlcnQubWF0Y2god2FybmluZ3Muam9pbigiXG4iKSwgL3gtYmFubmVyXC5qcGcvKTsKfSk7Cgp0ZXN0KCJvdmVyc2l6ZWQgY2FyZCB3YXJucyBvbiB0aGUgc2NyYXBlciBidWRnZXQgKGpwZyBhbmQgbGVnYWN5IHBuZykiLCAoKSA9PiB7CiAgZm9yIChjb25zdCBjYXJkRmlsZSBvZiBbIm9nLmpwZyIsICJvZy5wbmciXSkgewogICAgY29uc3Qgcm9vdCA9IG1ha2VXb3Jrc3BhY2UoewogICAgICBzaXRlSnNvbjogR0FNRV9TSVRFLAogICAgICBjYXJkRmlsZSwKICAgICAgY2FyZEJ5dGVzOiBNQVhfQ0FSRF9CWVRFUyArIDEsCiAgICAgIG5hcnJvd0ZpbGU6ICJ4LWJhbm5lci5qcGciLAogICAgfSk7CiAgICBjb25zdCB3YXJuaW5ncyA9IGNvbXB1dGVCcmFuZFdhcm5pbmdzKHsgaGFzQ2FudmFzOiB0cnVlLCB3b3Jrc3BhY2VSb290OiByb290IH0pOwogICAgYXNzZXJ0Lm1hdGNoKHdhcm5pbmdzWzBdLCAvb3ZlciA2MDAgS0IvKTsKICB9Cn0pOwoKdGVzdCgiY29tcGxpYW50IGdhbWUgKGN1c3RvbSBjYXJkICsgc2l0ZS5qc29uIHR5cGUgKyB4LWJhbm5lcikgaXMgc2lsZW50IiwgKCkgPT4gewogIGNvbnN0IHJvb3QgPSBtYWtlV29ya3NwYWNlKHsKICAgIHNpdGVKc29uOiBHQU1FX1NJVEUsCiAgICBjYXJkRmlsZTogIm9nLmpwZyIsCiAgICBuYXJyb3dGaWxlOiAieC1iYW5uZXIuanBnIiwKICB9KTsKICBhc3NlcnQuZGVlcEVxdWFsKGNvbXB1dGVCcmFuZFdhcm5pbmdzKHsgaGFzQ2FudmFzOiB0cnVlLCB3b3Jrc3BhY2VSb290OiByb290IH0pLCBbXSk7Cn0pOwoKdGVzdCgiX19yb290LnRzeCBvZzp0eXBlIG5vIGxvbmdlciBzYXRpc2ZpZXMgdGhlIGNhbnZhcyBnYXRlIiwgKCkgPT4gewogIGNvbnN0IHJvb3QgPSBtYWtlV29ya3NwYWNlKHsKICAgIHNpdGVKc29uOiBVVElMSVRZX0NVU1RPTV9TSVRFLAogICAgY2FyZEZpbGU6ICJvZy5qcGciLAogICAgbmFycm93RmlsZTogIngtYmFubmVyLmpwZyIsCiAgfSk7CiAgbWtkaXJTeW5jKGpvaW4ocm9vdCwgInNyYy9yb3V0ZXMiKSwgeyByZWN1cnNpdmU6IHRydWUgfSk7CiAgd3JpdGVGaWxlU3luYygKICAgIGpvaW4ocm9vdCwgInNyYy9yb3V0ZXMvX19yb290LnRzeCIpLAogICAgJ3sgcHJvcGVydHk6ICJvZzp0eXBlIiwgY29udGVudDogIng6Z2FtZSIgfScsCiAgKTsKICBjb25zdCB3YXJuaW5ncyA9IGNvbXB1dGVCcmFuZFdhcm5pbmdzKHsgaGFzQ2FudmFzOiB0cnVlLCB3b3Jrc3BhY2VSb290OiByb290IH0pOwogIGFzc2VydC5lcXVhbCh3YXJuaW5ncy5sZW5ndGgsIDEpOwogIGFzc2VydC5tYXRjaCh3YXJuaW5nc1swXSwgL3g6Z2FtZS8pOwp9KTsKCnRlc3QoIm92ZXJzaXplZCB4LWJhbm5lciB3YXJucyBvbiB0aGUgc2FtZSBzY3JhcGVyIGJ1ZGdldCBhcyBvZy5qcGciLCAoKSA9PiB7CiAgY29uc3Qgcm9vdCA9IG1ha2VXb3Jrc3BhY2UoewogICAgc2l0ZUpzb246IEdBTUVfU0lURSwKICAgIGNhcmRGaWxlOiAib2cuanBnIiwKICAgIG5hcnJvd0ZpbGU6ICJ4LWJhbm5lci5qcGciLAogICAgbmFycm93Qnl0ZXM6IE1BWF9DQVJEX0JZVEVTICsgMSwKICB9KTsKICBjb25zdCB3YXJuaW5ncyA9IGNvbXB1dGVCcmFuZFdhcm5pbmdzKHsgaGFzQ2FudmFzOiB0cnVlLCB3b3Jrc3BhY2VSb290OiByb290IH0pOwogIGFzc2VydC5lcXVhbCh3YXJuaW5ncy5sZW5ndGgsIDEpOwogIGFzc2VydC5tYXRjaCh3YXJuaW5nc1swXSwgL3gtYmFubmVyXC5qcGcgaXMgb3ZlciA2MDAgS0IvKTsKfSk7Cgp0ZXN0KCJsZWdhY3kgcG5nICsgc2l0ZS5qc29uIHR5cGUgc3RpbGwgbmVlZHMgdGhlIFggZmVlZCBjYXJkIiwgKCkgPT4gewogIGNvbnN0IHJvb3QgPSBtYWtlV29ya3NwYWNlKHsKICAgIHNpdGVKc29uOiBHQU1FX1NJVEUsCiAgICBjYXJkRmlsZTogIm9nLnBuZyIsCiAgfSk7CiAgY29uc3Qgd2FybmluZ3MgPSBjb21wdXRlQnJhbmRXYXJuaW5ncyh7IGhhc0NhbnZhczogdHJ1ZSwgd29ya3NwYWNlUm9vdDogcm9vdCB9KTsKICBhc3NlcnQubWF0Y2god2FybmluZ3Muam9pbigiXG4iKSwgL3gtYmFubmVyXC5qcGcvKTsKfSk7Cgp0ZXN0KCJzaXRlRGVjbGFyZXNPZ1R5cGVHYW1lIHJlYWRzIHRoZSBzaXRlIGNvbnRyYWN0IiwgKCkgPT4gewogIGFzc2VydC5lcXVhbChzaXRlRGVjbGFyZXNPZ1R5cGVHYW1lKHsgdHlwZTogIng6Z2FtZSIgfSksIHRydWUpOwogIGFzc2VydC5lcXVhbChzaXRlRGVjbGFyZXNPZ1R5cGVHYW1lKHsgdHlwZTogIndlYnNpdGUiIH0pLCBmYWxzZSk7CiAgYXNzZXJ0LmVxdWFsKHNpdGVEZWNsYXJlc09nVHlwZUdhbWUoe30pLCBmYWxzZSk7Cn0pOwoKdGVzdCgiYSBmcmVzaCBvZy1wZW5kaW5nIG1hcmtlciBzaWxlbmNlcyB0aGUgd2hvbGUgZ2F0ZSB2aWV3IiwgKCkgPT4gewogIGNvbnN0IHJvb3QgPSBtYWtlV29ya3NwYWNlKHsgc2l0ZUpzb246IFVUSUxJVFlfU0lURSwgcGVuZGluZ0FnZU1zOiAxMDAwIH0pOwogIC8vIEV2ZXJ5IGNhbGxlciByZXBvcnRzIHRoaXMgYXJyYXkgYXMgYSBjb3VudCwgc28gYW4gaW4tZmxpZ2h0IGNhcmQgaGFzIHRvCiAgLy8gbGVhdmUgbm90aGluZyBiZWhpbmQg4oCUIGEgbm90ZSB3b3VsZCBwcmludCBhcyAiYnJhbmQ6IDEgd2FybmluZyhzKSIuCiAgYXNzZXJ0LmRlZXBFcXVhbChjb21wdXRlQnJhbmRXYXJuaW5ncyh7IGhhc0NhbnZhczogdHJ1ZSwgd29ya3NwYWNlUm9vdDogcm9vdCB9KSwgW10pOwogIGFzc2VydC5kZWVwRXF1YWwoY29tcHV0ZUJyYW5kV2FybmluZ3MoeyBoYXNDYW52YXM6IGZhbHNlLCB3b3Jrc3BhY2VSb290OiByb290IH0pLCBbXSk7Cn0pOwoKdGVzdCgiYSBzdGFsZSBvZy1wZW5kaW5nIG1hcmtlciBpcyBpZ25vcmVkIGFuZCB0aGUgd2FybmluZ3MgcmV0dXJuIiwgKCkgPT4gewogIGNvbnN0IHJvb3QgPSBtYWtlV29ya3NwYWNlKHsKICAgIHNpdGVKc29uOiBVVElMSVRZX1NJVEUsCiAgICBwZW5kaW5nQWdlTXM6IE9HX1BFTkRJTkdfTUFYX0FHRV9NUyArIDEwMDAsCiAgfSk7CiAgYXNzZXJ0LmVxdWFsKG9nUGVuZGluZ0FjdGl2ZShyb290KSwgZmFsc2UpOwogIGNvbnN0IHdhcm5pbmdzID0gY29tcHV0ZUJyYW5kV2FybmluZ3MoeyBoYXNDYW52YXM6IHRydWUsIHdvcmtzcGFjZVJvb3Q6IHJvb3QgfSk7CiAgYXNzZXJ0LmVxdWFsKHdhcm5pbmdzLmxlbmd0aCwgMik7CiAgYXNzZXJ0Lm1hdGNoKHdhcm5pbmdzWzBdLCAvbm90IGRvbmUvKTsKfSk7Cgp0ZXN0KCJ0aGUgbWFya2VyIGdvZXMgc3RhbGUgb24gdGhlIGNsb2NrLCBub3Qgb24gdGhlIGZpbGUiLCAoKSA9PiB7CiAgY29uc3Qgcm9vdCA9IG1ha2VXb3Jrc3BhY2UoeyBzaXRlSnNvbjogVVRJTElUWV9TSVRFLCBwZW5kaW5nQWdlTXM6IDEwMDAgfSk7CiAgY29uc3QganVzdEluc2lkZSA9IERhdGUubm93KCkgKyBPR19QRU5ESU5HX01BWF9BR0VfTVMgLSA1MDAwOwogIGNvbnN0IHBhc3RJdCA9IERhdGUubm93KCkgKyBPR19QRU5ESU5HX01BWF9BR0VfTVMgKyA1MDAwOwogIGFzc2VydC5kZWVwRXF1YWwoCiAgICBjb21wdXRlQnJhbmRXYXJuaW5ncyh7IGhhc0NhbnZhczogdHJ1ZSwgd29ya3NwYWNlUm9vdDogcm9vdCwgbm93OiBqdXN0SW5zaWRlIH0pLAogICAgW10sCiAgKTsKICBhc3NlcnQubWF0Y2goCiAgICBjb21wdXRlQnJhbmRXYXJuaW5ncyh7IGhhc0NhbnZhczogdHJ1ZSwgd29ya3NwYWNlUm9vdDogcm9vdCwgbm93OiBwYXN0SXQgfSlbMF0sCiAgICAvXkJSQU5EIFdBUk5JTkc6LywKICApOwp9KTsKCnRlc3QoIm5vIG1hcmtlciBtZWFucyBub3RoaW5nIGlzIGluIGZsaWdodCIsICgpID0+IHsKICBhc3NlcnQuZXF1YWwob2dQZW5kaW5nQWN0aXZlKG1ha2VXb3Jrc3BhY2UoKSksIGZhbHNlKTsKfSk7Cgp0ZXN0KCJwYXJzZUJyYW5kQ2hlY2tBcmdzIHRha2VzIC0tZ2FtZSwgLS1wbGFjZWhvbGRlci1vayBhbmQgLS1yb290LCBhbmQgcmVqZWN0cyB0aGUgcmVzdCIsICgpID0+IHsKICBhc3NlcnQuZGVlcEVxdWFsKHBhcnNlQnJhbmRDaGVja0FyZ3MoW10pLCB7IGdhbWU6IGZhbHNlLCBwbGFjZWhvbGRlck9rOiBmYWxzZSwgcm9vdDogbnVsbCB9KTsKICBhc3NlcnQuZGVlcEVxdWFsKHBhcnNlQnJhbmRDaGVja0FyZ3MoWyItLWdhbWUiLCAiLS1yb290IiwgIi90bXAvdyJdKSwgewogICAgZ2FtZTogdHJ1ZSwKICAgIHBsYWNlaG9sZGVyT2s6IGZhbHNlLAogICAgcm9vdDogIi90bXAvdyIsCiAgfSk7CiAgYXNzZXJ0LmVxdWFsKHBhcnNlQnJhbmRDaGVja0FyZ3MoWyItLXBsYWNlaG9sZGVyLW9rIl0pLnBsYWNlaG9sZGVyT2ssIHRydWUpOwogIGFzc2VydC5tYXRjaChwYXJzZUJyYW5kQ2hlY2tBcmdzKFsiLS1yb290Il0pLmVycm9yLCAvLS1yb290IG5lZWRzIGEgZGlyZWN0b3J5Lyk7CiAgYXNzZXJ0Lm1hdGNoKHBhcnNlQnJhbmRDaGVja0FyZ3MoWyItLWNhbnZhcyJdKS5lcnJvciwgL3VuZXhwZWN0ZWQgYXJndW1lbnQ6IC0tY2FudmFzLyk7Cn0pOwoKY29uc3QgcnVuQ2hlY2sgPSAocm9vdCwgZXh0cmEgPSBbXSkgPT4KICBzcGF3blN5bmMocHJvY2Vzcy5leGVjUGF0aCwgW1NDUklQVCwgIi0tcm9vdCIsIHJvb3QsIC4uLmV4dHJhXSwgeyBlbmNvZGluZzogInV0ZjgiIH0pOwoKdGVzdCgiY2xpOiBhIGdhbWUgbWlzc2luZyBpdHMgY2FyZCByZXBvcnRzIEpTT04gYW5kIGV4aXRzIDEiLCAoKSA9PiB7CiAgY29uc3Qgcm9vdCA9IG1ha2VXb3Jrc3BhY2UoeyBzaXRlSnNvbjogVVRJTElUWV9TSVRFIH0pOwogIGNvbnN0IHJ1biA9IHJ1bkNoZWNrKHJvb3QsIFsiLS1nYW1lIl0pOwogIGFzc2VydC5lcXVhbChydW4uc3RhdHVzLCAxLCBydW4uc3Rkb3V0ICsgcnVuLnN0ZGVycik7CiAgY29uc3QgcmVzdWx0ID0gSlNPTi5wYXJzZShydW4uc3Rkb3V0KTsKICBhc3NlcnQuZXF1YWwocmVzdWx0Lm9rLCBmYWxzZSk7CiAgYXNzZXJ0LmVxdWFsKHJlc3VsdC5wZW5kaW5nLCBmYWxzZSk7CiAgYXNzZXJ0LmVxdWFsKHJlc3VsdC53YXJuaW5ncywgMik7CiAgYXNzZXJ0LmVxdWFsKHJlc3VsdC53b3Jrc3BhY2VSb290LCByb290KTsKfSk7Cgp0ZXN0KCJjbGk6IGEgY29tcGxpYW50IGdhbWUgcGFzc2VzIiwgKCkgPT4gewogIGNvbnN0IHJvb3QgPSBtYWtlV29ya3NwYWNlKHsKICAgIHNpdGVKc29uOiBHQU1FX1NJVEUsCiAgICBjYXJkRmlsZTogIm9nLmpwZyIsCiAgICBuYXJyb3dGaWxlOiAieC1iYW5uZXIuanBnIiwKICB9KTsKICBjb25zdCBydW4gPSBydW5DaGVjayhyb290LCBbIi0tZ2FtZSJdKTsKICBhc3NlcnQuZXF1YWwocnVuLnN0YXR1cywgMCwgcnVuLnN0ZG91dCArIHJ1bi5zdGRlcnIpOwogIGFzc2VydC5kZWVwRXF1YWwoSlNPTi5wYXJzZShydW4uc3Rkb3V0KS5tZXNzYWdlcywgW10pOwp9KTsKCnRlc3QoImNsaTogdGhlIHRhc2sncyBvd24gbWFya2VyIGlzIHJlcG9ydGVkLCBub3QgaG9ub3VyZWQiLCAoKSA9PiB7CiAgY29uc3Qgcm9vdCA9IG1ha2VXb3Jrc3BhY2UoeyBzaXRlSnNvbjogVVRJTElUWV9TSVRFLCBwZW5kaW5nQWdlTXM6IDEwMDAgfSk7CiAgY29uc3QgcnVuID0gcnVuQ2hlY2socm9vdCwgWyItLWdhbWUiXSk7CiAgYXNzZXJ0LmVxdWFsKHJ1bi5zdGF0dXMsIDEsIHJ1bi5zdGRvdXQgKyBydW4uc3RkZXJyKTsKICBjb25zdCByZXN1bHQgPSBKU09OLnBhcnNlKHJ1bi5zdGRvdXQpOwogIGFzc2VydC5lcXVhbChyZXN1bHQucGVuZGluZywgdHJ1ZSk7CiAgYXNzZXJ0LmVxdWFsKHJlc3VsdC53YXJuaW5ncywgMik7Cn0pOwoKdGVzdCgiY2xpOiBhIGJhZCBhcmd1bWVudCBmYWlscyB3aXRoIEpTT04gb24gc3RkZXJyIiwgKCkgPT4gewogIGNvbnN0IHJ1biA9IHJ1bkNoZWNrKG1ha2VXb3Jrc3BhY2UoKSwgWyItLW5vcGUiXSk7CiAgYXNzZXJ0LmVxdWFsKHJ1bi5zdGF0dXMsIDEpOwogIGFzc2VydC5lcXVhbChKU09OLnBhcnNlKHJ1bi5zdGRlcnIpLm9rLCBmYWxzZSk7Cn0pOwoKdGVzdCgiY2xpOiBhIG5vbi1nYW1lIHdpdGggbm8gY2FyZCBmYWlscyB0b28g4oCUIHRoZSBwYXNzIGV4aXN0cyB0byBwcm9kdWNlIG9uZSIsICgpID0+IHsKICBjb25zdCByb290ID0gbWFrZVdvcmtzcGFjZSh7IHNpdGVKc29uOiBVVElMSVRZX1NJVEUgfSk7CiAgY29uc3QgcnVuID0gcnVuQ2hlY2socm9vdCk7CiAgYXNzZXJ0LmVxdWFsKHJ1bi5zdGF0dXMsIDEsIHJ1bi5zdGRvdXQgKyBydW4uc3RkZXJyKTsKICBjb25zdCByZXN1bHQgPSBKU09OLnBhcnNlKHJ1bi5zdGRvdXQpOwogIGFzc2VydC5lcXVhbChyZXN1bHQub2ssIGZhbHNlKTsKICBhc3NlcnQuZXF1YWwocmVzdWx0Lndhcm5pbmdzLCAxKTsKICBhc3NlcnQubWF0Y2gocmVzdWx0Lm1lc3NhZ2VzWzBdLCAvXkJSQU5EIFdBUk5JTkc6IC4qb2dcLmpwZyBpcyBtaXNzaW5nIGFuZCB0aGlzIHBhc3MgZXhpc3RzLyk7CiAgLy8gVGhlIHBhcmVudCdzIGdhdGUga2VlcHMgdG9sZXJhdGluZyB0aGUgcGxhY2Vob2xkZXIgZm9yIGEgcGxhaW4gdXRpbGl0eS4KICBhc3NlcnQubWF0Y2goY29tcHV0ZUJyYW5kV2FybmluZ3MoeyBoYXNDYW52YXM6IGZhbHNlLCB3b3Jrc3BhY2VSb290OiByb290IH0pWzBdLCAvXkJSQU5EIE5PVEU6Lyk7Cn0pOwoKdGVzdCgiY2xpOiAtLXBsYWNlaG9sZGVyLW9rIGlzIGhvdyBhIHBsYWluLXV0aWxpdHkgcGFzcyByZXBvcnRzIG5vIGNhcmQgYXMgZXhwZWN0ZWQiLCAoKSA9PiB7CiAgY29uc3Qgcm9vdCA9IG1ha2VXb3Jrc3BhY2UoeyBzaXRlSnNvbjogVVRJTElUWV9TSVRFIH0pOwogIGNvbnN0IHJ1biA9IHJ1bkNoZWNrKHJvb3QsIFsiLS1wbGFjZWhvbGRlci1vayJdKTsKICBhc3NlcnQuZXF1YWwocnVuLnN0YXR1cywgMCwgcnVuLnN0ZG91dCArIHJ1bi5zdGRlcnIpOwogIGNvbnN0IHJlc3VsdCA9IEpTT04ucGFyc2UocnVuLnN0ZG91dCk7CiAgYXNzZXJ0LmVxdWFsKHJlc3VsdC5vaywgdHJ1ZSk7CiAgYXNzZXJ0Lm1hdGNoKHJlc3VsdC5tZXNzYWdlc1swXSwgL15CUkFORCBOT1RFOi8pOwogIC8vIEEgZ2FtZSBpcyBuZXZlciBhIHBsYWNlaG9sZGVyIGFwcCwgc28gdGhlIGZsYWcgY2Fubm90IGV4Y3VzZSBvbmUuCiAgY29uc3QgZ2FtZSA9IHJ1bkNoZWNrKHJvb3QsIFsiLS1nYW1lIiwgIi0tcGxhY2Vob2xkZXItb2siXSk7CiAgYXNzZXJ0LmVxdWFsKGdhbWUuc3RhdHVzLCAxLCBnYW1lLnN0ZG91dCArIGdhbWUuc3RkZXJyKTsKICBhc3NlcnQubWF0Y2goSlNPTi5wYXJzZShnYW1lLnN0ZG91dCkubWVzc2FnZXNbMF0sIC9eQlJBTkQgV0FSTklORzogLipub3QgZG9uZS9zKTsKfSk7Cgp0ZXN0KCJjbGk6IGEgbm9uLWdhbWUgd2l0aCBhIGNvbXBsaWFudCBjYXJkIHBhc3NlcyIsICgpID0+IHsKICBjb25zdCByb290ID0gbWFrZVdvcmtzcGFjZSh7IHNpdGVKc29uOiBVVElMSVRZX0NVU1RPTV9TSVRFLCBjYXJkRmlsZTogIm9nLmpwZyIgfSk7CiAgY29uc3QgcnVuID0gcnVuQ2hlY2socm9vdCk7CiAgYXNzZXJ0LmVxdWFsKHJ1bi5zdGF0dXMsIDAsIHJ1bi5zdGRvdXQgKyBydW4uc3RkZXJyKTsKICBhc3NlcnQuZGVlcEVxdWFsKEpTT04ucGFyc2UocnVuLnN0ZG91dCkubWVzc2FnZXMsIFtdKTsKfSk7CgovLyAtLS0gdGhlIHByb21wdHMgYXJlIHRoZSBvbmx5IGVuZm9yY2VtZW50IGhlcmUsIHNvIHBpbiB0aGVtIHRvIHRoZSBjb2RlIC0tLQoKY29uc3QgcmVhZERvYyA9IChyZWwpID0+IHJlYWRGaWxlU3luYyhqb2luKFRFTVBMQVRFX1JPT1QsIHJlbCksICJ1dGY4Iik7Cgp0ZXN0KCJTS0lMTC5tZCBhbmQgQUdFTlRTLm1kIG5hbWUgdGhlIG1hcmtlciBwYXRoIGFuZCBib3VuZCB0aGlzIHNjcmlwdCB1c2VzIiwgKCkgPT4gewogIC8vIFByb3NlIHdyYXBzLCBzbyB0aGUgbWludXRlIGNvdW50IG1heSBzdHJhZGRsZSBhIGxpbmUgYnJlYWsuCiAgY29uc3QgYm91bmQgPSBuZXcgUmVnRXhwKGAke09HX1BFTkRJTkdfTUFYX0FHRV9NUyAvIDYwXzAwMH1cXHMrbWludXRlc2ApOwogIGZvciAoY29uc3QgcmVsIG9mIFsiLmdyb2svc2tpbGxzL29nL1NLSUxMLm1kIiwgIkFHRU5UUy5tZCJdKSB7CiAgICBjb25zdCBkb2MgPSByZWFkRG9jKHJlbCk7CiAgICBhc3NlcnQub2soZG9jLmluY2x1ZGVzKGAvd29ya3NwYWNlLyR7T0dfUEVORElOR19SRUxfUEFUSH1gKSwgYCR7cmVsfTogbWFya2VyIHBhdGhgKTsKICAgIGFzc2VydC5vayhib3VuZC50ZXN0KGRvYyksIGAke3JlbH06IHN0YWxlbmVzcyBib3VuZGApOwogIH0KfSk7CgovLyBUaGUgdHdvIHBsYWNlcyB0aGF0IG93biAibmV2ZXIgd2FpdCBvbiB0aGUgYnJhbmQgdGFzayIuIFNjYW5uaW5nIHRoZSB3aG9sZQovLyBvZiBBR0VOVFMubWQgaW5zdGVhZCB3b3VsZCBtYWtlIGV2ZXJ5IHVucmVsYXRlZCBgd2FpdF90YXNrc2AgbWVudGlvbiBhIGZ1dHVyZQovLyBmZWF0dXJlIGFkZHMgdG8gaXQgdGhpcyB0ZXN0J3MgYnVzaW5lc3MuCmNvbnN0IFBST0hJQklUSU9OX1NFQ1RJT05TID0gWwogIHsKICAgIHJlbDogIi5ncm9rL3NraWxscy9vZy9TS0lMTC5tZCIsCiAgICBsYWJlbDogJ8KnICJCcmFuZC1hc3NldCBwYXNzIicsCiAgICBmcm9tOiAiIyMgQnJhbmQtYXNzZXQgcGFzczoiLAogICAgdW50aWw6IC9cbiMjIC8sCiAgfSwKICB7CiAgICByZWw6ICJBR0VOVFMubWQiLAogICAgbGFiZWw6ICJleGVjdXRpb24gbG9vcCBzdGVwIDYiLAogICAgZnJvbTogIjYuICoqQnJhbmQtYXNzZXQgcGFzcyIsCiAgICB1bnRpbDogL1xuN1wuIC8sCiAgfSwKXTsKCmZ1bmN0aW9uIHByb2hpYml0aW9uU2VjdGlvbih7IHJlbCwgbGFiZWwsIGZyb20sIHVudGlsIH0pIHsKICBjb25zdCBkb2MgPSByZWFkRG9jKHJlbCk7CiAgY29uc3Qgc3RhcnQgPSBkb2MuaW5kZXhPZihmcm9tKTsKICBhc3NlcnQubm90RXF1YWwoc3RhcnQsIC0xLCBgJHtyZWx9OiAke2xhYmVsfSBtb3ZlZCDigJQgbm8gIiR7ZnJvbS50cmltKCl9ImApOwogIGNvbnN0IHJlc3QgPSBkb2Muc2xpY2Uoc3RhcnQgKyBmcm9tLmxlbmd0aCk7CiAgY29uc3QgZW5kID0gcmVzdC5zZWFyY2godW50aWwpOwogIC8vIE1hcmtkb3duIGVtcGhhc2lzIGFuZCBwcm9zZSB3cmFwcGluZyBib3RoIHNpdCBiZXR3ZWVuIHRoZSB0d28gd29yZHMuCiAgcmV0dXJuIChmcm9tICsgKGVuZCA9PT0gLTEgPyByZXN0IDogcmVzdC5zbGljZSgwLCBlbmQpKSkucmVwbGFjZSgvW2AqXS9nLCAiIikucmVwbGFjZSgvXHMrL2csICIgIik7Cn0KCnRlc3QoInRoZSBzZWN0aW9ucyB0aGF0IG93biB0aGUgYnJhbmQtdGFzayBwcm9oaWJpdGlvbiBuZXZlciBhZmZpcm0gYSB3YWl0IiwgKCkgPT4gewogIC8vIFBpbm5lZCBvbiB0aGUgc2hhcGUgb2YgdGhlIHByb2hpYml0aW9uLCBub3Qgb24gYSBuZWdhdGlvbiBiZWluZyBzb21ld2hlcmUKICAvLyBuZWFyYnk6ICJTbzogd2FpdF90YXNrcyBiZWZvcmUgdGhlIGZpbmFsIHZlcmlmeSwgYnV0IG5ldmVyIGdldF90YXNrX291dHB1dCIKICAvLyBrZWVwcyBhIG5lZ2F0aW9uIGluIHRoZSBzZW50ZW5jZSB3aGlsZSBpbnN0cnVjdGluZyBleGFjdGx5IHRoZSB3YWl0LgogIGNvbnN0IGNvbm5lY3RvcnMgPSAvKD86XHN8Wy8sO118XGJhbmRcYnxcYm9yXGJ8XGJ3YWl0X3Rhc2tzXGJ8XGJnZXRfdGFza19vdXRwdXRcYikrJC9pOwogIGNvbnN0IG5lZ2F0aW9uID0gL1xiKD86bm98bmV2ZXJ8bm90fGRvblsn4oCZXXQpJC9pOwogIGZvciAoY29uc3Qgc2VjdGlvbiBvZiBQUk9ISUJJVElPTl9TRUNUSU9OUykgewogICAgY29uc3Qgd2hlcmUgPSBgJHtzZWN0aW9uLnJlbH0gJHtzZWN0aW9uLmxhYmVsfWA7CiAgICBjb25zdCBwcm9zZSA9IHByb2hpYml0aW9uU2VjdGlvbihzZWN0aW9uKTsKICAgIGNvbnN0IG1lbnRpb25zID0gWy4uLnByb3NlLm1hdGNoQWxsKC93YWl0X3Rhc2tzfGdldF90YXNrX291dHB1dC9nKV07CiAgICBhc3NlcnQub2sobWVudGlvbnMubGVuZ3RoID49IDIsIGAke3doZXJlfTogdGhlIHByb2hpYml0aW9uIGl0c2VsZiB3ZW50IG1pc3NpbmdgKTsKICAgIGZvciAoY29uc3QgbWF0Y2ggb2YgbWVudGlvbnMpIHsKICAgICAgY29uc3QgYmVmb3JlID0gcHJvc2Uuc2xpY2UoMCwgbWF0Y2guaW5kZXgpLnJlcGxhY2UoY29ubmVjdG9ycywgIiIpOwogICAgICBjb25zdCBjb250ZXh0ID0gcHJvc2Uuc2xpY2UoTWF0aC5tYXgoMCwgbWF0Y2guaW5kZXggLSA2MCksIG1hdGNoLmluZGV4ICsgMjApOwogICAgICBhc3NlcnQub2sobmVnYXRpb24udGVzdChiZWZvcmUpLCBgJHt3aGVyZX06IG5vdCBhIHByb2hpYml0aW9uOiDigKYke2NvbnRleHR94oCmYCk7CiAgICB9CiAgfQp9KTsKCnRlc3QoIlNLSUxMLm1kIHRlbGxzIHRoZSBwYXNzIHRvIHNlbGYtY2hlY2sgd2l0aCB0aGUgZmxhZyB0aGlzIENMSSBhY2NlcHRzIiwgKCkgPT4gewogIGNvbnN0IHNraWxsID0gcmVhZERvYygiLmdyb2svc2tpbGxzL29nL1NLSUxMLm1kIik7CiAgY29uc3QgaW52b2NhdGlvbnMgPSBza2lsbC5tYXRjaCgvbm9kZSBzY3JpcHRzXC9icmFuZC1jaGVja1wubWpzW15cbmBdKi9nKSA/PyBbXTsKICBhc3NlcnQub2soaW52b2NhdGlvbnMubGVuZ3RoID4gMCk7CiAgZm9yIChjb25zdCBsaW5lIG9mIGludm9jYXRpb25zKSB7CiAgICBjb25zdCBhcmd2ID0gbGluZS5yZXBsYWNlKCJub2RlIHNjcmlwdHMvYnJhbmQtY2hlY2subWpzIiwgIiIpLnRyaW0oKS5zcGxpdCgvXHMrLyk7CiAgICBhc3NlcnQuZXF1YWwocGFyc2VCcmFuZENoZWNrQXJncyhhcmd2LmZpbHRlcihCb29sZWFuKSkuZXJyb3IsIHVuZGVmaW5lZCwgbGluZSk7CiAgfQp9KTsK
+import assert from "node:assert/strict";
+import { spawnSync } from "node:child_process";
+import { mkdtempSync, mkdirSync, readFileSync, utimesSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+import { test } from "node:test";
+import {
+  MAX_CARD_BYTES,
+  OG_PENDING_MAX_AGE_MS,
+  OG_PENDING_REL_PATH,
+  computeBrandWarnings,
+  ogPendingActive,
+  parseBrandCheckArgs,
+  siteDeclaresOgTypeGame,
+} from "./brand-check.mjs";
+
+const TEMPLATE_ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
+const SCRIPT = join(TEMPLATE_ROOT, "scripts/brand-check.mjs");
+
+const GAME_SITE = JSON.stringify({ title: "Wild Race", type: "x:game", card: "custom" });
+const UTILITY_SITE = JSON.stringify({ title: "Invoice" });
+const UTILITY_CUSTOM_SITE = JSON.stringify({ title: "Invoice", card: "custom" });
+
+function makeWorkspace({
+  siteJson,
+  cardFile,
+  narrowFile,
+  cardBytes = 200 * 1024,
+  narrowBytes = 200 * 1024,
+  pendingAgeMs,
+} = {}) {
+  const root = mkdtempSync(join(tmpdir(), "brand-check-"));
+  mkdirSync(join(root, "public"), { recursive: true });
+  mkdirSync(join(root, "src/lib/og"), { recursive: true });
+  mkdirSync(join(root, ".grok"), { recursive: true });
+  if (pendingAgeMs !== undefined) {
+    const marker = join(root, OG_PENDING_REL_PATH);
+    writeFileSync(marker, "");
+    const when = new Date(Date.now() - pendingAgeMs);
+    utimesSync(marker, when, when);
+  }
+  if (siteJson !== undefined) {
+    writeFileSync(join(root, "src/lib/og/site.json"), siteJson);
+  }
+  if (cardFile !== undefined) {
+    writeFileSync(join(root, "public", cardFile), Buffer.alloc(cardBytes, 7));
+  }
+  if (narrowFile !== undefined) {
+    writeFileSync(join(root, "public", narrowFile), Buffer.alloc(narrowBytes, 7));
+  }
+  return root;
+}
+
+test("non-canvas app with no custom card gets a soft BRAND NOTE (utility exception)", () => {
+  const root = makeWorkspace({ siteJson: UTILITY_SITE });
+  const warnings = computeBrandWarnings({ hasCanvas: false, workspaceRoot: root });
+  assert.equal(warnings.length, 1);
+  assert.match(warnings[0], /^BRAND NOTE:/);
+  assert.match(warnings[0], /plain utilit/);
+  assert.doesNotMatch(warnings[0], /^BRAND WARNING:/);
+});
+
+test("non-canvas app with a compliant card is silent", () => {
+  const root = makeWorkspace({ siteJson: UTILITY_CUSTOM_SITE, cardFile: "og.jpg" });
+  assert.deepEqual(computeBrandWarnings({ hasCanvas: false, workspaceRoot: root }), []);
+});
+
+test("card file without site.json card=custom warns", () => {
+  const root = makeWorkspace({ siteJson: UTILITY_SITE, cardFile: "og.jpg" });
+  const warnings = computeBrandWarnings({ hasCanvas: false, workspaceRoot: root });
+  assert.equal(warnings.length, 1);
+  assert.match(warnings[0], /"card": "custom"/);
+});
+
+test("card file with missing site.json warns for card=custom", () => {
+  const root = makeWorkspace({ cardFile: "og.jpg" });
+  const warnings = computeBrandWarnings({ hasCanvas: false, workspaceRoot: root });
+  assert.equal(warnings.length, 1);
+  assert.match(warnings[0], /"card": "custom"/);
+});
+
+test("card file with invalid site.json warns for card=custom", () => {
+  const root = makeWorkspace({ siteJson: "{not-json", cardFile: "og.jpg" });
+  const warnings = computeBrandWarnings({ hasCanvas: false, workspaceRoot: root });
+  assert.equal(warnings.length, 1);
+  assert.match(warnings[0], /"card": "custom"/);
+});
+
+test("oversized card warns for non-canvas apps too", () => {
+  const root = makeWorkspace({
+    siteJson: UTILITY_CUSTOM_SITE,
+    cardFile: "og.jpg",
+    cardBytes: MAX_CARD_BYTES + 1,
+  });
+  const warnings = computeBrandWarnings({ hasCanvas: false, workspaceRoot: root });
+  assert.equal(warnings.length, 1);
+  assert.match(warnings[0], /over 600 KB/);
+});
+
+test("canvas app with no card warns 'missing' and missing og:type", () => {
+  const root = makeWorkspace({ siteJson: UTILITY_SITE });
+  const warnings = computeBrandWarnings({ hasCanvas: true, workspaceRoot: root });
+  assert.equal(warnings.length, 2);
+  assert.match(warnings[0], /og\.jpg.*is missing/s);
+  assert.match(warnings[0], /not done/);
+  assert.match(warnings[1], /site\.json/);
+  assert.match(warnings[1], /og:type|x:game/);
+});
+
+test("canvas card without type still warns for og:type", () => {
+  const root = makeWorkspace({ siteJson: UTILITY_CUSTOM_SITE, cardFile: "og.jpg" });
+  const warnings = computeBrandWarnings({ hasCanvas: true, workspaceRoot: root });
+  assert.match(warnings.join("\n"), /x:game/);
+  assert.match(warnings.join("\n"), /x-banner\.jpg/);
+});
+
+test("oversized card warns on the scraper budget (jpg and legacy png)", () => {
+  for (const cardFile of ["og.jpg", "og.png"]) {
+    const root = makeWorkspace({
+      siteJson: GAME_SITE,
+      cardFile,
+      cardBytes: MAX_CARD_BYTES + 1,
+      narrowFile: "x-banner.jpg",
+    });
+    const warnings = computeBrandWarnings({ hasCanvas: true, workspaceRoot: root });
+    assert.match(warnings[0], /over 600 KB/);
+  }
+});
+
+test("compliant game (custom card + site.json type + x-banner) is silent", () => {
+  const root = makeWorkspace({
+    siteJson: GAME_SITE,
+    cardFile: "og.jpg",
+    narrowFile: "x-banner.jpg",
+  });
+  assert.deepEqual(computeBrandWarnings({ hasCanvas: true, workspaceRoot: root }), []);
+});
+
+test("__root.tsx og:type no longer satisfies the canvas gate", () => {
+  const root = makeWorkspace({
+    siteJson: UTILITY_CUSTOM_SITE,
+    cardFile: "og.jpg",
+    narrowFile: "x-banner.jpg",
+  });
+  mkdirSync(join(root, "src/routes"), { recursive: true });
+  writeFileSync(
+    join(root, "src/routes/__root.tsx"),
+    '{ property: "og:type", content: "x:game" }',
+  );
+  const warnings = computeBrandWarnings({ hasCanvas: true, workspaceRoot: root });
+  assert.equal(warnings.length, 1);
+  assert.match(warnings[0], /x:game/);
+});
+
+test("oversized x-banner warns on the same scraper budget as og.jpg", () => {
+  const root = makeWorkspace({
+    siteJson: GAME_SITE,
+    cardFile: "og.jpg",
+    narrowFile: "x-banner.jpg",
+    narrowBytes: MAX_CARD_BYTES + 1,
+  });
+  const warnings = computeBrandWarnings({ hasCanvas: true, workspaceRoot: root });
+  assert.equal(warnings.length, 1);
+  assert.match(warnings[0], /x-banner\.jpg is over 600 KB/);
+});
+
+test("legacy png + site.json type still needs the X feed card", () => {
+  const root = makeWorkspace({
+    siteJson: GAME_SITE,
+    cardFile: "og.png",
+  });
+  const warnings = computeBrandWarnings({ hasCanvas: true, workspaceRoot: root });
+  assert.match(warnings.join("\n"), /x-banner\.jpg/);
+});
+
+test("siteDeclaresOgTypeGame reads the site contract", () => {
+  assert.equal(siteDeclaresOgTypeGame({ type: "x:game" }), true);
+  assert.equal(siteDeclaresOgTypeGame({ type: "website" }), false);
+  assert.equal(siteDeclaresOgTypeGame({}), false);
+});
+
+test("a fresh og-pending marker silences the whole gate view", () => {
+  const root = makeWorkspace({ siteJson: UTILITY_SITE, pendingAgeMs: 1000 });
+  // Every caller reports this array as a count, so an in-flight card has to
+  // leave nothing behind — a note would print as "brand: 1 warning(s)".
+  assert.deepEqual(computeBrandWarnings({ hasCanvas: true, workspaceRoot: root }), []);
+  assert.deepEqual(computeBrandWarnings({ hasCanvas: false, workspaceRoot: root }), []);
+});
+
+test("a stale og-pending marker is ignored and the warnings return", () => {
+  const root = makeWorkspace({
+    siteJson: UTILITY_SITE,
+    pendingAgeMs: OG_PENDING_MAX_AGE_MS + 1000,
+  });
+  assert.equal(ogPendingActive(root), false);
+  const warnings = computeBrandWarnings({ hasCanvas: true, workspaceRoot: root });
+  assert.equal(warnings.length, 2);
+  assert.match(warnings[0], /not done/);
+});
+
+test("the marker goes stale on the clock, not on the file", () => {
+  const root = makeWorkspace({ siteJson: UTILITY_SITE, pendingAgeMs: 1000 });
+  const justInside = Date.now() + OG_PENDING_MAX_AGE_MS - 5000;
+  const pastIt = Date.now() + OG_PENDING_MAX_AGE_MS + 5000;
+  assert.deepEqual(
+    computeBrandWarnings({ hasCanvas: true, workspaceRoot: root, now: justInside }),
+    [],
+  );
+  assert.match(
+    computeBrandWarnings({ hasCanvas: true, workspaceRoot: root, now: pastIt })[0],
+    /^BRAND WARNING:/,
+  );
+});
+
+test("no marker means nothing is in flight", () => {
+  assert.equal(ogPendingActive(makeWorkspace()), false);
+});
+
+test("parseBrandCheckArgs takes --game, --placeholder-ok and --root, and rejects the rest", () => {
+  assert.deepEqual(parseBrandCheckArgs([]), { game: false, placeholderOk: false, root: null });
+  assert.deepEqual(parseBrandCheckArgs(["--game", "--root", "/tmp/w"]), {
+    game: true,
+    placeholderOk: false,
+    root: "/tmp/w",
+  });
+  assert.equal(parseBrandCheckArgs(["--placeholder-ok"]).placeholderOk, true);
+  assert.match(parseBrandCheckArgs(["--root"]).error, /--root needs a directory/);
+  assert.match(parseBrandCheckArgs(["--canvas"]).error, /unexpected argument: --canvas/);
+});
+
+const runCheck = (root, extra = []) =>
+  spawnSync(process.execPath, [SCRIPT, "--root", root, ...extra], { encoding: "utf8" });
+
+test("cli: a game missing its card reports JSON and exits 1", () => {
+  const root = makeWorkspace({ siteJson: UTILITY_SITE });
+  const run = runCheck(root, ["--game"]);
+  assert.equal(run.status, 1, run.stdout + run.stderr);
+  const result = JSON.parse(run.stdout);
+  assert.equal(result.ok, false);
+  assert.equal(result.pending, false);
+  assert.equal(result.warnings, 2);
+  assert.equal(result.workspaceRoot, root);
+});
+
+test("cli: a compliant game passes", () => {
+  const root = makeWorkspace({
+    siteJson: GAME_SITE,
+    cardFile: "og.jpg",
+    narrowFile: "x-banner.jpg",
+  });
+  const run = runCheck(root, ["--game"]);
+  assert.equal(run.status, 0, run.stdout + run.stderr);
+  assert.deepEqual(JSON.parse(run.stdout).messages, []);
+});
+
+test("cli: the task's own marker is reported, not honoured", () => {
+  const root = makeWorkspace({ siteJson: UTILITY_SITE, pendingAgeMs: 1000 });
+  const run = runCheck(root, ["--game"]);
+  assert.equal(run.status, 1, run.stdout + run.stderr);
+  const result = JSON.parse(run.stdout);
+  assert.equal(result.pending, true);
+  assert.equal(result.warnings, 2);
+});
+
+test("cli: a bad argument fails with JSON on stderr", () => {
+  const run = runCheck(makeWorkspace(), ["--nope"]);
+  assert.equal(run.status, 1);
+  assert.equal(JSON.parse(run.stderr).ok, false);
+});
+
+test("cli: a non-game with no card fails too — the pass exists to produce one", () => {
+  const root = makeWorkspace({ siteJson: UTILITY_SITE });
+  const run = runCheck(root);
+  assert.equal(run.status, 1, run.stdout + run.stderr);
+  const result = JSON.parse(run.stdout);
+  assert.equal(result.ok, false);
+  assert.equal(result.warnings, 1);
+  assert.match(result.messages[0], /^BRAND WARNING: .*og\.jpg is missing and this pass exists/);
+  // The parent's gate keeps tolerating the placeholder for a plain utility.
+  assert.match(computeBrandWarnings({ hasCanvas: false, workspaceRoot: root })[0], /^BRAND NOTE:/);
+});
+
+test("cli: --placeholder-ok is how a plain-utility pass reports no card as expected", () => {
+  const root = makeWorkspace({ siteJson: UTILITY_SITE });
+  const run = runCheck(root, ["--placeholder-ok"]);
+  assert.equal(run.status, 0, run.stdout + run.stderr);
+  const result = JSON.parse(run.stdout);
+  assert.equal(result.ok, true);
+  assert.match(result.messages[0], /^BRAND NOTE:/);
+  // A game is never a placeholder app, so the flag cannot excuse one.
+  const game = runCheck(root, ["--game", "--placeholder-ok"]);
+  assert.equal(game.status, 1, game.stdout + game.stderr);
+  assert.match(JSON.parse(game.stdout).messages[0], /^BRAND WARNING: .*not done/s);
+});
+
+test("cli: a non-game with a compliant card passes", () => {
+  const root = makeWorkspace({ siteJson: UTILITY_CUSTOM_SITE, cardFile: "og.jpg" });
+  const run = runCheck(root);
+  assert.equal(run.status, 0, run.stdout + run.stderr);
+  assert.deepEqual(JSON.parse(run.stdout).messages, []);
+});
+
+// --- the prompts are the only enforcement here, so pin them to the code ---
+
+const readDoc = (rel) => readFileSync(join(TEMPLATE_ROOT, rel), "utf8");
+
+test("SKILL.md and AGENTS.md name the marker path and bound this script uses", () => {
+  // Prose wraps, so the minute count may straddle a line break.
+  const bound = new RegExp(`${OG_PENDING_MAX_AGE_MS / 60_000}\\s+minutes`);
+  for (const rel of [".grok/skills/og/SKILL.md", "AGENTS.md"]) {
+    const doc = readDoc(rel);
+    assert.ok(doc.includes(`/workspace/${OG_PENDING_REL_PATH}`), `${rel}: marker path`);
+    assert.ok(bound.test(doc), `${rel}: staleness bound`);
+  }
+});
+
+// The two places that own "never wait on the brand task". Scanning the whole
+// of AGENTS.md instead would make every unrelated `wait_tasks` mention a future
+// feature adds to it this test's business.
+const PROHIBITION_SECTIONS = [
+  {
+    rel: ".grok/skills/og/SKILL.md",
+    label: '§ "Brand-asset pass"',
+    from: "## Brand-asset pass:",
+    until: /\n## /,
+  },
+  {
+    rel: "AGENTS.md",
+    label: "execution loop step 6",
+    from: "6. **Brand-asset pass",
+    until: /\n7\. /,
+  },
+];
+
+function prohibitionSection({ rel, label, from, until }) {
+  const doc = readDoc(rel);
+  const start = doc.indexOf(from);
+  assert.notEqual(start, -1, `${rel}: ${label} moved — no "${from.trim()}"`);
+  const rest = doc.slice(start + from.length);
+  const end = rest.search(until);
+  // Markdown emphasis and prose wrapping both sit between the two words.
+  return (from + (end === -1 ? rest : rest.slice(0, end))).replace(/[`*]/g, "").replace(/\s+/g, " ");
+}
+
+test("the sections that own the brand-task prohibition never affirm a wait", () => {
+  // Pinned on the shape of the prohibition, not on a negation being somewhere
+  // nearby: "So: wait_tasks before the final verify, but never get_task_output"
+  // keeps a negation in the sentence while instructing exactly the wait.
+  const connectors = /(?:\s|[/,;]|\band\b|\bor\b|\bwait_tasks\b|\bget_task_output\b)+$/i;
+  const negation = /\b(?:no|never|not|don['’]t)$/i;
+  for (const section of PROHIBITION_SECTIONS) {
+    const where = `${section.rel} ${section.label}`;
+    const prose = prohibitionSection(section);
+    const mentions = [...prose.matchAll(/wait_tasks|get_task_output/g)];
+    assert.ok(mentions.length >= 2, `${where}: the prohibition itself went missing`);
+    for (const match of mentions) {
+      const before = prose.slice(0, match.index).replace(connectors, "");
+      const context = prose.slice(Math.max(0, match.index - 60), match.index + 20);
+      assert.ok(negation.test(before), `${where}: not a prohibition: …${context}…`);
+    }
+  }
+});
+
+test("SKILL.md tells the pass to self-check with the flag this CLI accepts", () => {
+  const skill = readDoc(".grok/skills/og/SKILL.md");
+  const invocations = skill.match(/node scripts\/brand-check\.mjs[^\n`]*/g) ?? [];
+  assert.ok(invocations.length > 0);
+  for (const line of invocations) {
+    const argv = line.replace("node scripts/brand-check.mjs", "").trim().split(/\s+/);
+    assert.equal(parseBrandCheckArgs(argv.filter(Boolean)).error, undefined, line);
+  }
+});

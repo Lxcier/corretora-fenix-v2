@@ -1,1 +1,375 @@
-OnJvb3QgewogIC0tYmc6ICMwMDAwMDA7CiAgLS10aXRsZTogI2ZjZmNmYzsKICAtLXdoaXRlOiAjZmZmZmZmOwogIC0tdGV4dC1mb290bm90ZTogMC45Mzc1cmVtOyAvKiAxNSDigJQgaU9TIFN1YmhlYWQgKi8KICAtLXRleHQtYm9keTogMS4wNjI1cmVtOyAvKiAxNyDigJQgaU9TIEJvZHkgKi8KICAtLXRleHQtdGl0bGU6IDEuMjVyZW07IC8qIDIwIOKAlCBpT1MgVGl0bGUgMyAqLwogIC0tdGV4dC10aXRsZS10YWJsZXQ6IDEuNXJlbTsgLyogMjQgKi8KICAtLXdlaWdodC1yZWd1bGFyOiA0MDA7CiAgLS13ZWlnaHQtbWVkaXVtOiA1MDA7CiAgLS13ZWlnaHQtc2VtaWJvbGQ6IDYwMDsKICAtLWxlYWRpbmc6IDEuMzsKICAtLWR1cmF0aW9uLXNuYXBweTogMjIwbXM7CiAgLS1lYXNlLXNuYXBweTogY3ViaWMtYmV6aWVyKDAuMTc1LCAwLjg4NSwgMC4zMiwgMS4xKTsKICAtLWR1cmF0aW9uLXNtb290aDogMzAwbXM7CiAgLS1lYXNlLXNtb290aDogY3ViaWMtYmV6aWVyKDAuMTksIDEsIDAuMjIsIDEpOwogIC0tZHVyYXRpb24tc3dpZnQ6IDgwMG1zOwogIC0tZWFzZS1zd2lmdDogY3ViaWMtYmV6aWVyKDAuMTc1LCAwLjg4NSwgMC4zMiwgMS4yNzUpOwp9CgoqLAoqOjpiZWZvcmUsCio6OmFmdGVyIHsKICBib3gtc2l6aW5nOiBib3JkZXItYm94Owp9CgpodG1sLApib2R5IHsKICBtYXJnaW46IDA7CiAgbWluLWhlaWdodDogMTAwJTsKICBiYWNrZ3JvdW5kOiB2YXIoLS1iZyk7CiAgY29sb3I6IHZhcigtLXdoaXRlKTsKfQoKaHRtbCB7CiAgZm9udC1zaXplOiAxNnB4OwogIC13ZWJraXQtdGV4dC1zaXplLWFkanVzdDogMTAwJTsKICB0ZXh0LXNpemUtYWRqdXN0OiAxMDAlOwp9Cgpib2R5IHsKICBtaW4taGVpZ2h0OiAxMDBkdmg7CiAgZm9udC1mYW1pbHk6IHN5c3RlbS11aSwgLWFwcGxlLXN5c3RlbSwgQmxpbmtNYWNTeXN0ZW1Gb250LCAiU0YgUHJvIFRleHQiLCBzYW5zLXNlcmlmOwogIGZvbnQtc2l6ZTogdmFyKC0tdGV4dC1ib2R5KTsKICBmb250LXdlaWdodDogdmFyKC0td2VpZ2h0LXJlZ3VsYXIpOwogIGZvbnQtb3B0aWNhbC1zaXppbmc6IGF1dG87CiAgbGluZS1oZWlnaHQ6IHZhcigtLWxlYWRpbmcpOwogIGxldHRlci1zcGFjaW5nOiBub3JtYWw7CiAgdGV4dC1yZW5kZXJpbmc6IG9wdGltaXplTGVnaWJpbGl0eTsKICAtd2Via2l0LWZvbnQtc21vb3RoaW5nOiBhbnRpYWxpYXNlZDsKICAtbW96LW9zeC1mb250LXNtb290aGluZzogZ3JheXNjYWxlOwp9CgppbWcgewogIGRpc3BsYXk6IGJsb2NrOwogIG1heC13aWR0aDogMTAwJTsKICBoZWlnaHQ6IGF1dG87CiAgdXNlci1zZWxlY3Q6IG5vbmU7CiAgLXdlYmtpdC11c2VyLWRyYWc6IG5vbmU7Cn0KCi5wYWdlIHsKICBwb3NpdGlvbjogcmVsYXRpdmU7CiAgZGlzcGxheTogZmxleDsKICBmbGV4LWRpcmVjdGlvbjogY29sdW1uOwogIG1pbi1oZWlnaHQ6IDEwMGR2aDsKICBtaW4taGVpZ2h0OiAxMDBzdmg7CiAgYmFja2dyb3VuZDogdmFyKC0tYmcpOwogIG92ZXJmbG93LXg6IGhpZGRlbjsKICBwYWRkaW5nOgogICAgY2FsYygyMHB4ICsgZW52KHNhZmUtYXJlYS1pbnNldC10b3ApKQogICAgMzJweAogICAgY2FsYygyNHB4ICsgZW52KHNhZmUtYXJlYS1pbnNldC1ib3R0b20pKTsKfQoKLnBvd2VyZWQgewogIGRpc3BsYXk6IGZsZXg7CiAgYWxpZ24taXRlbXM6IGNlbnRlcjsKICBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjsKICBnYXA6IDZweDsKICBtaW4taGVpZ2h0OiAyMHB4OwogIG1hcmdpbjogMCBhdXRvOwogIGZsZXg6IDAgMCBhdXRvOwp9CgoucG93ZXJlZC1ieSwKLnBvd2VyZWQtZ3JvayB7CiAgZm9udC1zaXplOiB2YXIoLS10ZXh0LWZvb3Rub3RlKTsKICBmb250LXdlaWdodDogdmFyKC0td2VpZ2h0LW1lZGl1bSk7CiAgbGV0dGVyLXNwYWNpbmc6IC0wLjAxZW07CiAgbGluZS1oZWlnaHQ6IDEuMjsKICB3aGl0ZS1zcGFjZTogbm93cmFwOwp9CgoucG93ZXJlZC1ieSB7CiAgY29sb3I6IHJnYmEoMjU1LCAyNTUsIDI1NSwgMC4zKTsKfQoKLnBvd2VyZWQtYnJhbmQgewogIGRpc3BsYXk6IGlubGluZS1mbGV4OwogIGFsaWduLWl0ZW1zOiBjZW50ZXI7CiAgZ2FwOiA0cHg7CiAgaGVpZ2h0OiAyMHB4Owp9CgouZ3Jvay1sb2dvIHsKICBkaXNwbGF5OiBibG9jazsKICB3aWR0aDogMTRweDsKICBoZWlnaHQ6IDE0cHg7CiAgZmxleDogMCAwIDE0cHg7Cn0KCi5wb3dlcmVkLWdyb2sgewogIGNvbG9yOiByZ2JhKDI1NSwgMjU1LCAyNTUsIDAuNik7Cn0KCi5jb250ZW50IHsKICBkaXNwbGF5OiBmbGV4OwogIGZsZXg6IDEgMSBhdXRvOwogIGZsZXgtZGlyZWN0aW9uOiBjb2x1bW47CiAgYWxpZ24taXRlbXM6IGNlbnRlcjsKICBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjsKICB3aWR0aDogMTAwJTsKICBtYXgtd2lkdGg6IDMzOHB4OwogIG1hcmdpbjogMCBhdXRvOwogIGdhcDogNDBweDsKICBwYWRkaW5nLXRvcDogMjhweDsKfQoKLyogVGhlIGRlc2t0b3AgZmFsbGJhY2sgaXMgb3B0LWluOiBoaWRkZW4gdW5sZXNzIHRoZSBkZXZpY2UgaXMgYSBkZXNrdG9wLiAqLwouY29udGVudC1kZXNrdG9wIHsKICBkaXNwbGF5OiBub25lOwp9Cgoub2IgewogIHdpZHRoOiAxMDAlOwogIG1heC13aWR0aDogMzM4cHg7CiAgaGVpZ2h0OiAyOTRweDsKICBvdmVyZmxvdzogaGlkZGVuOwogIGZsZXg6IDAgMCBhdXRvOwp9Cgoub2ItaW1nIHsKICB3aWR0aDogMTAwJTsKICBoZWlnaHQ6IDI5NHB4OwogIG9iamVjdC1maXQ6IGNvdmVyOwogIG9iamVjdC1wb3NpdGlvbjogdG9wIGNlbnRlcjsKfQoKLm9iLWlwYWQgewogIGRpc3BsYXk6IG5vbmU7Cn0KCi5jb3B5IHsKICBkaXNwbGF5OiBmbGV4OwogIGZsZXgtZGlyZWN0aW9uOiBjb2x1bW47CiAgYWxpZ24taXRlbXM6IGNlbnRlcjsKICBnYXA6IDIwcHg7CiAgd2lkdGg6IDEwMCU7Cn0KCmgxIHsKICBtYXJnaW46IDA7CiAgd2lkdGg6IDEwMCU7CiAgYWxpZ24tc2VsZjogc3RyZXRjaDsKICBwYWRkaW5nOiAwOwogIGNvbG9yOiB2YXIoLS10aXRsZSk7CiAgZm9udC1mYW1pbHk6IHN5c3RlbS11aSwgLWFwcGxlLXN5c3RlbSwgQmxpbmtNYWNTeXN0ZW1Gb250LCAiU0YgUHJvIERpc3BsYXkiLCBzYW5zLXNlcmlmOwogIGZvbnQtc2l6ZTogdmFyKC0tdGV4dC10aXRsZSk7CiAgZm9udC13ZWlnaHQ6IHZhcigtLXdlaWdodC1zZW1pYm9sZCk7CiAgZm9udC1vcHRpY2FsLXNpemluZzogYXV0bzsKICBsaW5lLWhlaWdodDogdmFyKC0tbGVhZGluZyk7CiAgbGV0dGVyLXNwYWNpbmc6IC0wLjAyZW07CiAgdGV4dC1hbGlnbjogY2VudGVyOwogIHRleHQtd3JhcDogYmFsYW5jZTsKICBtaXgtYmxlbmQtbW9kZTogcGx1cy1saWdodGVyOwp9Cgouc3RlcHMgewogIGRpc3BsYXk6IGZsZXg7CiAgZmxleC1kaXJlY3Rpb246IGNvbHVtbjsKICBhbGlnbi1pdGVtczogY2VudGVyOwogIGdhcDogMTZweDsKfQoKLnN0ZXAgewogIGRpc3BsYXk6IGZsZXg7CiAgYWxpZ24taXRlbXM6IGNlbnRlcjsKICBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjsKICBnYXA6IDhweDsKICBtYXJnaW46IDA7CiAgbWluLWhlaWdodDogMS41ZW07CiAgd2hpdGUtc3BhY2U6IG5vd3JhcDsKfQoKLm11dGVkIHsKICBkaXNwbGF5OiBpbmxpbmUtZmxleDsKICBhbGlnbi1pdGVtczogY2VudGVyOwogIGNvbG9yOiB2YXIoLS13aGl0ZSk7CiAgb3BhY2l0eTogMC41OwogIGZvbnQtc2l6ZTogMWVtOwogIGZvbnQtd2VpZ2h0OiB2YXIoLS13ZWlnaHQtcmVndWxhcik7CiAgbGV0dGVyLXNwYWNpbmc6IG5vcm1hbDsKICBsaW5lLWhlaWdodDogdmFyKC0tbGVhZGluZyk7Cn0KCi5hZGQtbGFiZWwgewogIGRpc3BsYXk6IGlubGluZS1mbGV4OwogIGFsaWduLWl0ZW1zOiBjZW50ZXI7CiAgZ2FwOiA2cHg7Cn0KCi5wbHVzLWljb24gewogIGRpc3BsYXk6IGJsb2NrOwogIHdpZHRoOiAxNnB4OwogIGhlaWdodDogMTZweDsKICBmbGV4OiAwIDAgMTZweDsKfQoKLmFkZC10ZXh0IHsKICBkaXNwbGF5OiBpbmxpbmUtZmxleDsKICBhbGlnbi1pdGVtczogY2VudGVyOwogIGNvbG9yOiB2YXIoLS13aGl0ZSk7CiAgZm9udC1zaXplOiAxZW07CiAgZm9udC13ZWlnaHQ6IHZhcigtLXdlaWdodC1tZWRpdW0pOwogIGxldHRlci1zcGFjaW5nOiBub3JtYWw7CiAgbGluZS1oZWlnaHQ6IHZhcigtLWxlYWRpbmcpOwp9CgouZ2xhc3MgewogIGRpc3BsYXk6IGlubGluZS1mbGV4OwogIGFsaWduLWl0ZW1zOiBjZW50ZXI7CiAganVzdGlmeS1jb250ZW50OiBjZW50ZXI7CiAgd2lkdGg6IDI0cHg7CiAgaGVpZ2h0OiAyNHB4OwogIGZsZXg6IDAgMCAyNHB4OwogIGJvcmRlci1yYWRpdXM6IDk5OXB4OwogIG92ZXJmbG93OiBoaWRkZW47CiAgYmFja2dyb3VuZDogdHJhbnNwYXJlbnQ7Cn0KCi5nbGFzcy0taWNvbiB7CiAgYmFja2dyb3VuZDogdHJhbnNwYXJlbnQ7CiAgYm94LXNoYWRvdzoKICAgIGluc2V0IDAgMnB4IDFweCAtMXB4IHJnYmEoMjU1LCAyNTUsIDI1NSwgMC4yNSksCiAgICBpbnNldCAwIC0ycHggMXB4IC0xcHggcmdiYSgyNTUsIDI1NSwgMjU1LCAwLjI1KTsKICBvdmVyZmxvdzogaGlkZGVuOwp9CgouZ2xhc3MtLWljb24gaW1nIHsKICBkaXNwbGF5OiBibG9jazsKICB3aWR0aDogMTAwJTsKICBoZWlnaHQ6IDEwMCU7CiAgb2JqZWN0LWZpdDogY29udGFpbjsKfQoKLmxvYy1pcGFkIHsKICBkaXNwbGF5OiBub25lOwp9Cgouc3RlcC1pb3MyNywKLnN0ZXAtaW9zLWxlZ2FjeSB7CiAgZGlzcGxheTogbm9uZTsKfQoKaHRtbC5kZXZpY2UtcGhvbmUuaW9zLTI3LXBsdXMgLnN0ZXAtaW9zMjcsCmh0bWwuZGV2aWNlLXBob25lLmlvcy1iZWxvdy0yNyAuc3RlcC1pb3MtbGVnYWN5LApodG1sLmRldmljZS1waG9uZTpub3QoLmlvcy0yNy1wbHVzKTpub3QoLmlvcy1iZWxvdy0yNykgLnN0ZXAtaW9zLWxlZ2FjeSwKaHRtbC5kZXZpY2UtdGFibGV0IC5zdGVwLWlvcy1sZWdhY3kgewogIGRpc3BsYXk6IGZsZXg7Cn0KCi8qIERlc2t0b3AgKGFsc28gdGhlIG5vLUpTIGRlZmF1bHQpOiBzd2FwIHRoZSB0dXRvcmlhbCBmb3IgYSB2aXNpYmxlIGZhbGxiYWNrCiAgIHRoYXQgbGlua3MgYmFjayB0byB0aGUgYXBwIGluc3RlYWQgb2YgaGlkaW5nIGV2ZXJ5dGhpbmcuICovCmh0bWwuZGV2aWNlLWRlc2t0b3AgLmNvbnRlbnQgewogIGRpc3BsYXk6IG5vbmU7Cn0KCmh0bWwuZGV2aWNlLWRlc2t0b3AgLmNvbnRlbnQtZGVza3RvcCB7CiAgZGlzcGxheTogZmxleDsKICBtYXgtd2lkdGg6IDQyMHB4Owp9CgouZGVza3RvcC1ub3RlIHsKICBtYXJnaW46IDA7CiAgY29sb3I6IHJnYmEoMjU1LCAyNTUsIDI1NSwgMC41KTsKICB0ZXh0LWFsaWduOiBjZW50ZXI7CiAgdGV4dC13cmFwOiBiYWxhbmNlOwp9CgouZGVza3RvcC1vcGVuIHsKICBkaXNwbGF5OiBpbmxpbmUtZmxleDsKICBhbGlnbi1pdGVtczogY2VudGVyOwogIGp1c3RpZnktY29udGVudDogY2VudGVyOwogIHBhZGRpbmc6IDEwcHggMjBweDsKICBib3JkZXItcmFkaXVzOiA5OTlweDsKICBiYWNrZ3JvdW5kOiByZ2JhKDI1NSwgMjU1LCAyNTUsIDAuMSk7CiAgYm94LXNoYWRvdzoKICAgIGluc2V0IDAgMnB4IDFweCAtMXB4IHJnYmEoMjU1LCAyNTUsIDI1NSwgMC4yNSksCiAgICBpbnNldCAwIC0ycHggMXB4IC0xcHggcmdiYSgyNTUsIDI1NSwgMjU1LCAwLjI1KTsKICBjb2xvcjogdmFyKC0td2hpdGUpOwogIGZvbnQtd2VpZ2h0OiB2YXIoLS13ZWlnaHQtbWVkaXVtKTsKICB0ZXh0LWRlY29yYXRpb246IG5vbmU7Cn0KCi5kZXNrdG9wLW9wZW46aG92ZXIgewogIGJhY2tncm91bmQ6IHJnYmEoMjU1LCAyNTUsIDI1NSwgMC4xNik7Cn0KCmh0bWwuZGV2aWNlLXRhYmxldCAucGFnZSB7CiAgZGlzcGxheTogZmxleDsKICBhbGlnbi1pdGVtczogY2VudGVyOwogIGp1c3RpZnktY29udGVudDogY2VudGVyOwogIHBhZGRpbmc6CiAgICBjYWxjKDI0cHggKyBlbnYoc2FmZS1hcmVhLWluc2V0LXRvcCkpCiAgICAyNHB4CiAgICBjYWxjKDI0cHggKyBlbnYoc2FmZS1hcmVhLWluc2V0LWJvdHRvbSkpOwp9CgpodG1sLmRldmljZS10YWJsZXQgLnBvd2VyZWQgewogIGRpc3BsYXk6IG5vbmU7Cn0KCmh0bWwuZGV2aWNlLXRhYmxldCAuY29udGVudCB7CiAgbWF4LXdpZHRoOiA2MzRweDsKICBtYXJnaW46IDA7CiAgZ2FwOiA0MHB4Owp9CgpodG1sLmRldmljZS10YWJsZXQgLm9iIHsKICBtYXgtd2lkdGg6IDYzNHB4Owp9CgpodG1sLmRldmljZS10YWJsZXQgLm9iLXBob25lIHsKICBkaXNwbGF5OiBub25lOwp9CgpodG1sLmRldmljZS10YWJsZXQgLm9iLWlwYWQgewogIGRpc3BsYXk6IGJsb2NrOwp9CgpodG1sLmRldmljZS10YWJsZXQgaDEgewogIGZvbnQtc2l6ZTogdmFyKC0tdGV4dC10aXRsZS10YWJsZXQpOwogIGxldHRlci1zcGFjaW5nOiAtMC4wMTVlbTsKfQoKaHRtbC5kZXZpY2UtdGFibGV0IC5zdGVwIHsKICBnYXA6IDEwcHg7Cn0KCmh0bWwuZGV2aWNlLXRhYmxldCAuZ2xhc3MgewogIHdpZHRoOiAzMHB4OwogIGhlaWdodDogMzBweDsKICBmbGV4LWJhc2lzOiAzMHB4Owp9CgpodG1sLmRldmljZS10YWJsZXQgLnBsdXMtaWNvbiB7CiAgd2lkdGg6IDE4cHg7CiAgaGVpZ2h0OiAxOHB4OwogIGZsZXgtYmFzaXM6IDE4cHg7Cn0KCmh0bWwuZGV2aWNlLXRhYmxldCAubG9jLXBob25lIHsKICBkaXNwbGF5OiBub25lOwp9CgpodG1sLmRldmljZS10YWJsZXQgLmxvYy1pcGFkIHsKICBkaXNwbGF5OiBpbmxpbmU7Cn0KCkBtZWRpYSAobWF4LWhlaWdodDogNzAwcHgpIHsKICBodG1sLmRldmljZS1waG9uZSAuY29udGVudCB7CiAgICBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjsKICB9Cn0K
+:root {
+  --bg: #000000;
+  --title: #fcfcfc;
+  --white: #ffffff;
+  --text-footnote: 0.9375rem; /* 15 — iOS Subhead */
+  --text-body: 1.0625rem; /* 17 — iOS Body */
+  --text-title: 1.25rem; /* 20 — iOS Title 3 */
+  --text-title-tablet: 1.5rem; /* 24 */
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --leading: 1.3;
+  --duration-snappy: 220ms;
+  --ease-snappy: cubic-bezier(0.175, 0.885, 0.32, 1.1);
+  --duration-smooth: 300ms;
+  --ease-smooth: cubic-bezier(0.19, 1, 0.22, 1);
+  --duration-swift: 800ms;
+  --ease-swift: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--bg);
+  color: var(--white);
+}
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100dvh;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+  font-size: var(--text-body);
+  font-weight: var(--weight-regular);
+  font-optical-sizing: auto;
+  line-height: var(--leading);
+  letter-spacing: normal;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.page {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  min-height: 100svh;
+  background: var(--bg);
+  overflow-x: hidden;
+  padding:
+    calc(20px + env(safe-area-inset-top))
+    32px
+    calc(24px + env(safe-area-inset-bottom));
+}
+
+.powered {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 20px;
+  margin: 0 auto;
+  flex: 0 0 auto;
+}
+
+.powered-by,
+.powered-grok {
+  font-size: var(--text-footnote);
+  font-weight: var(--weight-medium);
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.powered-by {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+.powered-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 20px;
+}
+
+.grok-logo {
+  display: block;
+  width: 14px;
+  height: 14px;
+  flex: 0 0 14px;
+}
+
+.powered-grok {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.content {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 338px;
+  margin: 0 auto;
+  gap: 40px;
+  padding-top: 28px;
+}
+
+/* The desktop fallback is opt-in: hidden unless the device is a desktop. */
+.content-desktop {
+  display: none;
+}
+
+.ob {
+  width: 100%;
+  max-width: 338px;
+  height: 294px;
+  overflow: hidden;
+  flex: 0 0 auto;
+}
+
+.ob-img {
+  width: 100%;
+  height: 294px;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.ob-ipad {
+  display: none;
+}
+
+.copy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+}
+
+h1 {
+  margin: 0;
+  width: 100%;
+  align-self: stretch;
+  padding: 0;
+  color: var(--title);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif;
+  font-size: var(--text-title);
+  font-weight: var(--weight-semibold);
+  font-optical-sizing: auto;
+  line-height: var(--leading);
+  letter-spacing: -0.02em;
+  text-align: center;
+  text-wrap: balance;
+  mix-blend-mode: plus-lighter;
+}
+
+.steps {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 0;
+  min-height: 1.5em;
+  white-space: nowrap;
+}
+
+.muted {
+  display: inline-flex;
+  align-items: center;
+  color: var(--white);
+  opacity: 0.5;
+  font-size: 1em;
+  font-weight: var(--weight-regular);
+  letter-spacing: normal;
+  line-height: var(--leading);
+}
+
+.add-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.plus-icon {
+  display: block;
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+}
+
+.add-text {
+  display: inline-flex;
+  align-items: center;
+  color: var(--white);
+  font-size: 1em;
+  font-weight: var(--weight-medium);
+  letter-spacing: normal;
+  line-height: var(--leading);
+}
+
+.glass {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  flex: 0 0 24px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: transparent;
+}
+
+.glass--icon {
+  background: transparent;
+  box-shadow:
+    inset 0 2px 1px -1px rgba(255, 255, 255, 0.25),
+    inset 0 -2px 1px -1px rgba(255, 255, 255, 0.25);
+  overflow: hidden;
+}
+
+.glass--icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.loc-ipad {
+  display: none;
+}
+
+.step-ios27,
+.step-ios-legacy {
+  display: none;
+}
+
+html.device-phone.ios-27-plus .step-ios27,
+html.device-phone.ios-below-27 .step-ios-legacy,
+html.device-phone:not(.ios-27-plus):not(.ios-below-27) .step-ios-legacy,
+html.device-tablet .step-ios-legacy {
+  display: flex;
+}
+
+/* Desktop (also the no-JS default): swap the tutorial for a visible fallback
+   that links back to the app instead of hiding everything. */
+html.device-desktop .content {
+  display: none;
+}
+
+html.device-desktop .content-desktop {
+  display: flex;
+  max-width: 420px;
+}
+
+.desktop-note {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.5);
+  text-align: center;
+  text-wrap: balance;
+}
+
+.desktop-open {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow:
+    inset 0 2px 1px -1px rgba(255, 255, 255, 0.25),
+    inset 0 -2px 1px -1px rgba(255, 255, 255, 0.25);
+  color: var(--white);
+  font-weight: var(--weight-medium);
+  text-decoration: none;
+}
+
+.desktop-open:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+html.device-tablet .page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding:
+    calc(24px + env(safe-area-inset-top))
+    24px
+    calc(24px + env(safe-area-inset-bottom));
+}
+
+html.device-tablet .powered {
+  display: none;
+}
+
+html.device-tablet .content {
+  max-width: 634px;
+  margin: 0;
+  gap: 40px;
+}
+
+html.device-tablet .ob {
+  max-width: 634px;
+}
+
+html.device-tablet .ob-phone {
+  display: none;
+}
+
+html.device-tablet .ob-ipad {
+  display: block;
+}
+
+html.device-tablet h1 {
+  font-size: var(--text-title-tablet);
+  letter-spacing: -0.015em;
+}
+
+html.device-tablet .step {
+  gap: 10px;
+}
+
+html.device-tablet .glass {
+  width: 30px;
+  height: 30px;
+  flex-basis: 30px;
+}
+
+html.device-tablet .plus-icon {
+  width: 18px;
+  height: 18px;
+  flex-basis: 18px;
+}
+
+html.device-tablet .loc-phone {
+  display: none;
+}
+
+html.device-tablet .loc-ipad {
+  display: inline;
+}
+
+@media (max-height: 700px) {
+  html.device-phone .content {
+    justify-content: center;
+  }
+}

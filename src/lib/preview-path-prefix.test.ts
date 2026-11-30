@@ -1,1 +1,38 @@
-aW1wb3J0IHsgZGVzY3JpYmUsIGl0IH0gZnJvbSAibm9kZTp0ZXN0IjsKaW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgeyBwcmVmaXhSZXdyaXRlLCBwcmV2aWV3UGF0aFByZWZpeCB9IGZyb20gIi4vcHJldmlldy1wYXRoLXByZWZpeC50cyI7Cgpjb25zdCBQT1JUID0gIi9oZHMtdXA2OHlxejhlZ2NtLTYwMTQtN2I1NzUiOwoKZGVzY3JpYmUoInByZXZpZXdQYXRoUHJlZml4IiwgKCkgPT4gewogIGl0KCJyZWFkcyB0aGUgcG9ydCBpZCBzZWdtZW50IG9uIHBhdGgtYmFzZWQgcHJldmlldyBob3N0cyIsICgpID0+IHsKICAgIGFzc2VydC5lcXVhbChwcmV2aWV3UGF0aFByZWZpeCgicHJldmlldy5ncm9rZ3NhYy5jb20iLCBgJHtQT1JUfS9gKSwgUE9SVCk7CiAgICBhc3NlcnQuZXF1YWwocHJldmlld1BhdGhQcmVmaXgoIlByZXZpZXcuR3Jvay5HZW5BSS5taWwiLCBgJHtQT1JUfS9hYm91dGApLCBQT1JUKTsKICAgIGFzc2VydC5lcXVhbChwcmV2aWV3UGF0aFByZWZpeCgicHJldmlldy5ncm9rLm1pbCIsIFBPUlQpLCBQT1JUKTsKICB9KTsKCiAgaXQoImlnbm9yZXMgb3RoZXIgaG9zdHMgYW5kIHBhdGhzIHdpdGhvdXQgYSBwb3J0IGlkIiwgKCkgPT4gewogICAgYXNzZXJ0LmVxdWFsKHByZXZpZXdQYXRoUHJlZml4KCJhYmMuZ3Jvay1zYW5kYm94LmNvbSIsIGAke1BPUlR9L2ApLCB1bmRlZmluZWQpOwogICAgYXNzZXJ0LmVxdWFsKHByZXZpZXdQYXRoUHJlZml4KCJsb2NhbGhvc3QiLCBgJHtQT1JUfS9gKSwgdW5kZWZpbmVkKTsKICAgIGFzc2VydC5lcXVhbChwcmV2aWV3UGF0aFByZWZpeCgicHJldmlldy5ncm9rZ3NhYy5jb20iLCAiL2Fib3V0IiksIHVuZGVmaW5lZCk7CiAgICBhc3NlcnQuZXF1YWwocHJldmlld1BhdGhQcmVmaXgoInByZXZpZXcuZ3Jva2dzYWMuY29tIiwgIi9oZHMtYWJjLXdlYi14MS8iKSwgdW5kZWZpbmVkKTsKICAgIGFzc2VydC5lcXVhbChwcmV2aWV3UGF0aFByZWZpeCgicHJldmlldy5ncm9rZ3NhYy5jb20iLCBgJHtQT1JUfS5qc2ApLCB1bmRlZmluZWQpOwogIH0pOwp9KTsKCmRlc2NyaWJlKCJwcmVmaXhSZXdyaXRlIiwgKCkgPT4gewogIGNvbnN0IHJld3JpdGUgPSBwcmVmaXhSZXdyaXRlKFBPUlQpOwogIGNvbnN0IHJ1biA9IChmbjogdHlwZW9mIHJld3JpdGUuaW5wdXQsIGhyZWY6IHN0cmluZykgPT4KICAgIFN0cmluZyhmbj8uKHsgdXJsOiBuZXcgVVJMKGhyZWYsICJodHRwczovL3ByZXZpZXcuZ3Jva2dzYWMuY29tIikgfSkpOwoKICBpdCgic3RyaXBzIHRoZSBwcmVmaXggb24gaW5wdXQiLCAoKSA9PiB7CiAgICBhc3NlcnQuZXF1YWwocnVuKHJld3JpdGUuaW5wdXQsIFBPUlQpLCAiaHR0cHM6Ly9wcmV2aWV3Lmdyb2tnc2FjLmNvbS8iKTsKICAgIGFzc2VydC5lcXVhbChydW4ocmV3cml0ZS5pbnB1dCwgYCR7UE9SVH0vYT9iPTEjY2ApLCAiaHR0cHM6Ly9wcmV2aWV3Lmdyb2tnc2FjLmNvbS9hP2I9MSNjIik7CiAgICBhc3NlcnQuZXF1YWwocnVuKHJld3JpdGUuaW5wdXQsICIvb3RoZXIiKSwgImh0dHBzOi8vcHJldmlldy5ncm9rZ3NhYy5jb20vb3RoZXIiKTsKICB9KTsKCiAgaXQoImFkZHMgdGhlIHByZWZpeCBvbiBvdXRwdXQiLCAoKSA9PiB7CiAgICBhc3NlcnQuZXF1YWwocnVuKHJld3JpdGUub3V0cHV0LCAiL2E/Yj0xIiksIGBodHRwczovL3ByZXZpZXcuZ3Jva2dzYWMuY29tJHtQT1JUfS9hP2I9MWApOwogICAgYXNzZXJ0LmVxdWFsKHJ1bihyZXdyaXRlLm91dHB1dCwgIi8iKSwgYGh0dHBzOi8vcHJldmlldy5ncm9rZ3NhYy5jb20ke1BPUlR9L2ApOwogIH0pOwp9KTsK
+import { describe, it } from "node:test";
+import assert from "node:assert/strict";
+import { prefixRewrite, previewPathPrefix } from "./preview-path-prefix.ts";
+
+const PORT = "/hds-up68yqz8egcm-6014-7b575";
+
+describe("previewPathPrefix", () => {
+  it("reads the port id segment on path-based preview hosts", () => {
+    assert.equal(previewPathPrefix("preview.grokgsac.com", `${PORT}/`), PORT);
+    assert.equal(previewPathPrefix("Preview.Grok.GenAI.mil", `${PORT}/about`), PORT);
+    assert.equal(previewPathPrefix("preview.grok.mil", PORT), PORT);
+  });
+
+  it("ignores other hosts and paths without a port id", () => {
+    assert.equal(previewPathPrefix("abc.grok-sandbox.com", `${PORT}/`), undefined);
+    assert.equal(previewPathPrefix("localhost", `${PORT}/`), undefined);
+    assert.equal(previewPathPrefix("preview.grokgsac.com", "/about"), undefined);
+    assert.equal(previewPathPrefix("preview.grokgsac.com", "/hds-abc-web-x1/"), undefined);
+    assert.equal(previewPathPrefix("preview.grokgsac.com", `${PORT}.js`), undefined);
+  });
+});
+
+describe("prefixRewrite", () => {
+  const rewrite = prefixRewrite(PORT);
+  const run = (fn: typeof rewrite.input, href: string) =>
+    String(fn?.({ url: new URL(href, "https://preview.grokgsac.com") }));
+
+  it("strips the prefix on input", () => {
+    assert.equal(run(rewrite.input, PORT), "https://preview.grokgsac.com/");
+    assert.equal(run(rewrite.input, `${PORT}/a?b=1#c`), "https://preview.grokgsac.com/a?b=1#c");
+    assert.equal(run(rewrite.input, "/other"), "https://preview.grokgsac.com/other");
+  });
+
+  it("adds the prefix on output", () => {
+    assert.equal(run(rewrite.output, "/a?b=1"), `https://preview.grokgsac.com${PORT}/a?b=1`);
+    assert.equal(run(rewrite.output, "/"), `https://preview.grokgsac.com${PORT}/`);
+  });
+});

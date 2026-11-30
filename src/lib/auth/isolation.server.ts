@@ -1,1 +1,52 @@
-aW1wb3J0IHsgZ2V0UmVxdWVzdCB9IGZyb20gIkB0YW5zdGFjay9yZWFjdC1zdGFydC9zZXJ2ZXIiOwoKLyoqCiAqIEZldGNoLU1ldGFkYXRhIHNpYmxpbmcgaXNvbGF0aW9uIOKAlCAqKnNlcnZlci1vbmx5KiogKGAuc2VydmVyLnRzYCBzdWZmaXgpLgogKgogKiBNVVNUIGtlZXAgdGhlIGAuc2VydmVyYCBzdWZmaXg6IHRoaXMgZmlsZSBpbXBvcnRzIGBAdGFuc3RhY2svcmVhY3Qtc3RhcnQvc2VydmVyYAogKiAoYGdldFJlcXVlc3RgIOKGkiBOb2RlIGBBc3luY0xvY2FsU3RvcmFnZWApLiBJZiBpdCBpcyBpbXBvcnRlZCBmcm9tIGEgZHVhbAogKiBjbGllbnQvc2VydmVyIG1vZHVsZSB1bmRlciBhIG5vbi1gLnNlcnZlcmAgbmFtZSwgVml0ZSBzaGlwcyBpdCB0byB0aGUgYnJvd3NlcgogKiBhbmQgdGhlIGFwcCBkaWVzIHdpdGg6IGBBc3luY0xvY2FsU3RvcmFnZSBpcyBub3QgYSBjb25zdHJ1Y3RvcmAuCiAqCiAqIEFwcHMgZGVwbG95ZWQgb24gYCouZ3Jvay5tZWAgYXJlICJzYW1lLXNpdGUiIHRvIGVhY2ggb3RoZXIgYnV0IE1VVFVBTExZCiAqIFVOVFJVU1RFRCwgYW5kIGEgYFNhbWVTaXRlPUxheGAgc2Vzc2lvbiBjb29raWUgSVMgc2VudCBvbiBzYW1lLXNpdGUKICogc3VicmVxdWVzdHMg4oCUIHNvIHdpdGhvdXQgdGhpcywgYSBtYWxpY2lvdXMgc2libGluZyBjb3VsZCBtYWtlIGEgU0NSSVBURUQKICogKGZldGNoL1hIUi9mb3JtLVBPU1QpIHJlcXVlc3QgdG8gdGhpcyBhcHAncyBzZXJ2ZXIgZnVuY3Rpb25zIGFuZCByaWRlIHRoaXMKICogYXBwJ3Mgc2Vzc2lvbiBjb29raWUuCiAqCiAqIFdlIGFsbG93IG9ubHk6IHNhbWUtb3JpZ2luIHJlcXVlc3RzICh0aGlzIGFwcCdzIG93biBjbGllbnQpLCBub24tYnJvd3NlcgogKiByZXF1ZXN0cyAoU1NSIC8gc2VydmVyLXRvLXNlcnZlciwgd2hpY2ggc2VuZCBubyBgU2VjLUZldGNoLVNpdGVgKSwgYW5kCiAqIHRvcC1sZXZlbCBHRVQgbmF2aWdhdGlvbnMgKGhvdyB0aGUgT0F1dGggY2FsbGJhY2sgYW5kIG5vcm1hbCBwYWdlIGxvYWRzCiAqIGFycml2ZSkuIEV2ZXJ5IGNyb3NzLXNpdGUgLyBzYW1lLXNpdGUgKnNjcmlwdGVkKiByZXF1ZXN0IGlzIHJlamVjdGVkLgogKiBUb2dldGhlciB3aXRoIGBfX0hvc3QtYCBjb29raWVzIGFuZCBCZXR0ZXIgQXV0aCdzIGB0cnVzdGVkT3JpZ2luc2AsIHRoaXMKICogY2xvc2VzIHRoZSBzaWJsaW5nLXRlbmFudCBhdHRhY2sgc3VyZmFjZS4gRW5mb3JjZWQgYXQgdGhlIGBhdXRoTWlkZGxld2FyZWAKICogY2hva2Vwb2ludCAoc2VlIGBtaWRkbGV3YXJlLnRzYCkuCiAqLwpleHBvcnQgY2xhc3MgQ3Jvc3NTaXRlUmVxdWVzdEVycm9yIGV4dGVuZHMgRXJyb3IgewogIHJlYWRvbmx5IHN0YXR1cyA9IDQwMzsKICBjb25zdHJ1Y3RvcigpIHsKICAgIHN1cGVyKCJGb3JiaWRkZW46IGNyb3NzLXNpdGUgcmVxdWVzdCBibG9ja2VkIik7CiAgICB0aGlzLm5hbWUgPSAiQ3Jvc3NTaXRlUmVxdWVzdEVycm9yIjsKICB9Cn0KCi8qKiBUaHJvdyBgQ3Jvc3NTaXRlUmVxdWVzdEVycm9yYCBmb3IgYSBzY3JpcHRlZCBjcm9zcy1zaXRlL3NpYmxpbmcgcmVxdWVzdC4gKi8KZXhwb3J0IGZ1bmN0aW9uIGFzc2VydFNhbWVTaXRlUmVxdWVzdCgpOiB2b2lkIHsKICBjb25zdCByZXF1ZXN0ID0gZ2V0UmVxdWVzdCgpOwogIGlmICghcmVxdWVzdCkgcmV0dXJuOyAvLyBubyByZXF1ZXN0IGNvbnRleHQgKGUuZy4gYnVpbGQpIOKAlCBub3RoaW5nIHRvIGd1YXJkCiAgY29uc3QgaCA9IHJlcXVlc3QuaGVhZGVyczsKICBjb25zdCBzaXRlID0gaC5nZXQoInNlYy1mZXRjaC1zaXRlIik7CiAgLy8gTm9uLWJyb3dzZXIgY2xpZW50IChubyBoZWFkZXIpLCB0aGUgYXBwJ3Mgb3duIG9yaWdpbiwgb3IgYSBkaXJlY3QKICAvLyAoYWRkcmVzcy1iYXIvYm9va21hcmspIGxvYWQgYXJlIGFsbCBmaW5lLgogIGlmICghc2l0ZSB8fCBzaXRlID09PSAic2FtZS1vcmlnaW4iIHx8IHNpdGUgPT09ICJub25lIikgcmV0dXJuOwogIC8vIEEgdG9wLWxldmVsIEdFVCBuYXZpZ2F0aW9uIChlLmcuIHRoZSBicm9rZXIncyBPQXV0aCBjYWxsYmFjayByZWRpcmVjdCkgaXMKICAvLyBmaW5lIGV2ZW4gd2hlbiBpdCdzIGNyb3NzLXNpdGU7IHNjcmlwdGVkIHJlcXVlc3RzIG5ldmVyIHNldCBuYXZpZ2F0ZSBtb2RlLgogIGNvbnN0IGRlc3QgPSBoLmdldCgic2VjLWZldGNoLWRlc3QiKTsKICBjb25zdCBpc1RvcExldmVsR2V0ID0KICAgIGguZ2V0KCJzZWMtZmV0Y2gtbW9kZSIpID09PSAibmF2aWdhdGUiICYmCiAgICByZXF1ZXN0Lm1ldGhvZCA9PT0gIkdFVCIgJiYKICAgIGRlc3QgIT09ICJvYmplY3QiICYmCiAgICBkZXN0ICE9PSAiZW1iZWQiOwogIGlmIChpc1RvcExldmVsR2V0KSByZXR1cm47CiAgdGhyb3cgbmV3IENyb3NzU2l0ZVJlcXVlc3RFcnJvcigpOwp9Cg==
+import { getRequest } from "@tanstack/react-start/server";
+
+/**
+ * Fetch-Metadata sibling isolation — **server-only** (`.server.ts` suffix).
+ *
+ * MUST keep the `.server` suffix: this file imports `@tanstack/react-start/server`
+ * (`getRequest` → Node `AsyncLocalStorage`). If it is imported from a dual
+ * client/server module under a non-`.server` name, Vite ships it to the browser
+ * and the app dies with: `AsyncLocalStorage is not a constructor`.
+ *
+ * Apps deployed on `*.grok.me` are "same-site" to each other but MUTUALLY
+ * UNTRUSTED, and a `SameSite=Lax` session cookie IS sent on same-site
+ * subrequests — so without this, a malicious sibling could make a SCRIPTED
+ * (fetch/XHR/form-POST) request to this app's server functions and ride this
+ * app's session cookie.
+ *
+ * We allow only: same-origin requests (this app's own client), non-browser
+ * requests (SSR / server-to-server, which send no `Sec-Fetch-Site`), and
+ * top-level GET navigations (how the OAuth callback and normal page loads
+ * arrive). Every cross-site / same-site *scripted* request is rejected.
+ * Together with `__Host-` cookies and Better Auth's `trustedOrigins`, this
+ * closes the sibling-tenant attack surface. Enforced at the `authMiddleware`
+ * chokepoint (see `middleware.ts`).
+ */
+export class CrossSiteRequestError extends Error {
+  readonly status = 403;
+  constructor() {
+    super("Forbidden: cross-site request blocked");
+    this.name = "CrossSiteRequestError";
+  }
+}
+
+/** Throw `CrossSiteRequestError` for a scripted cross-site/sibling request. */
+export function assertSameSiteRequest(): void {
+  const request = getRequest();
+  if (!request) return; // no request context (e.g. build) — nothing to guard
+  const h = request.headers;
+  const site = h.get("sec-fetch-site");
+  // Non-browser client (no header), the app's own origin, or a direct
+  // (address-bar/bookmark) load are all fine.
+  if (!site || site === "same-origin" || site === "none") return;
+  // A top-level GET navigation (e.g. the broker's OAuth callback redirect) is
+  // fine even when it's cross-site; scripted requests never set navigate mode.
+  const dest = h.get("sec-fetch-dest");
+  const isTopLevelGet =
+    h.get("sec-fetch-mode") === "navigate" &&
+    request.method === "GET" &&
+    dest !== "object" &&
+    dest !== "embed";
+  if (isTopLevelGet) return;
+  throw new CrossSiteRequestError();
+}

@@ -1,1 +1,9 @@
-ZXhwb3J0IHsgUDJQUm9vbSwgZGVmYXVsdEljZVNlcnZlcnMgfSBmcm9tICIuL3AycCI7CmV4cG9ydCB0eXBlIHsKICBQZWVySW5mbywKICBQMlBSb29tT3B0aW9ucywKICBTaWduYWxLaW5kLAogIFBlZXJSb3csCiAgU2lnbmFsUm93LAogIFJ0Y1BvbGxSZXNwb25zZSwKfSBmcm9tICIuL3AycCI7Cg==
+export { P2PRoom, defaultIceServers } from "./p2p";
+export type {
+  PeerInfo,
+  P2PRoomOptions,
+  SignalKind,
+  PeerRow,
+  SignalRow,
+  RtcPollResponse,
+} from "./p2p";

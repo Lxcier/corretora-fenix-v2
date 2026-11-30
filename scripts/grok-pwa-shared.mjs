@@ -1,1 +1,541 @@
-LyoqCiAqIFNpbmdsZSBzb3VyY2Ugb2YgdHJ1dGggZm9yIHBsYXRmb3JtIGhlYWQgY2hyb21lIChQV0EsIGV4dGVuc2lvbnMuanMsIE9HKSwKICogc2hhcmVkIGJ5IHRoZSBWaXRlIHBsdWdpbiBhbmQgTml0cm8gbWlkZGxld2FyZS4gUGxhaW4gRVNNIHNvIGBub2RlIC0tdGVzdGAKICogYW5kIHRoZSBOaXRybyBidW5kbGVyIGNhbiBib3RoIGNvbnN1bWUgaXQuCiAqLwppbXBvcnQgeyBleGlzdHNTeW5jLCByZWFkRmlsZVN5bmMgfSBmcm9tICJub2RlOmZzIjsKaW1wb3J0IHsgam9pbiB9IGZyb20gIm5vZGU6cGF0aCI7CgpleHBvcnQgY29uc3QgREVGQVVMVF9BUFBfTkFNRSA9ICJHcm9rIEFwcCI7CmV4cG9ydCBjb25zdCBPR19TRVJWSUNFX1VSTF9ERUZBVUxUID0gImh0dHBzOi8vb2cuZ3Jvay5tZSI7CmV4cG9ydCBjb25zdCBPR19TSVRFX1JFTF9QQVRIID0gInNyYy9saWIvb2cvc2l0ZS5qc29uIjsKCmNvbnN0IFNIQVJFX01FVEFfS0VZUyA9IG5ldyBTZXQoWwogICJvZzp0aXRsZSIsCiAgIm9nOmRlc2NyaXB0aW9uIiwKICAib2c6aW1hZ2UiLAogICJvZzppbWFnZTp3aWR0aCIsCiAgIm9nOmltYWdlOmhlaWdodCIsCiAgIm9nOnR5cGUiLAogICJvZzp1cmwiLAogICJvZzpzaXRlX25hbWUiLAogICJ0d2l0dGVyOmNhcmQiLAogICJ0d2l0dGVyOnRpdGxlIiwKICAidHdpdHRlcjppbWFnZSIsCiAgInR3aXR0ZXI6ZGVzY3JpcHRpb24iLAogICJ4OmdhbWU6aW1hZ2UiLAogICJ4OmdhbWU6aW1hZ2U6d2lkdGgiLAogICJ4OmdhbWU6aW1hZ2U6aGVpZ2h0IiwKXSk7CgpleHBvcnQgZnVuY3Rpb24gZXNjYXBlSHRtbCh2YWx1ZSkgewogIHJldHVybiBTdHJpbmcodmFsdWUpCiAgICAucmVwbGFjZUFsbCgiJiIsICImYW1wOyIpCiAgICAucmVwbGFjZUFsbCgiPCIsICImbHQ7IikKICAgIC5yZXBsYWNlQWxsKCI+IiwgIiZndDsiKQogICAgLnJlcGxhY2VBbGwoJyInLCAiJnF1b3Q7IikKICAgIC5yZXBsYWNlQWxsKCInIiwgIiYjMzk7Iik7Cn0KCi8qKiBJbnZlcnNlIG9mIGVzY2FwZUh0bWwuIERlY29kZSAmYW1wOyBsYXN0IHNvIGEgc2luZ2xlIHBhc3MgdW5kb2VzIG9uZSBlbmNvZGUuICovCmZ1bmN0aW9uIHVuZXNjYXBlSHRtbCh2YWx1ZSkgewogIHJldHVybiBTdHJpbmcodmFsdWUpCiAgICAucmVwbGFjZUFsbCgiJmx0OyIsICI8IikKICAgIC5yZXBsYWNlQWxsKCImZ3Q7IiwgIj4iKQogICAgLnJlcGxhY2VBbGwoIiZxdW90OyIsICciJykKICAgIC5yZXBsYWNlQWxsKCImIzM5OyIsICInIikKICAgIC5yZXBsYWNlQWxsKCImYW1wOyIsICImIik7Cn0KCi8qKiA2LWRpZ2l0IGhleCBmb3IgdGhlIG9nLmdyb2subWUgcGxhY2Vob2xkZXIsIG9yICIiIGlmIHNpdGUuY29sb3IgaXMgbWlzc2luZy9pbnZhbGlkLiAqLwpmdW5jdGlvbiBwbGFjZWhvbGRlckNhcmRDb2xvcihzaXRlID0ge30pIHsKICBjb25zdCByYXcgPSBTdHJpbmcoc2l0ZS5jb2xvciA/PyAiIikudHJpbSgpOwogIGNvbnN0IGhleCA9IHJhdy5zdGFydHNXaXRoKCIjIikgPyByYXcuc2xpY2UoMSkgOiByYXc7CiAgcmV0dXJuIC9eWzAtOWEtZkEtRl17Nn0kLy50ZXN0KGhleCkgPyBoZXggOiAiIjsKfQoKLyoqCiAqICJ3aWxkLXJhY2UuZ3Jvay5tZSIg4oaSICJXaWxkIFJhY2UiLiBPbmx5IHB1Ymxpc2hlZCBhcHAgaG9zdHMgZW5jb2RlIHRoZQogKiBkaXNwbGF5IG5hbWUgaW4gdGhlIGZpcnN0IGxhYmVsLiBQcmV2aWV3IC8gZ3Vlc3QgaG9zdHMgYXJlIGltYWdlIG9yaWdpbnMKICogb25seSDigJQgc2x1Z2lmeWluZyB0aGVtIHByb2R1Y2VkIGludGVybmFsIG5hbWVzIGxpa2UgIkhkcyBBYmMgMzAwMCBYeSIuCiAqLwpleHBvcnQgZnVuY3Rpb24gYXBwTmFtZUZyb21Ib3N0KGhvc3RIZWFkZXIpIHsKICBjb25zdCBob3N0ID0gU3RyaW5nKGhvc3RIZWFkZXIgPz8gIiIpCiAgICAuc3BsaXQoIiwiKVswXQogICAgLnRyaW0oKQogICAgLnNwbGl0KCI6IilbMF0KICAgIC50b0xvd2VyQ2FzZSgpOwogIGlmICghaG9zdC5lbmRzV2l0aCgiLmdyb2subWUiKSkgewogICAgcmV0dXJuIERFRkFVTFRfQVBQX05BTUU7CiAgfQogIGNvbnN0IHNsdWcgPSBob3N0LnNwbGl0KCIuIilbMF0gPz8gIiI7CiAgaWYgKCFzbHVnIHx8IHNsdWcgPT09ICJ3d3ciIHx8ICEvXlthLXowLTktXXsxLDYzfSQvLnRlc3Qoc2x1ZykpIHsKICAgIHJldHVybiBERUZBVUxUX0FQUF9OQU1FOwogIH0KICByZXR1cm4gKAogICAgc2x1ZwogICAgICAuc3BsaXQoIi0iKQogICAgICAuZmlsdGVyKEJvb2xlYW4pCiAgICAgIC5tYXAoKHBhcnQpID0+IHBhcnQuY2hhckF0KDApLnRvVXBwZXJDYXNlKCkgKyBwYXJ0LnNsaWNlKDEpKQogICAgICAuam9pbigiICIpIHx8IERFRkFVTFRfQVBQX05BTUUKICApOwp9CgovKiogVHJ1ZSBmb3IgVmVyY2VsIHN5c3RlbSBkb21haW5zLiBFbnZveSByZXdyaXRlcyBvcmlnaW4gSG9zdCB0byB0aGVzZTsgdGhleSBTU08tcHJvdGVjdCBgL29nLmpwZ2AuICovCmZ1bmN0aW9uIGlzVmVyY2VsU3lzdGVtSG9zdChob3N0KSB7CiAgcmV0dXJuICgKICAgIGhvc3QgPT09ICJ2ZXJjZWwuYXBwIiB8fAogICAgaG9zdC5lbmRzV2l0aCgiLnZlcmNlbC5hcHAiKSB8fAogICAgaG9zdCA9PT0gInZlcmNlbC5jb20iIHx8CiAgICBob3N0LmVuZHNXaXRoKCIudmVyY2VsLmNvbSIpCiAgKTsKfQoKLyoqIEhvc3RuYW1lIHN1aXRhYmxlIGZvciBhYnNvbHV0ZSBvZzppbWFnZSBVUkxzLiBQcmV2aWV3IGd1ZXN0cyAoWC1Gb3J3YXJkZWQtSG9zdCkgYXJlIGFsbG93ZWQuICovCmV4cG9ydCBmdW5jdGlvbiBwdWJsaWNBcHBIb3N0KGhvc3RIZWFkZXIpIHsKICBjb25zdCBob3N0ID0gU3RyaW5nKGhvc3RIZWFkZXIgPz8gIiIpCiAgICAuc3BsaXQoIiwiKVswXQogICAgLnRyaW0oKQogICAgLnNwbGl0KCI6IilbMF0KICAgIC50b0xvd2VyQ2FzZSgpOwogIGlmICghaG9zdCB8fCAhL15bYS16MC05Li1dKyQvLnRlc3QoaG9zdCkgfHwgIWhvc3QuaW5jbHVkZXMoIi4iKSkgcmV0dXJuICIiOwogIGlmICgvXlxkezEsM30oPzpcLlxkezEsM30pezN9JC8udGVzdChob3N0KSkgcmV0dXJuICIiOwogIGlmIChpc1ZlcmNlbFN5c3RlbUhvc3QoaG9zdCkpIHJldHVybiAiIjsKICByZXR1cm4gaG9zdDsKfQoKLyoqCiAqIFB1Ymxpc2hlZCBhcHBzIGFsd2F5cyB1c2UgYFZJVEVfUFVCTElDX0hPU1ROQU1FYCAodGhlIGdyb2subWUgaG9zdCB0aGUKICogZGVwbG95ZXIgaW5qZWN0cykuIExpdmUgcHJldmlldyBoYXMgbm8gc3VjaCBlbnYsIHNvIGZhbGwgYmFjayB0byB0aGUKICogcmVxdWVzdCBob3N0IC8gWC1Gb3J3YXJkZWQtSG9zdC4gTmV2ZXIgcHJlZmVyIHJlcXVlc3QgSG9zdCBvbiBhIHB1Ymxpc2hlZAogKiBhcHAg4oCUIEVudm95IHJld3JpdGVzIGl0IHRvIGAqLnZlcmNlbC5hcHBgLgogKi8KZXhwb3J0IGZ1bmN0aW9uIHJlc29sdmVQdWJsaWNIb3N0KGhvc3RIZWFkZXIpIHsKICByZXR1cm4gKAogICAgcHVibGljQXBwSG9zdChwcm9jZXNzLmVudj8uVklURV9QVUJMSUNfSE9TVE5BTUUpIHx8IHB1YmxpY0FwcEhvc3QoaG9zdEhlYWRlcikKICApOwp9CgpleHBvcnQgZnVuY3Rpb24gaXNJbnN0YWxsUXVlcnkodXJsKSB7CiAgY29uc3QgcXVlcnkgPSBTdHJpbmcodXJsID8/ICIiKS5zcGxpdCgiPyIsIDIpWzFdID8/ICIiOwogIGNvbnN0IHBhcmFtcyA9IG5ldyBVUkxTZWFyY2hQYXJhbXMocXVlcnkpOwogIGNvbnN0IGluc3RhbGwgPSBwYXJhbXMuZ2V0KCJpbnN0YWxsIik7CiAgY29uc3QgcGxhdGZvcm0gPSAocGFyYW1zLmdldCgicGxhdGZvcm0iKSA/PyAiIikudG9Mb3dlckNhc2UoKTsKICByZXR1cm4gKGluc3RhbGwgPT09ICIxIiB8fCBpbnN0YWxsID09PSAidHJ1ZSIpICYmIHBsYXRmb3JtID09PSAiaW9zIjsKfQoKLyoqIFBhdGhzIHRoYXQgY2FuIGNhcnJ5IGFuIGFwcCBkb2N1bWVudCAodnMgYXNzZXRzIC8gQVBJIC8gaW50ZXJuYWxzKS4gKi8KZXhwb3J0IGZ1bmN0aW9uIGlzRG9jdW1lbnRQYXRoKHBhdGhuYW1lKSB7CiAgY29uc3QgcGF0aCA9IFN0cmluZyhwYXRobmFtZSA/PyAiIik7CiAgcmV0dXJuICgKICAgICFwYXRoLnN0YXJ0c1dpdGgoIi9fX2dyb2svIikgJiYKICAgICFwYXRoLnN0YXJ0c1dpdGgoIi9hcGkvIikgJiYKICAgICFwYXRoLnN0YXJ0c1dpdGgoIi9AIikgJiYKICAgICFwYXRoLnN0YXJ0c1dpdGgoIi9ub2RlX21vZHVsZXMiKSAmJgogICAgIS9cLlthLXowLTldKyQvaS50ZXN0KHBhdGgpCiAgKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIGFjY2VwdHNIdG1sKGFjY2VwdCkgewogIGNvbnN0IHZhbHVlID0gU3RyaW5nKGFjY2VwdCA/PyAiIik7CiAgcmV0dXJuIHZhbHVlID09PSAiIiB8fCB2YWx1ZS5pbmNsdWRlcygidGV4dC9odG1sIikgfHwgdmFsdWUuaW5jbHVkZXMoIiovKiIpOwp9CgovKiogVGhlIHNhbWUgVVJMIHdpdGhvdXQgdGhlIGluc3RhbGwtdHV0b3JpYWwgcGFyYW1zICh1c2VkIGFzIHRoZSBhcHAgbGluaykuICovCmV4cG9ydCBmdW5jdGlvbiBzdHJpcEluc3RhbGxQYXJhbXModXJsKSB7CiAgY29uc3QgW3BhdGggPSAiLyIsIHF1ZXJ5ID0gIiJdID0gU3RyaW5nKHVybCA/PyAiLyIpLnNwbGl0KCI/IiwgMik7CiAgY29uc3QgcGFyYW1zID0gbmV3IFVSTFNlYXJjaFBhcmFtcyhxdWVyeSk7CiAgcGFyYW1zLmRlbGV0ZSgiaW5zdGFsbCIpOwogIHBhcmFtcy5kZWxldGUoInBsYXRmb3JtIik7CiAgY29uc3QgcmVzdCA9IHBhcmFtcy50b1N0cmluZygpOwogIHJldHVybiByZXN0ID8gYCR7cGF0aH0/JHtyZXN0fWAgOiBwYXRoOwp9CgpleHBvcnQgZnVuY3Rpb24gcmVuZGVySW5zdGFsbFBhZ2VIdG1sKHRlbXBsYXRlLCB7IGhvc3QsIHVybCB9ID0ge30pIHsKICByZXR1cm4gU3RyaW5nKHRlbXBsYXRlKQogICAgLnJlcGxhY2VBbGwoInt7QVBQX05BTUV9fSIsIGVzY2FwZUh0bWwoYXBwTmFtZUZyb21Ib3N0KGhvc3QpKSkKICAgIC5yZXBsYWNlQWxsKCJ7e0FQUF9VUkx9fSIsIGVzY2FwZUh0bWwoc3RyaXBJbnN0YWxsUGFyYW1zKHVybCkpKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHJlbmRlcldlYk1hbmlmZXN0KGhvc3RIZWFkZXIpIHsKICBjb25zdCBuYW1lID0gYXBwTmFtZUZyb21Ib3N0KGhvc3RIZWFkZXIpOwogIHJldHVybiBKU09OLnN0cmluZ2lmeSgKICAgIHsKICAgICAgbmFtZSwKICAgICAgc2hvcnRfbmFtZTogbmFtZSwKICAgICAgaWQ6ICIvIiwKICAgICAgc3RhcnRfdXJsOiAiLyIsCiAgICAgIHNjb3BlOiAiLyIsCiAgICAgIGRpc3BsYXk6ICJzdGFuZGFsb25lIiwKICAgICAgYmFja2dyb3VuZF9jb2xvcjogIiMwMDAwMDAiLAogICAgICB0aGVtZV9jb2xvcjogIiMwMDAwMDAiLAogICAgICBpY29uczogWwogICAgICAgIHsKICAgICAgICAgIHNyYzogIi9fX2dyb2svaWNvbi0xODAucG5nIiwKICAgICAgICAgIHNpemVzOiAiMTgweDE4MCIsCiAgICAgICAgICB0eXBlOiAiaW1hZ2UvcG5nIiwKICAgICAgICB9LAogICAgICBdLAogICAgfSwKICAgIG51bGwsCiAgICAyLAogICk7Cn0KCmV4cG9ydCBmdW5jdGlvbiBncm9rUHdhSGVhZFRhZ3MoYXBwTmFtZSA9IERFRkFVTFRfQVBQX05BTUUpIHsKICByZXR1cm4gWwogICAgLy8gU3RhbmRhbG9uZSBkaXNwbGF5IGNvbWVzIGZyb20gdGhlIG1hbmlmZXN0ICgiZGlzcGxheSI6ICJzdGFuZGFsb25lIik7CiAgICAvLyB0aGUgbGVnYWN5ICotd2ViLWFwcC1jYXBhYmxlIG1ldGFzIGl0IHJlcGxhY2VzIGFyZSBkZWxpYmVyYXRlbHkgYWJzZW50LgogICAgWyJtYW5pZmVzdCIsICc8bGluayByZWw9Im1hbmlmZXN0IiBocmVmPSIvX19ncm9rL21hbmlmZXN0LndlYm1hbmlmZXN0Ij4nXSwKICAgIFsiYXBwbGUtdG91Y2gtaWNvbiIsICc8bGluayByZWw9ImFwcGxlLXRvdWNoLWljb24iIGhyZWY9Ii9fX2dyb2svaWNvbi0xODAucG5nIj4nXSwKICAgIFsKICAgICAgImFwcGxlLW1vYmlsZS13ZWItYXBwLXRpdGxlIiwKICAgICAgYDxtZXRhIG5hbWU9ImFwcGxlLW1vYmlsZS13ZWItYXBwLXRpdGxlIiBjb250ZW50PSIke2VzY2FwZUh0bWwoYXBwTmFtZSl9Ij5gLAogICAgXSwKICAgIFsKICAgICAgImFwcGxlLW1vYmlsZS13ZWItYXBwLXN0YXR1cy1iYXItc3R5bGUiLAogICAgICAnPG1ldGEgbmFtZT0iYXBwbGUtbW9iaWxlLXdlYi1hcHAtc3RhdHVzLWJhci1zdHlsZSIgY29udGVudD0iYmxhY2siPicsCiAgICBdLAogICAgWyJ0aGVtZS1jb2xvciIsICc8bWV0YSBuYW1lPSJ0aGVtZS1jb2xvciIgY29udGVudD0iIzAwMDAwMCI+J10sCiAgXTsKfQoKZXhwb3J0IGNvbnN0IEdST0tfRVhURU5TSU9OU19TQ1JJUFRfU1JDID0gImh0dHBzOi8vZ3Jvay5jb20vZ3Jvay1hcHAtYnVpbGRlci9leHRlbnNpb25zLmpzIjsKCmV4cG9ydCBmdW5jdGlvbiByZWFkR3Jva1Byb2plY3RJZCgpIHsKICBjb25zdCBmcm9tUHJvY2VzcyA9IHR5cGVvZiBwcm9jZXNzICE9PSAidW5kZWZpbmVkIiA/IHByb2Nlc3MuZW52Py5WSVRFX1BST0pFQ1RfSUQgOiAiIjsKICByZXR1cm4gU3RyaW5nKGZyb21Qcm9jZXNzID8/ICIiKS50cmltKCk7Cn0KCmV4cG9ydCBmdW5jdGlvbiByZWFkR3Jva0V4dGVuc2lvbnNFbmFibGVkKCkgewogIGNvbnN0IGZyb21Qcm9jZXNzID0gdHlwZW9mIHByb2Nlc3MgIT09ICJ1bmRlZmluZWQiID8gcHJvY2Vzcy5lbnY/LlZJVEVfR1JPS19FWFRFTlNJT05TIDogIiI7CiAgcmV0dXJuIFN0cmluZyhmcm9tUHJvY2VzcyA/PyAiIikudHJpbSgpICE9PSAiMCI7Cn0KCmV4cG9ydCBmdW5jdGlvbiByZWFkWENyZWF0b3IoKSB7CiAgY29uc3QgZnJvbVByb2Nlc3MgPSB0eXBlb2YgcHJvY2VzcyAhPT0gInVuZGVmaW5lZCIgPyBwcm9jZXNzLmVudj8uWF9DUkVBVE9SIDogIiI7CiAgcmV0dXJuIFN0cmluZyhmcm9tUHJvY2VzcyA/PyAiIikudHJpbSgpOwp9CgpleHBvcnQgZnVuY3Rpb24gcmVhZFhDcmVhdG9ySWQoKSB7CiAgY29uc3QgZnJvbVByb2Nlc3MgPSB0eXBlb2YgcHJvY2VzcyAhPT0gInVuZGVmaW5lZCIgPyBwcm9jZXNzLmVudj8uWF9DUkVBVE9SX0lEIDogIiI7CiAgcmV0dXJuIFN0cmluZyhmcm9tUHJvY2VzcyA/PyAiIikudHJpbSgpOwp9CgpleHBvcnQgZnVuY3Rpb24gZ3Jva1hDcmVhdG9ySGVhZFRhZ3MoY3JlYXRvciA9IHJlYWRYQ3JlYXRvcigpLCBjcmVhdG9ySWQgPSByZWFkWENyZWF0b3JJZCgpKSB7CiAgY29uc3QgbmFtZSA9IFN0cmluZyhjcmVhdG9yID8/ICIiKS50cmltKCk7CiAgY29uc3QgaWQgPSBTdHJpbmcoY3JlYXRvcklkID8/ICIiKS50cmltKCk7CiAgaWYgKCFuYW1lIHx8ICFpZCkgcmV0dXJuIFtdOwogIHJldHVybiBbCiAgICBgPG1ldGEgcHJvcGVydHk9Ing6Y3JlYXRvciIgY29udGVudD0iJHtlc2NhcGVIdG1sKG5hbWUpfSI+YCwKICAgIGA8bWV0YSBwcm9wZXJ0eT0ieDpjcmVhdG9yOmlkIiBjb250ZW50PSIke2VzY2FwZUh0bWwoaWQpfSI+YCwKICBdOwp9CgovKiogUGxhdGZvcm0gIkNyZWF0ZWQgd2l0aCBHcm9rIiBiYW5uZXIg4oCUIGluamVjdGVkIGludG8gZXZlcnkgSFRNTCBkb2N1bWVudC4gKi8KZXhwb3J0IGZ1bmN0aW9uIGdyb2tFeHRlbnNpb25zSGVhZFRhZ3MocHJvamVjdElkID0gcmVhZEdyb2tQcm9qZWN0SWQoKSkgewogIGNvbnN0IGlkID0gZXNjYXBlSHRtbChwcm9qZWN0SWQpOwogIGNvbnN0IHRhZ3MgPSBbXTsKICBpZiAocHJvamVjdElkKSB7CiAgICB0YWdzLnB1c2goYDxtZXRhIG5hbWU9Imdyb2stcHJvamVjdC1pZCIgY29udGVudD0iJHtpZH0iPmApOwogIH0KICBpZiAoIXJlYWRHcm9rRXh0ZW5zaW9uc0VuYWJsZWQoKSkgcmV0dXJuIHRhZ3M7CiAgdGFncy5wdXNoKAogICAgYDxzY3JpcHQgc3JjPSIke0dST0tfRVhURU5TSU9OU19TQ1JJUFRfU1JDfSIkewogICAgICBwcm9qZWN0SWQgPyBgIGRhdGEtcHJvamVjdC1pZD0iJHtpZH0iYCA6ICIiCiAgICB9IGRlZmVyPjwvc2NyaXB0PmAsCiAgKTsKICByZXR1cm4gdGFnczsKfQoKZXhwb3J0IGZ1bmN0aW9uIHJlYWRPZ1NpdGUoY3dkID0gcHJvY2Vzcy5jd2QoKSkgewogIHRyeSB7CiAgICBjb25zdCByYXcgPSByZWFkRmlsZVN5bmMoam9pbihjd2QsIE9HX1NJVEVfUkVMX1BBVEgpLCAidXRmOCIpOwogICAgY29uc3QgcGFyc2VkID0gSlNPTi5wYXJzZShyYXcpOwogICAgcmV0dXJuIHBhcnNlZCAmJiB0eXBlb2YgcGFyc2VkID09PSAib2JqZWN0IiAmJiAhQXJyYXkuaXNBcnJheShwYXJzZWQpID8gcGFyc2VkIDoge307CiAgfSBjYXRjaCB7CiAgICByZXR1cm4ge307CiAgfQp9CgovKiogUHVibGljIHBhdGggb2YgYW4gb24tZGlzayBzaGFyZSBjYXJkLCBvciAiIiBpZiBuZWl0aGVyIGZpbGUgZXhpc3RzLiAqLwpleHBvcnQgZnVuY3Rpb24gb2dDYXJkUHVibGljUGF0aChjd2QgPSBwcm9jZXNzLmN3ZCgpKSB7CiAgaWYgKGV4aXN0c1N5bmMoam9pbihjd2QsICJwdWJsaWMvb2cuanBnIikpKSByZXR1cm4gIi9vZy5qcGciOwogIGlmIChleGlzdHNTeW5jKGpvaW4oY3dkLCAicHVibGljL29nLnBuZyIpKSkgcmV0dXJuICIvb2cucG5nIjsKICByZXR1cm4gIiI7Cn0KCmZ1bmN0aW9uIGRldGVjdEN1c3RvbU9nQ2FyZChjd2QgPSBwcm9jZXNzLmN3ZCgpLCBzaXRlID0ge30pIHsKICBpZiAob2dDYXJkUHVibGljUGF0aChjd2QpKSByZXR1cm4gdHJ1ZTsKICAvLyBWZXJjZWwgcnVudGltZSBoYXMgbm8gcHVibGljLzogdHJ1c3QgYSBiYWtlIHRoYXQgYWxyZWFkeSBzYXcgdGhlIGZpbGUuCiAgcmV0dXJuIHNpdGVIYXNDdXN0b21DYXJkKHNpdGUpIHx8IEJvb2xlYW4oU3RyaW5nKHNpdGUuaW1hZ2UgPz8gIiIpLnRyaW0oKSk7Cn0KCi8qKiBTbmFwc2hvdCBmb3IgVml0ZS9OaXRybyB0byBiYWtlIGludG8gdGhlIHNlcnZlciBidW5kbGUgKFZlcmNlbCBoYXMgbm8gd29ya3NwYWNlIEZTKS4gKi8KZXhwb3J0IGZ1bmN0aW9uIHNuYXBzaG90T2dJZGVudGl0eShjd2QgPSBwcm9jZXNzLmN3ZCgpKSB7CiAgY29uc3Qgc2l0ZSA9IHsgLi4ucmVhZE9nU2l0ZShjd2QpIH07CiAgY29uc3QgZGlzayA9IG9nQ2FyZFB1YmxpY1BhdGgoY3dkKTsKICBpZiAoZGlzaykgewogICAgc2l0ZS5jYXJkID0gImN1c3RvbSI7CiAgICBzaXRlLmltYWdlID0gZGlzazsKICB9IGVsc2UgewogICAgLy8gc2l0ZS5qc29uIGBjYXJkPWN1c3RvbWAgd2l0aG91dCBhIGZpbGUgbXVzdCBub3QgYmFrZSBhIDQwNCAvb2cuanBnIFVSTC4KICAgIGlmIChzaXRlSGFzQ3VzdG9tQ2FyZChzaXRlKSkgZGVsZXRlIHNpdGUuY2FyZDsKICAgIGlmIChzaXRlLmltYWdlKSBkZWxldGUgc2l0ZS5pbWFnZTsKICB9CiAgaWYgKGV4aXN0c1N5bmMoam9pbihjd2QsICJwdWJsaWMveC1iYW5uZXIuanBnIikpKSB7CiAgICBzaXRlLmJhbm5lciA9IHNpdGUuYmFubmVyIHx8ICIveC1iYW5uZXIuanBnIjsKICB9CiAgcmV0dXJuIHsgc2l0ZSB9Owp9CgpleHBvcnQgZnVuY3Rpb24gY3VzdG9tT2dBc3NldFBhdGgoY3dkID0gcHJvY2Vzcy5jd2QoKSkgewogIHJldHVybiBvZ0NhcmRQdWJsaWNQYXRoKGN3ZCkgfHwgIi9vZy5qcGciOwp9CgpleHBvcnQgZnVuY3Rpb24gb2dTZXJ2aWNlVXJsKCkgewogIGNvbnN0IGZyb21FbnYgPSBTdHJpbmcocHJvY2Vzcy5lbnY/LlZJVEVfT0dfU0VSVklDRV9VUkwgPz8gIiIpLnRyaW0oKTsKICByZXR1cm4gKGZyb21FbnYgfHwgT0dfU0VSVklDRV9VUkxfREVGQVVMVCkucmVwbGFjZSgvXC8rJC8sICIiKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHRpdGxlRnJvbURvY3VtZW50KGh0bWwpIHsKICBjb25zdCBtYXRjaCA9IFN0cmluZyhodG1sID8/ICIiKS5tYXRjaCgvPHRpdGxlXGJbXj5dKj4oW148XSopPFwvdGl0bGU+L2kpOwogIHJldHVybiBtYXRjaCA/IHVuZXNjYXBlSHRtbChtYXRjaFsxXSkudHJpbSgpIDogIiI7Cn0KCmV4cG9ydCBmdW5jdGlvbiByZXNvbHZlT2dUaXRsZSgKICBzaXRlID0ge30sCiAgYXBwTmFtZSA9IERFRkFVTFRfQVBQX05BTUUsCiAgaG9zdCA9ICIiLAogIGRvY3VtZW50VGl0bGUgPSAiIiwKKSB7CiAgY29uc3QgZnJvbVNpdGUgPSBTdHJpbmcoc2l0ZS50aXRsZSA/PyAiIikudHJpbSgpOwogIGlmIChmcm9tU2l0ZSkgcmV0dXJuIGZyb21TaXRlOwogIGNvbnN0IGZyb21Eb2MgPSBTdHJpbmcoZG9jdW1lbnRUaXRsZSA/PyAiIikudHJpbSgpOwogIGlmIChmcm9tRG9jKSByZXR1cm4gZnJvbURvYzsKICBjb25zdCBmcm9tSG9zdCA9IGFwcE5hbWVGcm9tSG9zdChob3N0KTsKICBpZiAoZnJvbUhvc3QgJiYgZnJvbUhvc3QgIT09IERFRkFVTFRfQVBQX05BTUUpIHJldHVybiBmcm9tSG9zdDsKICBjb25zdCBmcm9tQXJnID0gU3RyaW5nKGFwcE5hbWUgPz8gIiIpLnRyaW0oKTsKICByZXR1cm4gZnJvbUFyZyB8fCBERUZBVUxUX0FQUF9OQU1FOwp9CgpleHBvcnQgZnVuY3Rpb24gc2l0ZUhhc0N1c3RvbUNhcmQoc2l0ZSA9IHt9KSB7CiAgcmV0dXJuIFN0cmluZyhzaXRlLmNhcmQgPz8gIiIpLnRvTG93ZXJDYXNlKCkgPT09ICJjdXN0b20iOwp9CgovKioKICogUHJldmlldzogcHVibGljL29nLmpwZ3xwbmcgb24gZGlzay4KICogVmVyY2VsOiB0aGUgYmFrZSAoYGNhcmQ9Y3VzdG9tYCAvIGBpbWFnZWApIGJlY2F1c2UgdGhlIGZ1bmN0aW9uIGNhbm5vdCBzdGF0IHB1YmxpYy8uCiAqIE90aGVyd2lzZSBlbXB0eSDigJQgY2FsbGVyIGVtaXRzIHRoZSBvZy5ncm9rLm1lIHBsYWNlaG9sZGVyLgogKi8KZXhwb3J0IGZ1bmN0aW9uIHJlc29sdmVPZ0NhcmRBc3NldChzaXRlID0ge30sIGN3ZCA9IHByb2Nlc3MuY3dkKCkpIHsKICByZXR1cm4gb2dDYXJkUHVibGljUGF0aChjd2QpIHx8IChkZXRlY3RDdXN0b21PZ0NhcmQoY3dkLCBzaXRlKSA/IFN0cmluZyhzaXRlLmltYWdlID8/ICIiKS50cmltKCkgfHwgIi9vZy5qcGciIDogIiIpOwp9CgovKiogU3RhbXAgYGNhcmQ9Y3VzdG9tYCB3aGVuIHB1YmxpYy9vZy5qcGcgb3IgcHVibGljL29nLnBuZyBpcyBvbiBkaXNrLiAqLwpmdW5jdGlvbiBhcHBseUN1c3RvbUNhcmRGcm9tRnMoc2l0ZSwgY3dkKSB7CiAgY29uc3QgZGlzayA9IG9nQ2FyZFB1YmxpY1BhdGgoY3dkKTsKICBpZiAoIWRpc2spIHJldHVybiBzaXRlOwogIHJldHVybiB7IC4uLnNpdGUsIGNhcmQ6ICJjdXN0b20iLCBpbWFnZTogZGlzayB9Owp9CgpleHBvcnQgZnVuY3Rpb24gZ3Jva09nSGVhZFRhZ3MoewogIGhvc3QgPSAiIiwKICBhcHBOYW1lID0gREVGQVVMVF9BUFBfTkFNRSwKICBzaXRlID0ge30sCiAgZG9jdW1lbnRUaXRsZSA9ICIiLAogIGN3ZCA9IHByb2Nlc3MuY3dkKCksCn0gPSB7fSkgewogIGNvbnN0IHRpdGxlID0gcmVzb2x2ZU9nVGl0bGUoc2l0ZSwgYXBwTmFtZSwgaG9zdCwgZG9jdW1lbnRUaXRsZSk7CiAgY29uc3QgcHVibGljSG9zdCA9IHJlc29sdmVQdWJsaWNIb3N0KGhvc3QpOwogIGNvbnN0IHRhZ3MgPSBbCiAgICBgPG1ldGEgbmFtZT0idHdpdHRlcjpjYXJkIiBjb250ZW50PSJzdW1tYXJ5X2xhcmdlX2ltYWdlIj5gLAogICAgYDxtZXRhIHByb3BlcnR5PSJvZzp0aXRsZSIgY29udGVudD0iJHtlc2NhcGVIdG1sKHRpdGxlKX0iPmAsCiAgXTsKICBjb25zdCBkZXNjcmlwdGlvbiA9IFN0cmluZyhzaXRlLmRlc2NyaXB0aW9uID8/ICIiKS50cmltKCk7CiAgaWYgKGRlc2NyaXB0aW9uKSB7CiAgICB0YWdzLnB1c2goYDxtZXRhIHByb3BlcnR5PSJvZzpkZXNjcmlwdGlvbiIgY29udGVudD0iJHtlc2NhcGVIdG1sKGRlc2NyaXB0aW9uKX0iPmApOwogIH0KICBpZiAoU3RyaW5nKHNpdGUudHlwZSA/PyAiIikudG9Mb3dlckNhc2UoKSA9PT0gIng6Z2FtZSIpIHsKICAgIHRhZ3MucHVzaChgPG1ldGEgcHJvcGVydHk9Im9nOnR5cGUiIGNvbnRlbnQ9Ing6Z2FtZSI+YCk7CiAgfQogIGlmIChwdWJsaWNIb3N0KSB7CiAgICBjb25zdCBhc3NldCA9IHJlc29sdmVPZ0NhcmRBc3NldChzaXRlLCBjd2QpOwogICAgY29uc3QgY3VzdG9tID0gQm9vbGVhbihhc3NldCk7CiAgICBsZXQgaW1hZ2UgPSBjdXN0b20KICAgICAgPyBgaHR0cHM6Ly8ke3B1YmxpY0hvc3R9JHthc3NldC5zdGFydHNXaXRoKCIvIikgPyBhc3NldCA6IGAvJHthc3NldH1gfWAKICAgICAgOiBgJHtvZ1NlcnZpY2VVcmwoKX0vdjEvY2FyZC5wbmc/aG9zdD0ke2VuY29kZVVSSUNvbXBvbmVudChwdWJsaWNIb3N0KX0mdGl0bGU9JHtlbmNvZGVVUklDb21wb25lbnQodGl0bGUpfWA7CiAgICBjb25zdCBjb2xvciA9ICFjdXN0b20gPyBwbGFjZWhvbGRlckNhcmRDb2xvcihzaXRlKSA6ICIiOwogICAgaWYgKGNvbG9yKSBpbWFnZSArPSBgJmNvbG9yPSR7ZW5jb2RlVVJJQ29tcG9uZW50KGNvbG9yKX1gOwogICAgdGFncy5wdXNoKGA8bWV0YSBwcm9wZXJ0eT0ib2c6aW1hZ2UiIGNvbnRlbnQ9IiR7ZXNjYXBlSHRtbChpbWFnZSl9Ij5gKTsKICAgIHRhZ3MucHVzaChgPG1ldGEgcHJvcGVydHk9Im9nOmltYWdlOndpZHRoIiBjb250ZW50PSIxMjAwIj5gKTsKICAgIHRhZ3MucHVzaChgPG1ldGEgcHJvcGVydHk9Im9nOmltYWdlOmhlaWdodCIgY29udGVudD0iNjMwIj5gKTsKICAgIGNvbnN0IGJhbm5lciA9IFN0cmluZyhzaXRlLmJhbm5lciA/PyAiIikudHJpbSgpOwogICAgaWYgKGJhbm5lcikgewogICAgICBjb25zdCBiYW5uZXJVcmwgPSBgaHR0cHM6Ly8ke3B1YmxpY0hvc3R9JHtiYW5uZXIuc3RhcnRzV2l0aCgiLyIpID8gYmFubmVyIDogYC8ke2Jhbm5lcn1gfWA7CiAgICAgIHRhZ3MucHVzaChgPG1ldGEgcHJvcGVydHk9Ing6Z2FtZTppbWFnZSIgY29udGVudD0iJHtlc2NhcGVIdG1sKGJhbm5lclVybCl9Ij5gKTsKICAgICAgdGFncy5wdXNoKGA8bWV0YSBwcm9wZXJ0eT0ieDpnYW1lOmltYWdlOndpZHRoIiBjb250ZW50PSIxMjAwIj5gKTsKICAgICAgdGFncy5wdXNoKGA8bWV0YSBwcm9wZXJ0eT0ieDpnYW1lOmltYWdlOmhlaWdodCIgY29udGVudD0iMjY0Ij5gKTsKICAgIH0KICB9CiAgcmV0dXJuIHRhZ3M7Cn0KCmZ1bmN0aW9uIHN0cmlwR3Jva0V4dGVuc2lvbnNTY3JpcHQoaHRtbCkgewogIHJldHVybiBTdHJpbmcoaHRtbCkucmVwbGFjZSgKICAgIC88c2NyaXB0XGJbXj5dKlxic3JjXHMqPVxzKlsiJ11bXiInXSpcL2dyb2stYXBwLWJ1aWxkZXJcL2V4dGVuc2lvbnNcLmpzW14iJ10qWyInXVtePl0qPlxzKjxcL3NjcmlwdD4vZ2ksCiAgICAiIiwKICApOwp9CgpleHBvcnQgZnVuY3Rpb24gc3RyaXBTaGFyZU1ldGFUYWdzKGh0bWwpIHsKICByZXR1cm4gU3RyaW5nKGh0bWwpLnJlcGxhY2UoLzxtZXRhXGJbXj5dKj4vZ2ksICh0YWcpID0+IHsKICAgIGNvbnN0IGF0dHJzID0gWy4uLnRhZy5tYXRjaEFsbCgvXGIoPzpwcm9wZXJ0eXxuYW1lKVxzKj1ccypbIiddKFteIiddKylbIiddL2dpKV07CiAgICBmb3IgKGNvbnN0IG1hdGNoIG9mIGF0dHJzKSB7CiAgICAgIGlmIChTSEFSRV9NRVRBX0tFWVMuaGFzKFN0cmluZyhtYXRjaFsxXSkudG9Mb3dlckNhc2UoKSkpIHJldHVybiAiIjsKICAgIH0KICAgIHJldHVybiB0YWc7CiAgfSk7Cn0KCmZ1bmN0aW9uIGluc2VydEFmdGVySGVhZE9wZW4oaHRtbCwgc25pcHBldCkgewogIGlmICgvPGhlYWRcYltePl0qPi9pLnRlc3QoaHRtbCkpIHsKICAgIHJldHVybiBodG1sLnJlcGxhY2UoLzxoZWFkXGJbXj5dKj4vaSwgKG9wZW4pID0+IGAke29wZW59JHtzbmlwcGV0fWApOwogIH0KICBpZiAoLzxodG1sXGJbXj5dKj4vaS50ZXN0KGh0bWwpKSB7CiAgICByZXR1cm4gaHRtbC5yZXBsYWNlKC88aHRtbFxiW14+XSo+L2ksIChvcGVuKSA9PiBgJHtvcGVufTxoZWFkPiR7c25pcHBldH08L2hlYWQ+YCk7CiAgfQogIHJldHVybiBgPCFkb2N0eXBlIGh0bWw+PGh0bWw+PGhlYWQ+JHtzbmlwcGV0fTwvaGVhZD4ke2h0bWx9YDsKfQoKZnVuY3Rpb24gaW5zZXJ0QmVmb3JlSGVhZENsb3NlKGh0bWwsIHNuaXBwZXQpIHsKICBpZiAoLzxcL2hlYWQ+L2kudGVzdChodG1sKSkgcmV0dXJuIGh0bWwucmVwbGFjZSgvPFwvaGVhZD4vaSwgYCR7c25pcHBldH08L2hlYWQ+YCk7CiAgcmV0dXJuIGluc2VydEFmdGVySGVhZE9wZW4oaHRtbCwgc25pcHBldCk7Cn0KCmV4cG9ydCBmdW5jdGlvbiBub3JtYWxpemVIZWFkQ29udGV4dChjdHggPSB7fSkgewogIGNvbnN0IGN3ZCA9IGN0eC5jd2QgPz8gcHJvY2Vzcy5jd2QoKTsKICAvLyBNaWRkbGV3YXJlIHBhc3NlcyBhIGJha2VkIGBzaXRlYC4gU3RpbGwgY29uc3VsdCB0aGUgd29ya3NwYWNlIHNvIGEKICAvLyBwdWJsaWMvb2cuanBnIGdlbmVyYXRlZCBhZnRlciB0aGF0IHNuYXBzaG90IChvciBtaXNzZWQgYnkgYSB3cm9uZyBjd2QpCiAgLy8gd2lucyBvdmVyIHRoZSBvZy5ncm9rLm1lIHBsYWNlaG9sZGVyLiBWZXJjZWwgaGFzIG5vIHB1YmxpYy8gdG8gcmVhZCwgc28KICAvLyBhIGNvcnJlY3QgYmFrZSBpcyB1bmNoYW5nZWQuCiAgY29uc3Qgc2l0ZSA9IGFwcGx5Q3VzdG9tQ2FyZEZyb21GcygKICAgIGN0eC5zaXRlICE9PSB1bmRlZmluZWQgPyBjdHguc2l0ZSA6IHNuYXBzaG90T2dJZGVudGl0eShjd2QpLnNpdGUsCiAgICBjd2QsCiAgKTsKICBjb25zdCBhcHBOYW1lID0gcmVzb2x2ZU9nVGl0bGUoc2l0ZSwgY3R4LmFwcE5hbWUgPz8gREVGQVVMVF9BUFBfTkFNRSwgY3R4Lmhvc3QgPz8gIiIpOwogIHJldHVybiB7CiAgICBhcHBOYW1lLAogICAgcHJvamVjdElkOiBjdHgucHJvamVjdElkID8/IHJlYWRHcm9rUHJvamVjdElkKCksCiAgICBjcmVhdG9yOiBjdHguY3JlYXRvciA/PyByZWFkWENyZWF0b3IoKSwKICAgIGNyZWF0b3JJZDogY3R4LmNyZWF0b3JJZCA/PyByZWFkWENyZWF0b3JJZCgpLAogICAgaG9zdDogY3R4Lmhvc3QgPz8gIiIsCiAgICBjd2QsCiAgICBzaXRlLAogIH07Cn0KCmV4cG9ydCBmdW5jdGlvbiBpbmplY3RHcm9rUHdhSGVhZChodG1sLCBjdHggPSB7fSkgewogIGlmICh0eXBlb2YgaHRtbCAhPT0gInN0cmluZyIpIHJldHVybiBodG1sOwogIGNvbnN0IHsgc2l0ZSwgcHJvamVjdElkLCBjcmVhdG9yLCBjcmVhdG9ySWQsIGhvc3QsIGN3ZCB9ID0gbm9ybWFsaXplSGVhZENvbnRleHQoY3R4KTsKICBjb25zdCBkb2N1bWVudFRpdGxlID0gdGl0bGVGcm9tRG9jdW1lbnQoaHRtbCk7CiAgY29uc3QgYXBwTmFtZSA9IHJlc29sdmVPZ1RpdGxlKAogICAgc2l0ZSwKICAgIGN0eC5hcHBOYW1lID8/IERFRkFVTFRfQVBQX05BTUUsCiAgICBob3N0LAogICAgZG9jdW1lbnRUaXRsZSwKICApOwogIGxldCBuZXh0ID0gc3RyaXBTaGFyZU1ldGFUYWdzKGh0bWwpOwogIGlmICghcmVhZEdyb2tFeHRlbnNpb25zRW5hYmxlZCgpKSBuZXh0ID0gc3RyaXBHcm9rRXh0ZW5zaW9uc1NjcmlwdChuZXh0KTsKCiAgY29uc3QgbWlzc2luZyA9IGdyb2tQd2FIZWFkVGFncyhhcHBOYW1lKQogICAgLmZpbHRlcigoW2tleV0pID0+IHsKICAgICAgaWYgKGtleSA9PT0gIm1hbmlmZXN0IikgcmV0dXJuICFuZXh0LmluY2x1ZGVzKCdocmVmPSIvX19ncm9rL21hbmlmZXN0LndlYm1hbmlmZXN0IicpOwogICAgICBpZiAoa2V5ID09PSAiYXBwbGUtdG91Y2gtaWNvbiIpIHJldHVybiAhbmV4dC5pbmNsdWRlcygnaHJlZj0iL19fZ3Jvay9pY29uLTE4MC5wbmciJyk7CiAgICAgIHJldHVybiAhbmV4dC5pbmNsdWRlcyhgbmFtZT0iJHtrZXl9ImApOwogICAgfSkKICAgIC5tYXAoKFssIHRhZ10pID0+IHRhZyk7CgogIG5leHQgPSBpbnNlcnRBZnRlckhlYWRPcGVuKAogICAgbmV4dCwKICAgIGdyb2tPZ0hlYWRUYWdzKHsgaG9zdCwgYXBwTmFtZSwgc2l0ZSwgZG9jdW1lbnRUaXRsZSwgY3dkIH0pLmpvaW4oIiIpLAogICk7CgogIGlmIChyZWFkR3Jva0V4dGVuc2lvbnNFbmFibGVkKCkgJiYgIW5leHQuaW5jbHVkZXMoIi9ncm9rLWFwcC1idWlsZGVyL2V4dGVuc2lvbnMuanMiKSkgewogICAgbWlzc2luZy5wdXNoKC4uLmdyb2tFeHRlbnNpb25zSGVhZFRhZ3MocHJvamVjdElkKSk7CiAgfSBlbHNlIGlmIChwcm9qZWN0SWQgJiYgIW5leHQuaW5jbHVkZXMoJ25hbWU9Imdyb2stcHJvamVjdC1pZCInKSkgewogICAgbWlzc2luZy5wdXNoKGA8bWV0YSBuYW1lPSJncm9rLXByb2plY3QtaWQiIGNvbnRlbnQ9IiR7ZXNjYXBlSHRtbChwcm9qZWN0SWQpfSI+YCk7CiAgfQogIGlmICgKICAgIHByb2plY3RJZCAmJgogICAgIW5leHQuaW5jbHVkZXMoJ3Byb3BlcnR5PSJncm9rOmFwcF9pZCInKSAmJgogICAgIW5leHQuaW5jbHVkZXMoInByb3BlcnR5PSdncm9rOmFwcF9pZCciKQogICkgewogICAgbWlzc2luZy5wdXNoKGA8bWV0YSBwcm9wZXJ0eT0iZ3JvazphcHBfaWQiIGNvbnRlbnQ9IiR7ZXNjYXBlSHRtbChwcm9qZWN0SWQpfSI+YCk7CiAgfQogIGNvbnN0IGNyZWF0b3JUYWdzID0gZ3Jva1hDcmVhdG9ySGVhZFRhZ3MoY3JlYXRvciwgY3JlYXRvcklkKTsKICBpZiAoY3JlYXRvclRhZ3MubGVuZ3RoID4gMCkgewogICAgY29uc3QgaGFzQ3JlYXRvciA9CiAgICAgIG5leHQuaW5jbHVkZXMoJ3Byb3BlcnR5PSJ4OmNyZWF0b3IiIGNvbnRlbnQ9JykgfHwKICAgICAgbmV4dC5pbmNsdWRlcygicHJvcGVydHk9J3g6Y3JlYXRvcicgY29udGVudD0iKTsKICAgIGlmICghaGFzQ3JlYXRvcikgbWlzc2luZy5wdXNoKGNyZWF0b3JUYWdzWzBdKTsKICAgIGlmICghbmV4dC5pbmNsdWRlcygncHJvcGVydHk9Ing6Y3JlYXRvcjppZCInKSkgbWlzc2luZy5wdXNoKGNyZWF0b3JUYWdzWzFdKTsKICB9CgogIGlmIChtaXNzaW5nLmxlbmd0aCA9PT0gMCkgcmV0dXJuIG5leHQ7CiAgcmV0dXJuIGluc2VydEJlZm9yZUhlYWRDbG9zZShuZXh0LCBtaXNzaW5nLmpvaW4oIiIpKTsKfQoKZnVuY3Rpb24gZmluZEhlYWRDbG9zZShidWYpIHsKICBjb25zdCBhdCA9IGJ1Zi50b1N0cmluZygibGF0aW4xIikuc2VhcmNoKC88XC9oZWFkPi9pKTsKICByZXR1cm4gYXQ7Cn0KCi8qKgogKiBTdHJlYW1pbmcgaGVhZCBpbmplY3RvcjogYnVmZmVycyBvbmx5IHVudGlsIGA8L2hlYWQ+YCAoQVNDSUkgbWFya2VyOyBuZXZlcgogKiBhcHBlYXJzIGluc2lkZSBhIFVURi04IGNvbnRpbnVhdGlvbiBieXRlKSwgb3ZlcndyaXRlcyBzaGFyZS1jYXJkIG1ldGFzLAogKiB0aGVuIHBhc3NlcyBsYXRlciBjaHVua3MgdGhyb3VnaCBzbyBzdHJlYW1pbmcgU1NSIGtlZXBzIHN0cmVhbWluZy4KICovCmV4cG9ydCBmdW5jdGlvbiBjcmVhdGVIZWFkSW5qZWN0b3IoY3R4ID0ge30pIHsKICBjb25zdCBub3JtYWxpemVkID0gbm9ybWFsaXplSGVhZENvbnRleHQoY3R4KTsKCiAgLyoqIEB0eXBlIHtCdWZmZXJbXX0gKi8KICBsZXQgcGVuZGluZyA9IFtdOwogIGxldCBkb25lID0gZmFsc2U7CgogIGNvbnN0IGFwcGx5ID0gKGh0bWwpID0+CiAgICBpbmplY3RHcm9rUHdhSGVhZChodG1sLCB7CiAgICAgIGFwcE5hbWU6IG5vcm1hbGl6ZWQuYXBwTmFtZSwKICAgICAgcHJvamVjdElkOiBub3JtYWxpemVkLnByb2plY3RJZCwKICAgICAgY3JlYXRvcjogbm9ybWFsaXplZC5jcmVhdG9yLAogICAgICBjcmVhdG9ySWQ6IG5vcm1hbGl6ZWQuY3JlYXRvcklkLAogICAgICBob3N0OiBub3JtYWxpemVkLmhvc3QsCiAgICAgIGN3ZDogbm9ybWFsaXplZC5jd2QsCiAgICAgIHNpdGU6IG5vcm1hbGl6ZWQuc2l0ZSwKICAgIH0pOwoKICByZXR1cm4gewogICAgLyoqIEBwYXJhbSB7VWludDhBcnJheSB8IHN0cmluZ30gY2h1bmsgQHJldHVybnMge0J1ZmZlcltdfSBjaHVua3MgcmVhZHkgdG8gZW1pdCAqLwogICAgcHVzaChjaHVuaykgewogICAgICBjb25zdCBidWYgPSBCdWZmZXIuaXNCdWZmZXIoY2h1bmspID8gY2h1bmsgOiBCdWZmZXIuZnJvbShjaHVuayk7CiAgICAgIGlmIChkb25lKSByZXR1cm4gW2J1Zl07CiAgICAgIHBlbmRpbmcucHVzaChidWYpOwogICAgICBjb25zdCBqb2luZWQgPSBCdWZmZXIuY29uY2F0KHBlbmRpbmcpOwogICAgICBjb25zdCBhdCA9IGZpbmRIZWFkQ2xvc2Uoam9pbmVkKTsKICAgICAgaWYgKGF0ID09PSAtMSkgcmV0dXJuIFtdOwogICAgICBkb25lID0gdHJ1ZTsKICAgICAgcGVuZGluZyA9IFtdOwogICAgICBjb25zdCBjbG9zZUxlbiA9IGpvaW5lZC50b1N0cmluZygibGF0aW4xIiwgYXQpLm1hdGNoKC9ePFwvaGVhZD4vaSlbMF0ubGVuZ3RoOwogICAgICBjb25zdCBoZWFkID0gYXBwbHkoam9pbmVkLnN1YmFycmF5KDAsIGF0ICsgY2xvc2VMZW4pLnRvU3RyaW5nKCJ1dGY4IikpOwogICAgICByZXR1cm4gW0J1ZmZlci5jb25jYXQoW0J1ZmZlci5mcm9tKGhlYWQsICJ1dGY4IiksIGpvaW5lZC5zdWJhcnJheShhdCArIGNsb3NlTGVuKV0pXTsKICAgIH0sCiAgICAvKiogQHJldHVybnMge0J1ZmZlcltdfSB3aGF0ZXZlciBpcyBzdGlsbCBidWZmZXJlZCAobm8gYDwvaGVhZD5gIHNlZW4pICovCiAgICBmbHVzaCgpIHsKICAgICAgaWYgKGRvbmUgfHwgcGVuZGluZy5sZW5ndGggPT09IDApIHJldHVybiBbXTsKICAgICAgY29uc3QgcmVzdCA9IEJ1ZmZlci5jb25jYXQocGVuZGluZyk7CiAgICAgIHBlbmRpbmcgPSBbXTsKICAgICAgZG9uZSA9IHRydWU7CiAgICAgIHJldHVybiBbQnVmZmVyLmZyb20oYXBwbHkocmVzdC50b1N0cmluZygidXRmOCIpKSwgInV0ZjgiKV07CiAgICB9LAogIH07Cn0K
+/**
+ * Single source of truth for platform head chrome (PWA, extensions.js, OG),
+ * shared by the Vite plugin and Nitro middleware. Plain ESM so `node --test`
+ * and the Nitro bundler can both consume it.
+ */
+import { existsSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+
+export const DEFAULT_APP_NAME = "Grok App";
+export const OG_SERVICE_URL_DEFAULT = "https://og.grok.me";
+export const OG_SITE_REL_PATH = "src/lib/og/site.json";
+
+const SHARE_META_KEYS = new Set([
+  "og:title",
+  "og:description",
+  "og:image",
+  "og:image:width",
+  "og:image:height",
+  "og:type",
+  "og:url",
+  "og:site_name",
+  "twitter:card",
+  "twitter:title",
+  "twitter:image",
+  "twitter:description",
+  "x:game:image",
+  "x:game:image:width",
+  "x:game:image:height",
+]);
+
+export function escapeHtml(value) {
+  return String(value)
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&#39;");
+}
+
+/** Inverse of escapeHtml. Decode &amp; last so a single pass undoes one encode. */
+function unescapeHtml(value) {
+  return String(value)
+    .replaceAll("&lt;", "<")
+    .replaceAll("&gt;", ">")
+    .replaceAll("&quot;", '"')
+    .replaceAll("&#39;", "'")
+    .replaceAll("&amp;", "&");
+}
+
+/** 6-digit hex for the og.grok.me placeholder, or "" if site.color is missing/invalid. */
+function placeholderCardColor(site = {}) {
+  const raw = String(site.color ?? "").trim();
+  const hex = raw.startsWith("#") ? raw.slice(1) : raw;
+  return /^[0-9a-fA-F]{6}$/.test(hex) ? hex : "";
+}
+
+/**
+ * "wild-race.grok.me" → "Wild Race". Only published app hosts encode the
+ * display name in the first label. Preview / guest hosts are image origins
+ * only — slugifying them produced internal names like "Hds Abc 3000 Xy".
+ */
+export function appNameFromHost(hostHeader) {
+  const host = String(hostHeader ?? "")
+    .split(",")[0]
+    .trim()
+    .split(":")[0]
+    .toLowerCase();
+  if (!host.endsWith(".grok.me")) {
+    return DEFAULT_APP_NAME;
+  }
+  const slug = host.split(".")[0] ?? "";
+  if (!slug || slug === "www" || !/^[a-z0-9-]{1,63}$/.test(slug)) {
+    return DEFAULT_APP_NAME;
+  }
+  return (
+    slug
+      .split("-")
+      .filter(Boolean)
+      .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
+      .join(" ") || DEFAULT_APP_NAME
+  );
+}
+
+/** True for Vercel system domains. Envoy rewrites origin Host to these; they SSO-protect `/og.jpg`. */
+function isVercelSystemHost(host) {
+  return (
+    host === "vercel.app" ||
+    host.endsWith(".vercel.app") ||
+    host === "vercel.com" ||
+    host.endsWith(".vercel.com")
+  );
+}
+
+/** Hostname suitable for absolute og:image URLs. Preview guests (X-Forwarded-Host) are allowed. */
+export function publicAppHost(hostHeader) {
+  const host = String(hostHeader ?? "")
+    .split(",")[0]
+    .trim()
+    .split(":")[0]
+    .toLowerCase();
+  if (!host || !/^[a-z0-9.-]+$/.test(host) || !host.includes(".")) return "";
+  if (/^\d{1,3}(?:\.\d{1,3}){3}$/.test(host)) return "";
+  if (isVercelSystemHost(host)) return "";
+  return host;
+}
+
+/**
+ * Published apps always use `VITE_PUBLIC_HOSTNAME` (the grok.me host the
+ * deployer injects). Live preview has no such env, so fall back to the
+ * request host / X-Forwarded-Host. Never prefer request Host on a published
+ * app — Envoy rewrites it to `*.vercel.app`.
+ */
+export function resolvePublicHost(hostHeader) {
+  return (
+    publicAppHost(process.env?.VITE_PUBLIC_HOSTNAME) || publicAppHost(hostHeader)
+  );
+}
+
+export function isInstallQuery(url) {
+  const query = String(url ?? "").split("?", 2)[1] ?? "";
+  const params = new URLSearchParams(query);
+  const install = params.get("install");
+  const platform = (params.get("platform") ?? "").toLowerCase();
+  return (install === "1" || install === "true") && platform === "ios";
+}
+
+/** Paths that can carry an app document (vs assets / API / internals). */
+export function isDocumentPath(pathname) {
+  const path = String(pathname ?? "");
+  return (
+    !path.startsWith("/__grok/") &&
+    !path.startsWith("/api/") &&
+    !path.startsWith("/@") &&
+    !path.startsWith("/node_modules") &&
+    !/\.[a-z0-9]+$/i.test(path)
+  );
+}
+
+export function acceptsHtml(accept) {
+  const value = String(accept ?? "");
+  return value === "" || value.includes("text/html") || value.includes("*/*");
+}
+
+/** The same URL without the install-tutorial params (used as the app link). */
+export function stripInstallParams(url) {
+  const [path = "/", query = ""] = String(url ?? "/").split("?", 2);
+  const params = new URLSearchParams(query);
+  params.delete("install");
+  params.delete("platform");
+  const rest = params.toString();
+  return rest ? `${path}?${rest}` : path;
+}
+
+export function renderInstallPageHtml(template, { host, url } = {}) {
+  return String(template)
+    .replaceAll("{{APP_NAME}}", escapeHtml(appNameFromHost(host)))
+    .replaceAll("{{APP_URL}}", escapeHtml(stripInstallParams(url)));
+}
+
+export function renderWebManifest(hostHeader) {
+  const name = appNameFromHost(hostHeader);
+  return JSON.stringify(
+    {
+      name,
+      short_name: name,
+      id: "/",
+      start_url: "/",
+      scope: "/",
+      display: "standalone",
+      background_color: "#000000",
+      theme_color: "#000000",
+      icons: [
+        {
+          src: "/__grok/icon-180.png",
+          sizes: "180x180",
+          type: "image/png",
+        },
+      ],
+    },
+    null,
+    2,
+  );
+}
+
+export function grokPwaHeadTags(appName = DEFAULT_APP_NAME) {
+  return [
+    // Standalone display comes from the manifest ("display": "standalone");
+    // the legacy *-web-app-capable metas it replaces are deliberately absent.
+    ["manifest", '<link rel="manifest" href="/__grok/manifest.webmanifest">'],
+    ["apple-touch-icon", '<link rel="apple-touch-icon" href="/__grok/icon-180.png">'],
+    [
+      "apple-mobile-web-app-title",
+      `<meta name="apple-mobile-web-app-title" content="${escapeHtml(appName)}">`,
+    ],
+    [
+      "apple-mobile-web-app-status-bar-style",
+      '<meta name="apple-mobile-web-app-status-bar-style" content="black">',
+    ],
+    ["theme-color", '<meta name="theme-color" content="#000000">'],
+  ];
+}
+
+export const GROK_EXTENSIONS_SCRIPT_SRC = "https://grok.com/grok-app-builder/extensions.js";
+
+export function readGrokProjectId() {
+  const fromProcess = typeof process !== "undefined" ? process.env?.VITE_PROJECT_ID : "";
+  return String(fromProcess ?? "").trim();
+}
+
+export function readGrokExtensionsEnabled() {
+  const fromProcess = typeof process !== "undefined" ? process.env?.VITE_GROK_EXTENSIONS : "";
+  return String(fromProcess ?? "").trim() !== "0";
+}
+
+export function readXCreator() {
+  const fromProcess = typeof process !== "undefined" ? process.env?.X_CREATOR : "";
+  return String(fromProcess ?? "").trim();
+}
+
+export function readXCreatorId() {
+  const fromProcess = typeof process !== "undefined" ? process.env?.X_CREATOR_ID : "";
+  return String(fromProcess ?? "").trim();
+}
+
+export function grokXCreatorHeadTags(creator = readXCreator(), creatorId = readXCreatorId()) {
+  const name = String(creator ?? "").trim();
+  const id = String(creatorId ?? "").trim();
+  if (!name || !id) return [];
+  return [
+    `<meta property="x:creator" content="${escapeHtml(name)}">`,
+    `<meta property="x:creator:id" content="${escapeHtml(id)}">`,
+  ];
+}
+
+/** Platform "Created with Grok" banner — injected into every HTML document. */
+export function grokExtensionsHeadTags(projectId = readGrokProjectId()) {
+  const id = escapeHtml(projectId);
+  const tags = [];
+  if (projectId) {
+    tags.push(`<meta name="grok-project-id" content="${id}">`);
+  }
+  if (!readGrokExtensionsEnabled()) return tags;
+  tags.push(
+    `<script src="${GROK_EXTENSIONS_SCRIPT_SRC}"${
+      projectId ? ` data-project-id="${id}"` : ""
+    } defer></script>`,
+  );
+  return tags;
+}
+
+export function readOgSite(cwd = process.cwd()) {
+  try {
+    const raw = readFileSync(join(cwd, OG_SITE_REL_PATH), "utf8");
+    const parsed = JSON.parse(raw);
+    return parsed && typeof parsed === "object" && !Array.isArray(parsed) ? parsed : {};
+  } catch {
+    return {};
+  }
+}
+
+/** Public path of an on-disk share card, or "" if neither file exists. */
+export function ogCardPublicPath(cwd = process.cwd()) {
+  if (existsSync(join(cwd, "public/og.jpg"))) return "/og.jpg";
+  if (existsSync(join(cwd, "public/og.png"))) return "/og.png";
+  return "";
+}
+
+function detectCustomOgCard(cwd = process.cwd(), site = {}) {
+  if (ogCardPublicPath(cwd)) return true;
+  // Vercel runtime has no public/: trust a bake that already saw the file.
+  return siteHasCustomCard(site) || Boolean(String(site.image ?? "").trim());
+}
+
+/** Snapshot for Vite/Nitro to bake into the server bundle (Vercel has no workspace FS). */
+export function snapshotOgIdentity(cwd = process.cwd()) {
+  const site = { ...readOgSite(cwd) };
+  const disk = ogCardPublicPath(cwd);
+  if (disk) {
+    site.card = "custom";
+    site.image = disk;
+  } else {
+    // site.json `card=custom` without a file must not bake a 404 /og.jpg URL.
+    if (siteHasCustomCard(site)) delete site.card;
+    if (site.image) delete site.image;
+  }
+  if (existsSync(join(cwd, "public/x-banner.jpg"))) {
+    site.banner = site.banner || "/x-banner.jpg";
+  }
+  return { site };
+}
+
+export function customOgAssetPath(cwd = process.cwd()) {
+  return ogCardPublicPath(cwd) || "/og.jpg";
+}
+
+export function ogServiceUrl() {
+  const fromEnv = String(process.env?.VITE_OG_SERVICE_URL ?? "").trim();
+  return (fromEnv || OG_SERVICE_URL_DEFAULT).replace(/\/+$/, "");
+}
+
+export function titleFromDocument(html) {
+  const match = String(html ?? "").match(/<title\b[^>]*>([^<]*)<\/title>/i);
+  return match ? unescapeHtml(match[1]).trim() : "";
+}
+
+export function resolveOgTitle(
+  site = {},
+  appName = DEFAULT_APP_NAME,
+  host = "",
+  documentTitle = "",
+) {
+  const fromSite = String(site.title ?? "").trim();
+  if (fromSite) return fromSite;
+  const fromDoc = String(documentTitle ?? "").trim();
+  if (fromDoc) return fromDoc;
+  const fromHost = appNameFromHost(host);
+  if (fromHost && fromHost !== DEFAULT_APP_NAME) return fromHost;
+  const fromArg = String(appName ?? "").trim();
+  return fromArg || DEFAULT_APP_NAME;
+}
+
+export function siteHasCustomCard(site = {}) {
+  return String(site.card ?? "").toLowerCase() === "custom";
+}
+
+/**
+ * Preview: public/og.jpg|png on disk.
+ * Vercel: the bake (`card=custom` / `image`) because the function cannot stat public/.
+ * Otherwise empty — caller emits the og.grok.me placeholder.
+ */
+export function resolveOgCardAsset(site = {}, cwd = process.cwd()) {
+  return ogCardPublicPath(cwd) || (detectCustomOgCard(cwd, site) ? String(site.image ?? "").trim() || "/og.jpg" : "");
+}
+
+/** Stamp `card=custom` when public/og.jpg or public/og.png is on disk. */
+function applyCustomCardFromFs(site, cwd) {
+  const disk = ogCardPublicPath(cwd);
+  if (!disk) return site;
+  return { ...site, card: "custom", image: disk };
+}
+
+export function grokOgHeadTags({
+  host = "",
+  appName = DEFAULT_APP_NAME,
+  site = {},
+  documentTitle = "",
+  cwd = process.cwd(),
+} = {}) {
+  const title = resolveOgTitle(site, appName, host, documentTitle);
+  const publicHost = resolvePublicHost(host);
+  const tags = [
+    `<meta name="twitter:card" content="summary_large_image">`,
+    `<meta property="og:title" content="${escapeHtml(title)}">`,
+  ];
+  const description = String(site.description ?? "").trim();
+  if (description) {
+    tags.push(`<meta property="og:description" content="${escapeHtml(description)}">`);
+  }
+  if (String(site.type ?? "").toLowerCase() === "x:game") {
+    tags.push(`<meta property="og:type" content="x:game">`);
+  }
+  if (publicHost) {
+    const asset = resolveOgCardAsset(site, cwd);
+    const custom = Boolean(asset);
+    let image = custom
+      ? `https://${publicHost}${asset.startsWith("/") ? asset : `/${asset}`}`
+      : `${ogServiceUrl()}/v1/card.png?host=${encodeURIComponent(publicHost)}&title=${encodeURIComponent(title)}`;
+    const color = !custom ? placeholderCardColor(site) : "";
+    if (color) image += `&color=${encodeURIComponent(color)}`;
+    tags.push(`<meta property="og:image" content="${escapeHtml(image)}">`);
+    tags.push(`<meta property="og:image:width" content="1200">`);
+    tags.push(`<meta property="og:image:height" content="630">`);
+    const banner = String(site.banner ?? "").trim();
+    if (banner) {
+      const bannerUrl = `https://${publicHost}${banner.startsWith("/") ? banner : `/${banner}`}`;
+      tags.push(`<meta property="x:game:image" content="${escapeHtml(bannerUrl)}">`);
+      tags.push(`<meta property="x:game:image:width" content="1200">`);
+      tags.push(`<meta property="x:game:image:height" content="264">`);
+    }
+  }
+  return tags;
+}
+
+function stripGrokExtensionsScript(html) {
+  return String(html).replace(
+    /<script\b[^>]*\bsrc\s*=\s*["'][^"']*\/grok-app-builder\/extensions\.js[^"']*["'][^>]*>\s*<\/script>/gi,
+    "",
+  );
+}
+
+export function stripShareMetaTags(html) {
+  return String(html).replace(/<meta\b[^>]*>/gi, (tag) => {
+    const attrs = [...tag.matchAll(/\b(?:property|name)\s*=\s*["']([^"']+)["']/gi)];
+    for (const match of attrs) {
+      if (SHARE_META_KEYS.has(String(match[1]).toLowerCase())) return "";
+    }
+    return tag;
+  });
+}
+
+function insertAfterHeadOpen(html, snippet) {
+  if (/<head\b[^>]*>/i.test(html)) {
+    return html.replace(/<head\b[^>]*>/i, (open) => `${open}${snippet}`);
+  }
+  if (/<html\b[^>]*>/i.test(html)) {
+    return html.replace(/<html\b[^>]*>/i, (open) => `${open}<head>${snippet}</head>`);
+  }
+  return `<!doctype html><html><head>${snippet}</head>${html}`;
+}
+
+function insertBeforeHeadClose(html, snippet) {
+  if (/<\/head>/i.test(html)) return html.replace(/<\/head>/i, `${snippet}</head>`);
+  return insertAfterHeadOpen(html, snippet);
+}
+
+export function normalizeHeadContext(ctx = {}) {
+  const cwd = ctx.cwd ?? process.cwd();
+  // Middleware passes a baked `site`. Still consult the workspace so a
+  // public/og.jpg generated after that snapshot (or missed by a wrong cwd)
+  // wins over the og.grok.me placeholder. Vercel has no public/ to read, so
+  // a correct bake is unchanged.
+  const site = applyCustomCardFromFs(
+    ctx.site !== undefined ? ctx.site : snapshotOgIdentity(cwd).site,
+    cwd,
+  );
+  const appName = resolveOgTitle(site, ctx.appName ?? DEFAULT_APP_NAME, ctx.host ?? "");
+  return {
+    appName,
+    projectId: ctx.projectId ?? readGrokProjectId(),
+    creator: ctx.creator ?? readXCreator(),
+    creatorId: ctx.creatorId ?? readXCreatorId(),
+    host: ctx.host ?? "",
+    cwd,
+    site,
+  };
+}
+
+export function injectGrokPwaHead(html, ctx = {}) {
+  if (typeof html !== "string") return html;
+  const { site, projectId, creator, creatorId, host, cwd } = normalizeHeadContext(ctx);
+  const documentTitle = titleFromDocument(html);
+  const appName = resolveOgTitle(
+    site,
+    ctx.appName ?? DEFAULT_APP_NAME,
+    host,
+    documentTitle,
+  );
+  let next = stripShareMetaTags(html);
+  if (!readGrokExtensionsEnabled()) next = stripGrokExtensionsScript(next);
+
+  const missing = grokPwaHeadTags(appName)
+    .filter(([key]) => {
+      if (key === "manifest") return !next.includes('href="/__grok/manifest.webmanifest"');
+      if (key === "apple-touch-icon") return !next.includes('href="/__grok/icon-180.png"');
+      return !next.includes(`name="${key}"`);
+    })
+    .map(([, tag]) => tag);
+
+  next = insertAfterHeadOpen(
+    next,
+    grokOgHeadTags({ host, appName, site, documentTitle, cwd }).join(""),
+  );
+
+  if (readGrokExtensionsEnabled() && !next.includes("/grok-app-builder/extensions.js")) {
+    missing.push(...grokExtensionsHeadTags(projectId));
+  } else if (projectId && !next.includes('name="grok-project-id"')) {
+    missing.push(`<meta name="grok-project-id" content="${escapeHtml(projectId)}">`);
+  }
+  if (
+    projectId &&
+    !next.includes('property="grok:app_id"') &&
+    !next.includes("property='grok:app_id'")
+  ) {
+    missing.push(`<meta property="grok:app_id" content="${escapeHtml(projectId)}">`);
+  }
+  const creatorTags = grokXCreatorHeadTags(creator, creatorId);
+  if (creatorTags.length > 0) {
+    const hasCreator =
+      next.includes('property="x:creator" content=') ||
+      next.includes("property='x:creator' content=");
+    if (!hasCreator) missing.push(creatorTags[0]);
+    if (!next.includes('property="x:creator:id"')) missing.push(creatorTags[1]);
+  }
+
+  if (missing.length === 0) return next;
+  return insertBeforeHeadClose(next, missing.join(""));
+}
+
+function findHeadClose(buf) {
+  const at = buf.toString("latin1").search(/<\/head>/i);
+  return at;
+}
+
+/**
+ * Streaming head injector: buffers only until `</head>` (ASCII marker; never
+ * appears inside a UTF-8 continuation byte), overwrites share-card metas,
+ * then passes later chunks through so streaming SSR keeps streaming.
+ */
+export function createHeadInjector(ctx = {}) {
+  const normalized = normalizeHeadContext(ctx);
+
+  /** @type {Buffer[]} */
+  let pending = [];
+  let done = false;
+
+  const apply = (html) =>
+    injectGrokPwaHead(html, {
+      appName: normalized.appName,
+      projectId: normalized.projectId,
+      creator: normalized.creator,
+      creatorId: normalized.creatorId,
+      host: normalized.host,
+      cwd: normalized.cwd,
+      site: normalized.site,
+    });
+
+  return {
+    /** @param {Uint8Array | string} chunk @returns {Buffer[]} chunks ready to emit */
+    push(chunk) {
+      const buf = Buffer.isBuffer(chunk) ? chunk : Buffer.from(chunk);
+      if (done) return [buf];
+      pending.push(buf);
+      const joined = Buffer.concat(pending);
+      const at = findHeadClose(joined);
+      if (at === -1) return [];
+      done = true;
+      pending = [];
+      const closeLen = joined.toString("latin1", at).match(/^<\/head>/i)[0].length;
+      const head = apply(joined.subarray(0, at + closeLen).toString("utf8"));
+      return [Buffer.concat([Buffer.from(head, "utf8"), joined.subarray(at + closeLen)])];
+    },
+    /** @returns {Buffer[]} whatever is still buffered (no `</head>` seen) */
+    flush() {
+      if (done || pending.length === 0) return [];
+      const rest = Buffer.concat(pending);
+      pending = [];
+      done = true;
+      return [Buffer.from(apply(rest.toString("utf8")), "utf8")];
+    },
+  };
+}

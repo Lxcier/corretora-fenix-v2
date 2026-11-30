@@ -1,1 +1,19 @@
-aW1wb3J0IHsgY3JlYXRlUm91dGVyIH0gZnJvbSAiQHRhbnN0YWNrL3JlYWN0LXJvdXRlciI7CmltcG9ydCB7IEFwcEVycm9yQ29tcG9uZW50IH0gZnJvbSAiQC9saWIvZXJyb3ItY29tcG9uZW50IjsKaW1wb3J0IHsgcHJldmlld1BhdGhSZXdyaXRlIH0gZnJvbSAiQC9saWIvcHJldmlldy1wYXRoLXByZWZpeCI7CmltcG9ydCB7IHJvdXRlVHJlZSB9IGZyb20gIi4vcm91dGVUcmVlLmdlbiI7CgpleHBvcnQgZnVuY3Rpb24gZ2V0Um91dGVyKCkgewogIHJldHVybiBjcmVhdGVSb3V0ZXIoewogICAgcm91dGVUcmVlLAogICAgcmV3cml0ZTogcHJldmlld1BhdGhSZXdyaXRlKCksCiAgICBkZWZhdWx0RXJyb3JDb21wb25lbnQ6IEFwcEVycm9yQ29tcG9uZW50LAogICAgc2Nyb2xsUmVzdG9yYXRpb246IHRydWUsCiAgfSk7Cn0KCmRlY2xhcmUgbW9kdWxlICJAdGFuc3RhY2svcmVhY3Qtcm91dGVyIiB7CiAgaW50ZXJmYWNlIFJlZ2lzdGVyIHsKICAgIHJvdXRlcjogUmV0dXJuVHlwZTx0eXBlb2YgZ2V0Um91dGVyPjsKICB9Cn0K
+import { createRouter } from "@tanstack/react-router";
+import { AppErrorComponent } from "@/lib/error-component";
+import { previewPathRewrite } from "@/lib/preview-path-prefix";
+import { routeTree } from "./routeTree.gen";
+
+export function getRouter() {
+  return createRouter({
+    routeTree,
+    rewrite: previewPathRewrite(),
+    defaultErrorComponent: AppErrorComponent,
+    scrollRestoration: true,
+  });
+}
+
+declare module "@tanstack/react-router" {
+  interface Register {
+    router: ReturnType<typeof getRouter>;
+  }
+}

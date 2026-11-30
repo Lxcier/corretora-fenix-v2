@@ -1,1 +1,160 @@
-Ly8gQHRzLWNoZWNrCi8qKgogKiBUaGUgc2lnbi1vdXQgc2VxdWVuY2UgdXNlZCBieSBgc3JjL2xpYi9hdXRoL2NsaWVudC50c2AsIGtlcHQgaGVyZSBhcyBhIHB1cmUKICogbW9kdWxlIHNvIGl0cyBlZmZlY3RzIGNhbiBiZSB1bml0LXRlc3RlZCAoYG5vZGUgLS10ZXN0YCBvbmx5IGNvdmVycwogKiBgc2NyaXB0cy9gKSwgdGhlIHNhbWUgc3BsaXQgYG1pZ3JhdGlvbi1wbGFuLm1qc2AgdXNlcyBmb3IgdGhlIHR3byBhcHBsaWVycy4KICoKICogVGhlIHR3byBlbnZpcm9ubWVudHMgYXV0aGVudGljYXRlIGRpZmZlcmVudGx5LCBzbyB0aGV5IG5lZWQgZGlmZmVyZW50CiAqIGFuc3dlcnMgdG8gInRoZSBzZXJ2ZXIgZGlkIG5vdCByZXBseSI6CiAqCiAqIC0gKipMaXZlIHByZXZpZXcqKiDigJQgYSBwYXJ0aXRpb25lZCBpZnJhbWUgd2l0aCBubyByZWFkYWJsZSBzZXNzaW9uIGNvb2tpZTsKICogICB0aGUgc2Vzc2lvbiByaWRlcyB0aGUgYmVhcmVyIHRva2VuIGluIGBzZXNzaW9uU3RvcmFnZWAuIERyb3BwaW5nIHRoYXQgdG9rZW4KICogICBJUyBiZWluZyBzaWduZWQgb3V0LCBzbyB0aGUgc2VydmVyIGNhbGwgaXMgYmVzdCBlZmZvcnQgYW5kIGEgd2VkZ2VkIHJlcXVlc3QKICogICBtdXN0IG5ldmVyIHN0cmFuZCB0aGUgYnV0dG9uLiBUaGlzIGlzIHdoZXJlIHRoZSBoYW5nIGFjdHVhbGx5IGhhcHBlbnMuCiAqIC0gKipEZXBsb3llZCoqIOKAlCB0aGUgc2Vzc2lvbiByaWRlcyBhbiBIdHRwT25seSBgX19Ib3N0LWAgY29va2llIHRoYXQgSlMKICogICBjYW5ub3QgZGVsZXRlLiBPTkxZIGEgY29tcGxldGVkIHNpZ24tb3V0IHJlc3BvbnNlIGNsZWFycyBpdCwgYW5kCiAqICAgYHNlcnZlci50c2AgZW5hYmxlcyBgc2Vzc2lvbi5jb29raWVDYWNoZWAgKG1heEFnZSAzMDApLCBzbyBgL2dldC1zZXNzaW9uYAogKiAgIHdvdWxkIGtlZXAgYW5zd2VyaW5nIGZyb20gdGhlIGNhY2hlZCBjb29raWUgZm9yIG1pbnV0ZXMgYWZ0ZXJ3YXJkcy4KICogICBSZWRpcmVjdGluZyBvbiBhIHRpbWVvdXQgd291bGQgc2hvdyB0aGUgdmlzaXRvciAic2lnbmVkIG91dCIgd2hpbGUgdGhlaXIKICogICBzZXNzaW9uIGlzIHN0aWxsIGxpdmUg4oCUIHNvIGhlcmUgd2UgZmFpbCBsb3VkbHkgaW5zdGVhZCBvZiBwcmV0ZW5kaW5nLgogKi8KCi8qKgogKiBMaXZlIHByZXZpZXc6IGFnZ3Jlc3NpdmUsIGJlY2F1c2UgdGhlIGxvY2FsIGNsZWFyIGlzIHdoYXQgc2lnbnMgdGhlIHVzZXIgb3V0LgogKiBUaGUgc2FtZS1vcmlnaW4gUE9TVCBub3JtYWxseSBhbnN3ZXJzIGluIHRlbnMgb2YgbXM7IGxvd2VyIHdvdWxkIHN0YXJ0CiAqIGFiYW5kb25pbmcgc2xvdy1idXQtd29ya2luZyBzaWduLW91dHMgZm9yIG5vIGdhaW4uCiAqLwpleHBvcnQgY29uc3QgUFJFVklFV19TSUdOX09VVF9USU1FT1VUX01TID0gMTUwMDsKCi8qKgogKiBEZXBsb3llZDogZ2VuZXJvdXMsIGJlY2F1c2Ugb25seSB0aGUgc2VydmVyIGNhbiBlbmQgdGhpcyBzZXNzaW9uIOKAlCBidXQgc3RpbGwKICogYm91bmRlZCwgc28gYSB3ZWRnZWQgcmVxdWVzdCByZXBvcnRzIGZhaWx1cmUgdGhlIHZpc2l0b3IgY2FuIHJldHJ5IGluc3RlYWQgb2YKICogc3Bpbm5pbmcgZm9yZXZlci4gQSBzaWduLW91dCBzdGlsbCB1bmFuc3dlcmVkIGF0IDEwcyBpcyBub3QgZ29pbmcgdG8gbGFuZC4KICovCmV4cG9ydCBjb25zdCBERVBMT1lFRF9TSUdOX09VVF9USU1FT1VUX01TID0gMTBfMDAwOwoKLyoqCiAqIEhvdyBsb25nIHRvIHdhaXQgZm9yIGEgc2lnbi1vdXQgaW4gdGhpcyBlbnZpcm9ubWVudC4gRXZlcnkgc2lnbi1vdXQgbmV0d29yawogKiBjYWxsIHBpY2tzIGl0cyBib3VuZCBoZXJlLCBzbyB0aGUgcHJldmlldy9kZXBsb3llZCBzcGxpdCBjYW5ub3QgZHJpZnQgYXBhcnQKICogYmV0d2VlbiBjYWxsZXJzLgogKiBAcGFyYW0ge2Jvb2xlYW59IGxpdmVQcmV2aWV3CiAqIEByZXR1cm5zIHtudW1iZXJ9CiAqLwpleHBvcnQgZnVuY3Rpb24gc2lnbk91dFRpbWVvdXRNcyhsaXZlUHJldmlldykgewogIHJldHVybiBsaXZlUHJldmlldyA/IFBSRVZJRVdfU0lHTl9PVVRfVElNRU9VVF9NUyA6IERFUExPWUVEX1NJR05fT1VUX1RJTUVPVVRfTVM7Cn0KCi8qKgogKiBSdW4gYHN0YXJ0KClgIGJ1dCBnaXZlIHVwIGFmdGVyIGB0aW1lb3V0TXNgLCByZXBvcnRpbmcgd2hpY2ggaGFwcGVuZWQuIE5ldmVyCiAqIHJlamVjdHMg4oCUIGNhbGxlcnMgZGVjaWRlIHdoYXQgYSBmYWlsdXJlIG1lYW5zLCBhbmQgYSBgdHJ5L2NhdGNoYCBhcm91bmQgYW4KICogYGF3YWl0YCBkb2VzIG5vdGhpbmcgZm9yIGEgcHJvbWlzZSB0aGF0IG5ldmVyIHNldHRsZXMuCiAqIEBwYXJhbSB7KCkgPT4gdW5rbm93bn0gc3RhcnQKICogQHBhcmFtIHtudW1iZXJ9IHRpbWVvdXRNcwogKiBAcmV0dXJucyB7UHJvbWlzZTwib2siIHwgImZhaWxlZCIgfCAidGltZW91dCI+fQogKi8KZXhwb3J0IGZ1bmN0aW9uIHNldHRsZVdpdGhpbihzdGFydCwgdGltZW91dE1zKSB7CiAgcmV0dXJuIG5ldyBQcm9taXNlKChyZXNvbHZlKSA9PiB7CiAgICBjb25zdCB0aW1lciA9IHNldFRpbWVvdXQoKCkgPT4gcmVzb2x2ZSgidGltZW91dCIpLCB0aW1lb3V0TXMpOwogICAgLyoqIEBwYXJhbSB7Im9rIiB8ICJmYWlsZWQifSBvdXRjb21lICovCiAgICBjb25zdCBkb25lID0gKG91dGNvbWUpID0+IHsKICAgICAgY2xlYXJUaW1lb3V0KHRpbWVyKTsKICAgICAgcmVzb2x2ZShvdXRjb21lKTsKICAgIH07CiAgICB0cnkgewogICAgICBQcm9taXNlLnJlc29sdmUoc3RhcnQoKSkudGhlbigKICAgICAgICAoKSA9PiBkb25lKCJvayIpLAogICAgICAgICgpID0+IGRvbmUoImZhaWxlZCIpLAogICAgICApOwogICAgfSBjYXRjaCB7CiAgICAgIGRvbmUoImZhaWxlZCIpOwogICAgfQogIH0pOwp9CgovKioKICogQHR5cGVkZWYge29iamVjdH0gU2lnbk91dFN0ZXBzCiAqIEBwcm9wZXJ0eSB7Ym9vbGVhbn0gbGl2ZVByZXZpZXcgV2hldGhlciB0aGUgYXBwIGlzIHRoZSBzYW5kYm94IHByZXZpZXcgaWZyYW1lLgogKiBAcHJvcGVydHkge2Jvb2xlYW59IGhhc0JlYXJlciBXaGV0aGVyIGEgcHJldmlldyBiZWFyZXIgdG9rZW4gaXMgc3RvcmVkLgogKiBAcHJvcGVydHkgeygpID0+IHVua25vd259IHJlcXVlc3RTaWduT3V0IEFzayB0aGUgc2VydmVyIHRvIGVuZCB0aGUgc2Vzc2lvbjsgbXVzdCByZWplY3Qgb24gYSBmYWlsZWQgcmVzcG9uc2UuCiAqIEBwcm9wZXJ0eSB7KCkgPT4gdm9pZH0gY2xlYXJUb2tlbiBEcm9wIHRoZSBzdG9yZWQgYmVhcmVyIHRva2VuLgogKiBAcHJvcGVydHkgeygpID0+IHZvaWR9IHJlZGlyZWN0IExlYXZlIHRoZSBwYWdlLgogKiBAcHJvcGVydHkge251bWJlcn0gW3RpbWVvdXRNc10KICovCgovKioKICogRW5kIHRoZSBzZXNzaW9uLCB0aGVuIGNsZWFyIHRoZSBsb2NhbCB0b2tlbiBhbmQgcmVkaXJlY3QuCiAqCiAqIEluIHRoZSBsaXZlIHByZXZpZXcgdGhvc2UgbGFzdCB0d28gYWx3YXlzIHJ1bi4gV2hlbiBkZXBsb3llZCB0aGV5IHJ1biBvbmx5IGlmCiAqIHRoZSBzZXJ2ZXIgY29uZmlybWVkLCBiZWNhdXNlIG5vdGhpbmcgZWxzZSBjYW4gY2xlYXIgdGhlIGNvb2tpZSDigJQgYSBmYWlsZWQgb3IKICogdGltZWQtb3V0IHNpZ24tb3V0IHRocm93cyByYXRoZXIgdGhhbiByZXBvcnRpbmcgYSBzaWduLW91dCB0aGF0IGRpZCBub3QKICogaGFwcGVuLgogKiBAcGFyYW0ge1NpZ25PdXRTdGVwc30gc3RlcHMKICogQHJldHVybnMge1Byb21pc2U8dm9pZD59CiAqLwpleHBvcnQgYXN5bmMgZnVuY3Rpb24gcnVuU2lnbk91dCh7CiAgbGl2ZVByZXZpZXcsCiAgaGFzQmVhcmVyLAogIHJlcXVlc3RTaWduT3V0LAogIGNsZWFyVG9rZW4sCiAgcmVkaXJlY3QsCiAgdGltZW91dE1zLAp9KSB7CiAgaWYgKGxpdmVQcmV2aWV3KSB7CiAgICAvLyBObyBiZWFyZXIgbWVhbnMgYSBwYXJ0aXRpb25lZCBpZnJhbWUgd2l0aCBub3RoaW5nIHRvIGludmFsaWRhdGU7IHdpdGggb25lLAogICAgLy8gc3RpbGwgaW52YWxpZGF0ZSBpdCBzZXJ2ZXItc2lkZSwganVzdCBkb24ndCBibG9jayBvbiB0aGUgYW5zd2VyLgogICAgaWYgKGhhc0JlYXJlcikgewogICAgICBhd2FpdCBzZXR0bGVXaXRoaW4ocmVxdWVzdFNpZ25PdXQsIHRpbWVvdXRNcyA/PyBzaWduT3V0VGltZW91dE1zKGxpdmVQcmV2aWV3KSk7CiAgICB9CiAgICBjbGVhclRva2VuKCk7CiAgICByZWRpcmVjdCgpOwogICAgcmV0dXJuOwogIH0KCiAgY29uc3Qgb3V0Y29tZSA9IGF3YWl0IHNldHRsZVdpdGhpbihyZXF1ZXN0U2lnbk91dCwgdGltZW91dE1zID8/IHNpZ25PdXRUaW1lb3V0TXMobGl2ZVByZXZpZXcpKTsKICBpZiAob3V0Y29tZSAhPT0gIm9rIikgewogICAgdGhyb3cgbmV3IEVycm9yKAogICAgICBvdXRjb21lID09PSAidGltZW91dCIKICAgICAgICA/ICJTaWduLW91dCB0aW1lZCBvdXQg4oCUIHlvdSBhcmUgc3RpbGwgc2lnbmVkIGluLiBQbGVhc2UgdHJ5IGFnYWluLiIKICAgICAgICA6ICJTaWduLW91dCBmYWlsZWQg4oCUIHlvdSBhcmUgc3RpbGwgc2lnbmVkIGluLiBQbGVhc2UgdHJ5IGFnYWluLiIsCiAgICApOwogIH0KICBjbGVhclRva2VuKCk7CiAgcmVkaXJlY3QoKTsKfQoKLyoqCiAqIEB0eXBlZGVmIHtvYmplY3R9IFByZVNpZ25JblN0ZXBzCiAqIEBwcm9wZXJ0eSB7Ym9vbGVhbn0gbGl2ZVByZXZpZXcgV2hldGhlciB0aGUgYXBwIGlzIHRoZSBzYW5kYm94IHByZXZpZXcgaWZyYW1lLgogKiBAcHJvcGVydHkge2Jvb2xlYW59IGhhc0JlYXJlciBXaGV0aGVyIGEgcHJldmlldyBiZWFyZXIgdG9rZW4gaXMgc3RvcmVkLgogKiBAcHJvcGVydHkgeygpID0+IHVua25vd259IHJlcXVlc3RTaWduT3V0IEFzayB0aGUgc2VydmVyIHRvIGVuZCBhbnkgcHJpb3Igc2Vzc2lvbi4KICogQHByb3BlcnR5IHsoKSA9PiB2b2lkfSBjbGVhclRva2VuIERyb3AgdGhlIHN0b3JlZCBiZWFyZXIgdG9rZW4uCiAqIEBwcm9wZXJ0eSB7bnVtYmVyfSBbdGltZW91dE1zXQogKi8KCi8qKgogKiBEcm9wIGFueSBwcmlvciBzZXNzaW9uIGJlZm9yZSBhIG5ldyBzaWduLWluIHN0YXJ0cywgc28gc3dpdGNoaW5nIHByb3ZpZGVycwogKiBhY3R1YWxseSBzd2l0Y2hlcyBpZGVudGl0eS4KICoKICogRGVsaWJlcmF0ZWx5IEJFU1QgRUZGT1JUIOKAlCB1bmxpa2UgYHJ1blNpZ25PdXRgIHRoaXMgbmV2ZXIgdGhyb3dzLiBJdCBhbHNvCiAqIHJ1bnMgd2hlbiB0aGVyZSBpcyBubyBwcmlvciBzZXNzaW9uIGF0IGFsbCwgc28gdHJlYXRpbmcgYSBmYWlsdXJlIGFzIGZhdGFsCiAqIHdvdWxkIGJsb2NrIGZpcnN0LXRpbWUgc2lnbi1pbiBvbiBhIHRyYW5zcG9ydCBoaWNjdXAsIGZvciBhIHZpc2l0b3Igd2l0aCBubwogKiBzZXNzaW9uIHRvIHByb3RlY3QuIFRoZSBzdWJzZXF1ZW50IE9BdXRoIGZsb3cgaXNzdWVzIGEgZnJlc2ggc2Vzc2lvbiBlaXRoZXIKICogd2F5LiBPbmx5IHRoZSB3YWl0IGlzIGJvdW5kZWQsIGFuZCBieSB0aGUgc2FtZSBwZXItZW52aXJvbm1lbnQgcnVsZSBhcwogKiBgcnVuU2lnbk91dGA6IGEgZGVwbG95ZWQgc2Vzc2lvbiBkaWVzIHNlcnZlci1zaWRlLCBzbyBpdCBnZXRzIHRoZSBmdWxsCiAqIHdpbmRvdyByYXRoZXIgdGhhbiB0aGUgcHJldmlldydzIGFnZ3Jlc3NpdmUgb25lLgogKiBAcGFyYW0ge1ByZVNpZ25JblN0ZXBzfSBzdGVwcwogKiBAcmV0dXJucyB7UHJvbWlzZTx2b2lkPn0KICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBydW5QcmVTaWduSW5TaWduT3V0KHsKICBsaXZlUHJldmlldywKICBoYXNCZWFyZXIsCiAgcmVxdWVzdFNpZ25PdXQsCiAgY2xlYXJUb2tlbiwKICB0aW1lb3V0TXMsCn0pIHsKICAvLyBJbiB0aGUgcHJldmlldyBhIG1pc3NpbmcgYmVhcmVyIG1lYW5zIHRoZXJlIGlzIG5vdGhpbmcgdG8gY2xlYXIuCiAgaWYgKGhhc0JlYXJlciB8fCAhbGl2ZVByZXZpZXcpIHsKICAgIGF3YWl0IHNldHRsZVdpdGhpbihyZXF1ZXN0U2lnbk91dCwgdGltZW91dE1zID8/IHNpZ25PdXRUaW1lb3V0TXMobGl2ZVByZXZpZXcpKTsKICB9CiAgY2xlYXJUb2tlbigpOwp9Cg==
+// @ts-check
+/**
+ * The sign-out sequence used by `src/lib/auth/client.ts`, kept here as a pure
+ * module so its effects can be unit-tested (`node --test` only covers
+ * `scripts/`), the same split `migration-plan.mjs` uses for the two appliers.
+ *
+ * The two environments authenticate differently, so they need different
+ * answers to "the server did not reply":
+ *
+ * - **Live preview** — a partitioned iframe with no readable session cookie;
+ *   the session rides the bearer token in `sessionStorage`. Dropping that token
+ *   IS being signed out, so the server call is best effort and a wedged request
+ *   must never strand the button. This is where the hang actually happens.
+ * - **Deployed** — the session rides an HttpOnly `__Host-` cookie that JS
+ *   cannot delete. ONLY a completed sign-out response clears it, and
+ *   `server.ts` enables `session.cookieCache` (maxAge 300), so `/get-session`
+ *   would keep answering from the cached cookie for minutes afterwards.
+ *   Redirecting on a timeout would show the visitor "signed out" while their
+ *   session is still live — so here we fail loudly instead of pretending.
+ */
+
+/**
+ * Live preview: aggressive, because the local clear is what signs the user out.
+ * The same-origin POST normally answers in tens of ms; lower would start
+ * abandoning slow-but-working sign-outs for no gain.
+ */
+export const PREVIEW_SIGN_OUT_TIMEOUT_MS = 1500;
+
+/**
+ * Deployed: generous, because only the server can end this session — but still
+ * bounded, so a wedged request reports failure the visitor can retry instead of
+ * spinning forever. A sign-out still unanswered at 10s is not going to land.
+ */
+export const DEPLOYED_SIGN_OUT_TIMEOUT_MS = 10_000;
+
+/**
+ * How long to wait for a sign-out in this environment. Every sign-out network
+ * call picks its bound here, so the preview/deployed split cannot drift apart
+ * between callers.
+ * @param {boolean} livePreview
+ * @returns {number}
+ */
+export function signOutTimeoutMs(livePreview) {
+  return livePreview ? PREVIEW_SIGN_OUT_TIMEOUT_MS : DEPLOYED_SIGN_OUT_TIMEOUT_MS;
+}
+
+/**
+ * Run `start()` but give up after `timeoutMs`, reporting which happened. Never
+ * rejects — callers decide what a failure means, and a `try/catch` around an
+ * `await` does nothing for a promise that never settles.
+ * @param {() => unknown} start
+ * @param {number} timeoutMs
+ * @returns {Promise<"ok" | "failed" | "timeout">}
+ */
+export function settleWithin(start, timeoutMs) {
+  return new Promise((resolve) => {
+    const timer = setTimeout(() => resolve("timeout"), timeoutMs);
+    /** @param {"ok" | "failed"} outcome */
+    const done = (outcome) => {
+      clearTimeout(timer);
+      resolve(outcome);
+    };
+    try {
+      Promise.resolve(start()).then(
+        () => done("ok"),
+        () => done("failed"),
+      );
+    } catch {
+      done("failed");
+    }
+  });
+}
+
+/**
+ * @typedef {object} SignOutSteps
+ * @property {boolean} livePreview Whether the app is the sandbox preview iframe.
+ * @property {boolean} hasBearer Whether a preview bearer token is stored.
+ * @property {() => unknown} requestSignOut Ask the server to end the session; must reject on a failed response.
+ * @property {() => void} clearToken Drop the stored bearer token.
+ * @property {() => void} redirect Leave the page.
+ * @property {number} [timeoutMs]
+ */
+
+/**
+ * End the session, then clear the local token and redirect.
+ *
+ * In the live preview those last two always run. When deployed they run only if
+ * the server confirmed, because nothing else can clear the cookie — a failed or
+ * timed-out sign-out throws rather than reporting a sign-out that did not
+ * happen.
+ * @param {SignOutSteps} steps
+ * @returns {Promise<void>}
+ */
+export async function runSignOut({
+  livePreview,
+  hasBearer,
+  requestSignOut,
+  clearToken,
+  redirect,
+  timeoutMs,
+}) {
+  if (livePreview) {
+    // No bearer means a partitioned iframe with nothing to invalidate; with one,
+    // still invalidate it server-side, just don't block on the answer.
+    if (hasBearer) {
+      await settleWithin(requestSignOut, timeoutMs ?? signOutTimeoutMs(livePreview));
+    }
+    clearToken();
+    redirect();
+    return;
+  }
+
+  const outcome = await settleWithin(requestSignOut, timeoutMs ?? signOutTimeoutMs(livePreview));
+  if (outcome !== "ok") {
+    throw new Error(
+      outcome === "timeout"
+        ? "Sign-out timed out — you are still signed in. Please try again."
+        : "Sign-out failed — you are still signed in. Please try again.",
+    );
+  }
+  clearToken();
+  redirect();
+}
+
+/**
+ * @typedef {object} PreSignInSteps
+ * @property {boolean} livePreview Whether the app is the sandbox preview iframe.
+ * @property {boolean} hasBearer Whether a preview bearer token is stored.
+ * @property {() => unknown} requestSignOut Ask the server to end any prior session.
+ * @property {() => void} clearToken Drop the stored bearer token.
+ * @property {number} [timeoutMs]
+ */
+
+/**
+ * Drop any prior session before a new sign-in starts, so switching providers
+ * actually switches identity.
+ *
+ * Deliberately BEST EFFORT — unlike `runSignOut` this never throws. It also
+ * runs when there is no prior session at all, so treating a failure as fatal
+ * would block first-time sign-in on a transport hiccup, for a visitor with no
+ * session to protect. The subsequent OAuth flow issues a fresh session either
+ * way. Only the wait is bounded, and by the same per-environment rule as
+ * `runSignOut`: a deployed session dies server-side, so it gets the full
+ * window rather than the preview's aggressive one.
+ * @param {PreSignInSteps} steps
+ * @returns {Promise<void>}
+ */
+export async function runPreSignInSignOut({
+  livePreview,
+  hasBearer,
+  requestSignOut,
+  clearToken,
+  timeoutMs,
+}) {
+  // In the preview a missing bearer means there is nothing to clear.
+  if (hasBearer || !livePreview) {
+    await settleWithin(requestSignOut, timeoutMs ?? signOutTimeoutMs(livePreview));
+  }
+  clearToken();
+}

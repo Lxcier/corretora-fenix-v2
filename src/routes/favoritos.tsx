@@ -1,1 +1,6 @@
-aW1wb3J0IHsgY3JlYXRlRmlsZVJvdXRlIH0gZnJvbSAiQHRhbnN0YWNrL3JlYWN0LXJvdXRlciI7CmltcG9ydCB7IFNhdmVkVmlldyB9IGZyb20gIkAvY29tcG9uZW50cy9zYXZlZC9TYXZlZFZpZXciOwoKZXhwb3J0IGNvbnN0IFJvdXRlID0gY3JlYXRlRmlsZVJvdXRlKCIvZmF2b3JpdG9zIikoewogIGNvbXBvbmVudDogU2F2ZWRWaWV3LAp9KTsK
+import { createFileRoute } from "@tanstack/react-router";
+import { SavedView } from "@/components/saved/SavedView";
+
+export const Route = createFileRoute("/favoritos")({
+  component: SavedView,
+});

@@ -1,1 +1,47 @@
-aW1wb3J0IGpzIGZyb20gIkBlc2xpbnQvanMiOwppbXBvcnQgcHJldHRpZXIgZnJvbSAiZXNsaW50LWNvbmZpZy1wcmV0dGllciI7CmltcG9ydCByZWFjdEhvb2tzIGZyb20gImVzbGludC1wbHVnaW4tcmVhY3QtaG9va3MiOwppbXBvcnQgcmVhY3RSZWZyZXNoIGZyb20gImVzbGludC1wbHVnaW4tcmVhY3QtcmVmcmVzaCI7CmltcG9ydCBnbG9iYWxzIGZyb20gImdsb2JhbHMiOwppbXBvcnQgdHNlc2xpbnQgZnJvbSAidHlwZXNjcmlwdC1lc2xpbnQiOwoKLyoqIEZsYXQgRVNMaW50IGNvbmZpZyBmb3IgdGhlIFRhblN0YWNrIFN0YXJ0IGFwcC1idWlsZGVyIHRlbXBsYXRlLiAqLwpleHBvcnQgZGVmYXVsdCB0c2VzbGludC5jb25maWcoCiAgewogICAgaWdub3JlczogWwogICAgICAiZGlzdC8qKiIsCiAgICAgICIub3V0cHV0LyoqIiwKICAgICAgIi52ZXJjZWwvKioiLAogICAgICAiLm5pdHJvLyoqIiwKICAgICAgIm5vZGVfbW9kdWxlcy8qKiIsCiAgICAgICJzcmMvcm91dGVUcmVlLmdlbi50cyIsCiAgICBdLAogIH0sCiAganMuY29uZmlncy5yZWNvbW1lbmRlZCwKICAuLi50c2VzbGludC5jb25maWdzLnJlY29tbWVuZGVkLAogIHsKICAgIGZpbGVzOiBbIioqLyoue3RzLHRzeCxqcyxqc3gsbWpzLGNqc30iXSwKICAgIGxhbmd1YWdlT3B0aW9uczogewogICAgICBlY21hVmVyc2lvbjogMjAyMiwKICAgICAgZ2xvYmFsczogeyAuLi5nbG9iYWxzLmJyb3dzZXIsIC4uLmdsb2JhbHMubm9kZSB9LAogICAgfSwKICAgIHBsdWdpbnM6IHsKICAgICAgInJlYWN0LWhvb2tzIjogcmVhY3RIb29rcywKICAgICAgInJlYWN0LXJlZnJlc2giOiByZWFjdFJlZnJlc2gsCiAgICB9LAogICAgcnVsZXM6IHsKICAgICAgLi4ucmVhY3RIb29rcy5jb25maWdzLnJlY29tbWVuZGVkLnJ1bGVzLAogICAgICAicmVhY3QtcmVmcmVzaC9vbmx5LWV4cG9ydC1jb21wb25lbnRzIjogWwogICAgICAgICJ3YXJuIiwKICAgICAgICB7IGFsbG93Q29uc3RhbnRFeHBvcnQ6IHRydWUgfSwKICAgICAgXSwKICAgICAgIkB0eXBlc2NyaXB0LWVzbGludC9uby11bnVzZWQtdmFycyI6IFsKICAgICAgICAid2FybiIsCiAgICAgICAgeyBhcmdzSWdub3JlUGF0dGVybjogIl5fIiwgdmFyc0lnbm9yZVBhdHRlcm46ICJeXyIgfSwKICAgICAgXSwKICAgICAgIkB0eXBlc2NyaXB0LWVzbGludC9uby1leHBsaWNpdC1hbnkiOiAib2ZmIiwKICAgIH0sCiAgfSwKICAvLyBEaXNhYmxlIHJ1bGVzIHRoYXQgY29uZmxpY3Qgd2l0aCBQcmV0dGllciBmb3JtYXR0aW5nLgogIHByZXR0aWVyLAopOwo=
+import js from "@eslint/js";
+import prettier from "eslint-config-prettier";
+import reactHooks from "eslint-plugin-react-hooks";
+import reactRefresh from "eslint-plugin-react-refresh";
+import globals from "globals";
+import tseslint from "typescript-eslint";
+
+/** Flat ESLint config for the TanStack Start app-builder template. */
+export default tseslint.config(
+  {
+    ignores: [
+      "dist/**",
+      ".output/**",
+      ".vercel/**",
+      ".nitro/**",
+      "node_modules/**",
+      "src/routeTree.gen.ts",
+    ],
+  },
+  js.configs.recommended,
+  ...tseslint.configs.recommended,
+  {
+    files: ["**/*.{ts,tsx,js,jsx,mjs,cjs}"],
+    languageOptions: {
+      ecmaVersion: 2022,
+      globals: { ...globals.browser, ...globals.node },
+    },
+    plugins: {
+      "react-hooks": reactHooks,
+      "react-refresh": reactRefresh,
+    },
+    rules: {
+      ...reactHooks.configs.recommended.rules,
+      "react-refresh/only-export-components": [
+        "warn",
+        { allowConstantExport: true },
+      ],
+      "@typescript-eslint/no-unused-vars": [
+        "warn",
+        { argsIgnorePattern: "^_", varsIgnorePattern: "^_" },
+      ],
+      "@typescript-eslint/no-explicit-any": "off",
+    },
+  },
+  // Disable rules that conflict with Prettier formatting.
+  prettier,
+);

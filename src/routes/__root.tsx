@@ -1,1 +1,51 @@
-aW1wb3J0IHsgY3JlYXRlUm9vdFJvdXRlLCBIZWFkQ29udGVudCwgT3V0bGV0LCBTY3JpcHRzIH0gZnJvbSAiQHRhbnN0YWNrL3JlYWN0LXJvdXRlciI7CmltcG9ydCB7IEF1dGhQcm92aWRlciB9IGZyb20gIkAvbGliL2F1dGgvcHJvdmlkZXIiOwppbXBvcnQgeyBQcmV2aWV3SG9zdEJyaWRnZSB9IGZyb20gIkAvY29tcG9uZW50cy9wcmV2aWV3LWhvc3QtYnJpZGdlIjsKaW1wb3J0IGFwcENzcyBmcm9tICIuLi9zdHlsZXMuY3NzP3VybCI7CgpleHBvcnQgY29uc3QgUm91dGUgPSBjcmVhdGVSb290Um91dGUoewogIGhlYWQ6ICgpID0+ICh7CiAgICBtZXRhOiBbCiAgICAgIHsgY2hhclNldDogInV0Zi04IiB9LAogICAgICB7IG5hbWU6ICJ2aWV3cG9ydCIsIGNvbnRlbnQ6ICJ3aWR0aD1kZXZpY2Utd2lkdGgsIGluaXRpYWwtc2NhbGU9MSIgfSwKICAgICAgeyB0aXRsZTogIkNvcnJldG9yYSBGw6puaXgg4oCUIEltw7N2ZWlzIGUgdmXDrWN1bG9zIGVtIEZlaXJhIGRlIFNhbnRhbmEgKEJBKSIgfSwKICAgICAgewogICAgICAgIG5hbWU6ICJkZXNjcmlwdGlvbiIsCiAgICAgICAgY29udGVudDoKICAgICAgICAgICJDb3JyZXRvcmEgRsOqbml4OiBpbcOzdmVpcyBlIHZlw61jdWxvcyBlbSBGZWlyYSBkZSBTYW50YW5hIChCQSkuIENhc2FzLCBhcGFydGFtZW50b3MsIHRlcnJlbm9zIGUgdmXDrWN1bG9zIMOgIHZlbmRhIGUgcGFyYSBhbHVndWVsLiBCdXNjYSwgZmluYW5jaWFtZW50byBTQUMgZSBQUklDRSwgbmVnb2NpYcOnw6NvIGUgZW5jb21lbmRhLiIsCiAgICAgIH0sCiAgICAgIHsgbmFtZTogInRoZW1lLWNvbG9yIiwgY29udGVudDogIiMxNDBjMGIiIH0sCiAgICAgIHsKICAgICAgICBuYW1lOiAia2V5d29yZHMiLAogICAgICAgIGNvbnRlbnQ6CiAgICAgICAgICAiaW3Ds3ZlaXMgRmVpcmEgZGUgU2FudGFuYSwgdmXDrWN1bG9zIEZlaXJhIGRlIFNhbnRhbmEsIGNvcnJldG9yYSBGZWlyYSBkZSBTYW50YW5hIEJBLCBjYXNhcyDDoCB2ZW5kYSBGZWlyYSBkZSBTYW50YW5hLCBhcGFydGFtZW50b3MgRmVpcmEgZGUgU2FudGFuYSwgdGVycmVub3MgRmVpcmEgZGUgU2FudGFuYSwgZmluYW5jaWFtZW50byBGZWlyYSBkZSBTYW50YW5hLCBhbHVndWVsIEZlaXJhIGRlIFNhbnRhbmEiLAogICAgICB9LAogICAgXSwKICAgIGxpbmtzOiBbCiAgICAgIHsgcmVsOiAiaWNvbiIsIHR5cGU6ICJpbWFnZS9zdmcreG1sIiwgaHJlZjogIi9mYXZpY29uLnN2ZyIgfSwKICAgICAgeyByZWw6ICJwcmVjb25uZWN0IiwgaHJlZjogImh0dHBzOi8vZm9udHMuZ29vZ2xlYXBpcy5jb20iIH0sCiAgICAgIHsgcmVsOiAicHJlY29ubmVjdCIsIGhyZWY6ICJodHRwczovL2ZvbnRzLmdzdGF0aWMuY29tIiwgY3Jvc3NPcmlnaW46ICJhbm9ueW1vdXMiIH0sCiAgICAgIHsKICAgICAgICByZWw6ICJzdHlsZXNoZWV0IiwKICAgICAgICBocmVmOiAiaHR0cHM6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3MyP2ZhbWlseT1CYXJsb3crQ29uZGVuc2VkOndnaHRANjAwOzcwMCZmYW1pbHk9TWFucm9wZTp3Z2h0QDQwMDs1MDA7NjAwOzcwMCZkaXNwbGF5PXN3YXAiLAogICAgICB9LAogICAgICB7IHJlbDogInN0eWxlc2hlZXQiLCBocmVmOiBhcHBDc3MgfSwKICAgICAgeyByZWw6ICJtYW5pZmVzdCIsIGhyZWY6ICIvX19ncm9rL21hbmlmZXN0LndlYm1hbmlmZXN0IiB9LAogICAgICB7IHJlbDogImFwcGxlLXRvdWNoLWljb24iLCBocmVmOiAiL19fZ3Jvay9pY29uLTE4MC5wbmciIH0sCiAgICBdLAogIH0pLAogIGNvbXBvbmVudDogKCkgPT4gKAogICAgPGh0bWwgbGFuZz0icHQtQlIiIHN1cHByZXNzSHlkcmF0aW9uV2FybmluZz4KICAgICAgPGhlYWQ+CiAgICAgICAgPEhlYWRDb250ZW50IC8+CiAgICAgIDwvaGVhZD4KICAgICAgPGJvZHk+CiAgICAgICAgPFByZXZpZXdIb3N0QnJpZGdlIC8+CiAgICAgICAgPEF1dGhQcm92aWRlcj4KICAgICAgICAgIDxPdXRsZXQgLz4KICAgICAgICA8L0F1dGhQcm92aWRlcj4KICAgICAgICA8U2NyaXB0cyAvPgogICAgICA8L2JvZHk+CiAgICA8L2h0bWw+CiAgKSwKfSk7Cg==
+import { createRootRoute, HeadContent, Outlet, Scripts } from "@tanstack/react-router";
+import { AuthProvider } from "@/lib/auth/provider";
+import { PreviewHostBridge } from "@/components/preview-host-bridge";
+import appCss from "../styles.css?url";
+
+export const Route = createRootRoute({
+  head: () => ({
+    meta: [
+      { charSet: "utf-8" },
+      { name: "viewport", content: "width=device-width, initial-scale=1" },
+      { title: "Corretora Fênix — Imóveis e veículos em Feira de Santana (BA)" },
+      {
+        name: "description",
+        content:
+          "Corretora Fênix: imóveis e veículos em Feira de Santana (BA). Casas, apartamentos, terrenos e veículos à venda e para aluguel. Busca, financiamento SAC e PRICE, negociação e encomenda.",
+      },
+      { name: "theme-color", content: "#140c0b" },
+      {
+        name: "keywords",
+        content:
+          "imóveis Feira de Santana, veículos Feira de Santana, corretora Feira de Santana BA, casas à venda Feira de Santana, apartamentos Feira de Santana, terrenos Feira de Santana, financiamento Feira de Santana, aluguel Feira de Santana",
+      },
+    ],
+    links: [
+      { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
+      { rel: "preconnect", href: "https://fonts.googleapis.com" },
+      { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Manrope:wght@400;500;600;700&display=swap",
+      },
+      { rel: "stylesheet", href: appCss },
+      { rel: "manifest", href: "/__grok/manifest.webmanifest" },
+      { rel: "apple-touch-icon", href: "/__grok/icon-180.png" },
+    ],
+  }),
+  component: () => (
+    <html lang="pt-BR" suppressHydrationWarning>
+      <head>
+        <HeadContent />
+      </head>
+      <body>
+        <PreviewHostBridge />
+        <AuthProvider>
+          <Outlet />
+        </AuthProvider>
+        <Scripts />
+      </body>
+    </html>
+  ),
+});

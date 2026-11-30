@@ -1,1 +1,10 @@
-LyoqCiAqIExvY2FsIGVtYWlsL3Bhc3N3b3JkIHNpZ24taW4gKHRoaXMgYXBwJ3MgQmV0dGVyIEF1dGggREIg4oCUIG5vdCB0aGUgYnJva2VyKS4KICoKICogT2ZmIGJ5IGRlZmF1bHQuIFRvIGVuYWJsZTogc2V0IGBlbWFpbEFuZFBhc3N3b3JkRW5hYmxlZGAgdG8gYHRydWVgIGJlbG93LAogKiB0aGVuIGJ1aWxkIHNpZ24tdXAgLyBzaWduLWluIGZvcm1zIHdpdGggYGF1dGhDbGllbnQuc2lnblVwLmVtYWlsYCAvCiAqIGBhdXRoQ2xpZW50LnNpZ25Jbi5lbWFpbGAgZnJvbSBgQC9saWIvYXV0aC9jbGllbnRgIChzZWUgdGhlIGF1dGggc2tpbGwpLgogKgogKiBEbyBOT1QgZWRpdCBgc2VydmVyLnRzYCBmb3IgdGhpcyDigJQgdGhhdCBmaWxlIGlzIGZyb3plbiBwcmUtd2lyZWQgY29uZmlnLgogKi8KZXhwb3J0IGNvbnN0IGVtYWlsQW5kUGFzc3dvcmRFbmFibGVkID0gZmFsc2U7Cg==
+/**
+ * Local email/password sign-in (this app's Better Auth DB — not the broker).
+ *
+ * Off by default. To enable: set `emailAndPasswordEnabled` to `true` below,
+ * then build sign-up / sign-in forms with `authClient.signUp.email` /
+ * `authClient.signIn.email` from `@/lib/auth/client` (see the auth skill).
+ *
+ * Do NOT edit `server.ts` for this — that file is frozen pre-wired config.
+ */
+export const emailAndPasswordEnabled = false;

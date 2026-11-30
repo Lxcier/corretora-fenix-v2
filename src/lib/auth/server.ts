@@ -1,1 +1,261 @@
-LyoqCiAqIFNlbGYtaG9zdGVkIEJldHRlciBBdXRoIGZvciBUSElTIGFwcCAoc2VydmVyLW9ubHkpLgogKgogKiBQcmUtd2lyZWQgZm9yIGxpdmUgcHJldmlldyArIGRlcGxveSDigJQgZG8gbm90IHJld3JpdGUgdGhpcyBmaWxlLiBUbyBlbmFibGUKICogbG9jYWwgZW1haWwvcGFzc3dvcmQsIGZsaXAgdGhlIGZsYWcgaW4gYC4vZW1haWwtcGFzc3dvcmRgIG9ubHkgKHNlZSBhdXRoIHNraWxsKS4KICoKICogVGhlIGFwcCBydW5zIGl0cyBvd24gQmV0dGVyIEF1dGggYXQgYC9hcGkvYXV0aC8qYCwgc28gdGhlIHNlc3Npb24gY29va2llIHN0YXlzCiAqIG9uIHRoaXMgYXBwJ3Mgb3duIG9yaWdpbi4gU2lnbi1pbiBmZWRlcmF0ZXMgdG8gdGhlIHNoYXJlZCAqKkdyb2sgYXV0aCBicm9rZXIqKgogKiAoYEdST0tfQVVUSF9JU1NVRVJgKSB2aWEgdGhlIGBnZW5lcmljT0F1dGhgIHBsdWdpbiDigJQgdGhlIGJyb2tlciBicm9rZXJzIHRoZQogKiB1cHN0cmVhbSBzaWduLWluIG1ldGhvZHMgKEdvb2dsZSwgWCwg4oCmKSBhbmQgaG9sZHMgdGhlaXIgc2hhcmVkIHNlY3JldHM7IHRoaXMKICogYXBwIG9ubHkgaG9sZHMgaXRzIG93biBjbGllbnQgaWQvc2VjcmV0IGFuZCBuYW1lcyB0aGUgdXBzdHJlYW0gaXQgd2FudHMgdmlhCiAqIGVhY2ggcHJvdmlkZXIncyBgaWRwYCBoaW50LgogKgogKiBUcmktbW9kZToKICogICAtIERlcGxveWVkOiB0aGUgZGVwbG95ZXIgaW5qZWN0cyBhIHBlci1hcHAgYEdST0tfQVVUSF8qYCArIGBCRVRURVJfQVVUSF9VUkxgCiAqICAgICArIGBEQVRBQkFTRV9VUkxgLCBzbyByZWFsIGZlZGVyYXRlZCBhdXRoIGlzIHBlcnNpc3RlZCBpbiBQb3N0Z3Jlcy4KICogICAtIFNhbmRib3ggbGl2ZSBwcmV2aWV3OiBubyBpbmplY3Rpb24gLT4gZmFsbHMgYmFjayB0byB0aGUgc2hhcmVkICoqcHJldmlldwogKiAgICAgY2xpZW50KiogKGAuL3ByZXZpZXdgKSBhbmQgZGVyaXZlcyB0aGUgcHJldmlldydzIGBodHRwczovLyouZ3Jvay1zYW5kYm94LmNvbWAKICogICAgIG9yaWdpbiBmcm9tIHRoZSByZXF1ZXN0LCBzbyByZWFsIHNpZ24taW4gd29ya3MgKG5vIGRlbW8gdXNlcnMpLiBTZXNzaW9ucwogKiAgICAgYW5kIGlkZW50aXRpZXMgcGVyc2lzdCBpbiB0aGUgZW1iZWRkZWQgUEdMaXRlIERCIChzYW1lIERCIGFzIGFwcCBkYXRhKTsKICogICAgIHRoZSBwcm9jZXNzIHJlc3RhcnQgd2lwZXMgYm90aC4gTGl2ZS1wcmV2aWV3IGlmcmFtZSBjbGllbnRzIHVzZSBhIGJlYXJlcgogKiAgICAgdG9rZW4gKHBhcnRpdGlvbmVkIGNvb2tpZXMpIOKAlCBzZWUgYGNsaWVudC50c2AuCiAqICAgLSBPZmYgKGBWSVRFX0FVVEhfRU5BQkxFRD1mYWxzZWAsIHRoZSBzaGlwcGVkIGRlZmF1bHQpOiBubyBwcm92aWRlcnM7CiAqICAgICBgcmVxdWlyZVVzZXJJZGAgcmVzb2x2ZXMgYSBkZXYgdXNlciB3aXRoIG5vIGRhdGFiYXNlIGNvbmZpZ3VyZWQsIGFuZAogKiAgICAgdGhyb3dzIGZhaWwtY2xvc2VkIG9uY2UgYERBVEFCQVNFX1VSTGAgaXMgc2V0IChzZWUgYHZlcmlmeS5zZXJ2ZXIudHNgKS4KICoKICogTkVWRVIgaW1wb3J0IHRoaXMgZnJvbSBjbGllbnQgY29kZSDigJQgaXQgcHVsbHMgaW4gYHBnYCArIHRoZSBwcmV2aWV3IHNlY3JldCArCiAqIHNlcnZlci1vbmx5IEJldHRlciBBdXRoIGludGVybmFscy4gVGhlIGNsaWVudCB1c2VzIGBAL2xpYi9hdXRoL2NsaWVudGA7CiAqIGNvbXBvbmVudHMgcmVhZCB0aGUgdXNlciB2aWEgYEAvbGliL2F1dGgvdXNlLWN1cnJlbnQtdXNlcmA7IHNlcnZlciBmdW5jdGlvbnMgZ2V0CiAqIGEgdmVyaWZpZWQgaWQgdmlhIGBAL2xpYi9hdXRoL21pZGRsZXdhcmVgLgogKi8KaW1wb3J0IHsgYmV0dGVyQXV0aCB9IGZyb20gImJldHRlci1hdXRoIjsKaW1wb3J0IHsgYmVhcmVyLCBnZW5lcmljT0F1dGggfSBmcm9tICJiZXR0ZXItYXV0aC9wbHVnaW5zIjsKaW1wb3J0IHsgdGFuc3RhY2tTdGFydENvb2tpZXMgfSBmcm9tICJiZXR0ZXItYXV0aC90YW5zdGFjay1zdGFydCI7CmltcG9ydCB7IGdldENvb2tpZSB9IGZyb20gIkB0YW5zdGFjay9yZWFjdC1zdGFydC9zZXJ2ZXIiOwppbXBvcnQgeyByYW5kb21CeXRlcyB9IGZyb20gIm5vZGU6Y3J5cHRvIjsKaW1wb3J0IHsgUG9vbCB9IGZyb20gInBnIjsKaW1wb3J0IHsgZW5zdXJlRGJSZWFkeSwgZ2V0UGdsaXRlIH0gZnJvbSAiLi4vZGIiOwppbXBvcnQgeyBlbWFpbEFuZFBhc3N3b3JkRW5hYmxlZCB9IGZyb20gIi4vZW1haWwtcGFzc3dvcmQiOwppbXBvcnQgeyBHQVRFX1BST1ZJREVSX0lELCBnYXRlSWRlbnRpdHlTZXNzaW9ucyB9IGZyb20gIi4vZ2F0ZS1zZXNzaW9uLnNlcnZlciI7CmltcG9ydCB7IEdST0tfUFJPVklERVJTIH0gZnJvbSAiLi9wcm92aWRlcnMiOwppbXBvcnQgeyBwZ2xpdGVEaWFsZWN0IH0gZnJvbSAiLi9wZ2xpdGUtZGlhbGVjdCI7CmltcG9ydCB7CiAgR1JPS19JU1NVRVJfREVGQVVMVCwKICBQUkVWSUVXX0FMTE9XRURfSE9TVFMsCiAgUFJFVklFV19DTElFTlRfSUQsCiAgUFJFVklFV19DTElFTlRfU0VDUkVULAp9IGZyb20gIi4vcHJldmlldyI7CgovLyBLaWNrIChhbmQgc2hhcmUpIFBHTGl0ZSBib290c3RyYXAgYXMgc29vbiBhcyB0aGUgYXV0aCBzZXJ2ZXIgbW9kdWxlIGxvYWRzLgp2b2lkIGVuc3VyZURiUmVhZHkoKTsKCi8qKgogKiBQcmV2aWV3IHNlY3JldCBtdXN0IG91dGxpdmUgbW9kdWxlIHJlbG9hZHM6IFBHTGl0ZSAoYW5kIGl0cyBzZXNzaW9uIHJvd3MpIGlzCiAqIHN0b3JlZCBvbiBgZ2xvYmFsVGhpc2AsIHNvIGFuIEhNUiByZS1ldmFsIG9mIHRoaXMgZmlsZSBtdXN0IE5PVCBtaW50IGEgbmV3CiAqIHNpZ25pbmcgc2VjcmV0IG9yIGV2ZXJ5IGV4aXN0aW5nIHNlc3Npb24gYmVjb21lcyBpbnZhbGlkIG1pZC1kZXYuIFByb2Nlc3MKICogcmVzdGFydCBjbGVhcnMgYm90aCB0aGUgc2VjcmV0IGFuZCBQR0xpdGUgdG9nZXRoZXIuCiAqLwpjb25zdCBnbG9iYWxBdXRoUmVmID0gZ2xvYmFsVGhpcyBhcyB0eXBlb2YgZ2xvYmFsVGhpcyAmIHsKICBfX2dyb2tBdXRoUHJldmlld1NlY3JldF9fPzogc3RyaW5nOwp9OwpmdW5jdGlvbiBwcmV2aWV3QXV0aFNlY3JldCgpOiBzdHJpbmcgewogIGdsb2JhbEF1dGhSZWYuX19ncm9rQXV0aFByZXZpZXdTZWNyZXRfXyA/Pz0gcmFuZG9tQnl0ZXMoMzIpLnRvU3RyaW5nKCJoZXgiKTsKICByZXR1cm4gZ2xvYmFsQXV0aFJlZi5fX2dyb2tBdXRoUHJldmlld1NlY3JldF9fOwp9CgovKiogUmVhZCBhbiBlbnYgdmFyLCB0cmVhdGluZyBlbXB0eS93aGl0ZXNwYWNlIGFzIHVuc2V0LiAqLwpjb25zdCBlbnYgPSAoa2V5OiBzdHJpbmcpOiBzdHJpbmcgfCB1bmRlZmluZWQgPT4gewogIGNvbnN0IHZhbHVlID0gcHJvY2Vzcy5lbnZba2V5XT8udHJpbSgpOwogIHJldHVybiB2YWx1ZSA/IHZhbHVlIDogdW5kZWZpbmVkOwp9OwoKLy8gRXhwbGljaXQgb2ZmLXN3aXRjaC4gVGhlIGRlcGxveWVyIHNldHMgYFZJVEVfQVVUSF9FTkFCTEVEPXRydWVgIHdoZW4gaXQKLy8gcHJvdmlzaW9ucyBhdXRoOyBzZXQgaXQgdG8gImZhbHNlIiB0byBmb3JjZSBhdXRoIG9mZiBldmVyeXdoZXJlIChkZXYgdXNlcikuCmNvbnN0IGF1dGhEaXNhYmxlZCA9IGVudigiVklURV9BVVRIX0VOQUJMRUQiKSA9PT0gImZhbHNlIjsKCi8vIEJyb2tlciBmZWRlcmF0aW9uIGNyZWRzOiB0aGUgZGVwbG95ZXIgaW5qZWN0cyBhIHBlci1hcHAgY2xpZW50IHdoZW4gZGVwbG95ZWQ7Ci8vIG90aGVyd2lzZSBmYWxsIGJhY2sgdG8gdGhlIHNoYXJlZCBsaXZlLXByZXZpZXcgY2xpZW50LCB3aGljaCB0aGUgYnJva2VyIGFjY2VwdHMKLy8gZm9yIGFueSBgKi5ncm9rLXNhbmRib3guY29tYCBjYWxsYmFjayAoc2VlIGAuL3ByZXZpZXdgKS4KY29uc3QgZ3Jva0lzc3VlciA9IGVudigiR1JPS19BVVRIX0lTU1VFUiIpID8/IEdST0tfSVNTVUVSX0RFRkFVTFQ7CmNvbnN0IGdyb2tDbGllbnRJZCA9IGVudigiR1JPS19BVVRIX0NMSUVOVF9JRCIpID8/IFBSRVZJRVdfQ0xJRU5UX0lEOwpjb25zdCBncm9rQ2xpZW50U2VjcmV0ID0gZW52KCJHUk9LX0FVVEhfQ0xJRU5UX1NFQ1JFVCIpID8/IFBSRVZJRVdfQ0xJRU5UX1NFQ1JFVDsKCi8qKiBUcnVlIHdoZW4gZmVkZXJhdGVkIHNpZ24taW4gaXMgYWN0aXZlIChyZWFsIGF1dGggaXMgZW5mb3JjZWQpLiAqLwpleHBvcnQgY29uc3QgYXV0aENvbmZpZ3VyZWQgPQogICFhdXRoRGlzYWJsZWQgJiYgQm9vbGVhbihncm9rQ2xpZW50SWQgJiYgZ3Jva0NsaWVudFNlY3JldCk7CgovLyBUaGlzIGFwcCdzIG93biBCZXR0ZXIgQXV0aCBvcmlnaW4uIFdoZW4gZGVwbG95ZWQgdGhlIGRlcGxveWVyIGluamVjdHMgdGhlCi8vIHB1YmxpYyBVUkwuIEluIHRoZSBzYW5kYm94IGxpdmUgcHJldmlldyB0aGVyZSdzIG5vIGZpeGVkIFVSTCAoZWFjaCBwcmV2aWV3IGdldHMKLy8gYSBkeW5hbWljIGAqLmdyb2stc2FuZGJveC5jb21gIGhvc3QpLCBzbyB3ZSBoYW5kIEJldHRlciBBdXRoIGEgZHluYW1pYyBiYXNlVVJMOgovLyBpdCBkZXJpdmVzIHRoZSBvcmlnaW4gcGVyLXJlcXVlc3QgZnJvbSB0aGUgKHByb3hpZWQpIGhvc3QsIHZhbGlkYXRlZCBhZ2FpbnN0IHRoZQovLyBwcmV2aWV3IGFsbG93bGlzdCwgd2hpY2ggbWFrZXMgdGhlIE9BdXRoIGByZWRpcmVjdF91cmlgIHRoZSBjb25jcmV0ZSBwcmV2aWV3IFVSTAovLyB0aGUgYnJva2VyJ3MgcHJldmlldyBjbGllbnQgYWNjZXB0cy4KY29uc3QgZXhwbGljaXRCYXNlVVJMID0gZW52KCJCRVRURVJfQVVUSF9VUkwiKTsKLy8gRXhwbGljaXQgYHN0cmluZ1tdYCAobm90IGEgcmVhZG9ubHkgdHVwbGUpIOKAlCBCZXR0ZXIgQXV0aCdzIER5bmFtaWNCYXNlVVJMQ29uZmlnCi8vIHJlcXVpcmVzIGEgbXV0YWJsZSBgYWxsb3dlZEhvc3RzOiBzdHJpbmdbXWAuCmNvbnN0IHByZXZpZXdBbGxvd2VkSG9zdHM6IHN0cmluZ1tdID0gWy4uLlBSRVZJRVdfQUxMT1dFRF9IT1NUU107Ci8vIExvY2FsIGBucG0gcnVuIGRldmAgKHBvcnQgODA4MCBjb250cmFjdCkuIEJyb3dzZXJzIG1heSBzZW5kIE9yaWdpbiBhcyBhbnkgb2YKLy8gdGhlc2UgZm9yIHRoZSBzYW1lIHNlcnZlciDigJQgdHJ1c3Rpbmcgb25seSBgbG9jYWxob3N0YCByZWplY3RzIGAxMjcuMC4wLjFgIGFuZAovLyBicmVha3MgZW1haWwvcGFzc3dvcmQgd2l0aCAiSW52YWxpZCBvcmlnaW4iLgpjb25zdCBMT0NBTF9ERVZfT1JJR0lOUzogc3RyaW5nW10gPSBbCiAgImh0dHA6Ly9sb2NhbGhvc3Q6ODA4MCIsCiAgImh0dHA6Ly8xMjcuMC4wLjE6ODA4MCIsCiAgImh0dHA6Ly9bOjoxXTo4MDgwIiwKXTsKY29uc3QgYmFzZVVSTCA9IGV4cGxpY2l0QmFzZVVSTCA/PyB7CiAgLy8gSW5jbHVkZSBsb29wYmFjayBob3N0cyBzbyBkeW5hbWljIGJhc2VVUkwgcmVzb2x2ZXMgZm9yIGxvY2FsIGVtYWlsL3Bhc3N3b3JkCiAgLy8gKG5vdCBvbmx5IHRoZSBwcmV2aWV3IHdpbGRjYXJkKS4KICBhbGxvd2VkSG9zdHM6IFsuLi5wcmV2aWV3QWxsb3dlZEhvc3RzLCAibG9jYWxob3N0IiwgIjEyNy4wLjAuMSIsICJbOjoxXSJdLAogIC8vIGBhdXRvYCDihpIgdHJ1c3QgYm90aCBodHRwOi8vIGFuZCBodHRwczovLyBleHBhbnNpb25zIG9mIGFsbG93ZWRIb3N0cwogIC8vIChwcmV2aWV3IGlzIGh0dHBzOyBsb2NhbCBkZXYgaXMgaHR0cCkuCiAgcHJvdG9jb2w6ICJhdXRvIiBhcyBjb25zdCwKICBmYWxsYmFjazogImh0dHA6Ly9sb2NhbGhvc3Q6ODA4MCIsCn07CgovLyBPcmlnaW5zIEJldHRlciBBdXRoIGFjY2VwdHMgb24gY3JlZGVudGlhbGVkIFBPU1RzIChzaWduLXVwL3NpZ24taW4sIGV0Yy4pLgovLyBNaXNzaW5nIGVudHJpZXMgaGVyZSBzdXJmYWNlIGFzIEZPUkJJRERFTiAiSW52YWxpZCBvcmlnaW4iLgpjb25zdCB0cnVzdGVkT3JpZ2luczogc3RyaW5nW10gPSBleHBsaWNpdEJhc2VVUkwKICA/IFtleHBsaWNpdEJhc2VVUkwsIC4uLkxPQ0FMX0RFVl9PUklHSU5TXQogIDogWwogICAgICAvLyBIb3N0IHdpbGRjYXJkcyAobWF0Y2hlZCBhZ2FpbnN0IE9yaWdpbidzIGhvc3QpCiAgICAgIC4uLnByZXZpZXdBbGxvd2VkSG9zdHMsCiAgICAgIC8vIEZ1bGwtb3JpZ2luIHdpbGRjYXJkcyAobWF0Y2hlZCBhZ2FpbnN0IE9yaWdpbikKICAgICAgLi4ucHJldmlld0FsbG93ZWRIb3N0cy5mbGF0TWFwKChob3N0KSA9PiBbYGh0dHBzOi8vJHtob3N0fWAsIGBodHRwOi8vJHtob3N0fWBdKSwKICAgICAgLi4uTE9DQUxfREVWX09SSUdJTlMsCiAgICBdOwoKY29uc3QgZGF0YWJhc2VVcmwgPSBlbnYoIkRBVEFCQVNFX1VSTCIpOwoKLy8gU3RhdGljIGJyb2tlciBPQXV0aCBlbmRwb2ludHMgKHNraXAgT0lEQyBkaXNjb3Zlcnkgb24gZXZlcnkgc2lnbi1pbiAvIGNhbGxiYWNrKS4KLy8gRGlzY292ZXJ5IHdvdWxkIGNvc3QgYW4gZXh0cmEgbmV0d29yayBob3AgdG8gdGhlIGJyb2tlciBiZWZvcmUgdGhlIHBvcHVwIGNhbgovLyBldmVuIHJlZGlyZWN0IHRvIEdvb2dsZS9YIOKAlCB0aGUgbGl2ZS1wcmV2aWV3IHBvcHVwIGZlbHQgc3R1Y2sgb24gdGhlIGFwcCBmb3IKLy8gdGhhdCB3aG9sZSByb3VuZC10cmlwLiBUaGVzZSBwYXRocyBtYXRjaCB0aGUgYnJva2VyJ3MgZGlzY292ZXJ5IGRvY3VtZW50Lgpjb25zdCBpc3N1ZXJCYXNlID0gZ3Jva0lzc3Vlci5yZXBsYWNlKC9cLyskLywgIiIpOwpjb25zdCBncm9rQXV0aG9yaXphdGlvblVybCA9IGAke2lzc3VlckJhc2V9L2FwaS9hdXRoL29hdXRoMi9hdXRob3JpemVgOwpjb25zdCBncm9rVG9rZW5VcmwgPSBgJHtpc3N1ZXJCYXNlfS9hcGkvYXV0aC9vYXV0aDIvdG9rZW5gOwpjb25zdCBncm9rVXNlckluZm9VcmwgPSBgJHtpc3N1ZXJCYXNlfS9hcGkvYXV0aC9vYXV0aDIvdXNlcmluZm9gOwoKLy8gUmVhbCBQb3N0Z3JlcyB3aGVuIGBEQVRBQkFTRV9VUkxgIGlzIHNldCAoZGVwbG95ZWQgYXBwcyksIGVsc2UgdGhlIGFwcCdzCi8vIGVtYmVkZGVkIFBHTGl0ZSAocHJldmlldykgdmlhIGEgS3lzZWx5IGRpYWxlY3Qg4oCUIHNvIEJldHRlciBBdXRoIHBlcnNpc3RzIHRvIHRoZQovLyBTQU1FIERCIGFzIGFwcCBkYXRhLCBpbmNsdWRpbmcgZW1haWwvcGFzc3dvcmQgdXNlcnMuIEJvdGggdXNlIHRoZSBCZXR0ZXIgQXV0aAovLyBzY2hlbWEgZnJvbSBgbWlncmF0aW9ucy9hdXRoLzAwMDFfYXV0aC5zcWxgLCBjb3BpZWQgaW50byBgbWlncmF0aW9ucy9gIHdoZW4KLy8gdGhlIGFwcCB0dXJucyBzaWduLWluIG9uLgpjb25zdCBkYXRhYmFzZSA9IGRhdGFiYXNlVXJsCiAgPyBuZXcgUG9vbCh7IGNvbm5lY3Rpb25TdHJpbmc6IGRhdGFiYXNlVXJsIH0pCiAgOiB7IGRpYWxlY3Q6IHBnbGl0ZURpYWxlY3QoKCkgPT4gZ2V0UGdsaXRlKCkpLCB0eXBlOiAicG9zdGdyZXMiIGFzIGNvbnN0IH07CgovKiogU2Vzc2lvbiB0b2tlbiBjb29raWUgbmFtZSDigJQgYWxzbyByZWFkIGJ5IHRoZSBsaXZlLXByZXZpZXcgcG9wdXAgY29tcGxldGlvbiBwYWdlLiAqLwpleHBvcnQgY29uc3QgU0VTU0lPTl9UT0tFTl9DT09LSUUgPSAiX19Ib3N0LWdyb2stYXV0aC5zZXNzaW9uX3Rva2VuIjsKCi8vIEJ1aWx0IHNlcGFyYXRlbHkgc28gdGhlIGBiZXR0ZXJBdXRoKHsuLi59KWAgY2FsbCBzdGF5cyBlYXN5IHRvIGVkaXQgd2l0aG91dAovLyBicmVha2luZyBicmFja2V0cyAobW9kZWxzIG9mdGVuIHRyaXAgb24gdGhlIGNvbmRpdGlvbmFsIHBsdWdpbiBzcHJlYWQpLgpjb25zdCBncm9rT0F1dGhQbHVnaW4gPSBhdXRoQ29uZmlndXJlZAogID8gZ2VuZXJpY09BdXRoKHsKICAgICAgY29uZmlnOiBHUk9LX1BST1ZJREVSUy5tYXAoKHsgcHJvdmlkZXJJZCwgaWRwIH0pID0+ICh7CiAgICAgICAgcHJvdmlkZXJJZCwKICAgICAgICBjbGllbnRJZDogZ3Jva0NsaWVudElkIGFzIHN0cmluZywKICAgICAgICBjbGllbnRTZWNyZXQ6IGdyb2tDbGllbnRTZWNyZXQgYXMgc3RyaW5nLAogICAgICAgIC8vIFByZWZlciBzdGF0aWMgZW5kcG9pbnRzIG92ZXIgYGRpc2NvdmVyeVVybGAgc28gaW5pdGlhdGluZyAoYW5kCiAgICAgICAgLy8gY29tcGxldGluZykgT0F1dGggZG9lcyBub3Qgd2FpdCBvbiBhIGJyb2tlciBkaXNjb3ZlcnkgZmV0Y2guCiAgICAgICAgYXV0aG9yaXphdGlvblVybDogZ3Jva0F1dGhvcml6YXRpb25VcmwsCiAgICAgICAgdG9rZW5Vcmw6IGdyb2tUb2tlblVybCwKICAgICAgICB1c2VySW5mb1VybDogZ3Jva1VzZXJJbmZvVXJsLAogICAgICAgIHNjb3BlczogWyJvcGVuaWQiLCAicHJvZmlsZSIsICJlbWFpbCJdLAogICAgICAgIC8vIGBwcm9tcHQ6ICJsb2dpbiJgIGZvcmNlcyB0aGUgYnJva2VyIHRvIHJlLWF1dGhlbnRpY2F0ZSBhZ2FpbnN0IHRoZQogICAgICAgIC8vIHVwc3RyZWFtIG9uIGV2ZXJ5IHNpZ24taW4gaW5zdGVhZCBvZiBzaWxlbnRseSByZXVzaW5nIGFuIGV4aXN0aW5nCiAgICAgICAgLy8gYnJva2VyIHNlc3Npb24uIENvbWJpbmVkIHdpdGggdGhlIGJyb2tlciBzZW5kaW5nIEdvb2dsZQogICAgICAgIC8vIGBwcm9tcHQ9c2VsZWN0X2FjY291bnRgLCB0aGUgdXNlciBhbHdheXMgZ2V0cyB0aGUgYWNjb3VudCBjaG9vc2VyCiAgICAgICAgLy8gYW5kIGNhbiBwaWNrIChvciBzd2l0Y2gpIHdoaWNoIGFjY291bnQgdG8gc2lnbiBpbiB3aXRoLgogICAgICAgIGF1dGhvcml6YXRpb25VcmxQYXJhbXM6IHsgaWRwLCBwcm9tcHQ6ICJsb2dpbiIgfSwKICAgICAgfSkpLAogICAgfSkKICA6IG51bGw7CgpleHBvcnQgY29uc3QgYXV0aCA9IGJldHRlckF1dGgoewogIGJhc2VVUkwsCiAgLy8gRGVwbG95ZWQgYXBwcyBpbmplY3QgQkVUVEVSX0FVVEhfU0VDUkVULiBQcmV2aWV3OiBwcm9jZXNzLXN0YWJsZSBzZWNyZXQgb24KICAvLyBnbG9iYWxUaGlzIHNvIEhNUiBkb2Vzbid0IGludmFsaWRhdGUgUEdMaXRlLWJhY2tlZCBzZXNzaW9ucyAoc2VlIGFib3ZlKS4KICBzZWNyZXQ6IGVudigiQkVUVEVSX0FVVEhfU0VDUkVUIikgPz8gcHJldmlld0F1dGhTZWNyZXQoKSwKICBkYXRhYmFzZSwKCiAgLy8gQ1NSRiAvIG9yaWdpbiBjaGVjayBmb3IgY3JlZGVudGlhbGVkIGF1dGggUE9TVHMgKGVtYWlsIHNpZ24tdXAvc2lnbi1pbiwg4oCmKS4KICAvLyBTZWUgYHRydXN0ZWRPcmlnaW5zYCBjb25zdHJ1Y3Rpb24gYWJvdmUg4oCUIG11c3QgY292ZXIgbGl2ZSBwcmV2aWV3IGhvc3RzIEFORAogIC8vIGxvY2FsIGxvb3BiYWNrIHZhcmlhbnRzLCBvciBjbGllbnRzIGdldCAiSW52YWxpZCBvcmlnaW4iLgogIHRydXN0ZWRPcmlnaW5zLAoKICAvLyBFbmNyeXB0IGJyb2tlci1pc3N1ZWQgT0F1dGggdG9rZW5zIGF0IHJlc3QsIGFuZCB0cmVhdCB0aGUgYnJva2VyJ3MgdXBzdHJlYW1zCiAgLy8gYXMgdHJ1c3RlZCBmaXJzdC1wYXJ0eSBpZGVudGl0aWVzLiBUaGUgYnJva2VyIG93bnMgaWRlbnRpdHkgYW5kIFggZW1haWxzIGFyZQogIC8vIHN5bnRoZXRpYy91bnZlcmlmaWVkLCBzbyBXSVRIT1VUIHRoaXMgYSBsb2dpbiBjYW4gZmFpbCB3aXRoCiAgLy8gYGFjY291bnRfbm90X2xpbmtlZGAgKEJldHRlciBBdXRoIHJlZnVzZXMgdG8gYXR0YWNoIGFuIHVudHJ1c3RlZCwgdW52ZXJpZmllZAogIC8vIGlkZW50aXR5IHRvIGFuIGV4aXN0aW5nIHVzZXIpLiBHb29nbGUgYW5kIFggY2FycnkgRElTVElOQ1QgZW1haWxzLCBzbyB0aGlzCiAgLy8gbmV2ZXIgbWVyZ2VzIHRoZW0gaW50byBvbmUgdXNlciDigJQgdGhleSBzdGF5IHNlcGFyYXRlIGlkZW50aXRpZXMuCiAgYWNjb3VudDogewogICAgZW5jcnlwdE9BdXRoVG9rZW5zOiB0cnVlLAogICAgYWNjb3VudExpbmtpbmc6IHsKICAgICAgZW5hYmxlZDogdHJ1ZSwKICAgICAgdHJ1c3RlZFByb3ZpZGVyczogWwogICAgICAgIC4uLkdST0tfUFJPVklERVJTLm1hcCgocCkgPT4gcC5wcm92aWRlcklkKSwKICAgICAgICBHQVRFX1BST1ZJREVSX0lELAogICAgICBdLAogICAgICAvLyBYJ3Mgc3ludGhldGljIGVtYWlsIGlzIG5ldmVyICJ2ZXJpZmllZCIsIHNvIGRvbid0IGdhdGUgbGlua2luZyBvbiB0aGUKICAgICAgLy8gbG9jYWwgdXNlcidzIGVtYWlsLXZlcmlmaWVkIHN0YXRlLgogICAgICByZXF1aXJlTG9jYWxFbWFpbFZlcmlmaWVkOiBmYWxzZSwKICAgIH0sCiAgfSwKCiAgLy8gQ2FjaGUgdGhlIHNlc3Npb24gaW4gdGhlIHNob3J0LWxpdmVkIHNpZ25lZCBgc2Vzc2lvbl9kYXRhYCBjb29raWUgc28gcmVhZHMKICAvLyAoaW5jbC4gdGhlIGNsaWVudCdzIGAvZ2V0LXNlc3Npb25gKSBza2lwIHRoZSBEQiDigJQgdGhpcyBzaHJpbmtzIHRoZSAibG9hZGluZyIKICAvLyB3aW5kb3cgYW5kIHJlZHVjZXMgYXV0aCBmbGlja2VyLiBTZWUgdGhlIGBhdXRoYCBza2lsbCBmb3IgdGhlIGZ1bGwKICAvLyBmbGlja2VyLXByZXZlbnRpb24gZ3VpZGFuY2UgKGdhdGUgb24gYGlzUGVuZGluZ2A7IFNTUiB0aGUgc2Vzc2lvbikuCiAgc2Vzc2lvbjogeyBjb29raWVDYWNoZTogeyBlbmFibGVkOiB0cnVlLCBtYXhBZ2U6IDMwMCB9IH0sCgogIC8vIExvY2FsIGVtYWlsL3Bhc3N3b3JkIOKAlCB0b2dnbGVkIG9ubHkgdmlhIGAuL2VtYWlsLXBhc3N3b3JkYCAobm90IGEgcGx1Z2luKS4KICAuLi4oZW1haWxBbmRQYXNzd29yZEVuYWJsZWQgPyB7IGVtYWlsQW5kUGFzc3dvcmQ6IHsgZW5hYmxlZDogdHJ1ZSB9IH0gOiB7fSksCgogIC8vIGBfX0hvc3QtYCBwcmVmaXhlZCBjb29raWVzOiB0aGUgYnJvd3NlciBSRUZVU0VTIGFueSBzYW1lLW5hbWVkIGNvb2tpZSB0aGF0CiAgLy8gY2FycmllcyBhIGBEb21haW5gIGF0dHJpYnV0ZSwgc28gYSBzaWJsaW5nIGAqLmdyb2subWVgIGFwcCBjYW5ub3QgInRvc3MiIGEKICAvLyBgRG9tYWluPS5ncm9rLm1lYCBzZXNzaW9uIGNvb2tpZSBvbnRvIHRoaXMgYXBwLiBgX19Ib3N0LWAgcmVxdWlyZXMgU2VjdXJlICsKICAvLyBQYXRoPS8gKyBubyBEb21haW47IEJldHRlciBBdXRoIG90aGVyd2lzZSB1c2VzIGBfX1NlY3VyZS1gICh3aGljaCBwZXJtaXRzCiAgLy8gRG9tYWluKSwgc28gd2UgZHJvcCBpdHMgYXV0byBwcmVmaXggKGB1c2VTZWN1cmVDb29raWVzOiBmYWxzZWApIGFuZCBzZXQKICAvLyBTZWN1cmUgKyB0aGUgbmFtZXMgb3Vyc2VsdmVzLiAoQnJvd3NlcnMgYWxsb3cgU2VjdXJlIGNvb2tpZXMgb24KICAvLyBgaHR0cDovL2xvY2FsaG9zdGAsIHNvIGxvY2FsIGRldiBzdGlsbCB3b3Jrcy4pCiAgYWR2YW5jZWQ6IHsKICAgIHVzZVNlY3VyZUNvb2tpZXM6IGZhbHNlLAogICAgZGVmYXVsdENvb2tpZUF0dHJpYnV0ZXM6IHsgc2VjdXJlOiB0cnVlLCBzYW1lU2l0ZTogImxheCIsIHBhdGg6ICIvIiB9LAogICAgY29va2llczogewogICAgICBzZXNzaW9uX3Rva2VuOiB7IG5hbWU6IFNFU1NJT05fVE9LRU5fQ09PS0lFIH0sCiAgICAgIHNlc3Npb25fZGF0YTogeyBuYW1lOiAiX19Ib3N0LWdyb2stYXV0aC5zZXNzaW9uX2RhdGEiIH0sCiAgICAgIGFjY291bnRfZGF0YTogeyBuYW1lOiAiX19Ib3N0LWdyb2stYXV0aC5hY2NvdW50X2RhdGEiIH0sCiAgICAgIGRvbnRfcmVtZW1iZXI6IHsgbmFtZTogIl9fSG9zdC1ncm9rLWF1dGguZG9udF9yZW1lbWJlciIgfSwKICAgIH0sCiAgfSwKCiAgcGx1Z2luczogWwogICAgZ2F0ZUlkZW50aXR5U2Vzc2lvbnMoKSwKCiAgICAvLyBPbmUgZ2VuZXJpY09BdXRoIHByb3ZpZGVyIHBlciB1cHN0cmVhbSAod2hlbiBhdXRoIGlzIG9uKSwgYWxsIGZlZGVyYXRpbmcKICAgIC8vIHRvIHRoZSBicm9rZXIgd2l0aCB0aGUgU0FNRSBjbGllbnQgYW5kIGRpZmZlcmluZyBvbmx5IGJ5IHRoZSBgaWRwYCBoaW50LgogICAgLi4uKGdyb2tPQXV0aFBsdWdpbiA/IFtncm9rT0F1dGhQbHVnaW5dIDogW10pLAoKICAgIC8vIEFjY2VwdCBgQXV0aG9yaXphdGlvbjogQmVhcmVyIDxzZXNzaW9uLXRva2VuPmAgYXMgYW4gYWx0ZXJuYXRpdmUgdG8gdGhlCiAgICAvLyBjb29raWUuIE5lZWRlZCBmb3IgdGhlIExJVkUgUFJFVklFVzogdGhlIGFwcCBydW5zIGluIGFuIGVtYmVkZGVkIGlmcmFtZQogICAgLy8gd2hlcmUgY29va2llcyBhcmUgcGFydGl0aW9uZWQsIHNvIGFmdGVyIHBvcHVwIHNpZ24taW4gaXQgYXV0aGVudGljYXRlcyB3aXRoCiAgICAvLyBhIGJlYXJlciB0b2tlbiBpbnN0ZWFkIChzZWUgYGNsaWVudC50c2AgLyB0aGUgYGF1dGhgIHNraWxsKS4gVGhlIGhvb2sgb25seQogICAgLy8gZmlyZXMgd2hlbiBhbiBBdXRob3JpemF0aW9uIGhlYWRlciBpcyBwcmVzZW50LCBzbyB0aGUgY29va2llIHBhdGgKICAgIC8vIChkZXBsb3llZCBhcHBzKSBpcyB1bmFmZmVjdGVkLgogICAgYmVhcmVyKCksCgogICAgLy8gQnJpZGdlcyBCZXR0ZXIgQXV0aCdzIFNldC1Db29raWUgaW50byBUYW5TdGFjayBTdGFydCByZXNwb25zZXMuIE1VU1QgYmUKICAgIC8vIGxhc3Qgc28gaXQgcnVucyBhZnRlciBldmVyeSBvdGhlciBwbHVnaW4ncyBob29rcy4KICAgIHRhbnN0YWNrU3RhcnRDb29raWVzKCksCiAgXSwKfSk7CgpleHBvcnQgZnVuY3Rpb24gcmVhZFNlc3Npb25Ub2tlbigpOiBzdHJpbmcgfCBudWxsIHsKICByZXR1cm4gZ2V0Q29va2llKFNFU1NJT05fVE9LRU5fQ09PS0lFKSA/PyBudWxsOwp9CgovLyBSZS1leHBvcnRlZCBmb3IgY29udmVuaWVuY2U7IHRoZSBhcnJheSBsaXZlcyBpbiB0aGUgZGVwZW5kZW5jeS1mcmVlCi8vIGBwcm92aWRlcnMudHNgIHNvIHRoZSBjbGllbnQgY2FuIGltcG9ydCBpdCB0b28uCmV4cG9ydCB7IEdST0tfUFJPVklERVJTIH0gZnJvbSAiLi9wcm92aWRlcnMiOwo=
+/**
+ * Self-hosted Better Auth for THIS app (server-only).
+ *
+ * Pre-wired for live preview + deploy — do not rewrite this file. To enable
+ * local email/password, flip the flag in `./email-password` only (see auth skill).
+ *
+ * The app runs its own Better Auth at `/api/auth/*`, so the session cookie stays
+ * on this app's own origin. Sign-in federates to the shared **Grok auth broker**
+ * (`GROK_AUTH_ISSUER`) via the `genericOAuth` plugin — the broker brokers the
+ * upstream sign-in methods (Google, X, …) and holds their shared secrets; this
+ * app only holds its own client id/secret and names the upstream it wants via
+ * each provider's `idp` hint.
+ *
+ * Tri-mode:
+ *   - Deployed: the deployer injects a per-app `GROK_AUTH_*` + `BETTER_AUTH_URL`
+ *     + `DATABASE_URL`, so real federated auth is persisted in Postgres.
+ *   - Sandbox live preview: no injection -> falls back to the shared **preview
+ *     client** (`./preview`) and derives the preview's `https://*.grok-sandbox.com`
+ *     origin from the request, so real sign-in works (no demo users). Sessions
+ *     and identities persist in the embedded PGLite DB (same DB as app data);
+ *     the process restart wipes both. Live-preview iframe clients use a bearer
+ *     token (partitioned cookies) — see `client.ts`.
+ *   - Off (`VITE_AUTH_ENABLED=false`, the shipped default): no providers;
+ *     `requireUserId` resolves a dev user with no database configured, and
+ *     throws fail-closed once `DATABASE_URL` is set (see `verify.server.ts`).
+ *
+ * NEVER import this from client code — it pulls in `pg` + the preview secret +
+ * server-only Better Auth internals. The client uses `@/lib/auth/client`;
+ * components read the user via `@/lib/auth/use-current-user`; server functions get
+ * a verified id via `@/lib/auth/middleware`.
+ */
+import { betterAuth } from "better-auth";
+import { bearer, genericOAuth } from "better-auth/plugins";
+import { tanstackStartCookies } from "better-auth/tanstack-start";
+import { getCookie } from "@tanstack/react-start/server";
+import { randomBytes } from "node:crypto";
+import { Pool } from "pg";
+import { ensureDbReady, getPglite } from "../db";
+import { emailAndPasswordEnabled } from "./email-password";
+import { GATE_PROVIDER_ID, gateIdentitySessions } from "./gate-session.server";
+import { GROK_PROVIDERS } from "./providers";
+import { pgliteDialect } from "./pglite-dialect";
+import {
+  GROK_ISSUER_DEFAULT,
+  PREVIEW_ALLOWED_HOSTS,
+  PREVIEW_CLIENT_ID,
+  PREVIEW_CLIENT_SECRET,
+} from "./preview";
+
+// Kick (and share) PGLite bootstrap as soon as the auth server module loads.
+void ensureDbReady();
+
+/**
+ * Preview secret must outlive module reloads: PGLite (and its session rows) is
+ * stored on `globalThis`, so an HMR re-eval of this file must NOT mint a new
+ * signing secret or every existing session becomes invalid mid-dev. Process
+ * restart clears both the secret and PGLite together.
+ */
+const globalAuthRef = globalThis as typeof globalThis & {
+  __grokAuthPreviewSecret__?: string;
+};
+function previewAuthSecret(): string {
+  globalAuthRef.__grokAuthPreviewSecret__ ??= randomBytes(32).toString("hex");
+  return globalAuthRef.__grokAuthPreviewSecret__;
+}
+
+/** Read an env var, treating empty/whitespace as unset. */
+const env = (key: string): string | undefined => {
+  const value = process.env[key]?.trim();
+  return value ? value : undefined;
+};
+
+// Explicit off-switch. The deployer sets `VITE_AUTH_ENABLED=true` when it
+// provisions auth; set it to "false" to force auth off everywhere (dev user).
+const authDisabled = env("VITE_AUTH_ENABLED") === "false";
+
+// Broker federation creds: the deployer injects a per-app client when deployed;
+// otherwise fall back to the shared live-preview client, which the broker accepts
+// for any `*.grok-sandbox.com` callback (see `./preview`).
+const grokIssuer = env("GROK_AUTH_ISSUER") ?? GROK_ISSUER_DEFAULT;
+const grokClientId = env("GROK_AUTH_CLIENT_ID") ?? PREVIEW_CLIENT_ID;
+const grokClientSecret = env("GROK_AUTH_CLIENT_SECRET") ?? PREVIEW_CLIENT_SECRET;
+
+/** True when federated sign-in is active (real auth is enforced). */
+export const authConfigured =
+  !authDisabled && Boolean(grokClientId && grokClientSecret);
+
+// This app's own Better Auth origin. When deployed the deployer injects the
+// public URL. In the sandbox live preview there's no fixed URL (each preview gets
+// a dynamic `*.grok-sandbox.com` host), so we hand Better Auth a dynamic baseURL:
+// it derives the origin per-request from the (proxied) host, validated against the
+// preview allowlist, which makes the OAuth `redirect_uri` the concrete preview URL
+// the broker's preview client accepts.
+const explicitBaseURL = env("BETTER_AUTH_URL");
+// Explicit `string[]` (not a readonly tuple) — Better Auth's DynamicBaseURLConfig
+// requires a mutable `allowedHosts: string[]`.
+const previewAllowedHosts: string[] = [...PREVIEW_ALLOWED_HOSTS];
+// Local `npm run dev` (port 8080 contract). Browsers may send Origin as any of
+// these for the same server — trusting only `localhost` rejects `127.0.0.1` and
+// breaks email/password with "Invalid origin".
+const LOCAL_DEV_ORIGINS: string[] = [
+  "http://localhost:8080",
+  "http://127.0.0.1:8080",
+  "http://[::1]:8080",
+];
+const baseURL = explicitBaseURL ?? {
+  // Include loopback hosts so dynamic baseURL resolves for local email/password
+  // (not only the preview wildcard).
+  allowedHosts: [...previewAllowedHosts, "localhost", "127.0.0.1", "[::1]"],
+  // `auto` → trust both http:// and https:// expansions of allowedHosts
+  // (preview is https; local dev is http).
+  protocol: "auto" as const,
+  fallback: "http://localhost:8080",
+};
+
+// Origins Better Auth accepts on credentialed POSTs (sign-up/sign-in, etc.).
+// Missing entries here surface as FORBIDDEN "Invalid origin".
+const trustedOrigins: string[] = explicitBaseURL
+  ? [explicitBaseURL, ...LOCAL_DEV_ORIGINS]
+  : [
+      // Host wildcards (matched against Origin's host)
+      ...previewAllowedHosts,
+      // Full-origin wildcards (matched against Origin)
+      ...previewAllowedHosts.flatMap((host) => [`https://${host}`, `http://${host}`]),
+      ...LOCAL_DEV_ORIGINS,
+    ];
+
+const databaseUrl = env("DATABASE_URL");
+
+// Static broker OAuth endpoints (skip OIDC discovery on every sign-in / callback).
+// Discovery would cost an extra network hop to the broker before the popup can
+// even redirect to Google/X — the live-preview popup felt stuck on the app for
+// that whole round-trip. These paths match the broker's discovery document.
+const issuerBase = grokIssuer.replace(/\/+$/, "");
+const grokAuthorizationUrl = `${issuerBase}/api/auth/oauth2/authorize`;
+const grokTokenUrl = `${issuerBase}/api/auth/oauth2/token`;
+const grokUserInfoUrl = `${issuerBase}/api/auth/oauth2/userinfo`;
+
+// Real Postgres when `DATABASE_URL` is set (deployed apps), else the app's
+// embedded PGLite (preview) via a Kysely dialect — so Better Auth persists to the
+// SAME DB as app data, including email/password users. Both use the Better Auth
+// schema from `migrations/auth/0001_auth.sql`, copied into `migrations/` when
+// the app turns sign-in on.
+const database = databaseUrl
+  ? new Pool({ connectionString: databaseUrl })
+  : { dialect: pgliteDialect(() => getPglite()), type: "postgres" as const };
+
+/** Session token cookie name — also read by the live-preview popup completion page. */
+export const SESSION_TOKEN_COOKIE = "__Host-grok-auth.session_token";
+
+// Built separately so the `betterAuth({...})` call stays easy to edit without
+// breaking brackets (models often trip on the conditional plugin spread).
+const grokOAuthPlugin = authConfigured
+  ? genericOAuth({
+      config: GROK_PROVIDERS.map(({ providerId, idp }) => ({
+        providerId,
+        clientId: grokClientId as string,
+        clientSecret: grokClientSecret as string,
+        // Prefer static endpoints over `discoveryUrl` so initiating (and
+        // completing) OAuth does not wait on a broker discovery fetch.
+        authorizationUrl: grokAuthorizationUrl,
+        tokenUrl: grokTokenUrl,
+        userInfoUrl: grokUserInfoUrl,
+        scopes: ["openid", "profile", "email"],
+        // `prompt: "login"` forces the broker to re-authenticate against the
+        // upstream on every sign-in instead of silently reusing an existing
+        // broker session. Combined with the broker sending Google
+        // `prompt=select_account`, the user always gets the account chooser
+        // and can pick (or switch) which account to sign in with.
+        authorizationUrlParams: { idp, prompt: "login" },
+      })),
+    })
+  : null;
+
+export const auth = betterAuth({
+  baseURL,
+  // Deployed apps inject BETTER_AUTH_SECRET. Preview: process-stable secret on
+  // globalThis so HMR doesn't invalidate PGLite-backed sessions (see above).
+  secret: env("BETTER_AUTH_SECRET") ?? previewAuthSecret(),
+  database,
+
+  // CSRF / origin check for credentialed auth POSTs (email sign-up/sign-in, …).
+  // See `trustedOrigins` construction above — must cover live preview hosts AND
+  // local loopback variants, or clients get "Invalid origin".
+  trustedOrigins,
+
+  // Encrypt broker-issued OAuth tokens at rest, and treat the broker's upstreams
+  // as trusted first-party identities. The broker owns identity and X emails are
+  // synthetic/unverified, so WITHOUT this a login can fail with
+  // `account_not_linked` (Better Auth refuses to attach an untrusted, unverified
+  // identity to an existing user). Google and X carry DISTINCT emails, so this
+  // never merges them into one user — they stay separate identities.
+  account: {
+    encryptOAuthTokens: true,
+    accountLinking: {
+      enabled: true,
+      trustedProviders: [
+        ...GROK_PROVIDERS.map((p) => p.providerId),
+        GATE_PROVIDER_ID,
+      ],
+      // X's synthetic email is never "verified", so don't gate linking on the
+      // local user's email-verified state.
+      requireLocalEmailVerified: false,
+    },
+  },
+
+  // Cache the session in the short-lived signed `session_data` cookie so reads
+  // (incl. the client's `/get-session`) skip the DB — this shrinks the "loading"
+  // window and reduces auth flicker. See the `auth` skill for the full
+  // flicker-prevention guidance (gate on `isPending`; SSR the session).
+  session: { cookieCache: { enabled: true, maxAge: 300 } },
+
+  // Local email/password — toggled only via `./email-password` (not a plugin).
+  ...(emailAndPasswordEnabled ? { emailAndPassword: { enabled: true } } : {}),
+
+  // `__Host-` prefixed cookies: the browser REFUSES any same-named cookie that
+  // carries a `Domain` attribute, so a sibling `*.grok.me` app cannot "toss" a
+  // `Domain=.grok.me` session cookie onto this app. `__Host-` requires Secure +
+  // Path=/ + no Domain; Better Auth otherwise uses `__Secure-` (which permits
+  // Domain), so we drop its auto prefix (`useSecureCookies: false`) and set
+  // Secure + the names ourselves. (Browsers allow Secure cookies on
+  // `http://localhost`, so local dev still works.)
+  advanced: {
+    useSecureCookies: false,
+    defaultCookieAttributes: { secure: true, sameSite: "lax", path: "/" },
+    cookies: {
+      session_token: { name: SESSION_TOKEN_COOKIE },
+      session_data: { name: "__Host-grok-auth.session_data" },
+      account_data: { name: "__Host-grok-auth.account_data" },
+      dont_remember: { name: "__Host-grok-auth.dont_remember" },
+    },
+  },
+
+  plugins: [
+    gateIdentitySessions(),
+
+    // One genericOAuth provider per upstream (when auth is on), all federating
+    // to the broker with the SAME client and differing only by the `idp` hint.
+    ...(grokOAuthPlugin ? [grokOAuthPlugin] : []),
+
+    // Accept `Authorization: Bearer <session-token>` as an alternative to the
+    // cookie. Needed for the LIVE PREVIEW: the app runs in an embedded iframe
+    // where cookies are partitioned, so after popup sign-in it authenticates with
+    // a bearer token instead (see `client.ts` / the `auth` skill). The hook only
+    // fires when an Authorization header is present, so the cookie path
+    // (deployed apps) is unaffected.
+    bearer(),
+
+    // Bridges Better Auth's Set-Cookie into TanStack Start responses. MUST be
+    // last so it runs after every other plugin's hooks.
+    tanstackStartCookies(),
+  ],
+});
+
+export function readSessionToken(): string | null {
+  return getCookie(SESSION_TOKEN_COOKIE) ?? null;
+}
+
+// Re-exported for convenience; the array lives in the dependency-free
+// `providers.ts` so the client can import it too.
+export { GROK_PROVIDERS } from "./providers";

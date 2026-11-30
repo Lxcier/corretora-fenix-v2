@@ -1,1 +1,541 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgeyBta2RpclN5bmMsIG1rZHRlbXBTeW5jLCByZWFkRmlsZVN5bmMsIHdyaXRlRmlsZVN5bmMgfSBmcm9tICJub2RlOmZzIjsKaW1wb3J0IHsgdG1wZGlyIH0gZnJvbSAibm9kZTpvcyI7CmltcG9ydCB7IGRpcm5hbWUsIGpvaW4gfSBmcm9tICJub2RlOnBhdGgiOwppbXBvcnQgeyBmaWxlVVJMVG9QYXRoIH0gZnJvbSAibm9kZTp1cmwiOwppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgewogIGFwcE5hbWVGcm9tSG9zdCwKICBjcmVhdGVIZWFkSW5qZWN0b3IsCiAgZ3Jva1hDcmVhdG9ySGVhZFRhZ3MsCiAgaW5qZWN0R3Jva1B3YUhlYWQsCiAgaXNEb2N1bWVudFBhdGgsCiAgaXNJbnN0YWxsUXVlcnksCiAgcHVibGljQXBwSG9zdCwKICByZW5kZXJXZWJNYW5pZmVzdCwKICByZXNvbHZlT2dDYXJkQXNzZXQsCiAgc25hcHNob3RPZ0lkZW50aXR5LAogIHN0cmlwSW5zdGFsbFBhcmFtcywKfSBmcm9tICIuL2dyb2stcHdhLXNoYXJlZC5tanMiOwppbXBvcnQgeyByZW5kZXJJbnN0YWxsUGFnZSB9IGZyb20gIi4vZ3Jvay1wd2EtcGx1Z2luLm1qcyI7Cgpjb25zdCBURU1QTEFURV9ST09UID0gam9pbihkaXJuYW1lKGZpbGVVUkxUb1BhdGgoaW1wb3J0Lm1ldGEudXJsKSksICIuLiIpOwoKdGVzdCgiaW5qZWN0cyBiZWZvcmUgPC9oZWFkPiIsICgpID0+IHsKICBjb25zdCBvdXQgPSBpbmplY3RHcm9rUHdhSGVhZCgiPGh0bWw+PGhlYWQ+PHRpdGxlPng8L3RpdGxlPjwvaGVhZD48Ym9keT48L2JvZHk+PC9odG1sPiIpOwogIGFzc2VydC5tYXRjaChvdXQsIC9yZWw9Im1hbmlmZXN0Ii8pOwogIGFzc2VydC5tYXRjaChvdXQsIC9hcHBsZS10b3VjaC1pY29uLyk7CiAgYXNzZXJ0Lm1hdGNoKG91dCwgL2dyb2stYXBwLWJ1aWxkZXJcL2V4dGVuc2lvbnNcLmpzLyk7CiAgYXNzZXJ0Lm9rKG91dC5pbmRleE9mKCJtYW5pZmVzdCIpIDwgb3V0LmluZGV4T2YoIjwvaGVhZD4iKSk7Cn0pOwoKdGVzdCgiaW5qZWN0cyB0aGUgZXh0ZW5zaW9ucyBzY3JpcHQgd2l0aG91dCBhIHByb2plY3QgaWQiLCAoKSA9PiB7CiAgY29uc3Qgb3V0ID0gaW5qZWN0R3Jva1B3YUhlYWQoIjxodG1sPjxoZWFkPjwvaGVhZD48L2h0bWw+IiwgewogICAgYXBwTmFtZTogIkRlbW8iLAogICAgcHJvamVjdElkOiAiIiwKICB9KTsKICBhc3NlcnQubWF0Y2gob3V0LCAvc3JjPSJodHRwczpcL1wvZ3Jva1wuY29tXC9ncm9rLWFwcC1idWlsZGVyXC9leHRlbnNpb25zXC5qcyIgZGVmZXIvKTsKICBhc3NlcnQuZG9lc05vdE1hdGNoKG91dCwgL2dyb2stcHJvamVjdC1pZC8pOwogIGFzc2VydC5kb2VzTm90TWF0Y2gob3V0LCAvZGF0YS1wcm9qZWN0LWlkLyk7CiAgYXNzZXJ0LmRvZXNOb3RNYXRjaChvdXQsIC9wcm9wZXJ0eT0iZ3JvazphcHBfaWQiLyk7Cn0pOwoKdGVzdCgiaW5qZWN0cyBwcm9qZWN0IGlkIG9uIHRoZSBzY3JpcHQgYW5kIG1ldGEgd2hlbiBwcm92aWRlZCIsICgpID0+IHsKICBjb25zdCBvdXQgPSBpbmplY3RHcm9rUHdhSGVhZCgiPGh0bWw+PGhlYWQ+PC9oZWFkPjwvaHRtbD4iLCB7CiAgICBhcHBOYW1lOiAiRGVtbyIsCiAgICBwcm9qZWN0SWQ6ICJwcm9qLTEyMyIsCiAgfSk7CiAgYXNzZXJ0Lm1hdGNoKG91dCwgL25hbWU9Imdyb2stcHJvamVjdC1pZCIgY29udGVudD0icHJvai0xMjMiLyk7CiAgYXNzZXJ0Lm1hdGNoKG91dCwgL2RhdGEtcHJvamVjdC1pZD0icHJvai0xMjMiLyk7CiAgYXNzZXJ0Lm1hdGNoKG91dCwgL3Byb3BlcnR5PSJncm9rOmFwcF9pZCIgY29udGVudD0icHJvai0xMjMiLyk7Cn0pOwoKdGVzdCgiZG9lcyBub3QgZHVwbGljYXRlIGdyb2s6YXBwX2lkIiwgKCkgPT4gewogIGNvbnN0IGN0eCA9IHsgYXBwTmFtZTogIkRlbW8iLCBwcm9qZWN0SWQ6ICJwcm9qLTEyMyIgfTsKICBjb25zdCBvbmNlID0gaW5qZWN0R3Jva1B3YUhlYWQoIjxodG1sPjxoZWFkPjwvaGVhZD48L2h0bWw+IiwgY3R4KTsKICBjb25zdCB0d2ljZSA9IGluamVjdEdyb2tQd2FIZWFkKG9uY2UsIGN0eCk7CiAgYXNzZXJ0LmVxdWFsKG9uY2UsIHR3aWNlKTsKICBhc3NlcnQuZXF1YWwodHdpY2Uuc3BsaXQoJ3Byb3BlcnR5PSJncm9rOmFwcF9pZCInKS5sZW5ndGggLSAxLCAxKTsKfSk7Cgp0ZXN0KCJvbWl0cyB4OmNyZWF0b3IgdGFncyB3aXRob3V0IGJvdGggY3JlYXRvciB2YWx1ZXMiLCAoKSA9PiB7CiAgYXNzZXJ0LmRlZXBFcXVhbChncm9rWENyZWF0b3JIZWFkVGFncygiIiwgIjQyIiksIFtdKTsKICBhc3NlcnQuZGVlcEVxdWFsKGdyb2tYQ3JlYXRvckhlYWRUYWdzKCJAYWxpY2UiLCAiIiksIFtdKTsKICBjb25zdCBvdXQgPSBpbmplY3RHcm9rUHdhSGVhZCgiPGh0bWw+PGhlYWQ+PC9oZWFkPjwvaHRtbD4iLCB7CiAgICBhcHBOYW1lOiAiRGVtbyIsCiAgICBwcm9qZWN0SWQ6ICIiLAogICAgY3JlYXRvcjogIkBhbGljZSIsCiAgICBjcmVhdG9ySWQ6ICIiLAogIH0pOwogIGFzc2VydC5kb2VzTm90TWF0Y2gob3V0LCAvcHJvcGVydHk9Ing6Y3JlYXRvciIvKTsKfSk7Cgp0ZXN0KCJpbmplY3RzIHg6Y3JlYXRvciB0YWdzIHdoZW4gYm90aCBjcmVhdG9yIHZhbHVlcyBhcmUgc2V0IiwgKCkgPT4gewogIGNvbnN0IG91dCA9IGluamVjdEdyb2tQd2FIZWFkKCI8aHRtbD48aGVhZD48L2hlYWQ+PC9odG1sPiIsIHsKICAgIGFwcE5hbWU6ICJEZW1vIiwKICAgIHByb2plY3RJZDogIiIsCiAgICBjcmVhdG9yOiAiQGFsaWNlIiwKICAgIGNyZWF0b3JJZDogIjQyIiwKICB9KTsKICBhc3NlcnQubWF0Y2gob3V0LCAvcHJvcGVydHk9Ing6Y3JlYXRvciIgY29udGVudD0iQGFsaWNlIi8pOwogIGFzc2VydC5tYXRjaChvdXQsIC9wcm9wZXJ0eT0ieDpjcmVhdG9yOmlkIiBjb250ZW50PSI0MiIvKTsKfSk7Cgp0ZXN0KCJlc2NhcGVzIHg6Y3JlYXRvciB2YWx1ZXMiLCAoKSA9PiB7CiAgY29uc3QgdGFncyA9IGdyb2tYQ3JlYXRvckhlYWRUYWdzKCciPjxzY3JpcHQ+JywgJzEiIG9uY2xpY2s9ImFsZXJ0KDEpJyk7CiAgYXNzZXJ0LmVxdWFsKAogICAgdGFnc1swXSwKICAgICc8bWV0YSBwcm9wZXJ0eT0ieDpjcmVhdG9yIiBjb250ZW50PSImcXVvdDsmZ3Q7Jmx0O3NjcmlwdCZndDsiPicsCiAgKTsKICBhc3NlcnQuZXF1YWwoCiAgICB0YWdzWzFdLAogICAgJzxtZXRhIHByb3BlcnR5PSJ4OmNyZWF0b3I6aWQiIGNvbnRlbnQ9IjEmcXVvdDsgb25jbGljaz0mcXVvdDthbGVydCgxKSI+JywKICApOwp9KTsKCnRlc3QoImRvZXMgbm90IGR1cGxpY2F0ZSB4OmNyZWF0b3IgdGFncyIsICgpID0+IHsKICBjb25zdCBjdHggPSB7IGFwcE5hbWU6ICJEZW1vIiwgcHJvamVjdElkOiAiIiwgY3JlYXRvcjogIkBhbGljZSIsIGNyZWF0b3JJZDogIjQyIiB9OwogIGNvbnN0IG9uY2UgPSBpbmplY3RHcm9rUHdhSGVhZCgiPGh0bWw+PGhlYWQ+PC9oZWFkPjwvaHRtbD4iLCBjdHgpOwogIGNvbnN0IHR3aWNlID0gaW5qZWN0R3Jva1B3YUhlYWQob25jZSwgY3R4KTsKICBhc3NlcnQuZXF1YWwob25jZSwgdHdpY2UpOwogIGFzc2VydC5lcXVhbCh0d2ljZS5zcGxpdCgncHJvcGVydHk9Ing6Y3JlYXRvciIgY29udGVudD0nKS5sZW5ndGggLSAxLCAxKTsKICBhc3NlcnQuZXF1YWwodHdpY2Uuc3BsaXQoJ3Byb3BlcnR5PSJ4OmNyZWF0b3I6aWQiJykubGVuZ3RoIC0gMSwgMSk7Cn0pOwoKdGVzdCgicGxhdGZvcm0gY2hyb21lIG92ZXJ3cml0ZXMgc2hhcmUtY2FyZCBtZXRhcyBhbmQgYWx3YXlzIHNldHMgb2c6dGl0bGUiLCAoKSA9PiB7CiAgY29uc3QgaHRtbCA9CiAgICAnPGh0bWw+PGhlYWQ+PHRpdGxlPkhlbGxvIFdvcmxkPC90aXRsZT48bWV0YSBwcm9wZXJ0eT0ib2c6dGl0bGUiIGNvbnRlbnQ9Ik9sZCI+PG1ldGEgbmFtZT0idHdpdHRlcjpjYXJkIiBjb250ZW50PSJzdW1tYXJ5Ij48L2hlYWQ+PC9odG1sPic7CiAgY29uc3Qgb3V0ID0gaW5qZWN0R3Jva1B3YUhlYWQoaHRtbCwgeyBhcHBOYW1lOiAiV2lsZCBSYWNlIiB9KTsKICBhc3NlcnQubWF0Y2gob3V0LCAvbmFtZT0idHdpdHRlcjpjYXJkIiBjb250ZW50PSJzdW1tYXJ5X2xhcmdlX2ltYWdlIi8pOwogIGFzc2VydC5tYXRjaChvdXQsIC9wcm9wZXJ0eT0ib2c6dGl0bGUiIGNvbnRlbnQ9IkhlbGxvIFdvcmxkIi8pOwogIGFzc2VydC5kb2VzTm90TWF0Y2gob3V0LCAvY29udGVudD0iT2xkIi8pOwogIGFzc2VydC5kb2VzTm90TWF0Y2gob3V0LCAvY29udGVudD0ic3VtbWFyeSIvKTsKICBhc3NlcnQuZXF1YWwob3V0LnNwbGl0KCduYW1lPSJ0d2l0dGVyOmNhcmQiJykubGVuZ3RoIC0gMSwgMSk7CiAgYXNzZXJ0LmVxdWFsKG91dC5zcGxpdCgncHJvcGVydHk9Im9nOnRpdGxlIicpLmxlbmd0aCAtIDEsIDEpOwogIGFzc2VydC5kb2VzTm90TWF0Y2gob3V0LCAvcHJvcGVydHk9Im9nOmltYWdlIi8pOwp9KTsKCnRlc3QoImRvZXMgbm90IGR1cGxpY2F0ZSB0d2l0dGVyOmNhcmQgb3Igb2c6dGl0bGUiLCAoKSA9PiB7CiAgY29uc3Qgb25jZSA9IGluamVjdEdyb2tQd2FIZWFkKCI8aHRtbD48aGVhZD48dGl0bGU+SGVsbG8gV29ybGQ8L3RpdGxlPjwvaGVhZD48L2h0bWw+Iik7CiAgY29uc3QgdHdpY2UgPSBpbmplY3RHcm9rUHdhSGVhZChvbmNlKTsKICBhc3NlcnQuZXF1YWwob25jZSwgdHdpY2UpOwogIGFzc2VydC5lcXVhbCh0d2ljZS5zcGxpdCgnbmFtZT0idHdpdHRlcjpjYXJkIicpLmxlbmd0aCAtIDEsIDEpOwogIGFzc2VydC5lcXVhbCh0d2ljZS5zcGxpdCgncHJvcGVydHk9Im9nOnRpdGxlIicpLmxlbmd0aCAtIDEsIDEpOwp9KTsKCnRlc3QoImEgYmFrZWQgc2l0ZS5pbWFnZSBpcyB0cmVhdGVkIGFzIGEgY3VzdG9tIGNhcmQiLCAoKSA9PiB7CiAgY29uc3Qgb3V0ID0gaW5qZWN0R3Jva1B3YUhlYWQoIjxodG1sPjxoZWFkPjwvaGVhZD48L2h0bWw+IiwgewogICAgaG9zdDogIndpbGQtcmFjZS5ncm9rLm1lIiwKICAgIGN3ZDogbWtkdGVtcFN5bmMoam9pbih0bXBkaXIoKSwgImdyb2stb2ctaW1hZ2Utb25seS0iKSksCiAgICBzaXRlOiB7IHRpdGxlOiAiV2lsZCBSYWNlIiwgaW1hZ2U6ICIvb2cuanBnIiB9LAogIH0pOwogIGFzc2VydC5tYXRjaChvdXQsIC9wcm9wZXJ0eT0ib2c6aW1hZ2UiIGNvbnRlbnQ9Imh0dHBzOlwvXC93aWxkLXJhY2VcLmdyb2tcLm1lXC9vZ1wuanBnIi8pOwogIGFzc2VydC5kb2VzTm90TWF0Y2gob3V0LCAvb2dcLmdyb2tcLm1lLyk7Cn0pOwoKdGVzdCgiYmFrZWQgaWRlbnRpdHkgZG9lcyBub3QgbmVlZCBhIHdvcmtzcGFjZSBmaWxlc3lzdGVtIiwgKCkgPT4gewogIGNvbnN0IGVtcHR5ID0gbWtkdGVtcFN5bmMoam9pbih0bXBkaXIoKSwgImdyb2stb2ctZW1wdHktIikpOwogIGNvbnN0IG91dCA9IGluamVjdEdyb2tQd2FIZWFkKCI8aHRtbD48aGVhZD48L2hlYWQ+PC9odG1sPiIsIHsKICAgIGhvc3Q6ICJ3aWxkLXJhY2UuZ3Jvay5tZSIsCiAgICBjd2Q6IGVtcHR5LAogICAgc2l0ZTogeyB0aXRsZTogIlBpeGVsIE5vdmEiLCB0eXBlOiAieDpnYW1lIiwgY2FyZDogImN1c3RvbSIgfSwKICB9KTsKICBhc3NlcnQubWF0Y2gob3V0LCAvcHJvcGVydHk9Im9nOnRpdGxlIiBjb250ZW50PSJQaXhlbCBOb3ZhIi8pOwogIGFzc2VydC5tYXRjaChvdXQsIC9wcm9wZXJ0eT0ib2c6dHlwZSIgY29udGVudD0ieDpnYW1lIi8pOwogIGFzc2VydC5tYXRjaChvdXQsIC9wcm9wZXJ0eT0ib2c6aW1hZ2UiIGNvbnRlbnQ9Imh0dHBzOlwvXC93aWxkLXJhY2VcLmdyb2tcLm1lXC9vZ1wuanBnIi8pOwogIGFzc2VydC5kb2VzTm90TWF0Y2gob3V0LCAvb2dcLmdyb2tcLm1lLyk7Cn0pOwoKdGVzdCgiYSBwdWJsaWMgY2FyZCBmaWxlIHdpbnMgb3ZlciBhIGJha2VkIHNpdGUgd2l0aG91dCBjYXJkPWN1c3RvbSIsICgpID0+IHsKICAvLyBEZXBsb3kgbWlkZGxld2FyZSBhbHdheXMgcGFzc2VzIGEgYmFrZWQgYHNpdGVgLiBJZiB0aGF0IHNuYXBzaG90IG1pc3NlZAogIC8vIHRoZSBmaWxlLCBwdWJsaWMvb2cuanBnIG11c3Qgc3RpbGwgYmVhdCB0aGUgb2cuZ3Jvay5tZSBwbGFjZWhvbGRlci4KICBjb25zdCByb290ID0gbWtkdGVtcFN5bmMoam9pbih0bXBkaXIoKSwgImdyb2stb2ctY2FyZC0iKSk7CiAgbWtkaXJTeW5jKGpvaW4ocm9vdCwgInB1YmxpYyIpKTsKICB3cml0ZUZpbGVTeW5jKGpvaW4ocm9vdCwgInB1YmxpYy9vZy5qcGciKSwgIngiKTsKICBjb25zdCBvdXQgPSBpbmplY3RHcm9rUHdhSGVhZCgiPGh0bWw+PGhlYWQ+PC9oZWFkPjwvaHRtbD4iLCB7CiAgICBob3N0OiAid2lsZC1yYWNlLmdyb2subWUiLAogICAgY3dkOiByb290LAogICAgc2l0ZToge30sCiAgfSk7CiAgYXNzZXJ0Lm1hdGNoKG91dCwgL3Byb3BlcnR5PSJvZzppbWFnZSIgY29udGVudD0iaHR0cHM6XC9cL3dpbGQtcmFjZVwuZ3Jva1wubWVcL29nXC5qcGciLyk7CiAgYXNzZXJ0LmRvZXNOb3RNYXRjaChvdXQsIC9vZ1wuZ3Jva1wubWUvKTsKfSk7Cgp0ZXN0KCJwdWJsaWMvb2cucG5nIHdpbnMgd2hlbiBqcGcgaXMgYWJzZW50IiwgKCkgPT4gewogIGNvbnN0IHJvb3QgPSBta2R0ZW1wU3luYyhqb2luKHRtcGRpcigpLCAiZ3Jvay1vZy1wbmctIikpOwogIG1rZGlyU3luYyhqb2luKHJvb3QsICJwdWJsaWMiKSk7CiAgd3JpdGVGaWxlU3luYyhqb2luKHJvb3QsICJwdWJsaWMvb2cucG5nIiksICJ4Iik7CiAgY29uc3Qgb3V0ID0gaW5qZWN0R3Jva1B3YUhlYWQoIjxodG1sPjxoZWFkPjwvaGVhZD48L2h0bWw+IiwgewogICAgaG9zdDogIndpbGQtcmFjZS5ncm9rLm1lIiwKICAgIGN3ZDogcm9vdCwKICAgIHNpdGU6IHsgdGl0bGU6ICJXaWxkIFJhY2UiIH0sCiAgfSk7CiAgYXNzZXJ0Lm1hdGNoKG91dCwgL3Byb3BlcnR5PSJvZzppbWFnZSIgY29udGVudD0iaHR0cHM6XC9cL3dpbGQtcmFjZVwuZ3Jva1wubWVcL29nXC5wbmciLyk7CiAgYXNzZXJ0LmRvZXNOb3RNYXRjaChvdXQsIC9vZ1wuZ3Jva1wubWUvKTsKfSk7Cgp0ZXN0KCJyZXNvbHZlT2dDYXJkQXNzZXQ6IGRpc2sgZmlsZSwgdGhlbiBiYWtlLCB0aGVuIGVtcHR5IChwbGFjZWhvbGRlcikiLCAoKSA9PiB7CiAgY29uc3QgZW1wdHkgPSBta2R0ZW1wU3luYyhqb2luKHRtcGRpcigpLCAiZ3Jvay1vZy1ub25lLSIpKTsKICBhc3NlcnQuZXF1YWwocmVzb2x2ZU9nQ2FyZEFzc2V0KHt9LCBlbXB0eSksICIiKTsKICBhc3NlcnQuZXF1YWwocmVzb2x2ZU9nQ2FyZEFzc2V0KHsgdGl0bGU6ICJYIiB9LCBlbXB0eSksICIiKTsKCiAgY29uc3QgYmFrZWQgPSByZXNvbHZlT2dDYXJkQXNzZXQoeyBjYXJkOiAiY3VzdG9tIiwgaW1hZ2U6ICIvb2cuanBnIiB9LCBlbXB0eSk7CiAgYXNzZXJ0LmVxdWFsKGJha2VkLCAiL29nLmpwZyIpOwoKICBjb25zdCByb290ID0gbWtkdGVtcFN5bmMoam9pbih0bXBkaXIoKSwgImdyb2stb2ctZGlzay0iKSk7CiAgbWtkaXJTeW5jKGpvaW4ocm9vdCwgInB1YmxpYyIpKTsKICB3cml0ZUZpbGVTeW5jKGpvaW4ocm9vdCwgInB1YmxpYy9vZy5qcGciKSwgIngiKTsKICBhc3NlcnQuZXF1YWwocmVzb2x2ZU9nQ2FyZEFzc2V0KHt9LCByb290KSwgIi9vZy5qcGciKTsKICBhc3NlcnQuZXF1YWwocmVzb2x2ZU9nQ2FyZEFzc2V0KHsgY2FyZDogImN1c3RvbSIsIGltYWdlOiAiL290aGVyLnBuZyIgfSwgcm9vdCksICIvb2cuanBnIik7Cn0pOwoKdGVzdCgic25hcHNob3RPZ0lkZW50aXR5IHN0YW1wcyBjYXJkPWN1c3RvbSBmcm9tIGEgcHVibGljIGNhcmQgZmlsZSIsICgpID0+IHsKICBjb25zdCByb290ID0gbWtkdGVtcFN5bmMoam9pbih0bXBkaXIoKSwgImdyb2stb2ctc25hcC0iKSk7CiAgbWtkaXJTeW5jKGpvaW4ocm9vdCwgInB1YmxpYyIpKTsKICB3cml0ZUZpbGVTeW5jKGpvaW4ocm9vdCwgInB1YmxpYy9vZy5qcGciKSwgIngiKTsKICBjb25zdCB7IHNpdGUgfSA9IHNuYXBzaG90T2dJZGVudGl0eShyb290KTsKICBhc3NlcnQuZXF1YWwoc2l0ZS5jYXJkLCAiY3VzdG9tIik7CiAgYXNzZXJ0LmVxdWFsKHNpdGUuaW1hZ2UsICIvb2cuanBnIik7CiAgYXNzZXJ0LmVxdWFsKHNpdGUuYmFubmVyLCB1bmRlZmluZWQpOwp9KTsKCnRlc3QoInNuYXBzaG90T2dJZGVudGl0eSBzdGFtcHMgYmFubmVyIGZyb20gcHVibGljL3gtYmFubmVyLmpwZyIsICgpID0+IHsKICBjb25zdCByb290ID0gbWtkdGVtcFN5bmMoam9pbih0bXBkaXIoKSwgImdyb2stb2ctYmFubmVyLSIpKTsKICBta2RpclN5bmMoam9pbihyb290LCAicHVibGljIikpOwogIHdyaXRlRmlsZVN5bmMoam9pbihyb290LCAicHVibGljL3gtYmFubmVyLmpwZyIpLCAieCIpOwogIGNvbnN0IHsgc2l0ZSB9ID0gc25hcHNob3RPZ0lkZW50aXR5KHJvb3QpOwogIGFzc2VydC5lcXVhbChzaXRlLmJhbm5lciwgIi94LWJhbm5lci5qcGciKTsKfSk7Cgp0ZXN0KCJlbWl0cyB4OmdhbWU6aW1hZ2UgZm9yIGEgcHVibGljIGhvc3Qgd2hlbiBzaXRlLmJhbm5lciBpcyBzZXQiLCAoKSA9PiB7CiAgY29uc3QgaHRtbCA9ICI8aHRtbD48aGVhZD48bWV0YSBwcm9wZXJ0eT1cIng6Z2FtZTppbWFnZVwiIGNvbnRlbnQ9XCJvbGRcIj48L2hlYWQ+PC9odG1sPiI7CiAgY29uc3Qgb3V0ID0gaW5qZWN0R3Jva1B3YUhlYWQoaHRtbCwgewogICAgaG9zdDogIndpbGQtcmFjZS5ncm9rLm1lIiwKICAgIHNpdGU6IHsgdGl0bGU6ICJXaWxkIFJhY2UiLCB0eXBlOiAieDpnYW1lIiwgY2FyZDogImN1c3RvbSIsIGJhbm5lcjogIi94LWJhbm5lci5qcGciIH0sCiAgfSk7CiAgYXNzZXJ0Lm1hdGNoKAogICAgb3V0LAogICAgL3Byb3BlcnR5PSJ4OmdhbWU6aW1hZ2UiIGNvbnRlbnQ9Imh0dHBzOlwvXC93aWxkLXJhY2VcLmdyb2tcLm1lXC94LWJhbm5lclwuanBnIi8sCiAgKTsKICBhc3NlcnQubWF0Y2gob3V0LCAvcHJvcGVydHk9Ing6Z2FtZTppbWFnZTp3aWR0aCIgY29udGVudD0iMTIwMCIvKTsKICBhc3NlcnQubWF0Y2gob3V0LCAvcHJvcGVydHk9Ing6Z2FtZTppbWFnZTpoZWlnaHQiIGNvbnRlbnQ9IjI2NCIvKTsKICBhc3NlcnQuZG9lc05vdE1hdGNoKG91dCwgL2NvbnRlbnQ9Im9sZCIvKTsKICBhc3NlcnQuZXF1YWwob3V0LnNwbGl0KCdwcm9wZXJ0eT0ieDpnYW1lOmltYWdlIicpLmxlbmd0aCAtIDEsIDEpOwp9KTsKCnRlc3QoImRvZXMgbm90IGVtaXQgeDpnYW1lOmltYWdlIHdpdGhvdXQgYSBwdWJsaWMgaG9zdCBvciBiYW5uZXIiLCAoKSA9PiB7CiAgY29uc3Qgbm9Ib3N0ID0gaW5qZWN0R3Jva1B3YUhlYWQoIjxodG1sPjxoZWFkPjwvaGVhZD48L2h0bWw+IiwgewogICAgc2l0ZTogeyBiYW5uZXI6ICIveC1iYW5uZXIuanBnIiB9LAogIH0pOwogIGFzc2VydC5kb2VzTm90TWF0Y2gobm9Ib3N0LCAveDpnYW1lOmltYWdlLyk7CiAgY29uc3Qgbm9CYW5uZXIgPSBpbmplY3RHcm9rUHdhSGVhZCgiPGh0bWw+PGhlYWQ+PC9oZWFkPjwvaHRtbD4iLCB7CiAgICBob3N0OiAid2lsZC1yYWNlLmdyb2subWUiLAogICAgc2l0ZTogeyB0eXBlOiAieDpnYW1lIiwgY2FyZDogImN1c3RvbSIgfSwKICB9KTsKICBhc3NlcnQuZG9lc05vdE1hdGNoKG5vQmFubmVyLCAveDpnYW1lOmltYWdlLyk7Cn0pOwoKdGVzdCgic2l0ZSB0aXRsZSBHcm9rIEFwcCBpcyBhIHJlYWwgbmFtZSwgbm90IGEgc2VudGluZWwiLCAoKSA9PiB7CiAgY29uc3Qgb3V0ID0gaW5qZWN0R3Jva1B3YUhlYWQoIjxodG1sPjxoZWFkPjwvaGVhZD48L2h0bWw+IiwgewogICAgaG9zdDogIndpbGQtcmFjZS5ncm9rLm1lIiwKICAgIHNpdGU6IHsgdGl0bGU6ICJHcm9rIEFwcCIgfSwKICB9KTsKICBhc3NlcnQubWF0Y2gob3V0LCAvcHJvcGVydHk9Im9nOnRpdGxlIiBjb250ZW50PSJHcm9rIEFwcCIvKTsKfSk7Cgp0ZXN0KCJwdWJsaXNoZWQgZ3Jvay5tZSBzbHVnIGlzIHN0aWxsIGEgdGl0bGUgZmFsbGJhY2siLCAoKSA9PiB7CiAgY29uc3Qgb3V0ID0gaW5qZWN0R3Jva1B3YUhlYWQoIjxodG1sPjxoZWFkPjwvaGVhZD48L2h0bWw+IiwgewogICAgaG9zdDogIndpbGQtcmFjZS5ncm9rLm1lIiwKICB9KTsKICBhc3NlcnQubWF0Y2gob3V0LCAvcHJvcGVydHk9Im9nOnRpdGxlIiBjb250ZW50PSJXaWxkIFJhY2UiLyk7Cn0pOwoKdGVzdCgicmVqZWN0cyBWZXJjZWwgc3lzdGVtIGhvc3RzIGFzIG9nOmltYWdlIG9yaWdpbnMiLCAoKSA9PiB7CiAgYXNzZXJ0LmVxdWFsKHB1YmxpY0FwcEhvc3QoIjAxYTAyMGI2LTgwM2EtNzFhMi1iYjQ3LWUyYmVjNTdlYjlhMi02NjJrOHgxbDEteGFpLW9yZy52ZXJjZWwuYXBwIiksICIiKTsKICBhc3NlcnQuZXF1YWwocHVibGljQXBwSG9zdCgiZGVtby52ZXJjZWwuYXBwOjQ0MyIpLCAiIik7CiAgYXNzZXJ0LmVxdWFsKHB1YmxpY0FwcEhvc3QoInZlcmNlbC5hcHAiKSwgIiIpOwogIGFzc2VydC5lcXVhbChwdWJsaWNBcHBIb3N0KCJ3aWxkLXJhY2UuZ3Jvay5tZSIpLCAid2lsZC1yYWNlLmdyb2subWUiKTsKfSk7Cgp0ZXN0KCJwdWJsaXNoZWQgVklURV9QVUJMSUNfSE9TVE5BTUUgd2lucyBvdmVyIHJlcXVlc3QgSG9zdCBmb3Igb2c6aW1hZ2UiLCAoKSA9PiB7CiAgY29uc3QgcHJldiA9IHByb2Nlc3MuZW52LlZJVEVfUFVCTElDX0hPU1ROQU1FOwogIHByb2Nlc3MuZW52LlZJVEVfUFVCTElDX0hPU1ROQU1FID0gInBsdW0tcGxhemEtcmVlZi1kcmVhbS5ncm9rLm1lIjsKICB0cnkgewogICAgY29uc3QgdmVyY2VsSG9zdCA9IGluamVjdEdyb2tQd2FIZWFkKCI8aHRtbD48aGVhZD48dGl0bGU+UkFDSzwvdGl0bGU+PC9oZWFkPjwvaHRtbD4iLCB7CiAgICAgIGhvc3Q6ICIwMWEwMjBiNi04MDNhLTcxYTItYmI0Ny1lMmJlYzU3ZWI5YTItNjYyazh4MWwxLXhhaS1vcmcudmVyY2VsLmFwcCIsCiAgICAgIHNpdGU6IHsgdGl0bGU6ICJSQUNLIiwgY2FyZDogImN1c3RvbSIgfSwKICAgIH0pOwogICAgYXNzZXJ0Lm1hdGNoKAogICAgICB2ZXJjZWxIb3N0LAogICAgICAvcHJvcGVydHk9Im9nOmltYWdlIiBjb250ZW50PSJodHRwczpcL1wvcGx1bS1wbGF6YS1yZWVmLWRyZWFtXC5ncm9rXC5tZVwvb2dcLmpwZyIvLAogICAgKTsKICAgIGFzc2VydC5kb2VzTm90TWF0Y2godmVyY2VsSG9zdCwgL3ZlcmNlbFwuYXBwLyk7CgogICAgY29uc3Qgb3RoZXJQdWJsaWNIb3N0ID0gaW5qZWN0R3Jva1B3YUhlYWQoIjxodG1sPjxoZWFkPjx0aXRsZT5SQUNLPC90aXRsZT48L2hlYWQ+PC9odG1sPiIsIHsKICAgICAgaG9zdDogImN1c3RvbS5leGFtcGxlLmNvbSIsCiAgICAgIHNpdGU6IHsgdGl0bGU6ICJSQUNLIiwgY2FyZDogImN1c3RvbSIgfSwKICAgIH0pOwogICAgYXNzZXJ0Lm1hdGNoKAogICAgICBvdGhlclB1YmxpY0hvc3QsCiAgICAgIC9wcm9wZXJ0eT0ib2c6aW1hZ2UiIGNvbnRlbnQ9Imh0dHBzOlwvXC9wbHVtLXBsYXphLXJlZWYtZHJlYW1cLmdyb2tcLm1lXC9vZ1wuanBnIi8sCiAgICApOwogICAgYXNzZXJ0LmRvZXNOb3RNYXRjaChvdGhlclB1YmxpY0hvc3QsIC9jdXN0b21cLmV4YW1wbGVcLmNvbS8pOwogIH0gZmluYWxseSB7CiAgICBpZiAocHJldiA9PT0gdW5kZWZpbmVkKSBkZWxldGUgcHJvY2Vzcy5lbnYuVklURV9QVUJMSUNfSE9TVE5BTUU7CiAgICBlbHNlIHByb2Nlc3MuZW52LlZJVEVfUFVCTElDX0hPU1ROQU1FID0gcHJldjsKICB9Cn0pOwoKdGVzdCgidmVyY2VsIEhvc3Qgd2l0aG91dCBhIHB1YmxpYyBob3N0bmFtZSBlbWl0cyBubyBvZzppbWFnZSIsICgpID0+IHsKICBjb25zdCBwcmV2ID0gcHJvY2Vzcy5lbnYuVklURV9QVUJMSUNfSE9TVE5BTUU7CiAgZGVsZXRlIHByb2Nlc3MuZW52LlZJVEVfUFVCTElDX0hPU1ROQU1FOwogIHRyeSB7CiAgICBjb25zdCBvdXQgPSBpbmplY3RHcm9rUHdhSGVhZCgiPGh0bWw+PGhlYWQ+PHRpdGxlPlJBQ0s8L3RpdGxlPjwvaGVhZD48L2h0bWw+IiwgewogICAgICBob3N0OiAiMDFhMDIwYjYtODAzYS03MWEyLWJiNDctZTJiZWM1N2ViOWEyLTY2Mms4eDFsMS14YWktb3JnLnZlcmNlbC5hcHAiLAogICAgICBzaXRlOiB7IHRpdGxlOiAiUkFDSyIsIGNhcmQ6ICJjdXN0b20iIH0sCiAgICB9KTsKICAgIGFzc2VydC5kb2VzTm90TWF0Y2gob3V0LCAvcHJvcGVydHk9Im9nOmltYWdlIi8pOwogICAgYXNzZXJ0LmRvZXNOb3RNYXRjaChvdXQsIC92ZXJjZWxcLmFwcC8pOwogIH0gZmluYWxseSB7CiAgICBpZiAocHJldiA9PT0gdW5kZWZpbmVkKSBkZWxldGUgcHJvY2Vzcy5lbnYuVklURV9QVUJMSUNfSE9TVE5BTUU7CiAgICBlbHNlIHByb2Nlc3MuZW52LlZJVEVfUFVCTElDX0hPU1ROQU1FID0gcHJldjsKICB9Cn0pOwoKdGVzdCgiZW1pdHMgb2c6aW1hZ2UgZm9yIGEgcHVibGljIGhvc3QgYW5kIHByZWZlcnMgYSBjdXN0b20gY2FyZCIsICgpID0+IHsKICBjb25zdCBwbGFjZWhvbGRlciA9IGluamVjdEdyb2tQd2FIZWFkKCI8aHRtbD48aGVhZD48L2hlYWQ+PC9odG1sPiIsIHsKICAgIGFwcE5hbWU6ICJXaWxkIFJhY2UiLAogICAgaG9zdDogIndpbGQtcmFjZS5ncm9rLm1lIiwKICAgIHNpdGU6IHsgdGl0bGU6ICJXaWxkIFJhY2UiIH0sCiAgfSk7CiAgYXNzZXJ0Lm1hdGNoKAogICAgcGxhY2Vob2xkZXIsCiAgICAvcHJvcGVydHk9Im9nOmltYWdlIiBjb250ZW50PSJodHRwczpcL1wvb2dcLmdyb2tcLm1lXC92MVwvY2FyZFwucG5nXD9ob3N0PXdpbGQtcmFjZVwuZ3Jva1wubWUmYW1wO3RpdGxlPVdpbGQlMjBSYWNlIi8sCiAgKTsKICBhc3NlcnQubWF0Y2gocGxhY2Vob2xkZXIsIC9wcm9wZXJ0eT0ib2c6aW1hZ2U6d2lkdGgiIGNvbnRlbnQ9IjEyMDAiLyk7CgogIGNvbnN0IGN1c3RvbSA9IGluamVjdEdyb2tQd2FIZWFkKCI8aHRtbD48aGVhZD48L2hlYWQ+PC9odG1sPiIsIHsKICAgIGFwcE5hbWU6ICJXaWxkIFJhY2UiLAogICAgaG9zdDogIndpbGQtcmFjZS5ncm9rLm1lIiwKICAgIHNpdGU6IHsgdGl0bGU6ICJXaWxkIFJhY2UiLCBjYXJkOiAiY3VzdG9tIiwgdHlwZTogIng6Z2FtZSIgfSwKICB9KTsKICBhc3NlcnQubWF0Y2goY3VzdG9tLCAvcHJvcGVydHk9Im9nOmltYWdlIiBjb250ZW50PSJodHRwczpcL1wvd2lsZC1yYWNlXC5ncm9rXC5tZVwvb2dcLmpwZyIvKTsKICBhc3NlcnQubWF0Y2goY3VzdG9tLCAvcHJvcGVydHk9Im9nOnR5cGUiIGNvbnRlbnQ9Ing6Z2FtZSIvKTsKfSk7Cgp0ZXN0KCJwbGFjZWhvbGRlciBvZzppbWFnZSBhcHBlbmRzIHNpdGUuY29sb3Igd2hlbiBpdCBpcyA2LWRpZ2l0IGhleCIsICgpID0+IHsKICBjb25zdCB0aGVtZWQgPSBpbmplY3RHcm9rUHdhSGVhZCgiPGh0bWw+PGhlYWQ+PC9oZWFkPjwvaHRtbD4iLCB7CiAgICBob3N0OiAid2lsZC1yYWNlLmdyb2subWUiLAogICAgc2l0ZTogeyB0aXRsZTogIldpbGQgUmFjZSIsIGNvbG9yOiAiI0ZGNEQyRSIgfSwKICB9KTsKICBhc3NlcnQubWF0Y2goCiAgICB0aGVtZWQsCiAgICAvcHJvcGVydHk9Im9nOmltYWdlIiBjb250ZW50PSJodHRwczpcL1wvb2dcLmdyb2tcLm1lXC92MVwvY2FyZFwucG5nXD9ob3N0PXdpbGQtcmFjZVwuZ3Jva1wubWUmYW1wO3RpdGxlPVdpbGQlMjBSYWNlJmFtcDtjb2xvcj1GRjREMkUiLywKICApOwoKICBjb25zdCBpbnZhbGlkID0gaW5qZWN0R3Jva1B3YUhlYWQoIjxodG1sPjxoZWFkPjwvaGVhZD48L2h0bWw+IiwgewogICAgaG9zdDogIndpbGQtcmFjZS5ncm9rLm1lIiwKICAgIHNpdGU6IHsgdGl0bGU6ICJXaWxkIFJhY2UiLCBjb2xvcjogInJlZCIgfSwKICB9KTsKICBhc3NlcnQuZG9lc05vdE1hdGNoKGludmFsaWQsIC9jb2xvcj0vKTsKCiAgY29uc3QgY3VzdG9tID0gaW5qZWN0R3Jva1B3YUhlYWQoIjxodG1sPjxoZWFkPjwvaGVhZD48L2h0bWw+IiwgewogICAgaG9zdDogIndpbGQtcmFjZS5ncm9rLm1lIiwKICAgIHNpdGU6IHsgdGl0bGU6ICJXaWxkIFJhY2UiLCBjYXJkOiAiY3VzdG9tIiwgY29sb3I6ICJGRjREMkUiIH0sCiAgfSk7CiAgYXNzZXJ0LmRvZXNOb3RNYXRjaChjdXN0b20sIC9jb2xvcj0vKTsKfSk7Cgp0ZXN0KCJkb2N1bWVudCB0aXRsZSBlbnRpdGllcyBhcmUgbm90IGRvdWJsZS1lc2NhcGVkIG9uIG9nOnRpdGxlIiwgKCkgPT4gewogIGNvbnN0IG91dCA9IGluamVjdEdyb2tQd2FIZWFkKAogICAgIjxodG1sPjxoZWFkPjx0aXRsZT5DYXRzICZhbXA7IERvZ3M8L3RpdGxlPjwvaGVhZD48L2h0bWw+IiwKICApOwogIGFzc2VydC5tYXRjaChvdXQsIC9wcm9wZXJ0eT0ib2c6dGl0bGUiIGNvbnRlbnQ9IkNhdHMgJmFtcDsgRG9ncyIvKTsKICBhc3NlcnQuZG9lc05vdE1hdGNoKG91dCwgL0NhdHMgJmFtcDthbXA7IERvZ3MvKTsKfSk7Cgp0ZXN0KCJzaXRlLmpzb24gdGl0bGUgd2lucyBvdmVyIHRoZSBob3N0IHNsdWciLCAoKSA9PiB7CiAgY29uc3Qgb3V0ID0gaW5qZWN0R3Jva1B3YUhlYWQoIjxodG1sPjxoZWFkPjwvaGVhZD48L2h0bWw+IiwgewogICAgaG9zdDogIndpbGQtcmFjZS5ncm9rLm1lIiwKICAgIHNpdGU6IHsgdGl0bGU6ICJQaXhlbCBOb3ZhIiB9LAogIH0pOwogIGFzc2VydC5tYXRjaChvdXQsIC9wcm9wZXJ0eT0ib2c6dGl0bGUiIGNvbnRlbnQ9IlBpeGVsIE5vdmEiLyk7Cn0pOwoKdGVzdCgiaW5qZWN0cyBpbnRvIGRvY3VtZW50cyB3aXRoIG5vIGhlYWQgZWxlbWVudCIsICgpID0+IHsKICBjb25zdCBvdXQgPSBpbmplY3RHcm9rUHdhSGVhZCgiPGh0bWw+PGJvZHk+aGk8L2JvZHk+PC9odG1sPiIsIHsgYXBwTmFtZTogIlNvbG8iIH0pOwogIGFzc2VydC5tYXRjaChvdXQsIC88aGVhZD4vKTsKICBhc3NlcnQubWF0Y2gob3V0LCAvcHJvcGVydHk9Im9nOnRpdGxlIiBjb250ZW50PSJTb2xvIi8pOwogIGFzc2VydC5tYXRjaChvdXQsIC88XC9oZWFkPi8pOwp9KTsKCnRlc3QoInN0cmVhbWluZyBpbmplY3RvciBtYXRjaGVzIDwvSEVBRD4gY2FzZS1pbnNlbnNpdGl2ZWx5IiwgKCkgPT4gewogIGNvbnN0IGluamVjdG9yID0gY3JlYXRlSGVhZEluamVjdG9yKHsgYXBwTmFtZTogIldpbGQgUmFjZSIgfSk7CiAgY29uc3QgY2h1bmtzID0gWwogICAgLi4uaW5qZWN0b3IucHVzaCgiPGh0bWw+PEhFQUQ+PHRpdGxlPng8L3RpdGxlPjwvSEUiKSwKICAgIC4uLmluamVjdG9yLnB1c2goIkFEPjxib2R5PmhlbGxvPC9ib2R5PjwvaHRtbD4iKSwKICBdOwogIGNvbnN0IG91dCA9IEJ1ZmZlci5jb25jYXQoY2h1bmtzKS50b1N0cmluZygidXRmOCIpOwogIGFzc2VydC5tYXRjaChvdXQsIC9wcm9wZXJ0eT0ib2c6dGl0bGUiIGNvbnRlbnQ9IngiLyk7CiAgYXNzZXJ0Lm1hdGNoKG91dCwgLzxib2R5PmhlbGxvPFwvYm9keT4vKTsKfSk7Cgp0ZXN0KCJvbWl0cyB0aGUgZXh0ZW5zaW9ucyBzY3JpcHQgd2hlbiB0aGUgZGVwbG95ZXIgZGlzYWJsZXMgaXQiLCAoKSA9PiB7CiAgY29uc3QgcHJldmlvdXMgPSBwcm9jZXNzLmVudi5WSVRFX0dST0tfRVhURU5TSU9OUzsKICBwcm9jZXNzLmVudi5WSVRFX0dST0tfRVhURU5TSU9OUyA9ICIwIjsKICB0cnkgewogICAgY29uc3QgYmFrZWQgPQogICAgICAnPGh0bWw+PGhlYWQ+PHNjcmlwdCBzcmM9Imh0dHBzOi8vZ3Jvay5jb20vZ3Jvay1hcHAtYnVpbGRlci9leHRlbnNpb25zLmpzIiBkYXRhLXByb2plY3QtaWQ9Im9sZCIgZGVmZXI+PC9zY3JpcHQ+PC9oZWFkPjwvaHRtbD4nOwogICAgY29uc3Qgb3V0ID0gaW5qZWN0R3Jva1B3YUhlYWQoYmFrZWQsIHsgYXBwTmFtZTogIkRlbW8iLCBwcm9qZWN0SWQ6ICJwcm9qLTEyMyIgfSk7CiAgICBhc3NlcnQuZG9lc05vdE1hdGNoKG91dCwgL2dyb2stYXBwLWJ1aWxkZXJcL2V4dGVuc2lvbnNcLmpzLyk7CiAgICBhc3NlcnQubWF0Y2gob3V0LCAvbmFtZT0iZ3Jvay1wcm9qZWN0LWlkIiBjb250ZW50PSJwcm9qLTEyMyIvKTsKICAgIGFzc2VydC5tYXRjaChvdXQsIC9wcm9wZXJ0eT0iZ3JvazphcHBfaWQiIGNvbnRlbnQ9InByb2otMTIzIi8pOwogICAgYXNzZXJ0Lm1hdGNoKG91dCwgL3JlbD0ibWFuaWZlc3QiLyk7CiAgICBjb25zdCB0d2ljZSA9IGluamVjdEdyb2tQd2FIZWFkKG91dCwgeyBhcHBOYW1lOiAiRGVtbyIsIHByb2plY3RJZDogInByb2otMTIzIiB9KTsKICAgIGFzc2VydC5lcXVhbChvdXQsIHR3aWNlKTsKICB9IGZpbmFsbHkgewogICAgaWYgKHByZXZpb3VzID09PSB1bmRlZmluZWQpIGRlbGV0ZSBwcm9jZXNzLmVudi5WSVRFX0dST0tfRVhURU5TSU9OUzsKICAgIGVsc2UgcHJvY2Vzcy5lbnYuVklURV9HUk9LX0VYVEVOU0lPTlMgPSBwcmV2aW91czsKICB9Cn0pOwoKdGVzdCgia2VlcHMgdGhlIGV4dGVuc2lvbnMgc2NyaXB0IG9uIGNvbW1lcmNpYWwgd2hlbiB0aGUgZGVwbG95ZXIgZW5hYmxlcyBpdCIsICgpID0+IHsKICBjb25zdCBwcmV2aW91cyA9IHByb2Nlc3MuZW52LlZJVEVfR1JPS19FWFRFTlNJT05TOwogIHByb2Nlc3MuZW52LlZJVEVfR1JPS19FWFRFTlNJT05TID0gIjEiOwogIHRyeSB7CiAgICBjb25zdCBvdXQgPSBpbmplY3RHcm9rUHdhSGVhZCgiPGh0bWw+PGhlYWQ+PC9oZWFkPjwvaHRtbD4iLCB7CiAgICAgIGFwcE5hbWU6ICJEZW1vIiwKICAgICAgcHJvamVjdElkOiAicHJvai0xMjMiLAogICAgfSk7CiAgICBhc3NlcnQubWF0Y2gob3V0LCAvc3JjPSJodHRwczpcL1wvZ3Jva1wuY29tXC9ncm9rLWFwcC1idWlsZGVyXC9leHRlbnNpb25zXC5qcyIvKTsKICAgIGFzc2VydC5tYXRjaChvdXQsIC9kYXRhLXByb2plY3QtaWQ9InByb2otMTIzIi8pOwogIH0gZmluYWxseSB7CiAgICBpZiAocHJldmlvdXMgPT09IHVuZGVmaW5lZCkgZGVsZXRlIHByb2Nlc3MuZW52LlZJVEVfR1JPS19FWFRFTlNJT05TOwogICAgZWxzZSBwcm9jZXNzLmVudi5WSVRFX0dST0tfRVhURU5TSU9OUyA9IHByZXZpb3VzOwogIH0KfSk7Cgp0ZXN0KCJkb2VzIG5vdCBkdXBsaWNhdGUgdGhlIGV4dGVuc2lvbnMgc2NyaXB0IiwgKCkgPT4gewogIGNvbnN0IGN0eCA9IHsgYXBwTmFtZTogIkRlbW8iLCBwcm9qZWN0SWQ6ICJwcm9qLTEyMyIgfTsKICBjb25zdCBvbmNlID0gaW5qZWN0R3Jva1B3YUhlYWQoIjxodG1sPjxoZWFkPjwvaGVhZD48L2h0bWw+IiwgY3R4KTsKICBjb25zdCB0d2ljZSA9IGluamVjdEdyb2tQd2FIZWFkKG9uY2UsIGN0eCk7CiAgYXNzZXJ0LmVxdWFsKG9uY2UsIHR3aWNlKTsKICBhc3NlcnQuZXF1YWwodHdpY2Uuc3BsaXQoImV4dGVuc2lvbnMuanMiKS5sZW5ndGggLSAxLCAxKTsKfSk7Cgp0ZXN0KCJpcyBpZGVtcG90ZW50IiwgKCkgPT4gewogIGNvbnN0IG9uY2UgPSBpbmplY3RHcm9rUHdhSGVhZCgiPGh0bWw+PGhlYWQ+PC9oZWFkPjwvaHRtbD4iKTsKICBjb25zdCB0d2ljZSA9IGluamVjdEdyb2tQd2FIZWFkKG9uY2UpOwogIGFzc2VydC5lcXVhbChvbmNlLCB0d2ljZSk7Cn0pOwoKdGVzdCgidXNlcyB0aGUgYXBwIG5hbWUgaW4gdGhlIGluamVjdGVkIHRpdGxlIHRhZyIsICgpID0+IHsKICBjb25zdCBvdXQgPSBpbmplY3RHcm9rUHdhSGVhZCgiPGh0bWw+PGhlYWQ+PC9oZWFkPjwvaHRtbD4iLCB7IGFwcE5hbWU6ICJXaWxkIFJhY2UiIH0pOwogIGFzc2VydC5tYXRjaChvdXQsIC9hcHBsZS1tb2JpbGUtd2ViLWFwcC10aXRsZSIgY29udGVudD0iV2lsZCBSYWNlIi8pOwp9KTsKCnRlc3QoInN0cmVhbWluZyBpbmplY3RvciBoYW5kbGVzIDwvaGVhZD4gc3BsaXQgYWNyb3NzIGNodW5rcyIsICgpID0+IHsKICBjb25zdCBpbmplY3RvciA9IGNyZWF0ZUhlYWRJbmplY3Rvcih7IGFwcE5hbWU6ICJXaWxkIFJhY2UiIH0pOwogIGNvbnN0IGNodW5rcyA9IFsKICAgIC4uLmluamVjdG9yLnB1c2goIjxodG1sPjxoZWFkPjx0aXRsZT54PC90aXRsZT48L2hlIiksCiAgICAuLi5pbmplY3Rvci5wdXNoKCJhZD48Ym9keT5oZWxsbzwvYm9keT48L2h0bWw+IiksCiAgXTsKICBjb25zdCBvdXQgPSBCdWZmZXIuY29uY2F0KGNodW5rcykudG9TdHJpbmcoInV0ZjgiKTsKICBhc3NlcnQubWF0Y2gob3V0LCAvcmVsPSJtYW5pZmVzdCIvKTsKICBhc3NlcnQub2sob3V0LmluZGV4T2YoIm1hbmlmZXN0IikgPCBvdXQuaW5kZXhPZigiPC9oZWFkPiIpKTsKICBhc3NlcnQubWF0Y2gob3V0LCAvPGJvZHk+aGVsbG88XC9ib2R5Pi8pOwogIGFzc2VydC5kZWVwRXF1YWwoaW5qZWN0b3IuZmx1c2goKSwgW10pOwp9KTsKCnRlc3QoInN0cmVhbWluZyBpbmplY3RvciBwYXNzZXMgcG9zdC1oZWFkIGNodW5rcyB0aHJvdWdoIHVudG91Y2hlZCIsICgpID0+IHsKICBjb25zdCBpbmplY3RvciA9IGNyZWF0ZUhlYWRJbmplY3RvcigpOwogIGluamVjdG9yLnB1c2goIjxodG1sPjxoZWFkPjwvaGVhZD4iKTsKICBjb25zdCBbdGFpbF0gPSBpbmplY3Rvci5wdXNoKCI8Ym9keT50YWlsPC9ib2R5PiIpOwogIGFzc2VydC5lcXVhbCh0YWlsLnRvU3RyaW5nKCJ1dGY4IiksICI8Ym9keT50YWlsPC9ib2R5PiIpOwp9KTsKCnRlc3QoInN0cmVhbWluZyBpbmplY3RvciBmYWxscyBiYWNrIHdoZW4gbm8gPC9oZWFkPiBpcyBzZWVuIiwgKCkgPT4gewogIGNvbnN0IGluamVjdG9yID0gY3JlYXRlSGVhZEluamVjdG9yKCk7CiAgYXNzZXJ0LmRlZXBFcXVhbChpbmplY3Rvci5wdXNoKCI8aHRtbD48aGVhZD4iKSwgW10pOwogIGNvbnN0IG91dCA9IEJ1ZmZlci5jb25jYXQoaW5qZWN0b3IuZmx1c2goKSkudG9TdHJpbmcoInV0ZjgiKTsKICBhc3NlcnQubWF0Y2gob3V0LCAvcmVsPSJtYW5pZmVzdCIvKTsKfSk7Cgp0ZXN0KCJkZXRlY3RzIGluc3RhbGwgcXVlcnkiLCAoKSA9PiB7CiAgYXNzZXJ0LmVxdWFsKGlzSW5zdGFsbFF1ZXJ5KCIvP2luc3RhbGw9MSZwbGF0Zm9ybT1pb3MiKSwgdHJ1ZSk7CiAgYXNzZXJ0LmVxdWFsKGlzSW5zdGFsbFF1ZXJ5KCIvYXBwP2Zvbz0xJmluc3RhbGw9dHJ1ZSZwbGF0Zm9ybT1pb3MiKSwgdHJ1ZSk7CiAgYXNzZXJ0LmVxdWFsKGlzSW5zdGFsbFF1ZXJ5KCIvP2luc3RhbGw9MSIpLCBmYWxzZSk7CiAgYXNzZXJ0LmVxdWFsKGlzSW5zdGFsbFF1ZXJ5KCIvP2luc3RhbGw9MSZwbGF0Zm9ybT1hbmRyb2lkIiksIGZhbHNlKTsKICBhc3NlcnQuZXF1YWwoaXNJbnN0YWxsUXVlcnkoIi8/aW5zdGFsbD0wJnBsYXRmb3JtPWlvcyIpLCBmYWxzZSk7CiAgYXNzZXJ0LmVxdWFsKGlzSW5zdGFsbFF1ZXJ5KCIvIiksIGZhbHNlKTsKfSk7Cgp0ZXN0KCJmaWx0ZXJzIG5vbi1kb2N1bWVudCBwYXRocyIsICgpID0+IHsKICBhc3NlcnQuZXF1YWwoaXNEb2N1bWVudFBhdGgoIi8iKSwgdHJ1ZSk7CiAgYXNzZXJ0LmVxdWFsKGlzRG9jdW1lbnRQYXRoKCIvYXBwIiksIHRydWUpOwogIGFzc2VydC5lcXVhbChpc0RvY3VtZW50UGF0aCgiL2FwaS90aGluZyIpLCBmYWxzZSk7CiAgYXNzZXJ0LmVxdWFsKGlzRG9jdW1lbnRQYXRoKCIvX19ncm9rL2luc3RhbGwvc3R5bGVzLmNzcyIpLCBmYWxzZSk7CiAgYXNzZXJ0LmVxdWFsKGlzRG9jdW1lbnRQYXRoKCIvbG9nby5wbmciKSwgZmFsc2UpOwp9KTsKCnRlc3QoInN0cmlwcyBpbnN0YWxsIHBhcmFtcyBmcm9tIHRoZSBhcHAgbGluayIsICgpID0+IHsKICBhc3NlcnQuZXF1YWwoc3RyaXBJbnN0YWxsUGFyYW1zKCIvP2luc3RhbGw9MSZwbGF0Zm9ybT1pb3MiKSwgIi8iKTsKICBhc3NlcnQuZXF1YWwoc3RyaXBJbnN0YWxsUGFyYW1zKCIvYXBwP2luc3RhbGw9MSZwbGF0Zm9ybT1pb3MmdGFiPTIiKSwgIi9hcHA/dGFiPTIiKTsKfSk7Cgp0ZXN0KCJuYW1lcyB0aGUgaW5zdGFsbCBwYWdlIGZyb20gaG9zdCBzbHVnIiwgKCkgPT4gewogIGFzc2VydC5lcXVhbChhcHBOYW1lRnJvbUhvc3QoImxvY2FsaG9zdDo4MDgwIiksICJHcm9rIEFwcCIpOwogIGFzc2VydC5lcXVhbChhcHBOYW1lRnJvbUhvc3QoIjE3Mi4xNy4xNTQuMjE3OjgwODAiKSwgIkdyb2sgQXBwIik7CiAgYXNzZXJ0LmVxdWFsKGFwcE5hbWVGcm9tSG9zdCgid2lsZC1yYWNlLmdyb2subWUiKSwgIldpbGQgUmFjZSIpOwp9KTsKCnRlc3QoInJlamVjdHMgaG9zdHMgdGhhdCBhcmUgbm90IHBsYWluIHNsdWdzIiwgKCkgPT4gewogIGFzc2VydC5lcXVhbChhcHBOYW1lRnJvbUhvc3QoIjxzY3JpcHQ+YWxlcnQoMSk8L3NjcmlwdD4iKSwgIkdyb2sgQXBwIik7CiAgYXNzZXJ0LmVxdWFsKGFwcE5hbWVGcm9tSG9zdCgnIj48aW1nIHNyYz14IG9uZXJyb3I9MT4uZ3Jvay5tZScpLCAiR3JvayBBcHAiKTsKfSk7Cgp0ZXN0KCJyZW5kZXJzIGluc3RhbGwgcGFnZSBtYXJrdXAiLCAoKSA9PiB7CiAgY29uc3QgaHRtbCA9IHJlbmRlckluc3RhbGxQYWdlKCJ3aWxkLXJhY2UuZ3Jvay5tZSIsICIvP2luc3RhbGw9MSZwbGF0Zm9ybT1pb3MiKTsKICBhc3NlcnQubWF0Y2goaHRtbCwgL0FkZCBXaWxkIFJhY2UgdG8geW91ci8pOwogIGFzc2VydC5tYXRjaChodG1sLCAvXC9fX2dyb2tcL2luc3RhbGxcL3N0eWxlc1wuY3NzLyk7CiAgYXNzZXJ0Lm1hdGNoKGh0bWwsIC9ocmVmPSJcLyIvKTsKICBhc3NlcnQuZXF1YWwoaHRtbC5pbmNsdWRlcygie3tBUFBfTkFNRX19IiksIGZhbHNlKTsKICBhc3NlcnQuZXF1YWwoaHRtbC5pbmNsdWRlcygie3tBUFBfVVJMfX0iKSwgZmFsc2UpOwp9KTsKCnRlc3QoImVzY2FwZXMgaG9zdC1kZXJpdmVkIHZhbHVlcyBpbiB0aGUgaW5zdGFsbCBwYWdlIiwgKCkgPT4gewogIGNvbnN0IGh0bWwgPSByZW5kZXJJbnN0YWxsUGFnZSgiPHNjcmlwdD5hbGVydCgxKTwvc2NyaXB0PiIsICIvP2luc3RhbGw9MSZwbGF0Zm9ybT1pb3MiKTsKICBhc3NlcnQuZXF1YWwoaHRtbC5pbmNsdWRlcygiPHNjcmlwdD5hbGVydCgxKTwvc2NyaXB0PiIpLCBmYWxzZSk7Cn0pOwoKdGVzdCgicmVuZGVycyB0aGUgbWFuaWZlc3Qgd2l0aCB0aGUgcGVyLWFwcCBuYW1lIiwgKCkgPT4gewogIGNvbnN0IG1hbmlmZXN0ID0gSlNPTi5wYXJzZShyZW5kZXJXZWJNYW5pZmVzdCgid2lsZC1yYWNlLmdyb2subWUiKSk7CiAgYXNzZXJ0LmVxdWFsKG1hbmlmZXN0Lm5hbWUsICJXaWxkIFJhY2UiKTsKICBhc3NlcnQuZXF1YWwobWFuaWZlc3Quc2hvcnRfbmFtZSwgIldpbGQgUmFjZSIpOwogIGFzc2VydC5lcXVhbChtYW5pZmVzdC5pY29uc1swXS5zcmMsICIvX19ncm9rL2ljb24tMTgwLnBuZyIpOwp9KTsKCi8vIFRyaXB3aXJlczogdGhlIGRlcGxveWVkLWFwcCBwYXRoIG9ubHkgd29ya3MgaWYgTml0cm8gc2NhbnMgc2VydmVyLyDigJQgYW4KLy8gYWNjaWRlbnRhbCBlZGl0IHRoYXQgZHJvcHMgc2VydmVyRGlyIG9yIHRoZSBtaWRkbGV3YXJlIGZpbGUgd291bGQgb3RoZXJ3aXNlCi8vIGZhaWwgc2lsZW50bHkgKHB1Ymxpc2hlZCBhcHBzIHdvdWxkIGp1c3QgcmVuZGVyIHRoZSBhcHAgZm9yID9pbnN0YWxsPTEpLgp0ZXN0KCJ2aXRlIGNvbmZpZyBrZWVwcyB0aGUgbml0cm8gc2VydmVyRGlyIHdpcmluZyIsICgpID0+IHsKICBjb25zdCB2aXRlQ29uZmlnID0gcmVhZEZpbGVTeW5jKGpvaW4oVEVNUExBVEVfUk9PVCwgInZpdGUuY29uZmlnLnRzIiksICJ1dGY4Iik7CiAgYXNzZXJ0Lm1hdGNoKHZpdGVDb25maWcsIC9zZXJ2ZXJEaXI6XHMqIlwuXC9zZXJ2ZXIiLyk7CiAgYXNzZXJ0Lm1hdGNoKHZpdGVDb25maWcsIC9ncm9rUHdhUGx1Z2luXChcKS8pOwp9KTsKCnRlc3QoIm5pdHJvIG1pZGRsZXdhcmUgYW5kIGl0cyBidW5kbGVkIGFzc2V0cyBleGlzdCIsICgpID0+IHsKICBjb25zdCBtaWRkbGV3YXJlID0gcmVhZEZpbGVTeW5jKGpvaW4oVEVNUExBVEVfUk9PVCwgInNlcnZlci9taWRkbGV3YXJlL2dyb2stcHdhLnRzIiksICJ1dGY4Iik7CiAgYXNzZXJ0Lm1hdGNoKG1pZGRsZXdhcmUsIC9pbnN0YWxsLXBhZ2VcLmh0bWxcP3Jhdy8pOwogIGFzc2VydC5tYXRjaChtaWRkbGV3YXJlLCAvdmlydHVhbDpncm9rLW9nLWlkZW50aXR5Lyk7CiAgcmVhZEZpbGVTeW5jKGpvaW4oVEVNUExBVEVfUk9PVCwgInNjcmlwdHMvaW5zdGFsbC1wYWdlLmh0bWwiKSk7CiAgcmVhZEZpbGVTeW5jKGpvaW4oVEVNUExBVEVfUk9PVCwgInB1YmxpYy9fX2dyb2svaWNvbi0xODAucG5nIikpOwogIHJlYWRGaWxlU3luYyhqb2luKFRFTVBMQVRFX1JPT1QsICJwdWJsaWMvX19ncm9rL2luc3RhbGwvc3R5bGVzLmNzcyIpKTsKfSk7Cgp0ZXN0KCJ2aXRlIHBsdWdpbiBiYWtlcyBvZyBpZGVudGl0eSBhcyBhIHZpcnR1YWwgbW9kdWxlIiwgKCkgPT4gewogIGNvbnN0IHBsdWdpbiA9IHJlYWRGaWxlU3luYyhqb2luKFRFTVBMQVRFX1JPT1QsICJzY3JpcHRzL2dyb2stcHdhLXBsdWdpbi5tanMiKSwgInV0ZjgiKTsKICBhc3NlcnQubWF0Y2gocGx1Z2luLCAvdmlydHVhbDpncm9rLW9nLWlkZW50aXR5Lyk7CiAgYXNzZXJ0Lm1hdGNoKHBsdWdpbiwgL3NuYXBzaG90T2dJZGVudGl0eS8pOwp9KTsKCg==
+import assert from "node:assert/strict";
+import { mkdirSync, mkdtempSync, readFileSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+import test from "node:test";
+import {
+  appNameFromHost,
+  createHeadInjector,
+  grokXCreatorHeadTags,
+  injectGrokPwaHead,
+  isDocumentPath,
+  isInstallQuery,
+  publicAppHost,
+  renderWebManifest,
+  resolveOgCardAsset,
+  snapshotOgIdentity,
+  stripInstallParams,
+} from "./grok-pwa-shared.mjs";
+import { renderInstallPage } from "./grok-pwa-plugin.mjs";
+
+const TEMPLATE_ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
+
+test("injects before </head>", () => {
+  const out = injectGrokPwaHead("<html><head><title>x</title></head><body></body></html>");
+  assert.match(out, /rel="manifest"/);
+  assert.match(out, /apple-touch-icon/);
+  assert.match(out, /grok-app-builder\/extensions\.js/);
+  assert.ok(out.indexOf("manifest") < out.indexOf("</head>"));
+});
+
+test("injects the extensions script without a project id", () => {
+  const out = injectGrokPwaHead("<html><head></head></html>", {
+    appName: "Demo",
+    projectId: "",
+  });
+  assert.match(out, /src="https:\/\/grok\.com\/grok-app-builder\/extensions\.js" defer/);
+  assert.doesNotMatch(out, /grok-project-id/);
+  assert.doesNotMatch(out, /data-project-id/);
+  assert.doesNotMatch(out, /property="grok:app_id"/);
+});
+
+test("injects project id on the script and meta when provided", () => {
+  const out = injectGrokPwaHead("<html><head></head></html>", {
+    appName: "Demo",
+    projectId: "proj-123",
+  });
+  assert.match(out, /name="grok-project-id" content="proj-123"/);
+  assert.match(out, /data-project-id="proj-123"/);
+  assert.match(out, /property="grok:app_id" content="proj-123"/);
+});
+
+test("does not duplicate grok:app_id", () => {
+  const ctx = { appName: "Demo", projectId: "proj-123" };
+  const once = injectGrokPwaHead("<html><head></head></html>", ctx);
+  const twice = injectGrokPwaHead(once, ctx);
+  assert.equal(once, twice);
+  assert.equal(twice.split('property="grok:app_id"').length - 1, 1);
+});
+
+test("omits x:creator tags without both creator values", () => {
+  assert.deepEqual(grokXCreatorHeadTags("", "42"), []);
+  assert.deepEqual(grokXCreatorHeadTags("@alice", ""), []);
+  const out = injectGrokPwaHead("<html><head></head></html>", {
+    appName: "Demo",
+    projectId: "",
+    creator: "@alice",
+    creatorId: "",
+  });
+  assert.doesNotMatch(out, /property="x:creator"/);
+});
+
+test("injects x:creator tags when both creator values are set", () => {
+  const out = injectGrokPwaHead("<html><head></head></html>", {
+    appName: "Demo",
+    projectId: "",
+    creator: "@alice",
+    creatorId: "42",
+  });
+  assert.match(out, /property="x:creator" content="@alice"/);
+  assert.match(out, /property="x:creator:id" content="42"/);
+});
+
+test("escapes x:creator values", () => {
+  const tags = grokXCreatorHeadTags('"><script>', '1" onclick="alert(1)');
+  assert.equal(
+    tags[0],
+    '<meta property="x:creator" content="&quot;&gt;&lt;script&gt;">',
+  );
+  assert.equal(
+    tags[1],
+    '<meta property="x:creator:id" content="1&quot; onclick=&quot;alert(1)">',
+  );
+});
+
+test("does not duplicate x:creator tags", () => {
+  const ctx = { appName: "Demo", projectId: "", creator: "@alice", creatorId: "42" };
+  const once = injectGrokPwaHead("<html><head></head></html>", ctx);
+  const twice = injectGrokPwaHead(once, ctx);
+  assert.equal(once, twice);
+  assert.equal(twice.split('property="x:creator" content=').length - 1, 1);
+  assert.equal(twice.split('property="x:creator:id"').length - 1, 1);
+});
+
+test("platform chrome overwrites share-card metas and always sets og:title", () => {
+  const html =
+    '<html><head><title>Hello World</title><meta property="og:title" content="Old"><meta name="twitter:card" content="summary"></head></html>';
+  const out = injectGrokPwaHead(html, { appName: "Wild Race" });
+  assert.match(out, /name="twitter:card" content="summary_large_image"/);
+  assert.match(out, /property="og:title" content="Hello World"/);
+  assert.doesNotMatch(out, /content="Old"/);
+  assert.doesNotMatch(out, /content="summary"/);
+  assert.equal(out.split('name="twitter:card"').length - 1, 1);
+  assert.equal(out.split('property="og:title"').length - 1, 1);
+  assert.doesNotMatch(out, /property="og:image"/);
+});
+
+test("does not duplicate twitter:card or og:title", () => {
+  const once = injectGrokPwaHead("<html><head><title>Hello World</title></head></html>");
+  const twice = injectGrokPwaHead(once);
+  assert.equal(once, twice);
+  assert.equal(twice.split('name="twitter:card"').length - 1, 1);
+  assert.equal(twice.split('property="og:title"').length - 1, 1);
+});
+
+test("a baked site.image is treated as a custom card", () => {
+  const out = injectGrokPwaHead("<html><head></head></html>", {
+    host: "wild-race.grok.me",
+    cwd: mkdtempSync(join(tmpdir(), "grok-og-image-only-")),
+    site: { title: "Wild Race", image: "/og.jpg" },
+  });
+  assert.match(out, /property="og:image" content="https:\/\/wild-race\.grok\.me\/og\.jpg"/);
+  assert.doesNotMatch(out, /og\.grok\.me/);
+});
+
+test("baked identity does not need a workspace filesystem", () => {
+  const empty = mkdtempSync(join(tmpdir(), "grok-og-empty-"));
+  const out = injectGrokPwaHead("<html><head></head></html>", {
+    host: "wild-race.grok.me",
+    cwd: empty,
+    site: { title: "Pixel Nova", type: "x:game", card: "custom" },
+  });
+  assert.match(out, /property="og:title" content="Pixel Nova"/);
+  assert.match(out, /property="og:type" content="x:game"/);
+  assert.match(out, /property="og:image" content="https:\/\/wild-race\.grok\.me\/og\.jpg"/);
+  assert.doesNotMatch(out, /og\.grok\.me/);
+});
+
+test("a public card file wins over a baked site without card=custom", () => {
+  // Deploy middleware always passes a baked `site`. If that snapshot missed
+  // the file, public/og.jpg must still beat the og.grok.me placeholder.
+  const root = mkdtempSync(join(tmpdir(), "grok-og-card-"));
+  mkdirSync(join(root, "public"));
+  writeFileSync(join(root, "public/og.jpg"), "x");
+  const out = injectGrokPwaHead("<html><head></head></html>", {
+    host: "wild-race.grok.me",
+    cwd: root,
+    site: {},
+  });
+  assert.match(out, /property="og:image" content="https:\/\/wild-race\.grok\.me\/og\.jpg"/);
+  assert.doesNotMatch(out, /og\.grok\.me/);
+});
+
+test("public/og.png wins when jpg is absent", () => {
+  const root = mkdtempSync(join(tmpdir(), "grok-og-png-"));
+  mkdirSync(join(root, "public"));
+  writeFileSync(join(root, "public/og.png"), "x");
+  const out = injectGrokPwaHead("<html><head></head></html>", {
+    host: "wild-race.grok.me",
+    cwd: root,
+    site: { title: "Wild Race" },
+  });
+  assert.match(out, /property="og:image" content="https:\/\/wild-race\.grok\.me\/og\.png"/);
+  assert.doesNotMatch(out, /og\.grok\.me/);
+});
+
+test("resolveOgCardAsset: disk file, then bake, then empty (placeholder)", () => {
+  const empty = mkdtempSync(join(tmpdir(), "grok-og-none-"));
+  assert.equal(resolveOgCardAsset({}, empty), "");
+  assert.equal(resolveOgCardAsset({ title: "X" }, empty), "");
+
+  const baked = resolveOgCardAsset({ card: "custom", image: "/og.jpg" }, empty);
+  assert.equal(baked, "/og.jpg");
+
+  const root = mkdtempSync(join(tmpdir(), "grok-og-disk-"));
+  mkdirSync(join(root, "public"));
+  writeFileSync(join(root, "public/og.jpg"), "x");
+  assert.equal(resolveOgCardAsset({}, root), "/og.jpg");
+  assert.equal(resolveOgCardAsset({ card: "custom", image: "/other.png" }, root), "/og.jpg");
+});
+
+test("snapshotOgIdentity stamps card=custom from a public card file", () => {
+  const root = mkdtempSync(join(tmpdir(), "grok-og-snap-"));
+  mkdirSync(join(root, "public"));
+  writeFileSync(join(root, "public/og.jpg"), "x");
+  const { site } = snapshotOgIdentity(root);
+  assert.equal(site.card, "custom");
+  assert.equal(site.image, "/og.jpg");
+  assert.equal(site.banner, undefined);
+});
+
+test("snapshotOgIdentity stamps banner from public/x-banner.jpg", () => {
+  const root = mkdtempSync(join(tmpdir(), "grok-og-banner-"));
+  mkdirSync(join(root, "public"));
+  writeFileSync(join(root, "public/x-banner.jpg"), "x");
+  const { site } = snapshotOgIdentity(root);
+  assert.equal(site.banner, "/x-banner.jpg");
+});
+
+test("emits x:game:image for a public host when site.banner is set", () => {
+  const html = "<html><head><meta property=\"x:game:image\" content=\"old\"></head></html>";
+  const out = injectGrokPwaHead(html, {
+    host: "wild-race.grok.me",
+    site: { title: "Wild Race", type: "x:game", card: "custom", banner: "/x-banner.jpg" },
+  });
+  assert.match(
+    out,
+    /property="x:game:image" content="https:\/\/wild-race\.grok\.me\/x-banner\.jpg"/,
+  );
+  assert.match(out, /property="x:game:image:width" content="1200"/);
+  assert.match(out, /property="x:game:image:height" content="264"/);
+  assert.doesNotMatch(out, /content="old"/);
+  assert.equal(out.split('property="x:game:image"').length - 1, 1);
+});
+
+test("does not emit x:game:image without a public host or banner", () => {
+  const noHost = injectGrokPwaHead("<html><head></head></html>", {
+    site: { banner: "/x-banner.jpg" },
+  });
+  assert.doesNotMatch(noHost, /x:game:image/);
+  const noBanner = injectGrokPwaHead("<html><head></head></html>", {
+    host: "wild-race.grok.me",
+    site: { type: "x:game", card: "custom" },
+  });
+  assert.doesNotMatch(noBanner, /x:game:image/);
+});
+
+test("site title Grok App is a real name, not a sentinel", () => {
+  const out = injectGrokPwaHead("<html><head></head></html>", {
+    host: "wild-race.grok.me",
+    site: { title: "Grok App" },
+  });
+  assert.match(out, /property="og:title" content="Grok App"/);
+});
+
+test("published grok.me slug is still a title fallback", () => {
+  const out = injectGrokPwaHead("<html><head></head></html>", {
+    host: "wild-race.grok.me",
+  });
+  assert.match(out, /property="og:title" content="Wild Race"/);
+});
+
+test("rejects Vercel system hosts as og:image origins", () => {
+  assert.equal(publicAppHost("01a020b6-803a-71a2-bb47-e2bec57eb9a2-662k8x1l1-xai-org.vercel.app"), "");
+  assert.equal(publicAppHost("demo.vercel.app:443"), "");
+  assert.equal(publicAppHost("vercel.app"), "");
+  assert.equal(publicAppHost("wild-race.grok.me"), "wild-race.grok.me");
+});
+
+test("published VITE_PUBLIC_HOSTNAME wins over request Host for og:image", () => {
+  const prev = process.env.VITE_PUBLIC_HOSTNAME;
+  process.env.VITE_PUBLIC_HOSTNAME = "plum-plaza-reef-dream.grok.me";
+  try {
+    const vercelHost = injectGrokPwaHead("<html><head><title>RACK</title></head></html>", {
+      host: "01a020b6-803a-71a2-bb47-e2bec57eb9a2-662k8x1l1-xai-org.vercel.app",
+      site: { title: "RACK", card: "custom" },
+    });
+    assert.match(
+      vercelHost,
+      /property="og:image" content="https:\/\/plum-plaza-reef-dream\.grok\.me\/og\.jpg"/,
+    );
+    assert.doesNotMatch(vercelHost, /vercel\.app/);
+
+    const otherPublicHost = injectGrokPwaHead("<html><head><title>RACK</title></head></html>", {
+      host: "custom.example.com",
+      site: { title: "RACK", card: "custom" },
+    });
+    assert.match(
+      otherPublicHost,
+      /property="og:image" content="https:\/\/plum-plaza-reef-dream\.grok\.me\/og\.jpg"/,
+    );
+    assert.doesNotMatch(otherPublicHost, /custom\.example\.com/);
+  } finally {
+    if (prev === undefined) delete process.env.VITE_PUBLIC_HOSTNAME;
+    else process.env.VITE_PUBLIC_HOSTNAME = prev;
+  }
+});
+
+test("vercel Host without a public hostname emits no og:image", () => {
+  const prev = process.env.VITE_PUBLIC_HOSTNAME;
+  delete process.env.VITE_PUBLIC_HOSTNAME;
+  try {
+    const out = injectGrokPwaHead("<html><head><title>RACK</title></head></html>", {
+      host: "01a020b6-803a-71a2-bb47-e2bec57eb9a2-662k8x1l1-xai-org.vercel.app",
+      site: { title: "RACK", card: "custom" },
+    });
+    assert.doesNotMatch(out, /property="og:image"/);
+    assert.doesNotMatch(out, /vercel\.app/);
+  } finally {
+    if (prev === undefined) delete process.env.VITE_PUBLIC_HOSTNAME;
+    else process.env.VITE_PUBLIC_HOSTNAME = prev;
+  }
+});
+
+test("emits og:image for a public host and prefers a custom card", () => {
+  const placeholder = injectGrokPwaHead("<html><head></head></html>", {
+    appName: "Wild Race",
+    host: "wild-race.grok.me",
+    site: { title: "Wild Race" },
+  });
+  assert.match(
+    placeholder,
+    /property="og:image" content="https:\/\/og\.grok\.me\/v1\/card\.png\?host=wild-race\.grok\.me&amp;title=Wild%20Race"/,
+  );
+  assert.match(placeholder, /property="og:image:width" content="1200"/);
+
+  const custom = injectGrokPwaHead("<html><head></head></html>", {
+    appName: "Wild Race",
+    host: "wild-race.grok.me",
+    site: { title: "Wild Race", card: "custom", type: "x:game" },
+  });
+  assert.match(custom, /property="og:image" content="https:\/\/wild-race\.grok\.me\/og\.jpg"/);
+  assert.match(custom, /property="og:type" content="x:game"/);
+});
+
+test("placeholder og:image appends site.color when it is 6-digit hex", () => {
+  const themed = injectGrokPwaHead("<html><head></head></html>", {
+    host: "wild-race.grok.me",
+    site: { title: "Wild Race", color: "#FF4D2E" },
+  });
+  assert.match(
+    themed,
+    /property="og:image" content="https:\/\/og\.grok\.me\/v1\/card\.png\?host=wild-race\.grok\.me&amp;title=Wild%20Race&amp;color=FF4D2E"/,
+  );
+
+  const invalid = injectGrokPwaHead("<html><head></head></html>", {
+    host: "wild-race.grok.me",
+    site: { title: "Wild Race", color: "red" },
+  });
+  assert.doesNotMatch(invalid, /color=/);
+
+  const custom = injectGrokPwaHead("<html><head></head></html>", {
+    host: "wild-race.grok.me",
+    site: { title: "Wild Race", card: "custom", color: "FF4D2E" },
+  });
+  assert.doesNotMatch(custom, /color=/);
+});
+
+test("document title entities are not double-escaped on og:title", () => {
+  const out = injectGrokPwaHead(
+    "<html><head><title>Cats &amp; Dogs</title></head></html>",
+  );
+  assert.match(out, /property="og:title" content="Cats &amp; Dogs"/);
+  assert.doesNotMatch(out, /Cats &amp;amp; Dogs/);
+});
+
+test("site.json title wins over the host slug", () => {
+  const out = injectGrokPwaHead("<html><head></head></html>", {
+    host: "wild-race.grok.me",
+    site: { title: "Pixel Nova" },
+  });
+  assert.match(out, /property="og:title" content="Pixel Nova"/);
+});
+
+test("injects into documents with no head element", () => {
+  const out = injectGrokPwaHead("<html><body>hi</body></html>", { appName: "Solo" });
+  assert.match(out, /<head>/);
+  assert.match(out, /property="og:title" content="Solo"/);
+  assert.match(out, /<\/head>/);
+});
+
+test("streaming injector matches </HEAD> case-insensitively", () => {
+  const injector = createHeadInjector({ appName: "Wild Race" });
+  const chunks = [
+    ...injector.push("<html><HEAD><title>x</title></HE"),
+    ...injector.push("AD><body>hello</body></html>"),
+  ];
+  const out = Buffer.concat(chunks).toString("utf8");
+  assert.match(out, /property="og:title" content="x"/);
+  assert.match(out, /<body>hello<\/body>/);
+});
+
+test("omits the extensions script when the deployer disables it", () => {
+  const previous = process.env.VITE_GROK_EXTENSIONS;
+  process.env.VITE_GROK_EXTENSIONS = "0";
+  try {
+    const baked =
+      '<html><head><script src="https://grok.com/grok-app-builder/extensions.js" data-project-id="old" defer></script></head></html>';
+    const out = injectGrokPwaHead(baked, { appName: "Demo", projectId: "proj-123" });
+    assert.doesNotMatch(out, /grok-app-builder\/extensions\.js/);
+    assert.match(out, /name="grok-project-id" content="proj-123"/);
+    assert.match(out, /property="grok:app_id" content="proj-123"/);
+    assert.match(out, /rel="manifest"/);
+    const twice = injectGrokPwaHead(out, { appName: "Demo", projectId: "proj-123" });
+    assert.equal(out, twice);
+  } finally {
+    if (previous === undefined) delete process.env.VITE_GROK_EXTENSIONS;
+    else process.env.VITE_GROK_EXTENSIONS = previous;
+  }
+});
+
+test("keeps the extensions script on commercial when the deployer enables it", () => {
+  const previous = process.env.VITE_GROK_EXTENSIONS;
+  process.env.VITE_GROK_EXTENSIONS = "1";
+  try {
+    const out = injectGrokPwaHead("<html><head></head></html>", {
+      appName: "Demo",
+      projectId: "proj-123",
+    });
+    assert.match(out, /src="https:\/\/grok\.com\/grok-app-builder\/extensions\.js"/);
+    assert.match(out, /data-project-id="proj-123"/);
+  } finally {
+    if (previous === undefined) delete process.env.VITE_GROK_EXTENSIONS;
+    else process.env.VITE_GROK_EXTENSIONS = previous;
+  }
+});
+
+test("does not duplicate the extensions script", () => {
+  const ctx = { appName: "Demo", projectId: "proj-123" };
+  const once = injectGrokPwaHead("<html><head></head></html>", ctx);
+  const twice = injectGrokPwaHead(once, ctx);
+  assert.equal(once, twice);
+  assert.equal(twice.split("extensions.js").length - 1, 1);
+});
+
+test("is idempotent", () => {
+  const once = injectGrokPwaHead("<html><head></head></html>");
+  const twice = injectGrokPwaHead(once);
+  assert.equal(once, twice);
+});
+
+test("uses the app name in the injected title tag", () => {
+  const out = injectGrokPwaHead("<html><head></head></html>", { appName: "Wild Race" });
+  assert.match(out, /apple-mobile-web-app-title" content="Wild Race"/);
+});
+
+test("streaming injector handles </head> split across chunks", () => {
+  const injector = createHeadInjector({ appName: "Wild Race" });
+  const chunks = [
+    ...injector.push("<html><head><title>x</title></he"),
+    ...injector.push("ad><body>hello</body></html>"),
+  ];
+  const out = Buffer.concat(chunks).toString("utf8");
+  assert.match(out, /rel="manifest"/);
+  assert.ok(out.indexOf("manifest") < out.indexOf("</head>"));
+  assert.match(out, /<body>hello<\/body>/);
+  assert.deepEqual(injector.flush(), []);
+});
+
+test("streaming injector passes post-head chunks through untouched", () => {
+  const injector = createHeadInjector();
+  injector.push("<html><head></head>");
+  const [tail] = injector.push("<body>tail</body>");
+  assert.equal(tail.toString("utf8"), "<body>tail</body>");
+});
+
+test("streaming injector falls back when no </head> is seen", () => {
+  const injector = createHeadInjector();
+  assert.deepEqual(injector.push("<html><head>"), []);
+  const out = Buffer.concat(injector.flush()).toString("utf8");
+  assert.match(out, /rel="manifest"/);
+});
+
+test("detects install query", () => {
+  assert.equal(isInstallQuery("/?install=1&platform=ios"), true);
+  assert.equal(isInstallQuery("/app?foo=1&install=true&platform=ios"), true);
+  assert.equal(isInstallQuery("/?install=1"), false);
+  assert.equal(isInstallQuery("/?install=1&platform=android"), false);
+  assert.equal(isInstallQuery("/?install=0&platform=ios"), false);
+  assert.equal(isInstallQuery("/"), false);
+});
+
+test("filters non-document paths", () => {
+  assert.equal(isDocumentPath("/"), true);
+  assert.equal(isDocumentPath("/app"), true);
+  assert.equal(isDocumentPath("/api/thing"), false);
+  assert.equal(isDocumentPath("/__grok/install/styles.css"), false);
+  assert.equal(isDocumentPath("/logo.png"), false);
+});
+
+test("strips install params from the app link", () => {
+  assert.equal(stripInstallParams("/?install=1&platform=ios"), "/");
+  assert.equal(stripInstallParams("/app?install=1&platform=ios&tab=2"), "/app?tab=2");
+});
+
+test("names the install page from host slug", () => {
+  assert.equal(appNameFromHost("localhost:8080"), "Grok App");
+  assert.equal(appNameFromHost("172.17.154.217:8080"), "Grok App");
+  assert.equal(appNameFromHost("wild-race.grok.me"), "Wild Race");
+});
+
+test("rejects hosts that are not plain slugs", () => {
+  assert.equal(appNameFromHost("<script>alert(1)</script>"), "Grok App");
+  assert.equal(appNameFromHost('"><img src=x onerror=1>.grok.me'), "Grok App");
+});
+
+test("renders install page markup", () => {
+  const html = renderInstallPage("wild-race.grok.me", "/?install=1&platform=ios");
+  assert.match(html, /Add Wild Race to your/);
+  assert.match(html, /\/__grok\/install\/styles\.css/);
+  assert.match(html, /href="\/"/);
+  assert.equal(html.includes("{{APP_NAME}}"), false);
+  assert.equal(html.includes("{{APP_URL}}"), false);
+});
+
+test("escapes host-derived values in the install page", () => {
+  const html = renderInstallPage("<script>alert(1)</script>", "/?install=1&platform=ios");
+  assert.equal(html.includes("<script>alert(1)</script>"), false);
+});
+
+test("renders the manifest with the per-app name", () => {
+  const manifest = JSON.parse(renderWebManifest("wild-race.grok.me"));
+  assert.equal(manifest.name, "Wild Race");
+  assert.equal(manifest.short_name, "Wild Race");
+  assert.equal(manifest.icons[0].src, "/__grok/icon-180.png");
+});
+
+// Tripwires: the deployed-app path only works if Nitro scans server/ — an
+// accidental edit that drops serverDir or the middleware file would otherwise
+// fail silently (published apps would just render the app for ?install=1).
+test("vite config keeps the nitro serverDir wiring", () => {
+  const viteConfig = readFileSync(join(TEMPLATE_ROOT, "vite.config.ts"), "utf8");
+  assert.match(viteConfig, /serverDir:\s*"\.\/server"/);
+  assert.match(viteConfig, /grokPwaPlugin\(\)/);
+});
+
+test("nitro middleware and its bundled assets exist", () => {
+  const middleware = readFileSync(join(TEMPLATE_ROOT, "server/middleware/grok-pwa.ts"), "utf8");
+  assert.match(middleware, /install-page\.html\?raw/);
+  assert.match(middleware, /virtual:grok-og-identity/);
+  readFileSync(join(TEMPLATE_ROOT, "scripts/install-page.html"));
+  readFileSync(join(TEMPLATE_ROOT, "public/__grok/icon-180.png"));
+  readFileSync(join(TEMPLATE_ROOT, "public/__grok/install/styles.css"));
+});
+
+test("vite plugin bakes og identity as a virtual module", () => {
+  const plugin = readFileSync(join(TEMPLATE_ROOT, "scripts/grok-pwa-plugin.mjs"), "utf8");
+  assert.match(plugin, /virtual:grok-og-identity/);
+  assert.match(plugin, /snapshotOgIdentity/);
+});
+

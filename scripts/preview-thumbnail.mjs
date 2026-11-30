@@ -1,1 +1,42 @@
-IyEvdXNyL2Jpbi9lbnYgbm9kZQovLyBDYXB0dXJlIGEgMTI4MHg4MDAgcHJldmlldyBQTkcgb2YgdGhlIGRldiBzZXJ2ZXIgKGFyZ3ZbMl0gLT4gYXJndlszXSkuCi8vIENvbnRyYWN0IHdpdGggU2FuZGJveEludGVybmFsLkNhcHR1cmVQcmV2aWV3VGh1bWJuYWlsOiBleGl0IDAgb25seSBhZnRlciB0aGUKLy8gUE5HIGlzIHdyaXR0ZW47IHRoZSBzZXJ2aWNlIHRyZWF0cyBhbnkgbm9uLXplcm8gZXhpdCBhcyBhIGdhdGVkIHNraXAgYW5kIGRvZXMKLy8gbm90IGRvd25sb2FkIHRoZSBmaWxlLgppbXBvcnQgeyBjaHJvbWl1bSB9IGZyb20gInBsYXl3cmlnaHQiOwppbXBvcnQgeyBjaGVja2VkT3V0cHV0UGF0aCwgY2hlY2tlZFVybCB9IGZyb20gIi4vYnJvd3Nlci1ndWFyZC5tanMiOwoKLy8gVGhlIHNlcnZpY2UgYWx3YXlzIHBhc3NlcyBhIGxvb3BiYWNrIFVSTCBhbmQgYSAvdG1wIHBhdGg7IHRoZSBjaGVja3Mga2VlcCB0aGF0Ci8vIHRydWUgd2hlbiB0aGUgc2NyaXB0IGlzIGludm9rZWQgYnkgaGFuZC4KY29uc3QgdXJsID0gY2hlY2tlZFVybChwcm9jZXNzLmFyZ3ZbMl0gfHwgImh0dHA6Ly8xMjcuMC4wLjE6ODA4MC8iKTsKY29uc3Qgb3V0UG5nID0gY2hlY2tlZE91dHB1dFBhdGgocHJvY2Vzcy5hcmd2WzNdIHx8ICIvdG1wL3ByZXZpZXctdGh1bWJuYWlsLnBuZyIsIFsKICAiL3RtcCIsCiAgIi93b3Jrc3BhY2UiLApdKTsKY29uc3QgdGltZW91dE1zID0gTnVtYmVyKHByb2Nlc3MuZW52LlBSRVZJRVdfVEhVTUJOQUlMX1RJTUVPVVRfTVMgfHwgNDUwMDApOwoKY29uc3QgYnJvd3NlciA9IGF3YWl0IGNocm9taXVtLmxhdW5jaCh7CiAgaGVhZGxlc3M6IHRydWUsCiAgYXJnczogWyItLW5vLXNhbmRib3giLCAiLS1kaXNhYmxlLWRldi1zaG0tdXNhZ2UiXSwKfSk7Cgp0cnkgewogIGNvbnN0IHBhZ2UgPSBhd2FpdCBicm93c2VyLm5ld1BhZ2UoeyB2aWV3cG9ydDogeyB3aWR0aDogMTI4MCwgaGVpZ2h0OiA4MDAgfSB9KTsKCiAgLy8gYGRvbWNvbnRlbnRsb2FkZWRgLCBub3QgYG5ldHdvcmtpZGxlYDogVml0ZSBrZWVwcyBhbiBITVIgd2Vic29ja2V0IG9wZW4sIHNvCiAgLy8gbmV0d29ya2lkbGUgbmV2ZXIgc2V0dGxlcyBhbmQgd291bGQgYnVybiB0aGUgd2hvbGUgdGltZW91dC4KICBjb25zdCByZXNwID0gYXdhaXQgcGFnZS5nb3RvKHVybCwgeyB3YWl0VW50aWw6ICJkb21jb250ZW50bG9hZGVkIiwgdGltZW91dDogdGltZW91dE1zIH0pOwogIGNvbnN0IHN0YXR1cyA9IHJlc3A/LnN0YXR1cygpID8/IDA7CiAgYXdhaXQgcGFnZS53YWl0Rm9yVGltZW91dCgxMDAwKTsKCiAgYXdhaXQgcGFnZS5zY3JlZW5zaG90KHsgcGF0aDogb3V0UG5nLCBmdWxsUGFnZTogZmFsc2UgfSk7CgogIGNvbnNvbGUubG9nKEpTT04uc3RyaW5naWZ5KHsgdXJsLCBzdGF0dXMsIHNjcmVlbnNob3Q6IG91dFBuZyB9LCBudWxsLCAyKSk7Cn0gY2F0Y2ggKGVycikgewogIGNvbnNvbGUuZXJyb3IoSlNPTi5zdHJpbmdpZnkoeyBvazogZmFsc2UsIHVybCwgZXJyb3I6IFN0cmluZyhlcnI/Lm1lc3NhZ2UgfHwgZXJyKSB9LCBudWxsLCAyKSk7CiAgLy8gU2V0IHRoZSBjb2RlIHJhdGhlciB0aGFuIHByb2Nlc3MuZXhpdCgpIHNvIHRoZSBgZmluYWxseWAgYnJvd3NlciB0ZWFyZG93bgogIC8vIGFsd2F5cyBydW5zIChhdm9pZHMgbGVha2luZyBDaHJvbWl1bSBhY3Jvc3MgcmVwZWF0ZWQgY2FwdHVyZSBjYWxscykuCiAgcHJvY2Vzcy5leGl0Q29kZSA9IDE7Cn0gZmluYWxseSB7CiAgYXdhaXQgYnJvd3Nlci5jbG9zZSgpOwp9Cg==
+#!/usr/bin/env node
+// Capture a 1280x800 preview PNG of the dev server (argv[2] -> argv[3]).
+// Contract with SandboxInternal.CapturePreviewThumbnail: exit 0 only after the
+// PNG is written; the service treats any non-zero exit as a gated skip and does
+// not download the file.
+import { chromium } from "playwright";
+import { checkedOutputPath, checkedUrl } from "./browser-guard.mjs";
+
+// The service always passes a loopback URL and a /tmp path; the checks keep that
+// true when the script is invoked by hand.
+const url = checkedUrl(process.argv[2] || "http://127.0.0.1:8080/");
+const outPng = checkedOutputPath(process.argv[3] || "/tmp/preview-thumbnail.png", [
+  "/tmp",
+  "/workspace",
+]);
+const timeoutMs = Number(process.env.PREVIEW_THUMBNAIL_TIMEOUT_MS || 45000);
+
+const browser = await chromium.launch({
+  headless: true,
+  args: ["--no-sandbox", "--disable-dev-shm-usage"],
+});
+
+try {
+  const page = await browser.newPage({ viewport: { width: 1280, height: 800 } });
+
+  // `domcontentloaded`, not `networkidle`: Vite keeps an HMR websocket open, so
+  // networkidle never settles and would burn the whole timeout.
+  const resp = await page.goto(url, { waitUntil: "domcontentloaded", timeout: timeoutMs });
+  const status = resp?.status() ?? 0;
+  await page.waitForTimeout(1000);
+
+  await page.screenshot({ path: outPng, fullPage: false });
+
+  console.log(JSON.stringify({ url, status, screenshot: outPng }, null, 2));
+} catch (err) {
+  console.error(JSON.stringify({ ok: false, url, error: String(err?.message || err) }, null, 2));
+  // Set the code rather than process.exit() so the `finally` browser teardown
+  // always runs (avoids leaking Chromium across repeated capture calls).
+  process.exitCode = 1;
+} finally {
+  await browser.close();
+}

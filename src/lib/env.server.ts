@@ -1,1 +1,14 @@
-ZXhwb3J0IGZ1bmN0aW9uIGVudihrZXk6IHN0cmluZyk6IHN0cmluZyB8IHVuZGVmaW5lZCB7CiAgY29uc3QgdiA9IHByb2Nlc3MuZW52W2tleV0/LnRyaW0oKTsKICByZXR1cm4gdiB8fCB1bmRlZmluZWQ7Cn0KCi8qKgogKiBXb3Jrc3BhY2UgcHJldmlldyB2cyBkZXBsb3llZCBhcHAuIFRoZSBkZXBsb3llciB3cml0ZXMgR1JPS19QUk9KRUNUX0lEIG9uCiAqIGV2ZXJ5IHB1Ymxpc2g7IHRoZSBzYW5kYm94IHByZXZpZXcgbmV2ZXIgaGFzIGl0LiBTaW5nbGUgc291cmNlIG9mIHRydXRoIGZvcgogKiB0aGUgc3BsaXQg4oCUIGdhdGUgYXVkaWVuY2UsIGdhdGUgZW5kcG9pbnRzIGFuZCBjb25uZWN0b3ItdG9rZW4gc2VtYW50aWNzIGFsbAogKiBrZXkgb2ZmIHRoaXMgcHJlZGljYXRlLgogKi8KZXhwb3J0IGZ1bmN0aW9uIGlzV29ya3NwYWNlUHJldmlldygpOiBib29sZWFuIHsKICByZXR1cm4gIWVudigiR1JPS19QUk9KRUNUX0lEIik7Cn0K
+export function env(key: string): string | undefined {
+  const v = process.env[key]?.trim();
+  return v || undefined;
+}
+
+/**
+ * Workspace preview vs deployed app. The deployer writes GROK_PROJECT_ID on
+ * every publish; the sandbox preview never has it. Single source of truth for
+ * the split — gate audience, gate endpoints and connector-token semantics all
+ * key off this predicate.
+ */
+export function isWorkspacePreview(): boolean {
+  return !env("GROK_PROJECT_ID");
+}

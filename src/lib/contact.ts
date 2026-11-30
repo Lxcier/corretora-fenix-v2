@@ -1,1 +1,40 @@
-ZXhwb3J0IGNvbnN0IFBIT05FX0RJU1BMQVkgPSAiKDExKSA5MjU1Ni0wMTA5IjsKZXhwb3J0IGNvbnN0IFBIT05FX1dBID0gIjU1MTE5MjU1NjAxMDkiOwpleHBvcnQgY29uc3QgRU1BSUwgPSAiY2llci50ZWNoZGV2QGdtYWlsLmNvbSI7CgpleHBvcnQgZnVuY3Rpb24gd2FMaW5rKHRleHQ6IHN0cmluZykgewogIHJldHVybiBgaHR0cHM6Ly93YS5tZS8ke1BIT05FX1dBfT90ZXh0PSR7ZW5jb2RlVVJJQ29tcG9uZW50KHRleHQpfWA7Cn0KCnR5cGUgQXNzZXRGb3JDb250YWN0ID0gewogIHRpdGxlOiBzdHJpbmc7CiAgY29kZTogc3RyaW5nOwogIG5laWdoYm9yaG9vZDogc3RyaW5nOwogIGNpdHk6IHN0cmluZzsKICBzdGF0ZTogc3RyaW5nOwogIGtpbmQ6ICJpbW92ZWwiIHwgInZlaWN1bG8iOwogIHByaWNlOiBudW1iZXI7CiAgcmVudFByaWNlPzogbnVtYmVyOwp9OwoKZXhwb3J0IGZ1bmN0aW9uIGFzc2V0V2hhdHNBcHBNZXNzYWdlKGFzc2V0OiBBc3NldEZvckNvbnRhY3QpIHsKICBjb25zdCBicmwgPSAodjogbnVtYmVyKSA9PgogICAgdi50b0xvY2FsZVN0cmluZygicHQtQlIiLCB7IHN0eWxlOiAiY3VycmVuY3kiLCBjdXJyZW5jeTogIkJSTCIsIG1heGltdW1GcmFjdGlvbkRpZ2l0czogMCB9KTsKICBjb25zdCBwcmljZUxpbmUgPQogICAgYXNzZXQuZm9yUmVudCAmJiBhc3NldC5yZW50UHJpY2UKICAgICAgPyBgJHticmwoYXNzZXQucHJpY2UpfSAoYWx1Z3VlbCAke2JybChhc3NldC5yZW50UHJpY2UpfS9tw6pzKWAKICAgICAgOiBicmwoYXNzZXQucHJpY2UpOwogIGNvbnN0IHRpcG8gPSBhc3NldC5raW5kID09PSAiaW1vdmVsIiA/ICJpbcOzdmVsIiA6ICJ2ZcOtY3VsbyI7CiAgcmV0dXJuICgKICAgIGBPbMOhISBWaSBvICR7dGlwb30gJHthc3NldC50aXRsZX0gKCR7YXNzZXQuY29kZX0pIOKAlCBgICsKICAgIGAke2Fzc2V0Lm5laWdoYm9yaG9vZH0sICR7YXNzZXQuY2l0eX0vJHthc3NldC5zdGF0ZX0g4oCUIGFudW5jaWFkbyBwb3IgJHtwcmljZUxpbmV9LiBgICsKICAgIGBRdWVybyBjb250cmF0YXIvYWx1Z2FyIGUgZ29zdGFyaWEgZGUgbWFpcyBpbmZvcm1hw6fDtWVzLmAKICApOwp9CgpleHBvcnQgZnVuY3Rpb24gd2FGb3JBc3NldChhc3NldDogQXNzZXRGb3JDb250YWN0KSB7CiAgcmV0dXJuIHdhTGluayhhc3NldFdoYXRzQXBwTWVzc2FnZShhc3NldCkpOwp9CgpleHBvcnQgY29uc3QgR0VORVJJQ19XSEFUU0FQUF9NRVNTQUdFID0KICAiT2zDoSwgdmltIHBlbG8gc2l0ZSBkYSBDb3JyZXRvcmEgRsOqbml4IGVtIEZlaXJhIGRlIFNhbnRhbmEgKEJBKSBlIHF1ZXJvIGZhbGFyIGNvbSB1bSBlc3BlY2lhbGlzdGEuIjsK
+export const PHONE_DISPLAY = "(11) 92556-0109";
+export const PHONE_WA = "5511925560109";
+export const EMAIL = "cier.techdev@gmail.com";
+
+export function waLink(text: string) {
+  return `https://wa.me/${PHONE_WA}?text=${encodeURIComponent(text)}`;
+}
+
+type AssetForContact = {
+  title: string;
+  code: string;
+  neighborhood: string;
+  city: string;
+  state: string;
+  kind: "imovel" | "veiculo";
+  price: number;
+  rentPrice?: number;
+};
+
+export function assetWhatsAppMessage(asset: AssetForContact) {
+  const brl = (v: number) =>
+    v.toLocaleString("pt-BR", { style: "currency", currency: "BRL", maximumFractionDigits: 0 });
+  const priceLine =
+    asset.forRent && asset.rentPrice
+      ? `${brl(asset.price)} (aluguel ${brl(asset.rentPrice)}/mês)`
+      : brl(asset.price);
+  const tipo = asset.kind === "imovel" ? "imóvel" : "veículo";
+  return (
+    `Olá! Vi o ${tipo} ${asset.title} (${asset.code}) — ` +
+    `${asset.neighborhood}, ${asset.city}/${asset.state} — anunciado por ${priceLine}. ` +
+    `Quero contratar/alugar e gostaria de mais informações.`
+  );
+}
+
+export function waForAsset(asset: AssetForContact) {
+  return waLink(assetWhatsAppMessage(asset));
+}
+
+export const GENERIC_WHATSAPP_MESSAGE =
+  "Olá, vim pelo site da Corretora Fênix em Feira de Santana (BA) e quero falar com um especialista.";

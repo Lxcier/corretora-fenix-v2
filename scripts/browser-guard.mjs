@@ -1,1 +1,47 @@
-LyoqCiAqIFRhcmdldCBjaGVja3Mgc2hhcmVkIGJ5IHRoZSBQbGF5d3JpZ2h0IGNhcHR1cmUgc2NyaXB0cy4KICoKICogQm90aCBydW4gQ2hyb21pdW0gd2l0aCBgLS1uby1zYW5kYm94YCBhcyByb290IGFuZCB0YWtlIHRoZWlyIFVSTCBhbmQgb3V0cHV0CiAqIHBhdGggZnJvbSBhcmd2LCBzbyB1bmNoZWNrZWQgdGhleSB3aWxsIHJlbmRlciBgZmlsZTovLy9yb290Ly5ncm9rL2F1dGguanNvbmAKICogaW50byBhIFBORyB0aGUgYWdlbnQgY2FuIHJlYWQsIGFuZCB3cml0ZSBpdCBhbnl3aGVyZS4KICovCmltcG9ydCB7IHJlc29sdmUsIHNlcCB9IGZyb20gIm5vZGU6cGF0aCI7Cgpjb25zdCBMT09QQkFDS19IT1NUTkFNRVMgPSBuZXcgU2V0KFsiMTI3LjAuMC4xIiwgImxvY2FsaG9zdCIsICI6OjEiLCAiWzo6MV0iXSk7CgovKiogaHR0cC9odHRwcyBsb29wYmFjayBvbmx5LCBlbHNlIGV4aXQgMS4gYEJST1dTRVJfQUxMT1dfRVhURVJOQUxfSE9TVD0xYCBvcHRzIG91dC4gKi8KZXhwb3J0IGZ1bmN0aW9uIGNoZWNrZWRVcmwodXJsKSB7CiAgbGV0IHBhcnNlZDsKICB0cnkgewogICAgcGFyc2VkID0gbmV3IFVSTCh1cmwpOwogIH0gY2F0Y2ggewogICAgZmFpbChgbm90IGEgdmFsaWQgVVJMOiAke3VybH1gKTsKICB9CiAgLy8gUnVsZXMgb3V0IGZpbGU6LCBkYXRhOiwgY2hyb21lOiwgdmlldy1zb3VyY2U6LgogIGlmIChwYXJzZWQucHJvdG9jb2wgIT09ICJodHRwOiIgJiYgcGFyc2VkLnByb3RvY29sICE9PSAiaHR0cHM6IikgewogICAgZmFpbChgb25seSBodHRwL2h0dHBzIFVSTHMgYXJlIGFsbG93ZWQsIGdvdCAke3BhcnNlZC5wcm90b2NvbH0gaW4gJHt1cmx9YCk7CiAgfQogIGlmICghTE9PUEJBQ0tfSE9TVE5BTUVTLmhhcyhwYXJzZWQuaG9zdG5hbWUpICYmIHByb2Nlc3MuZW52LkJST1dTRVJfQUxMT1dfRVhURVJOQUxfSE9TVCAhPT0gIjEiKSB7CiAgICBmYWlsKAogICAgICBgJHtwYXJzZWQuaG9zdG5hbWV9IGlzIG5vdCBhIGxvb3BiYWNrIGhvc3Q7IHRoZXNlIHNjcmlwdHMgc2NyZWVuc2hvdCB0aGUgYCArCiAgICAgICAgYGxvY2FsIGRldiBzZXJ2ZXIuIFNldCBCUk9XU0VSX0FMTE9XX0VYVEVSTkFMX0hPU1Q9MSB0byBvdmVycmlkZS5gLAogICAgKTsKICB9CiAgcmV0dXJuIHVybDsKfQoKLyoqIEFic29sdXRlIGB0YXJnZXRgIGlmIGl0IGlzIHN0cmljdGx5IGluc2lkZSBgYWxsb3dlZERpcnNgLCBlbHNlIGV4aXQgMS4gKi8KZXhwb3J0IGZ1bmN0aW9uIGNoZWNrZWRPdXRwdXRQYXRoKHRhcmdldCwgYWxsb3dlZERpcnMsIGxhYmVsID0gInNjcmVlbnNob3QiKSB7CiAgLy8gUmVzb2x2ZSBmaXJzdCBzbyBgLi5gIGNhbm5vdCBzbGlwIHBhc3QgdGhlIHByZWZpeCBjaGVjay4KICBjb25zdCBhYnMgPSByZXNvbHZlKHRhcmdldCk7CiAgY29uc3QgYWxsb3dlZCA9IGFsbG93ZWREaXJzLnNvbWUoKGRpcikgPT4gYWJzLnN0YXJ0c1dpdGgoZGlyLmVuZHNXaXRoKHNlcCkgPyBkaXIgOiBkaXIgKyBzZXApKTsKICBpZiAoIWFsbG93ZWQpIHsKICAgIGZhaWwoYCR7bGFiZWx9IHBhdGggbXVzdCBiZSB1bmRlciAke2FsbG93ZWREaXJzLmpvaW4oIiBvciAiKX0sIGdvdCAke2Fic31gKTsKICB9CiAgcmV0dXJuIGFiczsKfQoKZnVuY3Rpb24gZmFpbChtZXNzYWdlKSB7CiAgY29uc29sZS5lcnJvcihKU09OLnN0cmluZ2lmeSh7IG9rOiBmYWxzZSwgZXJyb3I6IG1lc3NhZ2UgfSwgbnVsbCwgMikpOwogIHByb2Nlc3MuZXhpdCgxKTsKfQo=
+/**
+ * Target checks shared by the Playwright capture scripts.
+ *
+ * Both run Chromium with `--no-sandbox` as root and take their URL and output
+ * path from argv, so unchecked they will render `file:///root/.grok/auth.json`
+ * into a PNG the agent can read, and write it anywhere.
+ */
+import { resolve, sep } from "node:path";
+
+const LOOPBACK_HOSTNAMES = new Set(["127.0.0.1", "localhost", "::1", "[::1]"]);
+
+/** http/https loopback only, else exit 1. `BROWSER_ALLOW_EXTERNAL_HOST=1` opts out. */
+export function checkedUrl(url) {
+  let parsed;
+  try {
+    parsed = new URL(url);
+  } catch {
+    fail(`not a valid URL: ${url}`);
+  }
+  // Rules out file:, data:, chrome:, view-source:.
+  if (parsed.protocol !== "http:" && parsed.protocol !== "https:") {
+    fail(`only http/https URLs are allowed, got ${parsed.protocol} in ${url}`);
+  }
+  if (!LOOPBACK_HOSTNAMES.has(parsed.hostname) && process.env.BROWSER_ALLOW_EXTERNAL_HOST !== "1") {
+    fail(
+      `${parsed.hostname} is not a loopback host; these scripts screenshot the ` +
+        `local dev server. Set BROWSER_ALLOW_EXTERNAL_HOST=1 to override.`,
+    );
+  }
+  return url;
+}
+
+/** Absolute `target` if it is strictly inside `allowedDirs`, else exit 1. */
+export function checkedOutputPath(target, allowedDirs, label = "screenshot") {
+  // Resolve first so `..` cannot slip past the prefix check.
+  const abs = resolve(target);
+  const allowed = allowedDirs.some((dir) => abs.startsWith(dir.endsWith(sep) ? dir : dir + sep));
+  if (!allowed) {
+    fail(`${label} path must be under ${allowedDirs.join(" or ")}, got ${abs}`);
+  }
+  return abs;
+}
+
+function fail(message) {
+  console.error(JSON.stringify({ ok: false, error: message }, null, 2));
+  process.exit(1);
+}

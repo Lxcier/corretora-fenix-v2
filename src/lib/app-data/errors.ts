@@ -1,1 +1,78 @@
-aW1wb3J0IHR5cGUgeyBDYWxsVG9vbFJlc3VsdCB9IGZyb20gIi4vdHlwZXMudHMiOwppbXBvcnQgeyBpc0Nvbm5lY3RvclBlbmRpbmcsIGlzTG9naW5SZXF1aXJlZCB9IGZyb20gIi4vbG9naW4udHMiOwoKZXhwb3J0IHR5cGUgQ2FsbFRvb2xFcnJvcktpbmQgPQogIHwgInBlbmRpbmciCiAgfCAibG9naW4iCiAgfCAibm90X2Nvbm5lY3RlZCIKICB8ICJzY29wZV9kZW5pZWQiCiAgfCAiYWNjZXNzX2RlbmllZCIKICB8ICJlcnJvciI7CgpleHBvcnQgdHlwZSBDYWxsVG9vbEVycm9yU3RhdGUgPSB7CiAga2luZDogQ2FsbFRvb2xFcnJvcktpbmQ7CiAgbWVzc2FnZTogc3RyaW5nOwogIGRldGFpbD86IHN0cmluZzsKfTsKCnR5cGUgTWVzc2FnZVJ1bGUgPSB7CiAgbmVlZGxlczogcmVhZG9ubHkgc3RyaW5nW107CiAga2luZDogQ2FsbFRvb2xFcnJvcktpbmQ7CiAgbWVzc2FnZTogc3RyaW5nOwp9OwoKY29uc3QgTUVTU0FHRV9SVUxFUzogcmVhZG9ubHkgTWVzc2FnZVJ1bGVbXSA9IFsKICB7CiAgICBuZWVkbGVzOiBbIm5vdF9jb25uZWN0ZWQiLCAiZmFpbGVkX3ByZWNvbmRpdGlvbiJdLAogICAga2luZDogIm5vdF9jb25uZWN0ZWQiLAogICAgbWVzc2FnZTogIkNvbm5lY3QgdGhpcyBjb25uZWN0b3IgaW4gR3JvayB0byBsb2FkIHlvdXIgZGF0YS4iLAogIH0sCiAgewogICAgbmVlZGxlczogWyJzY29wZV9kZW5pZWQiXSwKICAgIGtpbmQ6ICJzY29wZV9kZW5pZWQiLAogICAgbWVzc2FnZTogIlRoaXMgdmlldyBpc24ndCBhdmFpbGFibGUg4oCUIHRoZSBhcHAgcmVxdWVzdGVkIGEgdG9vbCBvdXRzaWRlIGl0cyBncmFudC4iLAogIH0sCiAgewogICAgbmVlZGxlczogWyJhY2Nlc3NfZGVuaWVkIl0sCiAgICBraW5kOiAiYWNjZXNzX2RlbmllZCIsCiAgICBtZXNzYWdlOiAiWW91IGRvbid0IGhhdmUgYWNjZXNzIHRvIHRoaXMgZGF0YS4iLAogIH0sCl07CgpmdW5jdGlvbiBtYXRjaE1lc3NhZ2VSdWxlKHJhdzogc3RyaW5nKTogTWVzc2FnZVJ1bGUgfCB1bmRlZmluZWQgewogIHJldHVybiBNRVNTQUdFX1JVTEVTLmZpbmQoKHJ1bGUpID0+CiAgICBydWxlLm5lZWRsZXMuc29tZSgobmVlZGxlKSA9PiByYXcuaW5jbHVkZXMobmVlZGxlKSksCiAgKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIGNsYXNzaWZ5Q2FsbFRvb2xFcnJvcigKICByZXN1bHQ6IENhbGxUb29sUmVzdWx0LAopOiBDYWxsVG9vbEVycm9yU3RhdGUgfCBudWxsIHsKICBpZiAocmVzdWx0Lm9rKSByZXR1cm4gbnVsbDsKICBjb25zdCBkZXRhaWwgPSByZXN1bHQuZXJyb3JNZXNzYWdlIHx8IHVuZGVmaW5lZDsKICBjb25zdCByYXcgPSAocmVzdWx0LmVycm9yTWVzc2FnZSA/PyAiIikudG9Mb3dlckNhc2UoKTsKICBpZiAoaXNDb25uZWN0b3JQZW5kaW5nKHJlc3VsdCkpIHsKICAgIHJldHVybiB7IGtpbmQ6ICJwZW5kaW5nIiwgbWVzc2FnZTogIkNvbm5lY3RpbmcgdG8geW91ciBkYXRh4oCmIiwgZGV0YWlsIH07CiAgfQogIGlmIChyYXcuaW5jbHVkZXMoIm1pc3NpbmdfY29ubmVjdG9yX3Rva2VuIikpIHsKICAgIHJldHVybiB7CiAgICAgIGtpbmQ6ICJlcnJvciIsCiAgICAgIG1lc3NhZ2U6ICJPcGVuIHRoaXMgYXBwIGZyb20gR3JvayB0byBsb2FkIHlvdXIgZGF0YS4iLAogICAgICBkZXRhaWwsCiAgICB9OwogIH0KICBpZiAoaXNMb2dpblJlcXVpcmVkKHJlc3VsdCkpIHsKICAgIHJldHVybiB7CiAgICAgIGtpbmQ6ICJsb2dpbiIsCiAgICAgIG1lc3NhZ2U6ICJDb250aW51ZSB3aXRoIEdyb2sgdG8gbG9hZCB5b3VyIGRhdGEuIiwKICAgICAgZGV0YWlsLAogICAgfTsKICB9CiAgY29uc3QgcnVsZSA9IG1hdGNoTWVzc2FnZVJ1bGUocmF3KTsKICBpZiAocnVsZSkgcmV0dXJuIHsga2luZDogcnVsZS5raW5kLCBtZXNzYWdlOiBydWxlLm1lc3NhZ2UsIGRldGFpbCB9OwogIHJldHVybiB7CiAgICBraW5kOiAiZXJyb3IiLAogICAgbWVzc2FnZTogZGV0YWlsID8/ICJTb21ldGhpbmcgd2VudCB3cm9uZy4gVHJ5IGFnYWluLiIsCiAgICBkZXRhaWwsCiAgfTsKfQo=
+import type { CallToolResult } from "./types.ts";
+import { isConnectorPending, isLoginRequired } from "./login.ts";
+
+export type CallToolErrorKind =
+  | "pending"
+  | "login"
+  | "not_connected"
+  | "scope_denied"
+  | "access_denied"
+  | "error";
+
+export type CallToolErrorState = {
+  kind: CallToolErrorKind;
+  message: string;
+  detail?: string;
+};
+
+type MessageRule = {
+  needles: readonly string[];
+  kind: CallToolErrorKind;
+  message: string;
+};
+
+const MESSAGE_RULES: readonly MessageRule[] = [
+  {
+    needles: ["not_connected", "failed_precondition"],
+    kind: "not_connected",
+    message: "Connect this connector in Grok to load your data.",
+  },
+  {
+    needles: ["scope_denied"],
+    kind: "scope_denied",
+    message: "This view isn't available — the app requested a tool outside its grant.",
+  },
+  {
+    needles: ["access_denied"],
+    kind: "access_denied",
+    message: "You don't have access to this data.",
+  },
+];
+
+function matchMessageRule(raw: string): MessageRule | undefined {
+  return MESSAGE_RULES.find((rule) =>
+    rule.needles.some((needle) => raw.includes(needle)),
+  );
+}
+
+export function classifyCallToolError(
+  result: CallToolResult,
+): CallToolErrorState | null {
+  if (result.ok) return null;
+  const detail = result.errorMessage || undefined;
+  const raw = (result.errorMessage ?? "").toLowerCase();
+  if (isConnectorPending(result)) {
+    return { kind: "pending", message: "Connecting to your data…", detail };
+  }
+  if (raw.includes("missing_connector_token")) {
+    return {
+      kind: "error",
+      message: "Open this app from Grok to load your data.",
+      detail,
+    };
+  }
+  if (isLoginRequired(result)) {
+    return {
+      kind: "login",
+      message: "Continue with Grok to load your data.",
+      detail,
+    };
+  }
+  const rule = matchMessageRule(raw);
+  if (rule) return { kind: rule.kind, message: rule.message, detail };
+  return {
+    kind: "error",
+    message: detail ?? "Something went wrong. Try again.",
+    detail,
+  };
+}

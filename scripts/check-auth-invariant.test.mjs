@@ -1,1 +1,110 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgeyBleGVjRmlsZSB9IGZyb20gIm5vZGU6Y2hpbGRfcHJvY2VzcyI7CmltcG9ydCB7IG1rZHRlbXBTeW5jLCBzeW1saW5rU3luYyB9IGZyb20gIm5vZGU6ZnMiOwppbXBvcnQgeyB0bXBkaXIgfSBmcm9tICJub2RlOm9zIjsKaW1wb3J0IHsgam9pbiB9IGZyb20gIm5vZGU6cGF0aCI7CmltcG9ydCB7IHRlc3QgfSBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBwcm9taXNpZnkgfSBmcm9tICJub2RlOnV0aWwiOwppbXBvcnQgewogIGF1dGhFbmFibGVkRnJvbUVudlZhbHVlLAogIGF1dGhJbnZhcmlhbnRXYXJuaW5ncywKICBidWlsZEF1dGhFbmFibGVkLAogIGNvbXBhcmVBdXRoSW52YXJpYW50LAogIHByb2JlRGV2QXV0aEVuYWJsZWQsCn0gZnJvbSAiLi9jaGVjay1hdXRoLWludmFyaWFudC5tanMiOwppbXBvcnQgeyBwcm9qZWN0Um9vdCB9IGZyb20gIi4vd2l0aC1hcHAtZW52Lm1qcyI7CgovKioKICogVGhlIEpTT04gYm9keSBgL19fYXBwLWVudmAgd291bGQgc2VydmUuIERvIG5vdCBzdGFydCBhIHJlYWwgVml0ZSBzZXJ2ZXIg4oCUCiAqIGBpbXBvcnQgeyBjcmVhdGVTZXJ2ZXIgfSBmcm9tICJ2aXRlImAgbG9hZHMgcm9sbGRvd24gbmF0aXZlIGJpbmRpbmdzIHRoYXQKICogU0lHU0VHViB0aGUgdGVzdCB3b3JrZXIgdW5kZXIgcWVtdS11c2VyIChhbWQ2NCBpbWFnZSBidWlsZHMpLgogKi8KZnVuY3Rpb24gYXBwRW52RmV0Y2goZW52KSB7CiAgcmV0dXJuIGFzeW5jICgpID0+ICh7CiAgICBvazogdHJ1ZSwKICAgIHRleHQ6IGFzeW5jICgpID0+IEpTT04uc3RyaW5naWZ5KGVudiksCiAgfSk7Cn0KCnRlc3QoInRoZSBmbGFnIHByZWRpY2F0ZSBtYXRjaGVzIHNyYy9saWIvYXV0aCIsICgpID0+IHsKICBhc3NlcnQuZXF1YWwoYXV0aEVuYWJsZWRGcm9tRW52VmFsdWUoImZhbHNlIiksIGZhbHNlKTsKICBhc3NlcnQuZXF1YWwoYXV0aEVuYWJsZWRGcm9tRW52VmFsdWUoInRydWUiKSwgdHJ1ZSk7CiAgYXNzZXJ0LmVxdWFsKGF1dGhFbmFibGVkRnJvbUVudlZhbHVlKHVuZGVmaW5lZCksIHRydWUpOwp9KTsKCnRlc3QoInJlYWRzIHRoZSB2YWx1ZSBhIGxpdmUgZGV2IHNlcnZlciByZXNvbHZlZCIsIGFzeW5jICgpID0+IHsKICBhc3NlcnQuZXF1YWwoCiAgICBhd2FpdCBwcm9iZURldkF1dGhFbmFibGVkKCJodHRwOi8vMTI3LjAuMC4xOjgwODAiLCBhcHBFbnZGZXRjaCh7IFZJVEVfQVVUSF9FTkFCTEVEOiAiZmFsc2UiIH0pKSwKICAgIGZhbHNlLAogICk7Cn0pOwoKdGVzdCgiYSBzZXJ2ZXIgc3RhcnRlZCB3aXRob3V0IHRoZSBmbGFnIHJlYWRzIGFzIHNpZ24taW4gb24iLCBhc3luYyAoKSA9PiB7CiAgYXNzZXJ0LmVxdWFsKGF3YWl0IHByb2JlRGV2QXV0aEVuYWJsZWQoImh0dHA6Ly8xMjcuMC4wLjE6ODA4MCIsIGFwcEVudkZldGNoKHt9KSksIHRydWUpOwp9KTsKCnRlc3QoImFncmVlbWVudCBwYXNzZXMiLCAoKSA9PiB7CiAgYXNzZXJ0LmVxdWFsKAogICAgY29tcGFyZUF1dGhJbnZhcmlhbnQoeyBkZXZBdXRoRW5hYmxlZDogZmFsc2UsIGJ1aWxkQXV0aEVuYWJsZWQ6IGZhbHNlIH0pLnN0YXR1cywKICAgICJvayIsCiAgKTsKfSk7Cgp0ZXN0KCJkaXZlcmdlbmNlIGZhaWxzIGluIGVpdGhlciBkaXJlY3Rpb24iLCAoKSA9PiB7CiAgY29uc3QgZGV2T24gPSBjb21wYXJlQXV0aEludmFyaWFudCh7IGRldkF1dGhFbmFibGVkOiB0cnVlLCBidWlsZEF1dGhFbmFibGVkOiBmYWxzZSB9KTsKICBhc3NlcnQuZXF1YWwoZGV2T24uc3RhdHVzLCAiZGl2ZXJnZWQiKTsKICBhc3NlcnQubWF0Y2goZGV2T24ubWVzc2FnZSwgL2RldiBzZXJ2ZXIgaGFzIHNpZ24taW4gb24gYnV0IHRoZSBuZXh0IGJ1aWxkIGhhcyBpdCBvZmYvKTsKICBhc3NlcnQuZXF1YWwoCiAgICBjb21wYXJlQXV0aEludmFyaWFudCh7IGRldkF1dGhFbmFibGVkOiBmYWxzZSwgYnVpbGRBdXRoRW5hYmxlZDogdHJ1ZSB9KS5zdGF0dXMsCiAgICAiZGl2ZXJnZWQiLAogICk7Cn0pOwoKdGVzdCgiYW4gdW5vYnNlcnZhYmxlIGRldiBzZXJ2ZXIgaXMgaW5kZXRlcm1pbmF0ZSwgbm90IGFncmVlbWVudCIsICgpID0+IHsKICBhc3NlcnQuZXF1YWwoCiAgICBjb21wYXJlQXV0aEludmFyaWFudCh7IGRldkF1dGhFbmFibGVkOiBudWxsLCBidWlsZEF1dGhFbmFibGVkOiBmYWxzZSB9KS5zdGF0dXMsCiAgICAiaW5kZXRlcm1pbmF0ZSIsCiAgKTsKfSk7Cgp0ZXN0KCJhIGRldiBzZXJ2ZXIgdGhhdCBjYW5ub3QgYmUgcmVhY2hlZCBwcm9iZXMgYXMgbnVsbCIsIGFzeW5jICgpID0+IHsKICBjb25zdCB1bnJlYWNoYWJsZSA9ICgpID0+IFByb21pc2UucmVqZWN0KG5ldyBFcnJvcigiRUNPTk5SRUZVU0VEIikpOwogIGFzc2VydC5lcXVhbChhd2FpdCBwcm9iZURldkF1dGhFbmFibGVkKCJodHRwOi8vMTI3LjAuMC4xOjEiLCB1bnJlYWNoYWJsZSksIG51bGwpOwp9KTsKCnRlc3QoImEgc2VydmVyIHdpdGhvdXQgdGhlIGVuZHBvaW50IHByb2JlcyBhcyBudWxsLCBub3QgYXMgYWdyZWVtZW50IiwgYXN5bmMgKCkgPT4gewogIGNvbnN0IG5vdEZvdW5kID0gYXN5bmMgKCkgPT4gKHsgb2s6IGZhbHNlLCB0ZXh0OiBhc3luYyAoKSA9PiAiTm90IEZvdW5kIiB9KTsKICBhc3NlcnQuZXF1YWwoYXdhaXQgcHJvYmVEZXZBdXRoRW5hYmxlZCgiaHR0cDovLzEyNy4wLjAuMTo4MDgxIiwgbm90Rm91bmQpLCBudWxsKTsKICBjb25zdCBodG1sID0gYXN5bmMgKCkgPT4gKHsgb2s6IHRydWUsIHRleHQ6IGFzeW5jICgpID0+ICI8IWRvY3R5cGUgaHRtbD4iIH0pOwogIGFzc2VydC5lcXVhbChhd2FpdCBwcm9iZURldkF1dGhFbmFibGVkKCJodHRwOi8vMTI3LjAuMC4xOjgwODEiLCBodG1sKSwgbnVsbCk7Cn0pOwoKdGVzdCgib25seSBhIGRpdmVyZ2VuY2Ugd2FybnMgdGhlIHNtb2tlIHZlcmRpY3QiLCAoKSA9PiB7CiAgY29uc3QgZGl2ZXJnZWQgPSBjb21wYXJlQXV0aEludmFyaWFudCh7IGRldkF1dGhFbmFibGVkOiB0cnVlLCBidWlsZEF1dGhFbmFibGVkOiBmYWxzZSB9KTsKICBhc3NlcnQuZGVlcEVxdWFsKGF1dGhJbnZhcmlhbnRXYXJuaW5ncyhkaXZlcmdlZCksIFtkaXZlcmdlZC5tZXNzYWdlXSk7CiAgZm9yIChjb25zdCByZXN1bHQgb2YgWwogICAgY29tcGFyZUF1dGhJbnZhcmlhbnQoeyBkZXZBdXRoRW5hYmxlZDogZmFsc2UsIGJ1aWxkQXV0aEVuYWJsZWQ6IGZhbHNlIH0pLAogICAgY29tcGFyZUF1dGhJbnZhcmlhbnQoeyBkZXZBdXRoRW5hYmxlZDogbnVsbCwgYnVpbGRBdXRoRW5hYmxlZDogZmFsc2UgfSksCiAgXSkgewogICAgYXNzZXJ0LmRlZXBFcXVhbChhdXRoSW52YXJpYW50V2FybmluZ3MocmVzdWx0KSwgW10pOwogIH0KfSk7Cgp0ZXN0KCJ0aGUgYnVpbGQgc2lkZSByZXNvbHZlcyB0aGUgdGVtcGxhdGUncyBzaGlwcGVkIGFwcC1lbnYiLCAoKSA9PiB7CiAgYXNzZXJ0LmVxdWFsKGJ1aWxkQXV0aEVuYWJsZWQocHJvamVjdFJvb3QoKSwge30pLCBmYWxzZSk7CiAgYXNzZXJ0LmVxdWFsKGJ1aWxkQXV0aEVuYWJsZWQocHJvamVjdFJvb3QoKSwgeyBWSVRFX0FVVEhfRU5BQkxFRDogInRydWUiIH0pLCB0cnVlKTsKfSk7Cgp0ZXN0KCJ0aGUgQ0xJIHJlcG9ydHMgcmF0aGVyIHRoYW4gc2lsZW50bHkgcGFzc2luZyB3aGVuIHJ1biB2aWEgYSBzeW1saW5rIiwgYXN5bmMgKCkgPT4gewogIC8vIEEgY2hlY2sgd2hvc2UgZXhpdCBjb2RlIGlzIHRoZSB3aG9sZSBzaWduYWwgbXVzdCBuZXZlciBuby1vcCB0byAwIGJlY2F1c2UKICAvLyBwcm9jZXNzLmFyZ3ZbMV0gY2FtZSBpbiB0aHJvdWdoIGEgc3ltbGlua2VkIHBhdGguCiAgY29uc3QgbGluayA9IGpvaW4obWtkdGVtcFN5bmMoam9pbih0bXBkaXIoKSwgImF1dGgtaW52YXJpYW50LWxpbmstIikpLCAic2NyaXB0cyIpOwogIHN5bWxpbmtTeW5jKGpvaW4ocHJvamVjdFJvb3QoKSwgInNjcmlwdHMiKSwgbGluayk7CiAgY29uc3QgZXJyb3IgPSBhd2FpdCBwcm9taXNpZnkoZXhlY0ZpbGUpKHByb2Nlc3MuZXhlY1BhdGgsIFsKICAgIGpvaW4obGluaywgImNoZWNrLWF1dGgtaW52YXJpYW50Lm1qcyIpLAogICAgIi0tZGV2LXVybCIsCiAgICAiaHR0cDovLzEyNy4wLjAuMToxIiwKICBdKS5jYXRjaCgoZXJyKSA9PiBlcnIpOwogIGFzc2VydC5lcXVhbChlcnJvci5jb2RlLCAyKTsKICBhc3NlcnQubWF0Y2goZXJyb3Iuc3RkZXJyLCAvY291bGQgbm90IHJlYWQgdGhlIGRldiBzZXJ2ZXIncyByZXNvbHZlZCBWSVRFX0FVVEhfRU5BQkxFRC8pOwp9KTsK
+import assert from "node:assert/strict";
+import { execFile } from "node:child_process";
+import { mkdtempSync, symlinkSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { test } from "node:test";
+import { promisify } from "node:util";
+import {
+  authEnabledFromEnvValue,
+  authInvariantWarnings,
+  buildAuthEnabled,
+  compareAuthInvariant,
+  probeDevAuthEnabled,
+} from "./check-auth-invariant.mjs";
+import { projectRoot } from "./with-app-env.mjs";
+
+/**
+ * The JSON body `/__app-env` would serve. Do not start a real Vite server —
+ * `import { createServer } from "vite"` loads rolldown native bindings that
+ * SIGSEGV the test worker under qemu-user (amd64 image builds).
+ */
+function appEnvFetch(env) {
+  return async () => ({
+    ok: true,
+    text: async () => JSON.stringify(env),
+  });
+}
+
+test("the flag predicate matches src/lib/auth", () => {
+  assert.equal(authEnabledFromEnvValue("false"), false);
+  assert.equal(authEnabledFromEnvValue("true"), true);
+  assert.equal(authEnabledFromEnvValue(undefined), true);
+});
+
+test("reads the value a live dev server resolved", async () => {
+  assert.equal(
+    await probeDevAuthEnabled("http://127.0.0.1:8080", appEnvFetch({ VITE_AUTH_ENABLED: "false" })),
+    false,
+  );
+});
+
+test("a server started without the flag reads as sign-in on", async () => {
+  assert.equal(await probeDevAuthEnabled("http://127.0.0.1:8080", appEnvFetch({})), true);
+});
+
+test("agreement passes", () => {
+  assert.equal(
+    compareAuthInvariant({ devAuthEnabled: false, buildAuthEnabled: false }).status,
+    "ok",
+  );
+});
+
+test("divergence fails in either direction", () => {
+  const devOn = compareAuthInvariant({ devAuthEnabled: true, buildAuthEnabled: false });
+  assert.equal(devOn.status, "diverged");
+  assert.match(devOn.message, /dev server has sign-in on but the next build has it off/);
+  assert.equal(
+    compareAuthInvariant({ devAuthEnabled: false, buildAuthEnabled: true }).status,
+    "diverged",
+  );
+});
+
+test("an unobservable dev server is indeterminate, not agreement", () => {
+  assert.equal(
+    compareAuthInvariant({ devAuthEnabled: null, buildAuthEnabled: false }).status,
+    "indeterminate",
+  );
+});
+
+test("a dev server that cannot be reached probes as null", async () => {
+  const unreachable = () => Promise.reject(new Error("ECONNREFUSED"));
+  assert.equal(await probeDevAuthEnabled("http://127.0.0.1:1", unreachable), null);
+});
+
+test("a server without the endpoint probes as null, not as agreement", async () => {
+  const notFound = async () => ({ ok: false, text: async () => "Not Found" });
+  assert.equal(await probeDevAuthEnabled("http://127.0.0.1:8081", notFound), null);
+  const html = async () => ({ ok: true, text: async () => "<!doctype html>" });
+  assert.equal(await probeDevAuthEnabled("http://127.0.0.1:8081", html), null);
+});
+
+test("only a divergence warns the smoke verdict", () => {
+  const diverged = compareAuthInvariant({ devAuthEnabled: true, buildAuthEnabled: false });
+  assert.deepEqual(authInvariantWarnings(diverged), [diverged.message]);
+  for (const result of [
+    compareAuthInvariant({ devAuthEnabled: false, buildAuthEnabled: false }),
+    compareAuthInvariant({ devAuthEnabled: null, buildAuthEnabled: false }),
+  ]) {
+    assert.deepEqual(authInvariantWarnings(result), []);
+  }
+});
+
+test("the build side resolves the template's shipped app-env", () => {
+  assert.equal(buildAuthEnabled(projectRoot(), {}), false);
+  assert.equal(buildAuthEnabled(projectRoot(), { VITE_AUTH_ENABLED: "true" }), true);
+});
+
+test("the CLI reports rather than silently passing when run via a symlink", async () => {
+  // A check whose exit code is the whole signal must never no-op to 0 because
+  // process.argv[1] came in through a symlinked path.
+  const link = join(mkdtempSync(join(tmpdir(), "auth-invariant-link-")), "scripts");
+  symlinkSync(join(projectRoot(), "scripts"), link);
+  const error = await promisify(execFile)(process.execPath, [
+    join(link, "check-auth-invariant.mjs"),
+    "--dev-url",
+    "http://127.0.0.1:1",
+  ]).catch((err) => err);
+  assert.equal(error.code, 2);
+  assert.match(error.stderr, /could not read the dev server's resolved VITE_AUTH_ENABLED/);
+});

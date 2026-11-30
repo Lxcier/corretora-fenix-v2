@@ -1,1 +1,201 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgeyBzcGF3blN5bmMgfSBmcm9tICJub2RlOmNoaWxkX3Byb2Nlc3MiOwppbXBvcnQgewogIGV4aXN0c1N5bmMsCiAgbWtkaXJTeW5jLAogIG1rZHRlbXBTeW5jLAogIHJlYWRGaWxlU3luYywKICByZWFkZGlyU3luYywKICB3cml0ZUZpbGVTeW5jLAp9IGZyb20gIm5vZGU6ZnMiOwppbXBvcnQgeyB0bXBkaXIgfSBmcm9tICJub2RlOm9zIjsKaW1wb3J0IHsgZGlybmFtZSwgam9pbiB9IGZyb20gIm5vZGU6cGF0aCI7CmltcG9ydCB7IGZpbGVVUkxUb1BhdGggfSBmcm9tICJub2RlOnVybCI7CmltcG9ydCB7IHRlc3QgfSBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBoYW5kT3ZlciwgcGFyc2VXcml0ZUF0b21pY0FyZ3MsIHN0YWdpbmdFcnJvciB9IGZyb20gIi4vd3JpdGUtYXRvbWljLm1qcyI7Cgpjb25zdCBURU1QTEFURV9ST09UID0gam9pbihkaXJuYW1lKGZpbGVVUkxUb1BhdGgoaW1wb3J0Lm1ldGEudXJsKSksICIuLiIpOwpjb25zdCBTQ1JJUFQgPSBqb2luKFRFTVBMQVRFX1JPT1QsICJzY3JpcHRzL3dyaXRlLWF0b21pYy5tanMiKTsKCmZ1bmN0aW9uIG1ha2VXb3Jrc3BhY2UoKSB7CiAgY29uc3Qgcm9vdCA9IG1rZHRlbXBTeW5jKGpvaW4odG1wZGlyKCksICJ3cml0ZS1hdG9taWMtIikpOwogIG1rZGlyU3luYyhqb2luKHJvb3QsICJwdWJsaWMiKSwgeyByZWN1cnNpdmU6IHRydWUgfSk7CiAgbWtkaXJTeW5jKGpvaW4ocm9vdCwgIi5ncm9rIiksIHsgcmVjdXJzaXZlOiB0cnVlIH0pOwogIHJldHVybiByb290Owp9Cgp0ZXN0KCJwYXJzZVdyaXRlQXRvbWljQXJncyBuZWVkcyBleGFjdGx5IGEgc3RhZ2VkIGZpbGUgYW5kIGEgdGFyZ2V0IiwgKCkgPT4gewogIGFzc2VydC5kZWVwRXF1YWwocGFyc2VXcml0ZUF0b21pY0FyZ3MoWyIuZ3Jvay9vZy50bXAiLCAicHVibGljL29nLmpwZyJdKSwgewogICAgc3RhZ2VkOiAiLmdyb2svb2cudG1wIiwKICAgIHRhcmdldDogInB1YmxpYy9vZy5qcGciLAogIH0pOwogIGFzc2VydC5tYXRjaChwYXJzZVdyaXRlQXRvbWljQXJncyhbXSkuZXJyb3IsIC91c2FnZTovKTsKICBhc3NlcnQubWF0Y2gocGFyc2VXcml0ZUF0b21pY0FyZ3MoWyIuZ3Jvay9vZy50bXAiXSkuZXJyb3IsIC91c2FnZTovKTsKICBhc3NlcnQubWF0Y2gocGFyc2VXcml0ZUF0b21pY0FyZ3MoWyJhIiwgImIiLCAiYyJdKS5lcnJvciwgL3VuZXhwZWN0ZWQgYXJndW1lbnQ6IGMvKTsKfSk7Cgp0ZXN0KCJzdGFnaW5nRXJyb3IgcmVmdXNlcyBhIHRlbXAgaW5zaWRlIHB1YmxpYy8gYW5kIGEgbm8tb3AgbW92ZSIsICgpID0+IHsKICBjb25zdCBwdWJsaWNEaXIgPSAiL3dvcmtzcGFjZS9wdWJsaWMiOwogIGFzc2VydC5lcXVhbCgKICAgIHN0YWdpbmdFcnJvcih7CiAgICAgIHN0YWdlZDogIi93b3Jrc3BhY2UvLmdyb2svb2cuanBnLnRtcCIsCiAgICAgIHRhcmdldDogIi93b3Jrc3BhY2UvcHVibGljL29nLmpwZyIsCiAgICAgIHB1YmxpY0RpciwKICAgIH0pLAogICAgbnVsbCwKICApOwogIGFzc2VydC5tYXRjaCgKICAgIHN0YWdpbmdFcnJvcih7CiAgICAgIHN0YWdlZDogIi93b3Jrc3BhY2UvcHVibGljL29nLmpwZy50bXAiLAogICAgICB0YXJnZXQ6ICIvd29ya3NwYWNlL3B1YmxpYy9vZy5qcGciLAogICAgICBwdWJsaWNEaXIsCiAgICB9KSwKICAgIC92aXRlIGJ1aWxkIHNoaXBzIHRoYXQgZGlyZWN0b3J5IHZlcmJhdGltLywKICApOwogIGFzc2VydC5tYXRjaCgKICAgIHN0YWdpbmdFcnJvcih7CiAgICAgIHN0YWdlZDogIi93b3Jrc3BhY2UvcHVibGljL29nLmpwZyIsCiAgICAgIHRhcmdldDogIi93b3Jrc3BhY2UvcHVibGljL29nLmpwZyIsCiAgICAgIHB1YmxpY0RpciwKICAgIH0pLAogICAgL3NhbWUgcGF0aC8sCiAgKTsKfSk7Cgp0ZXN0KCJoYW5kT3ZlciByZXBsYWNlcyB0aGUgdGFyZ2V0IGFuZCBjbGVhcnMgdGhlIHN0YWdlZCBmaWxlIiwgKCkgPT4gewogIGNvbnN0IHJvb3QgPSBtYWtlV29ya3NwYWNlKCk7CiAgY29uc3Qgc3RhZ2VkID0gam9pbihyb290LCAiLmdyb2svb2cuanBnLnRtcCIpOwogIGNvbnN0IHRhcmdldCA9IGpvaW4ocm9vdCwgInB1YmxpYy9vZy5qcGciKTsKICB3cml0ZUZpbGVTeW5jKHRhcmdldCwgIm9sZCBjYXJkIik7CiAgd3JpdGVGaWxlU3luYyhzdGFnZWQsICJuZXcgY2FyZCIpOwoKICBoYW5kT3ZlcihzdGFnZWQsIHRhcmdldCk7CgogIGFzc2VydC5lcXVhbChyZWFkRmlsZVN5bmModGFyZ2V0LCAidXRmOCIpLCAibmV3IGNhcmQiKTsKICBhc3NlcnQuZXF1YWwoZXhpc3RzU3luYyhzdGFnZWQpLCBmYWxzZSk7Cn0pOwoKdGVzdCgiaGFuZE92ZXIgY3JlYXRlcyBhIG1pc3NpbmcgdGFyZ2V0IGRpcmVjdG9yeSIsICgpID0+IHsKICBjb25zdCByb290ID0gbWFrZVdvcmtzcGFjZSgpOwogIGNvbnN0IHN0YWdlZCA9IGpvaW4ocm9vdCwgIi5ncm9rL3NpdGUuanNvbi50bXAiKTsKICB3cml0ZUZpbGVTeW5jKHN0YWdlZCwgJ3sidGl0bGUiOiJTa3kgU3RyaWtlIn0nKTsKCiAgaGFuZE92ZXIoc3RhZ2VkLCBqb2luKHJvb3QsICJzcmMvbGliL29nL3NpdGUuanNvbiIpKTsKCiAgYXNzZXJ0LmVxdWFsKHJlYWRGaWxlU3luYyhqb2luKHJvb3QsICJzcmMvbGliL29nL3NpdGUuanNvbiIpLCAidXRmOCIpLCAneyJ0aXRsZSI6IlNreSBTdHJpa2UifScpOwp9KTsKCnRlc3QoImFuIGludGVycnVwdGVkIHBhc3MgbGVhdmVzIHRoZSB0YXJnZXQgb24gaXRzIG9sZCBieXRlcywgdGVtcC1mcmVlIiwgKCkgPT4gewogIGNvbnN0IHJvb3QgPSBtYWtlV29ya3NwYWNlKCk7CiAgY29uc3QgdGFyZ2V0ID0gam9pbihyb290LCAicHVibGljL29nLmpwZyIpOwogIHdyaXRlRmlsZVN5bmModGFyZ2V0LCAib2xkIGNhcmQiKTsKICAvLyBUaGUgc3RhZ2VkIGZpbGUgYSBraWxsZWQgZmZtcGVnIGxlYXZlcyBiZWhpbmQ6IG5ldmVyIGhhbmRlZCBvdmVyLgogIHdyaXRlRmlsZVN5bmMoam9pbihyb290LCAiLmdyb2svb2cuanBnLnRtcCIpLCAiaGFsZiBhIEpQRUciKTsKCiAgYXNzZXJ0LmVxdWFsKHJlYWRGaWxlU3luYyh0YXJnZXQsICJ1dGY4IiksICJvbGQgY2FyZCIpOwogIGFzc2VydC50aHJvd3MoKCkgPT4gaGFuZE92ZXIoam9pbihyb290LCAiLmdyb2svYWJzZW50LnRtcCIpLCB0YXJnZXQpLCB7IGNvZGU6ICJFTk9FTlQiIH0pOwogIGFzc2VydC5lcXVhbChyZWFkRmlsZVN5bmModGFyZ2V0LCAidXRmOCIpLCAib2xkIGNhcmQiKTsKICBhc3NlcnQuZXF1YWwoZXhpc3RzU3luYyhgJHt0YXJnZXR9LnRtcC0ke3Byb2Nlc3MucGlkfWApLCBmYWxzZSk7Cn0pOwoKdGVzdCgiYSBmYWlsZWQgaGFuZC1vdmVyIGNyZWF0ZXMgbm8gZGlyZWN0b3J5IGZvciB0aGUgdGFyZ2V0IGl0IG5ldmVyIHdyb3RlIiwgKCkgPT4gewogIGNvbnN0IHJvb3QgPSBtYWtlV29ya3NwYWNlKCk7CiAgY29uc3QgbWlzc2luZyA9IGpvaW4ocm9vdCwgIi5ncm9rL2Fic2VudC50bXAiKTsKICBhc3NlcnQudGhyb3dzKCgpID0+IGhhbmRPdmVyKG1pc3NpbmcsIGpvaW4ocm9vdCwgInNyYy9saWIvb2cvc2l0ZS5qc29uIikpLCB7IGNvZGU6ICJFTk9FTlQiIH0pOwogIGFzc2VydC5lcXVhbChleGlzdHNTeW5jKGpvaW4ocm9vdCwgInNyYyIpKSwgZmFsc2UpOwp9KTsKCnRlc3QoImEgc3RhZ2VkIGZpbGUgb24gYW5vdGhlciBmaWxlc3lzdGVtIGlzIHJlZnVzZWQsIG5vdCBjb3BpZWQiLCAoKSA9PiB7CiAgY29uc3Qgcm9vdCA9IG1ha2VXb3Jrc3BhY2UoKTsKICBjb25zdCBzdGFnZWQgPSBqb2luKHJvb3QsICIuZ3Jvay9vZy5qcGcudG1wIik7CiAgY29uc3QgdGFyZ2V0ID0gam9pbihyb290LCAicHVibGljL29nLmpwZyIpOwogIHdyaXRlRmlsZVN5bmMoc3RhZ2VkLCAibmV3IGNhcmQiKTsKICB3cml0ZUZpbGVTeW5jKHRhcmdldCwgIm9sZCBjYXJkIik7CiAgY29uc3QgY3Jvc3NEZXZpY2UgPSAoKSA9PiB7CiAgICB0aHJvdyBPYmplY3QuYXNzaWduKG5ldyBFcnJvcigiRVhERVYiKSwgeyBjb2RlOiAiRVhERVYiIH0pOwogIH07CgogIGFzc2VydC50aHJvd3MoKCkgPT4gaGFuZE92ZXIoc3RhZ2VkLCB0YXJnZXQsIHsgcmVuYW1lOiBjcm9zc0RldmljZSB9KSwgewogICAgbWVzc2FnZTogL3N0YWdlIHVuZGVyIFwvd29ya3NwYWNlXC9cLmdyb2tcLy8sCiAgfSk7CiAgLy8gQ29weWluZyB3b3VsZCBoYXZlIGhhZCB0byBzdGFnZSBpdHMgb3duIHRlbXAgaW5zaWRlIHB1YmxpYy8sIHdoaWNoIGlzIHRoZQogIC8vIG9uZSBwbGFjZSBzdGFnaW5nRXJyb3IgcmVmdXNlcy4KICBhc3NlcnQuZGVlcEVxdWFsKHJlYWRkaXJTeW5jKGpvaW4ocm9vdCwgInB1YmxpYyIpKSwgWyJvZy5qcGciXSk7CiAgYXNzZXJ0LmVxdWFsKHJlYWRGaWxlU3luYyh0YXJnZXQsICJ1dGY4IiksICJvbGQgY2FyZCIpOwp9KTsKCnRlc3QoImNsaTogaGFuZHMgdGhlIGZpbGUgb3ZlciwgYW5kIHJlZnVzZXMgYSB0ZW1wIHN0YWdlZCBpbiBwdWJsaWMvIiwgKCkgPT4gewogIGNvbnN0IHJvb3QgPSBtYWtlV29ya3NwYWNlKCk7CiAgd3JpdGVGaWxlU3luYyhqb2luKHJvb3QsICIuZ3Jvay9vZy5qcGcudG1wIiksICJuZXcgY2FyZCIpOwogIGNvbnN0IG9rID0gc3Bhd25TeW5jKAogICAgcHJvY2Vzcy5leGVjUGF0aCwKICAgIFtTQ1JJUFQsIGpvaW4ocm9vdCwgIi5ncm9rL29nLmpwZy50bXAiKSwgam9pbihyb290LCAicHVibGljL29nLmpwZyIpXSwKICAgIHsgZW5jb2Rpbmc6ICJ1dGY4IiB9LAogICk7CiAgYXNzZXJ0LmVxdWFsKG9rLnN0YXR1cywgMCwgb2suc3Rkb3V0ICsgb2suc3RkZXJyKTsKICBhc3NlcnQuZXF1YWwocmVhZEZpbGVTeW5jKGpvaW4ocm9vdCwgInB1YmxpYy9vZy5qcGciKSwgInV0ZjgiKSwgIm5ldyBjYXJkIik7CgogIC8vIHB1YmxpY0RpciBjb21lcyBmcm9tIHRoZSBzY3JpcHQncyBvd24gcm9vdCwgc28gcmVmdXNhbCBpcyBjaGVja2VkIHRoZXJlLgogIGNvbnN0IHRlbXBsYXRlUm9vdCA9IGpvaW4oZGlybmFtZShTQ1JJUFQpLCAiLi4iKTsKICBjb25zdCBzdGFnZWQgPSBqb2luKHRlbXBsYXRlUm9vdCwgInB1YmxpYy9vZy5qcGcudG1wIik7CiAgY29uc3QgcmVmdXNlZCA9IHNwYXduU3luYygKICAgIHByb2Nlc3MuZXhlY1BhdGgsCiAgICBbU0NSSVBULCBzdGFnZWQsIGpvaW4odGVtcGxhdGVSb290LCAicHVibGljL29nLmpwZyIpXSwKICAgIHsgZW5jb2Rpbmc6ICJ1dGY4IiB9LAogICk7CiAgYXNzZXJ0LmVxdWFsKHJlZnVzZWQuc3RhdHVzLCAxKTsKICBhc3NlcnQubWF0Y2gocmVmdXNlZC5zdGRlcnIsIC9zdGFnZSBvdXRzaWRlLyk7CiAgYXNzZXJ0LmVxdWFsKGV4aXN0c1N5bmMoc3RhZ2VkKSwgZmFsc2UpOwp9KTsKCnRlc3QoImNsaTogcmVsYXRpdmUgcGF0aHMgZm9sbG93IHRoZSBzY3JpcHQncyByb290LCBub3QgdGhlIGNhbGxlcidzIGN3ZCIsICgpID0+IHsKICAvLyBTYW1lIHJlbGF0aXZlIHBhaXIgdGhlIHNraWxsIGRvY3VtZW50cywgcnVuIGZyb20gYSB3b3Jrc3BhY2UgdGhhdCBoYXMgaXRzCiAgLy8gb3duIHB1YmxpYy86IHJlc29sdmluZyBhZ2FpbnN0IGN3ZCB3b3VsZCB0YWtlIHRoZSBzdGFnZWQgdGVtcCBvdXQgb2YgdGhlCiAgLy8gZGlyZWN0b3J5IHRoZSByZWZ1c2FsIGlzIGRlZmluZWQgYWdhaW5zdCBhbmQgbW92ZSBpdC4KICBjb25zdCByb290ID0gbWFrZVdvcmtzcGFjZSgpOwogIHdyaXRlRmlsZVN5bmMoam9pbihyb290LCAicHVibGljL29nLmpwZy50bXAiKSwgImhhbGYgYSBKUEVHIik7CiAgY29uc3QgcnVuID0gc3Bhd25TeW5jKHByb2Nlc3MuZXhlY1BhdGgsIFtTQ1JJUFQsICJwdWJsaWMvb2cuanBnLnRtcCIsICJwdWJsaWMvb2cuanBnIl0sIHsKICAgIGN3ZDogcm9vdCwKICAgIGVuY29kaW5nOiAidXRmOCIsCiAgfSk7CiAgYXNzZXJ0LmVxdWFsKHJ1bi5zdGF0dXMsIDEsIHJ1bi5zdGRvdXQgKyBydW4uc3RkZXJyKTsKICBhc3NlcnQubWF0Y2gocnVuLnN0ZGVyciwgL3N0YWdlIG91dHNpZGUvKTsKICBhc3NlcnQuZXF1YWwocmVhZEZpbGVTeW5jKGpvaW4ocm9vdCwgInB1YmxpYy9vZy5qcGcudG1wIiksICJ1dGY4IiksICJoYWxmIGEgSlBFRyIpOwogIGFzc2VydC5lcXVhbChleGlzdHNTeW5jKGpvaW4ocm9vdCwgInB1YmxpYy9vZy5qcGciKSksIGZhbHNlKTsKfSk7Cgp0ZXN0KCJldmVyeSBoYW5kLW92ZXIgdGhlIG9nIHNraWxsIHByaW50cyBpcyBvbmUgdGhpcyBzY3JpcHQgYWNjZXB0cyIsICgpID0+IHsKICAvLyBUaGUgY2FyZCBhbmQgYmFubmVyIHJlY2lwZXMgbGl2ZSBpbiB0aGUgc2tpbGwncyByZWZlcmVuY2VzLywgbm90IFNLSUxMLm1kLgogIGNvbnN0IHNraWxsRGlyID0gam9pbihURU1QTEFURV9ST09ULCAiLmdyb2svc2tpbGxzL29nIik7CiAgY29uc3QgZG9jcyA9IFsKICAgIGpvaW4oc2tpbGxEaXIsICJTS0lMTC5tZCIpLAogICAgLi4ucmVhZGRpclN5bmMoam9pbihza2lsbERpciwgInJlZmVyZW5jZXMiKSkubWFwKChmKSA9PiBqb2luKHNraWxsRGlyLCAicmVmZXJlbmNlcyIsIGYpKSwKICBdOwogIGNvbnN0IGludm9jYXRpb25zID0gZG9jcy5mbGF0TWFwKAogICAgKHBhdGgpID0+IHJlYWRGaWxlU3luYyhwYXRoLCAidXRmOCIpLm1hdGNoKC9ub2RlIHNjcmlwdHNcL3dyaXRlLWF0b21pY1wubWpzW15cbmBdKi9nKSA/PyBbXSwKICApOwogIGFzc2VydC5vayhpbnZvY2F0aW9ucy5sZW5ndGggPj0gMywgIm9nLmpwZywgeC1iYW5uZXIuanBnIGFuZCBzaXRlLmpzb24gZWFjaCBoYW5kIG92ZXIiKTsKICBmb3IgKGNvbnN0IGxpbmUgb2YgaW52b2NhdGlvbnMpIHsKICAgIGNvbnN0IGFyZ3YgPSBsaW5lLnJlcGxhY2UoIm5vZGUgc2NyaXB0cy93cml0ZS1hdG9taWMubWpzIiwgIiIpLnRyaW0oKS5zcGxpdCgvXHMrLyk7CiAgICBjb25zdCBhcmdzID0gcGFyc2VXcml0ZUF0b21pY0FyZ3MoYXJndik7CiAgICBhc3NlcnQuZXF1YWwoYXJncy5lcnJvciwgdW5kZWZpbmVkLCBsaW5lKTsKICAgIGFzc2VydC5lcXVhbCgKICAgICAgc3RhZ2luZ0Vycm9yKHsgc3RhZ2VkOiBhcmdzLnN0YWdlZCwgdGFyZ2V0OiBhcmdzLnRhcmdldCwgcHVibGljRGlyOiAiL3dvcmtzcGFjZS9wdWJsaWMiIH0pLAogICAgICBudWxsLAogICAgICBsaW5lLAogICAgKTsKICB9Cn0pOwoKdGVzdCgiY2xpOiBhIG1pc3Npbmcgc3RhZ2VkIGZpbGUgZmFpbHMgd2l0aG91dCB0b3VjaGluZyB0aGUgdGFyZ2V0IiwgKCkgPT4gewogIGNvbnN0IHJvb3QgPSBtYWtlV29ya3NwYWNlKCk7CiAgd3JpdGVGaWxlU3luYyhqb2luKHJvb3QsICJwdWJsaWMvb2cuanBnIiksICJvbGQgY2FyZCIpOwogIGNvbnN0IHJ1biA9IHNwYXduU3luYygKICAgIHByb2Nlc3MuZXhlY1BhdGgsCiAgICBbU0NSSVBULCBqb2luKHJvb3QsICIuZ3Jvay9hYnNlbnQudG1wIiksIGpvaW4ocm9vdCwgInB1YmxpYy9vZy5qcGciKV0sCiAgICB7IGVuY29kaW5nOiAidXRmOCIgfSwKICApOwogIGFzc2VydC5lcXVhbChydW4uc3RhdHVzLCAxKTsKICBhc3NlcnQubWF0Y2gocnVuLnN0ZGVyciwgL1xbd3JpdGUtYXRvbWljXF0vKTsKICBhc3NlcnQuZXF1YWwocmVhZEZpbGVTeW5jKGpvaW4ocm9vdCwgInB1YmxpYy9vZy5qcGciKSwgInV0ZjgiKSwgIm9sZCBjYXJkIik7Cn0pOwo=
+import assert from "node:assert/strict";
+import { spawnSync } from "node:child_process";
+import {
+  existsSync,
+  mkdirSync,
+  mkdtempSync,
+  readFileSync,
+  readdirSync,
+  writeFileSync,
+} from "node:fs";
+import { tmpdir } from "node:os";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+import { test } from "node:test";
+import { handOver, parseWriteAtomicArgs, stagingError } from "./write-atomic.mjs";
+
+const TEMPLATE_ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
+const SCRIPT = join(TEMPLATE_ROOT, "scripts/write-atomic.mjs");
+
+function makeWorkspace() {
+  const root = mkdtempSync(join(tmpdir(), "write-atomic-"));
+  mkdirSync(join(root, "public"), { recursive: true });
+  mkdirSync(join(root, ".grok"), { recursive: true });
+  return root;
+}
+
+test("parseWriteAtomicArgs needs exactly a staged file and a target", () => {
+  assert.deepEqual(parseWriteAtomicArgs([".grok/og.tmp", "public/og.jpg"]), {
+    staged: ".grok/og.tmp",
+    target: "public/og.jpg",
+  });
+  assert.match(parseWriteAtomicArgs([]).error, /usage:/);
+  assert.match(parseWriteAtomicArgs([".grok/og.tmp"]).error, /usage:/);
+  assert.match(parseWriteAtomicArgs(["a", "b", "c"]).error, /unexpected argument: c/);
+});
+
+test("stagingError refuses a temp inside public/ and a no-op move", () => {
+  const publicDir = "/workspace/public";
+  assert.equal(
+    stagingError({
+      staged: "/workspace/.grok/og.jpg.tmp",
+      target: "/workspace/public/og.jpg",
+      publicDir,
+    }),
+    null,
+  );
+  assert.match(
+    stagingError({
+      staged: "/workspace/public/og.jpg.tmp",
+      target: "/workspace/public/og.jpg",
+      publicDir,
+    }),
+    /vite build ships that directory verbatim/,
+  );
+  assert.match(
+    stagingError({
+      staged: "/workspace/public/og.jpg",
+      target: "/workspace/public/og.jpg",
+      publicDir,
+    }),
+    /same path/,
+  );
+});
+
+test("handOver replaces the target and clears the staged file", () => {
+  const root = makeWorkspace();
+  const staged = join(root, ".grok/og.jpg.tmp");
+  const target = join(root, "public/og.jpg");
+  writeFileSync(target, "old card");
+  writeFileSync(staged, "new card");
+
+  handOver(staged, target);
+
+  assert.equal(readFileSync(target, "utf8"), "new card");
+  assert.equal(existsSync(staged), false);
+});
+
+test("handOver creates a missing target directory", () => {
+  const root = makeWorkspace();
+  const staged = join(root, ".grok/site.json.tmp");
+  writeFileSync(staged, '{"title":"Sky Strike"}');
+
+  handOver(staged, join(root, "src/lib/og/site.json"));
+
+  assert.equal(readFileSync(join(root, "src/lib/og/site.json"), "utf8"), '{"title":"Sky Strike"}');
+});
+
+test("an interrupted pass leaves the target on its old bytes, temp-free", () => {
+  const root = makeWorkspace();
+  const target = join(root, "public/og.jpg");
+  writeFileSync(target, "old card");
+  // The staged file a killed ffmpeg leaves behind: never handed over.
+  writeFileSync(join(root, ".grok/og.jpg.tmp"), "half a JPEG");
+
+  assert.equal(readFileSync(target, "utf8"), "old card");
+  assert.throws(() => handOver(join(root, ".grok/absent.tmp"), target), { code: "ENOENT" });
+  assert.equal(readFileSync(target, "utf8"), "old card");
+  assert.equal(existsSync(`${target}.tmp-${process.pid}`), false);
+});
+
+test("a failed hand-over creates no directory for the target it never wrote", () => {
+  const root = makeWorkspace();
+  const missing = join(root, ".grok/absent.tmp");
+  assert.throws(() => handOver(missing, join(root, "src/lib/og/site.json")), { code: "ENOENT" });
+  assert.equal(existsSync(join(root, "src")), false);
+});
+
+test("a staged file on another filesystem is refused, not copied", () => {
+  const root = makeWorkspace();
+  const staged = join(root, ".grok/og.jpg.tmp");
+  const target = join(root, "public/og.jpg");
+  writeFileSync(staged, "new card");
+  writeFileSync(target, "old card");
+  const crossDevice = () => {
+    throw Object.assign(new Error("EXDEV"), { code: "EXDEV" });
+  };
+
+  assert.throws(() => handOver(staged, target, { rename: crossDevice }), {
+    message: /stage under \/workspace\/\.grok\//,
+  });
+  // Copying would have had to stage its own temp inside public/, which is the
+  // one place stagingError refuses.
+  assert.deepEqual(readdirSync(join(root, "public")), ["og.jpg"]);
+  assert.equal(readFileSync(target, "utf8"), "old card");
+});
+
+test("cli: hands the file over, and refuses a temp staged in public/", () => {
+  const root = makeWorkspace();
+  writeFileSync(join(root, ".grok/og.jpg.tmp"), "new card");
+  const ok = spawnSync(
+    process.execPath,
+    [SCRIPT, join(root, ".grok/og.jpg.tmp"), join(root, "public/og.jpg")],
+    { encoding: "utf8" },
+  );
+  assert.equal(ok.status, 0, ok.stdout + ok.stderr);
+  assert.equal(readFileSync(join(root, "public/og.jpg"), "utf8"), "new card");
+
+  // publicDir comes from the script's own root, so refusal is checked there.
+  const templateRoot = join(dirname(SCRIPT), "..");
+  const staged = join(templateRoot, "public/og.jpg.tmp");
+  const refused = spawnSync(
+    process.execPath,
+    [SCRIPT, staged, join(templateRoot, "public/og.jpg")],
+    { encoding: "utf8" },
+  );
+  assert.equal(refused.status, 1);
+  assert.match(refused.stderr, /stage outside/);
+  assert.equal(existsSync(staged), false);
+});
+
+test("cli: relative paths follow the script's root, not the caller's cwd", () => {
+  // Same relative pair the skill documents, run from a workspace that has its
+  // own public/: resolving against cwd would take the staged temp out of the
+  // directory the refusal is defined against and move it.
+  const root = makeWorkspace();
+  writeFileSync(join(root, "public/og.jpg.tmp"), "half a JPEG");
+  const run = spawnSync(process.execPath, [SCRIPT, "public/og.jpg.tmp", "public/og.jpg"], {
+    cwd: root,
+    encoding: "utf8",
+  });
+  assert.equal(run.status, 1, run.stdout + run.stderr);
+  assert.match(run.stderr, /stage outside/);
+  assert.equal(readFileSync(join(root, "public/og.jpg.tmp"), "utf8"), "half a JPEG");
+  assert.equal(existsSync(join(root, "public/og.jpg")), false);
+});
+
+test("every hand-over the og skill prints is one this script accepts", () => {
+  // The card and banner recipes live in the skill's references/, not SKILL.md.
+  const skillDir = join(TEMPLATE_ROOT, ".grok/skills/og");
+  const docs = [
+    join(skillDir, "SKILL.md"),
+    ...readdirSync(join(skillDir, "references")).map((f) => join(skillDir, "references", f)),
+  ];
+  const invocations = docs.flatMap(
+    (path) => readFileSync(path, "utf8").match(/node scripts\/write-atomic\.mjs[^\n`]*/g) ?? [],
+  );
+  assert.ok(invocations.length >= 3, "og.jpg, x-banner.jpg and site.json each hand over");
+  for (const line of invocations) {
+    const argv = line.replace("node scripts/write-atomic.mjs", "").trim().split(/\s+/);
+    const args = parseWriteAtomicArgs(argv);
+    assert.equal(args.error, undefined, line);
+    assert.equal(
+      stagingError({ staged: args.staged, target: args.target, publicDir: "/workspace/public" }),
+      null,
+      line,
+    );
+  }
+});
+
+test("cli: a missing staged file fails without touching the target", () => {
+  const root = makeWorkspace();
+  writeFileSync(join(root, "public/og.jpg"), "old card");
+  const run = spawnSync(
+    process.execPath,
+    [SCRIPT, join(root, ".grok/absent.tmp"), join(root, "public/og.jpg")],
+    { encoding: "utf8" },
+  );
+  assert.equal(run.status, 1);
+  assert.match(run.stderr, /\[write-atomic\]/);
+  assert.equal(readFileSync(join(root, "public/og.jpg"), "utf8"), "old card");
+});

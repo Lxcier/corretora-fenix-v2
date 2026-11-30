@@ -1,1 +1,41 @@
-aW1wb3J0IHR5cGUgeyBMb2NhdGlvblJld3JpdGUgfSBmcm9tICJAdGFuc3RhY2svcmVhY3Qtcm91dGVyIjsKCi8qKgogKiBQYXRoLWJhc2VkIHByZXZpZXcgaG9zdHMgc2VydmUgdGhlIGRldiBzZXJ2ZXIgdW5kZXIgYC97cG9ydF9pZH0vYCBhbmQgc3RyaXAKICogdGhhdCBwcmVmaXggYmVmb3JlIGZvcndhcmRpbmcsIHNvIFNTUiBzZWVzIGAvYCB3aGlsZSB0aGUgYnJvd3NlciBVUkwga2VlcHMgdGhlCiAqIHByZWZpeC4gVGFuU3RhY2sgU3RhcnQgcmVzZXRzIGBiYXNlcGF0aGAgb24gaHlkcmF0aW9uLCBzbyBhIGByZXdyaXRlYCBrZWVwcwogKiBjbGllbnQgcm91dGluZyBhbmQgZ2VuZXJhdGVkIGxpbmtzIGFsaWduZWQgd2l0aCB0aGUgcHVibGljIFVSTC4KICovCmNvbnN0IFBBVEhfQkFTRURfUFJFVklFV19IT1NUUyA9IG5ldyBTZXQoWwogICJwcmV2aWV3Lmdyb2suZ2VuYWkubWlsIiwKICAicHJldmlldy5ncm9rLm1pbCIsCiAgInByZXZpZXcuZ3Jva2dzYWMuY29tIiwKXSk7Cgpjb25zdCBQT1JUX0lEX1BSRUZJWCA9IC9eXC9oZHMtW2EtejAtOV0rLVxkKy1bYS16MC05XSsoPz1cL3wkKS9pOwoKZXhwb3J0IGZ1bmN0aW9uIHByZXZpZXdQYXRoUHJlZml4KGhvc3RuYW1lOiBzdHJpbmcsIHBhdGhuYW1lOiBzdHJpbmcpOiBzdHJpbmcgfCB1bmRlZmluZWQgewogIGlmICghUEFUSF9CQVNFRF9QUkVWSUVXX0hPU1RTLmhhcyhob3N0bmFtZS50b0xvd2VyQ2FzZSgpKSkgcmV0dXJuIHVuZGVmaW5lZDsKICByZXR1cm4gUE9SVF9JRF9QUkVGSVguZXhlYyhwYXRobmFtZSk/LlswXTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHByZWZpeFJld3JpdGUocHJlZml4OiBzdHJpbmcpOiBMb2NhdGlvblJld3JpdGUgewogIHJldHVybiB7CiAgICBpbnB1dDogKHsgdXJsIH0pID0+IHsKICAgICAgaWYgKHVybC5wYXRobmFtZSA9PT0gcHJlZml4KSB1cmwucGF0aG5hbWUgPSAiLyI7CiAgICAgIGVsc2UgaWYgKHVybC5wYXRobmFtZS5zdGFydHNXaXRoKGAke3ByZWZpeH0vYCkpCiAgICAgICAgdXJsLnBhdGhuYW1lID0gdXJsLnBhdGhuYW1lLnNsaWNlKHByZWZpeC5sZW5ndGgpOwogICAgICByZXR1cm4gdXJsOwogICAgfSwKICAgIG91dHB1dDogKHsgdXJsIH0pID0+IHsKICAgICAgdXJsLnBhdGhuYW1lID0gYCR7cHJlZml4fSR7dXJsLnBhdGhuYW1lfWA7CiAgICAgIHJldHVybiB1cmw7CiAgICB9LAogIH07Cn0KCmV4cG9ydCBmdW5jdGlvbiBwcmV2aWV3UGF0aFJld3JpdGUoKTogTG9jYXRpb25SZXdyaXRlIHwgdW5kZWZpbmVkIHsKICBpZiAodHlwZW9mIHdpbmRvdyA9PT0gInVuZGVmaW5lZCIpIHJldHVybiB1bmRlZmluZWQ7CiAgY29uc3QgcHJlZml4ID0gcHJldmlld1BhdGhQcmVmaXgod2luZG93LmxvY2F0aW9uLmhvc3RuYW1lLCB3aW5kb3cubG9jYXRpb24ucGF0aG5hbWUpOwogIHJldHVybiBwcmVmaXggPyBwcmVmaXhSZXdyaXRlKHByZWZpeCkgOiB1bmRlZmluZWQ7Cn0K
+import type { LocationRewrite } from "@tanstack/react-router";
+
+/**
+ * Path-based preview hosts serve the dev server under `/{port_id}/` and strip
+ * that prefix before forwarding, so SSR sees `/` while the browser URL keeps the
+ * prefix. TanStack Start resets `basepath` on hydration, so a `rewrite` keeps
+ * client routing and generated links aligned with the public URL.
+ */
+const PATH_BASED_PREVIEW_HOSTS = new Set([
+  "preview.grok.genai.mil",
+  "preview.grok.mil",
+  "preview.grokgsac.com",
+]);
+
+const PORT_ID_PREFIX = /^\/hds-[a-z0-9]+-\d+-[a-z0-9]+(?=\/|$)/i;
+
+export function previewPathPrefix(hostname: string, pathname: string): string | undefined {
+  if (!PATH_BASED_PREVIEW_HOSTS.has(hostname.toLowerCase())) return undefined;
+  return PORT_ID_PREFIX.exec(pathname)?.[0];
+}
+
+export function prefixRewrite(prefix: string): LocationRewrite {
+  return {
+    input: ({ url }) => {
+      if (url.pathname === prefix) url.pathname = "/";
+      else if (url.pathname.startsWith(`${prefix}/`))
+        url.pathname = url.pathname.slice(prefix.length);
+      return url;
+    },
+    output: ({ url }) => {
+      url.pathname = `${prefix}${url.pathname}`;
+      return url;
+    },
+  };
+}
+
+export function previewPathRewrite(): LocationRewrite | undefined {
+  if (typeof window === "undefined") return undefined;
+  const prefix = previewPathPrefix(window.location.hostname, window.location.pathname);
+  return prefix ? prefixRewrite(prefix) : undefined;
+}

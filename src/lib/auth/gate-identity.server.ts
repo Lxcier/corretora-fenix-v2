@@ -1,1 +1,206 @@
-aW1wb3J0IHsKICBpbXBvcnRKV0ssCiAgand0VmVyaWZ5LAogIHR5cGUgSldLLAogIHR5cGUgSldUVmVyaWZ5R2V0S2V5LAp9IGZyb20gImpvc2UiOwppbXBvcnQgeyBlbnYsIGlzV29ya3NwYWNlUHJldmlldyB9IGZyb20gIi4uL2Vudi5zZXJ2ZXIudHMiOwoKZXhwb3J0IGNvbnN0IEdBVEVfSURFTlRJVFlfSEVBREVSID0gIngtZ3Jvay1pZGVudGl0eSI7CmV4cG9ydCBjb25zdCBHQVRFX0pXS1NfUEFUSCA9ICIvX19nYXRlL2lkZW50aXR5LWtleSI7Cgpjb25zdCBKV0tTX0NBQ0hFX1RUTF9NUyA9IDMwMF8wMDA7CmNvbnN0IFBSRVZJRVdfQVVESUVOQ0UgPSAicHJldmlldyI7CmV4cG9ydCBjb25zdCBQUkVWSUVXX0dBVEVfT1JJR0lOID0gImh0dHA6Ly8xMjcuMC4wLjE6NjAxNCI7CmNvbnN0IEZBTExCQUNLX0VNQUlMX0RPTUFJTiA9ICJ2aWV3ZXIuZ3Jvay5pbnZhbGlkIjsKY29uc3QgRkFMTEJBQ0tfTkFNRSA9ICJHcm9rIHVzZXIiOwoKZXhwb3J0IHR5cGUgR2F0ZUlkZW50aXR5ID0gewogIHN1Yjogc3RyaW5nOwogIGVtYWlsOiBzdHJpbmcgfCBudWxsOwogIG5hbWU6IHN0cmluZyB8IG51bGw7CiAgdGVhbUlkOiBzdHJpbmcgfCBudWxsOwp9OwoKZXhwb3J0IHR5cGUgR2F0ZUp3a3MgPSB7IGtleXM6IEpXS1tdIH07CgpleHBvcnQgdHlwZSBKd2tzRmV0Y2ggPSAodXJsOiBzdHJpbmcpID0+IFByb21pc2U8R2F0ZUp3a3MgfCBudWxsPjsKCmV4cG9ydCBmdW5jdGlvbiBnYXRlSWRlbnRpdHlFbmFibGVkKCk6IGJvb2xlYW4gewogIHJldHVybiBlbnYoIlZJVEVfQVVUSF9FTkFCTEVEIikgIT09ICJmYWxzZSI7Cn0KCmV4cG9ydCBmdW5jdGlvbiBnYXRlVG9rZW5BdWRpZW5jZSgpOiBzdHJpbmcgewogIGlmIChpc1dvcmtzcGFjZVByZXZpZXcoKSkgcmV0dXJuIFBSRVZJRVdfQVVESUVOQ0U7CiAgcmV0dXJuIGBhcHA6JHtlbnYoIkdST0tfUFJPSkVDVF9JRCIpfWA7Cn0KCmFzeW5jIGZ1bmN0aW9uIGRlZmF1bHRKd2tzRmV0Y2godXJsOiBzdHJpbmcpOiBQcm9taXNlPEdhdGVKd2tzIHwgbnVsbD4gewogIHRyeSB7CiAgICBjb25zdCByZXMgPSBhd2FpdCBmZXRjaCh1cmwsIHsKICAgICAgaGVhZGVyczogeyBhY2NlcHQ6ICJhcHBsaWNhdGlvbi9qc29uIiB9LAogICAgICByZWRpcmVjdDogIm1hbnVhbCIsCiAgICB9KTsKICAgIGlmICghcmVzLm9rKSByZXR1cm4gbnVsbDsKICAgIGNvbnN0IGJvZHkgPSAoYXdhaXQgcmVzLmpzb24oKSkgYXMgR2F0ZUp3a3M7CiAgICByZXR1cm4gQXJyYXkuaXNBcnJheShib2R5Py5rZXlzKSA/IGJvZHkgOiBudWxsOwogIH0gY2F0Y2ggewogICAgcmV0dXJuIG51bGw7CiAgfQp9Cgpjb25zdCBqd2tzQ2FjaGUgPSBuZXcgTWFwPHN0cmluZywgeyBqd2tzOiBHYXRlSndrczsgZmV0Y2hlZEF0OiBudW1iZXIgfT4oKTsKCmV4cG9ydCBmdW5jdGlvbiBnYXRlS2V5UmVzb2x2ZXIoCiAgdXJsOiBzdHJpbmcsCiAgandrc0ZldGNoOiBKd2tzRmV0Y2ggPSBkZWZhdWx0Sndrc0ZldGNoLAopOiBKV1RWZXJpZnlHZXRLZXkgewogIHJldHVybiBhc3luYyAocHJvdGVjdGVkSGVhZGVyKSA9PiB7CiAgICBjb25zdCBraWQgPQogICAgICB0eXBlb2YgcHJvdGVjdGVkSGVhZGVyLmtpZCA9PT0gInN0cmluZyIgPyBwcm90ZWN0ZWRIZWFkZXIua2lkIDogdW5kZWZpbmVkOwogICAgY29uc3QgZmluZEtleSA9IChqd2tzOiBHYXRlSndrcyk6IEpXSyB8IHVuZGVmaW5lZCA9PgogICAgICBqd2tzLmtleXMuZmluZCgKICAgICAgICAoaykgPT4KICAgICAgICAgIGsua3R5ID09PSAiT0tQIiAmJiBrLmNydiA9PT0gIkVkMjU1MTkiICYmICgha2lkIHx8IGsua2lkID09PSBraWQpLAogICAgICApOwoKICAgIGxldCBlbnRyeSA9IGp3a3NDYWNoZS5nZXQodXJsKTsKICAgIGlmICghZW50cnkgfHwgRGF0ZS5ub3coKSAtIGVudHJ5LmZldGNoZWRBdCA+IEpXS1NfQ0FDSEVfVFRMX01TKSB7CiAgICAgIGNvbnN0IGp3a3MgPSBhd2FpdCBqd2tzRmV0Y2godXJsKTsKICAgICAgaWYgKGp3a3MpIHsKICAgICAgICBlbnRyeSA9IHsgandrcywgZmV0Y2hlZEF0OiBEYXRlLm5vdygpIH07CiAgICAgICAgandrc0NhY2hlLnNldCh1cmwsIGVudHJ5KTsKICAgICAgfQogICAgfQoKICAgIGxldCBrZXkgPSBlbnRyeSA/IGZpbmRLZXkoZW50cnkuandrcykgOiB1bmRlZmluZWQ7CiAgICBpZiAoIWtleSkgewogICAgICBjb25zdCBqd2tzID0gYXdhaXQgandrc0ZldGNoKHVybCk7CiAgICAgIGlmIChqd2tzKSB7CiAgICAgICAgZW50cnkgPSB7IGp3a3MsIGZldGNoZWRBdDogRGF0ZS5ub3coKSB9OwogICAgICAgIGp3a3NDYWNoZS5zZXQodXJsLCBlbnRyeSk7CiAgICAgICAga2V5ID0gZmluZEtleShqd2tzKTsKICAgICAgfQogICAgfQogICAgaWYgKCFrZXkpIHsKICAgICAgdGhyb3cgbmV3IEVycm9yKCJubyBnYXRlIGlkZW50aXR5IGtleSBtYXRjaGVzIHRoZSB0b2tlbiBraWQiKTsKICAgIH0KICAgIHJldHVybiBpbXBvcnRKV0soa2V5LCAiRWREU0EiKTsKICB9Owp9CgpleHBvcnQgdHlwZSBWZXJpZnlHYXRlSWRlbnRpdHlUb2tlbk9wdGlvbnMgPSB7CiAgaXNzdWVyOiBzdHJpbmc7CiAgYXVkaWVuY2U6IHN0cmluZzsKICBnZXRLZXk6IEpXVFZlcmlmeUdldEtleTsKfTsKCmV4cG9ydCBhc3luYyBmdW5jdGlvbiB2ZXJpZnlHYXRlSWRlbnRpdHlUb2tlbigKICB0b2tlbjogc3RyaW5nLAogIG9wdGlvbnM6IFZlcmlmeUdhdGVJZGVudGl0eVRva2VuT3B0aW9ucywKKTogUHJvbWlzZTxHYXRlSWRlbnRpdHkgfCBudWxsPiB7CiAgdHJ5IHsKICAgIGNvbnN0IHsgcGF5bG9hZCB9ID0gYXdhaXQgand0VmVyaWZ5KHRva2VuLCBvcHRpb25zLmdldEtleSwgewogICAgICBhbGdvcml0aG1zOiBbIkVkRFNBIl0sCiAgICAgIGlzc3Vlcjogb3B0aW9ucy5pc3N1ZXIsCiAgICAgIGF1ZGllbmNlOiBvcHRpb25zLmF1ZGllbmNlLAogICAgICByZXF1aXJlZENsYWltczogWyJzdWIiLCAiaWF0IiwgImV4cCJdLAogICAgICBtYXhUb2tlbkFnZTogIjEwIG1pbnV0ZXMiLAogICAgfSk7CiAgICBjb25zdCBzdWIgPSB0eXBlb2YgcGF5bG9hZC5zdWIgPT09ICJzdHJpbmciID8gcGF5bG9hZC5zdWIudHJpbSgpIDogIiI7CiAgICBpZiAoIXN1YikgcmV0dXJuIG51bGw7CiAgICByZXR1cm4gewogICAgICBzdWIsCiAgICAgIGVtYWlsOiB0eXBlb2YgcGF5bG9hZC5lbWFpbCA9PT0gInN0cmluZyIgPyBwYXlsb2FkLmVtYWlsIDogbnVsbCwKICAgICAgbmFtZTogdHlwZW9mIHBheWxvYWQubmFtZSA9PT0gInN0cmluZyIgPyBwYXlsb2FkLm5hbWUgOiBudWxsLAogICAgICB0ZWFtSWQ6IHR5cGVvZiBwYXlsb2FkLnRlYW1faWQgPT09ICJzdHJpbmciID8gcGF5bG9hZC50ZWFtX2lkIDogbnVsbCwKICAgIH07CiAgfSBjYXRjaCB7CiAgICByZXR1cm4gbnVsbDsKICB9Cn0KCnR5cGUgR2F0ZUVuZHBvaW50cyA9IHsgaXNzdWVyOiBzdHJpbmc7IGp3a3NVcmw6IHN0cmluZyB9OwoKZXhwb3J0IGZ1bmN0aW9uIHJlc29sdmVHYXRlRW5kcG9pbnRzKGhlYWRlcnM6IEhlYWRlcnMpOiBHYXRlRW5kcG9pbnRzIHwgbnVsbCB7CiAgY29uc3QgZXhwbGljaXQgPSBlbnYoIkdST0tfR0FURV9PUklHSU4iKTsKICBpZiAoZXhwbGljaXQpIHsKICAgIGNvbnN0IG9yaWdpbiA9IGV4cGxpY2l0LnJlcGxhY2UoL1wvKyQvLCAiIik7CiAgICByZXR1cm4geyBpc3N1ZXI6IG9yaWdpbiwgandrc1VybDogYCR7b3JpZ2lufSR7R0FURV9KV0tTX1BBVEh9YCB9OwogIH0KCiAgaWYgKGlzV29ya3NwYWNlUHJldmlldygpKSB7CiAgICByZXR1cm4gewogICAgICBpc3N1ZXI6IFBSRVZJRVdfR0FURV9PUklHSU4sCiAgICAgIGp3a3NVcmw6IGAke1BSRVZJRVdfR0FURV9PUklHSU59JHtHQVRFX0pXS1NfUEFUSH1gLAogICAgfTsKICB9CgogIGNvbnN0IHhmID0gaGVhZGVycy5nZXQoIngtZm9yd2FyZGVkLWhvc3QiKT8uc3BsaXQoIiwiKVswXT8udHJpbSgpOwogIGNvbnN0IGhvc3QgPSAoeGYgfHwgaGVhZGVycy5nZXQoImhvc3QiKSB8fCAiIikKICAgIC5zcGxpdCgiOiIpWzBdCiAgICA/LnRyaW0oKQogICAgLnRvTG93ZXJDYXNlKCk7CiAgaWYgKCFob3N0KSByZXR1cm4gbnVsbDsKCiAgbGV0IGlzc3Vlcjogc3RyaW5nIHwgbnVsbCA9IG51bGw7CiAgaWYgKAogICAgaG9zdCA9PT0gImFwcC1idWlsZGVyLXRlc3RpbmcuY29tIiB8fAogICAgaG9zdC5lbmRzV2l0aCgiLmFwcC1idWlsZGVyLXRlc3RpbmcuY29tIikKICApIHsKICAgIGlzc3VlciA9ICJodHRwczovL2dhdGUuYXBwLWJ1aWxkZXItdGVzdGluZy5jb20iOwogIH0gZWxzZSBpZiAoaG9zdCA9PT0gImdyb2subWUiIHx8IGhvc3QuZW5kc1dpdGgoIi5ncm9rLm1lIikpIHsKICAgIGlzc3VlciA9ICJodHRwczovL2dhdGUuZ3Jvay5tZSI7CiAgfQogIGlmICghaXNzdWVyKSByZXR1cm4gbnVsbDsKCiAgcmV0dXJuIHsgaXNzdWVyLCBqd2tzVXJsOiBgJHtpc3N1ZXJ9JHtHQVRFX0pXS1NfUEFUSH1gIH07Cn0KCmV4cG9ydCB0eXBlIEdhdGVMaW5rZWRBY2NvdW50ID0geyBwcm92aWRlcklkOiBzdHJpbmc7IGFjY291bnRJZDogc3RyaW5nIH07CgpleHBvcnQgZnVuY3Rpb24gc2Vzc2lvbkJvdW5kVG9HYXRlSWRlbnRpdHkoCiAgYWNjb3VudHM6IHJlYWRvbmx5IEdhdGVMaW5rZWRBY2NvdW50W10sCiAgaWRlbnRpdHlTdWI6IHN0cmluZywKICBnYXRlUHJvdmlkZXJJZDogc3RyaW5nLAopOiBib29sZWFuIHsKICByZXR1cm4gYWNjb3VudHMuc29tZSgKICAgIChhY2NvdW50KSA9PgogICAgICBhY2NvdW50LnByb3ZpZGVySWQgPT09IGdhdGVQcm92aWRlcklkICYmCiAgICAgIGFjY291bnQuYWNjb3VudElkID09PSBpZGVudGl0eVN1YiwKICApOwp9CgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gZ2F0ZUlkZW50aXR5RnJvbUhlYWRlcnMoCiAgaGVhZGVyczogSGVhZGVycywKICBqd2tzRmV0Y2g/OiBKd2tzRmV0Y2gsCik6IFByb21pc2U8R2F0ZUlkZW50aXR5IHwgbnVsbD4gewogIGlmICghZ2F0ZUlkZW50aXR5RW5hYmxlZCgpKSByZXR1cm4gbnVsbDsKICBjb25zdCB0b2tlbiA9IGhlYWRlcnMuZ2V0KEdBVEVfSURFTlRJVFlfSEVBREVSKT8udHJpbSgpOwogIGlmICghdG9rZW4pIHJldHVybiBudWxsOwogIGNvbnN0IGVuZHBvaW50cyA9IHJlc29sdmVHYXRlRW5kcG9pbnRzKGhlYWRlcnMpOwogIGlmICghZW5kcG9pbnRzKSByZXR1cm4gbnVsbDsKICByZXR1cm4gdmVyaWZ5R2F0ZUlkZW50aXR5VG9rZW4odG9rZW4sIHsKICAgIGlzc3VlcjogZW5kcG9pbnRzLmlzc3VlciwKICAgIGF1ZGllbmNlOiBnYXRlVG9rZW5BdWRpZW5jZSgpLAogICAgZ2V0S2V5OiBnYXRlS2V5UmVzb2x2ZXIoZW5kcG9pbnRzLmp3a3NVcmwsIGp3a3NGZXRjaCksCiAgfSk7Cn0KCmV4cG9ydCB0eXBlIEdhdGVVc2VySW5mbyA9IHsKICBpZDogc3RyaW5nOwogIGVtYWlsOiBzdHJpbmc7CiAgZW1haWxWZXJpZmllZDogYm9vbGVhbjsKICBuYW1lOiBzdHJpbmc7Cn07CgpleHBvcnQgZnVuY3Rpb24gZ2F0ZUlkZW50aXR5VXNlckluZm8oaWRlbnRpdHk6IEdhdGVJZGVudGl0eSk6IEdhdGVVc2VySW5mbyB7CiAgcmV0dXJuIHsKICAgIGlkOiBpZGVudGl0eS5zdWIsCiAgICBlbWFpbDogKAogICAgICBpZGVudGl0eS5lbWFpbCA/PyBgJHtpZGVudGl0eS5zdWJ9QCR7RkFMTEJBQ0tfRU1BSUxfRE9NQUlOfWAKICAgICkudG9Mb3dlckNhc2UoKSwKICAgIGVtYWlsVmVyaWZpZWQ6IEJvb2xlYW4oaWRlbnRpdHkuZW1haWwpLAogICAgbmFtZTogaWRlbnRpdHkubmFtZSA/PyBGQUxMQkFDS19OQU1FLAogIH07Cn0K
+import {
+  importJWK,
+  jwtVerify,
+  type JWK,
+  type JWTVerifyGetKey,
+} from "jose";
+import { env, isWorkspacePreview } from "../env.server.ts";
+
+export const GATE_IDENTITY_HEADER = "x-grok-identity";
+export const GATE_JWKS_PATH = "/__gate/identity-key";
+
+const JWKS_CACHE_TTL_MS = 300_000;
+const PREVIEW_AUDIENCE = "preview";
+export const PREVIEW_GATE_ORIGIN = "http://127.0.0.1:6014";
+const FALLBACK_EMAIL_DOMAIN = "viewer.grok.invalid";
+const FALLBACK_NAME = "Grok user";
+
+export type GateIdentity = {
+  sub: string;
+  email: string | null;
+  name: string | null;
+  teamId: string | null;
+};
+
+export type GateJwks = { keys: JWK[] };
+
+export type JwksFetch = (url: string) => Promise<GateJwks | null>;
+
+export function gateIdentityEnabled(): boolean {
+  return env("VITE_AUTH_ENABLED") !== "false";
+}
+
+export function gateTokenAudience(): string {
+  if (isWorkspacePreview()) return PREVIEW_AUDIENCE;
+  return `app:${env("GROK_PROJECT_ID")}`;
+}
+
+async function defaultJwksFetch(url: string): Promise<GateJwks | null> {
+  try {
+    const res = await fetch(url, {
+      headers: { accept: "application/json" },
+      redirect: "manual",
+    });
+    if (!res.ok) return null;
+    const body = (await res.json()) as GateJwks;
+    return Array.isArray(body?.keys) ? body : null;
+  } catch {
+    return null;
+  }
+}
+
+const jwksCache = new Map<string, { jwks: GateJwks; fetchedAt: number }>();
+
+export function gateKeyResolver(
+  url: string,
+  jwksFetch: JwksFetch = defaultJwksFetch,
+): JWTVerifyGetKey {
+  return async (protectedHeader) => {
+    const kid =
+      typeof protectedHeader.kid === "string" ? protectedHeader.kid : undefined;
+    const findKey = (jwks: GateJwks): JWK | undefined =>
+      jwks.keys.find(
+        (k) =>
+          k.kty === "OKP" && k.crv === "Ed25519" && (!kid || k.kid === kid),
+      );
+
+    let entry = jwksCache.get(url);
+    if (!entry || Date.now() - entry.fetchedAt > JWKS_CACHE_TTL_MS) {
+      const jwks = await jwksFetch(url);
+      if (jwks) {
+        entry = { jwks, fetchedAt: Date.now() };
+        jwksCache.set(url, entry);
+      }
+    }
+
+    let key = entry ? findKey(entry.jwks) : undefined;
+    if (!key) {
+      const jwks = await jwksFetch(url);
+      if (jwks) {
+        entry = { jwks, fetchedAt: Date.now() };
+        jwksCache.set(url, entry);
+        key = findKey(jwks);
+      }
+    }
+    if (!key) {
+      throw new Error("no gate identity key matches the token kid");
+    }
+    return importJWK(key, "EdDSA");
+  };
+}
+
+export type VerifyGateIdentityTokenOptions = {
+  issuer: string;
+  audience: string;
+  getKey: JWTVerifyGetKey;
+};
+
+export async function verifyGateIdentityToken(
+  token: string,
+  options: VerifyGateIdentityTokenOptions,
+): Promise<GateIdentity | null> {
+  try {
+    const { payload } = await jwtVerify(token, options.getKey, {
+      algorithms: ["EdDSA"],
+      issuer: options.issuer,
+      audience: options.audience,
+      requiredClaims: ["sub", "iat", "exp"],
+      maxTokenAge: "10 minutes",
+    });
+    const sub = typeof payload.sub === "string" ? payload.sub.trim() : "";
+    if (!sub) return null;
+    return {
+      sub,
+      email: typeof payload.email === "string" ? payload.email : null,
+      name: typeof payload.name === "string" ? payload.name : null,
+      teamId: typeof payload.team_id === "string" ? payload.team_id : null,
+    };
+  } catch {
+    return null;
+  }
+}
+
+type GateEndpoints = { issuer: string; jwksUrl: string };
+
+export function resolveGateEndpoints(headers: Headers): GateEndpoints | null {
+  const explicit = env("GROK_GATE_ORIGIN");
+  if (explicit) {
+    const origin = explicit.replace(/\/+$/, "");
+    return { issuer: origin, jwksUrl: `${origin}${GATE_JWKS_PATH}` };
+  }
+
+  if (isWorkspacePreview()) {
+    return {
+      issuer: PREVIEW_GATE_ORIGIN,
+      jwksUrl: `${PREVIEW_GATE_ORIGIN}${GATE_JWKS_PATH}`,
+    };
+  }
+
+  const xf = headers.get("x-forwarded-host")?.split(",")[0]?.trim();
+  const host = (xf || headers.get("host") || "")
+    .split(":")[0]
+    ?.trim()
+    .toLowerCase();
+  if (!host) return null;
+
+  let issuer: string | null = null;
+  if (
+    host === "app-builder-testing.com" ||
+    host.endsWith(".app-builder-testing.com")
+  ) {
+    issuer = "https://gate.app-builder-testing.com";
+  } else if (host === "grok.me" || host.endsWith(".grok.me")) {
+    issuer = "https://gate.grok.me";
+  }
+  if (!issuer) return null;
+
+  return { issuer, jwksUrl: `${issuer}${GATE_JWKS_PATH}` };
+}
+
+export type GateLinkedAccount = { providerId: string; accountId: string };
+
+export function sessionBoundToGateIdentity(
+  accounts: readonly GateLinkedAccount[],
+  identitySub: string,
+  gateProviderId: string,
+): boolean {
+  return accounts.some(
+    (account) =>
+      account.providerId === gateProviderId &&
+      account.accountId === identitySub,
+  );
+}
+
+export async function gateIdentityFromHeaders(
+  headers: Headers,
+  jwksFetch?: JwksFetch,
+): Promise<GateIdentity | null> {
+  if (!gateIdentityEnabled()) return null;
+  const token = headers.get(GATE_IDENTITY_HEADER)?.trim();
+  if (!token) return null;
+  const endpoints = resolveGateEndpoints(headers);
+  if (!endpoints) return null;
+  return verifyGateIdentityToken(token, {
+    issuer: endpoints.issuer,
+    audience: gateTokenAudience(),
+    getKey: gateKeyResolver(endpoints.jwksUrl, jwksFetch),
+  });
+}
+
+export type GateUserInfo = {
+  id: string;
+  email: string;
+  emailVerified: boolean;
+  name: string;
+};
+
+export function gateIdentityUserInfo(identity: GateIdentity): GateUserInfo {
+  return {
+    id: identity.sub,
+    email: (
+      identity.email ?? `${identity.sub}@${FALLBACK_EMAIL_DOMAIN}`
+    ).toLowerCase(),
+    emailVerified: Boolean(identity.email),
+    name: identity.name ?? FALLBACK_NAME,
+  };
+}

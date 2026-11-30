@@ -1,1 +1,56 @@
-ZXhwb3J0IGZ1bmN0aW9uIGlzR3Jva0VtYmVkZGVyT3JpZ2luKG9yaWdpbjogc3RyaW5nKTogYm9vbGVhbiB7CiAgdHJ5IHsKICAgIGNvbnN0IHVybCA9IG5ldyBVUkwob3JpZ2luKTsKICAgIGlmICh1cmwucHJvdG9jb2wgIT09ICJodHRwczoiICYmIHVybC5wcm90b2NvbCAhPT0gImh0dHA6IikgcmV0dXJuIGZhbHNlOwogICAgY29uc3QgaG9zdCA9IHVybC5ob3N0bmFtZS50b0xvd2VyQ2FzZSgpOwogICAgaWYgKGhvc3QgPT09ICJncm9rLmNvbSIgfHwgaG9zdC5lbmRzV2l0aCgiLmdyb2suY29tIikpIHJldHVybiB0cnVlOwogICAgaWYgKGhvc3QgPT09ICJsb2NhbGhvc3QiIHx8IGhvc3QgPT09ICIxMjcuMC4wLjEiIHx8IGhvc3QgPT09ICJbOjoxXSIpIHJldHVybiB0cnVlOwogICAgcmV0dXJuIGZhbHNlOwogIH0gY2F0Y2ggewogICAgcmV0dXJuIGZhbHNlOwogIH0KfQoKZXhwb3J0IGZ1bmN0aW9uIGlzU2FuZGJveFByZXZpZXdHdWVzdEhvc3QoaG9zdG5hbWU6IHN0cmluZyk6IGJvb2xlYW4gewogIGNvbnN0IGhvc3QgPSBob3N0bmFtZS50b0xvd2VyQ2FzZSgpOwogIHJldHVybiBob3N0ID09PSAiZ3Jvay1zYW5kYm94LmNvbSIgfHwgaG9zdC5lbmRzV2l0aCgiLmdyb2stc2FuZGJveC5jb20iKTsKfQoKZnVuY3Rpb24gaXNSZW1pbnRQcmV2aWV3UGFpcihndWVzdEhvc3Q6IHN0cmluZywgcGFyZW50SG9zdDogc3RyaW5nKTogYm9vbGVhbiB7CiAgY29uc3QgZ3Vlc3QgPSBndWVzdEhvc3QudG9Mb3dlckNhc2UoKTsKICBjb25zdCBwYXJlbnQgPSBwYXJlbnRIb3N0LnRvTG93ZXJDYXNlKCk7CiAgY29uc3Qgc2VwID0gIi5wcmV2aWV3LiI7CiAgY29uc3QgaSA9IGd1ZXN0LmluZGV4T2Yoc2VwKTsKICBpZiAoaSA8PSAwKSByZXR1cm4gZmFsc2U7CiAgY29uc3QgbGFiZWwgPSBndWVzdC5zbGljZSgwLCBpKTsKICBjb25zdCByZXN0ID0gZ3Vlc3Quc2xpY2UoaSArIHNlcC5sZW5ndGgpOwogIGlmIChsYWJlbC5pbmNsdWRlcygiLiIpIHx8ICFyZXN0LmluY2x1ZGVzKCIuIikpIHJldHVybiBmYWxzZTsKICByZXR1cm4gcGFyZW50ID09PSByZXN0IHx8IHBhcmVudCA9PT0gYGdyb2suJHtyZXN0fWA7Cn0KCmV4cG9ydCBmdW5jdGlvbiByZXNvbHZlUGFyZW50RW1iZWRkZXJPcmlnaW4oCiAgcGFyZW50SXNTZWxmOiBib29sZWFuLAogIHJlZmVycmVyOiBzdHJpbmcsCiAgYW5jZXN0b3JPcmlnaW4/OiBzdHJpbmcgfCBudWxsLAogIGd1ZXN0SG9zdG5hbWU6IHN0cmluZyA9ICIiLAopOiBzdHJpbmcgfCBudWxsIHsKICBpZiAocGFyZW50SXNTZWxmKSByZXR1cm4gbnVsbDsKICBmb3IgKGNvbnN0IGNhbmRpZGF0ZSBvZiBbcmVmZXJyZXIsIGFuY2VzdG9yT3JpZ2luID8/ICIiXS5maWx0ZXIoQm9vbGVhbikpIHsKICAgIHRyeSB7CiAgICAgIGNvbnN0IHVybCA9IG5ldyBVUkwoCiAgICAgICAgY2FuZGlkYXRlLmluY2x1ZGVzKCI6Ly8iKSA/IGNhbmRpZGF0ZSA6IGBodHRwczovLyR7Y2FuZGlkYXRlfWAsCiAgICAgICk7CiAgICAgIGlmICh1cmwucHJvdG9jb2wgIT09ICJodHRwczoiICYmIHVybC5wcm90b2NvbCAhPT0gImh0dHA6IikgY29udGludWU7CiAgICAgIGlmIChpc0dyb2tFbWJlZGRlck9yaWdpbih1cmwub3JpZ2luKSkgcmV0dXJuIHVybC5vcmlnaW47CiAgICAgIGlmICgKICAgICAgICBpc1NhbmRib3hQcmV2aWV3R3Vlc3RIb3N0KGd1ZXN0SG9zdG5hbWUpIHx8CiAgICAgICAgaXNSZW1pbnRQcmV2aWV3UGFpcihndWVzdEhvc3RuYW1lLCB1cmwuaG9zdG5hbWUpCiAgICAgICkgewogICAgICAgIHJldHVybiB1cmwub3JpZ2luOwogICAgICB9CiAgICB9IGNhdGNoIHsKICAgICAgLy8gdHJ5IG5leHQgY2FuZGlkYXRlCiAgICB9CiAgfQogIHJldHVybiBudWxsOwp9Cg==
+export function isGrokEmbedderOrigin(origin: string): boolean {
+  try {
+    const url = new URL(origin);
+    if (url.protocol !== "https:" && url.protocol !== "http:") return false;
+    const host = url.hostname.toLowerCase();
+    if (host === "grok.com" || host.endsWith(".grok.com")) return true;
+    if (host === "localhost" || host === "127.0.0.1" || host === "[::1]") return true;
+    return false;
+  } catch {
+    return false;
+  }
+}
+
+export function isSandboxPreviewGuestHost(hostname: string): boolean {
+  const host = hostname.toLowerCase();
+  return host === "grok-sandbox.com" || host.endsWith(".grok-sandbox.com");
+}
+
+function isRemintPreviewPair(guestHost: string, parentHost: string): boolean {
+  const guest = guestHost.toLowerCase();
+  const parent = parentHost.toLowerCase();
+  const sep = ".preview.";
+  const i = guest.indexOf(sep);
+  if (i <= 0) return false;
+  const label = guest.slice(0, i);
+  const rest = guest.slice(i + sep.length);
+  if (label.includes(".") || !rest.includes(".")) return false;
+  return parent === rest || parent === `grok.${rest}`;
+}
+
+export function resolveParentEmbedderOrigin(
+  parentIsSelf: boolean,
+  referrer: string,
+  ancestorOrigin?: string | null,
+  guestHostname: string = "",
+): string | null {
+  if (parentIsSelf) return null;
+  for (const candidate of [referrer, ancestorOrigin ?? ""].filter(Boolean)) {
+    try {
+      const url = new URL(
+        candidate.includes("://") ? candidate : `https://${candidate}`,
+      );
+      if (url.protocol !== "https:" && url.protocol !== "http:") continue;
+      if (isGrokEmbedderOrigin(url.origin)) return url.origin;
+      if (
+        isSandboxPreviewGuestHost(guestHostname) ||
+        isRemintPreviewPair(guestHostname, url.hostname)
+      ) {
+        return url.origin;
+      }
+    } catch {
+      // try next candidate
+    }
+  }
+  return null;
+}

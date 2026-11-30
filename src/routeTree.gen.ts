@@ -1,1 +1,261 @@
-LyogZXNsaW50LWRpc2FibGUgKi8KCi8vIEB0cy1ub2NoZWNrCgovLyBub2luc3BlY3Rpb24gSlNVbnVzZWRHbG9iYWxTeW1ib2xzCgovLyBUaGlzIGZpbGUgd2FzIGF1dG9tYXRpY2FsbHkgZ2VuZXJhdGVkIGJ5IFRhblN0YWNrIFJvdXRlci4KLy8gWW91IHNob3VsZCBOT1QgbWFrZSBhbnkgY2hhbmdlcyBpbiB0aGlzIGZpbGUgYXMgaXQgd2lsbCBiZSBvdmVyd3JpdHRlbi4KLy8gQWRkaXRpb25hbGx5LCB5b3Ugc2hvdWxkIGFsc28gZXhjbHVkZSB0aGlzIGZpbGUgZnJvbSB5b3VyIGxpbnRlciBhbmQvb3IgZm9ybWF0dGVyIHRvIHByZXZlbnQgaXQgZnJvbSBiZWluZyBjaGVja2VkIG9yIG1vZGlmaWVkLgoKaW1wb3J0IHsgUm91dGUgYXMgcm9vdFJvdXRlSW1wb3J0IH0gZnJvbSAnLi9yb3V0ZXMvX19yb290JwppbXBvcnQgeyBSb3V0ZSBhcyBJbmRleFJvdXRlSW1wb3J0IH0gZnJvbSAnLi9yb3V0ZXMvaW5kZXgnCmltcG9ydCB7IFJvdXRlIGFzIENvbXBhcmFyUm91dGVJbXBvcnQgfSBmcm9tICcuL3JvdXRlcy9jb21wYXJhcicKaW1wb3J0IHsgUm91dGUgYXMgQ29uZmlybWFjYW9Sb3V0ZUltcG9ydCB9IGZyb20gJy4vcm91dGVzL2NvbmZpcm1hY2FvJwppbXBvcnQgeyBSb3V0ZSBhcyBFbmNvbWVuZGFyUm91dGVJbXBvcnQgfSBmcm9tICcuL3JvdXRlcy9lbmNvbWVuZGFyJwppbXBvcnQgeyBSb3V0ZSBhcyBGYXZvcml0b3NSb3V0ZUltcG9ydCB9IGZyb20gJy4vcm91dGVzL2Zhdm9yaXRvcycKaW1wb3J0IHsgUm91dGUgYXMgRmluYW5jaWFtZW50b1JvdXRlSW1wb3J0IH0gZnJvbSAnLi9yb3V0ZXMvZmluYW5jaWFtZW50bycKaW1wb3J0IHsgUm91dGUgYXMgSW1vdmVpc1JvdXRlSW1wb3J0IH0gZnJvbSAnLi9yb3V0ZXMvaW1vdmVpcycKaW1wb3J0IHsgUm91dGUgYXMgTmVnb2NpYWNhb1JvdXRlSW1wb3J0IH0gZnJvbSAnLi9yb3V0ZXMvbmVnb2NpYWNhbycKaW1wb3J0IHsgUm91dGUgYXMgVmVpY3Vsb3NSb3V0ZUltcG9ydCB9IGZyb20gJy4vcm91dGVzL3ZlaWN1bG9zJwppbXBvcnQgeyBSb3V0ZSBhcyBBdGl2b0lkUm91dGVJbXBvcnQgfSBmcm9tICcuL3JvdXRlcy9hdGl2by4kaWQnCgpjb25zdCBJbmRleFJvdXRlID0gSW5kZXhSb3V0ZUltcG9ydC51cGRhdGUoewogIGlkOiAnLycsCiAgcGF0aDogJy8nLAogIGdldFBhcmVudFJvdXRlOiAoKSA9PiByb290Um91dGVJbXBvcnQsCn0gYXMgYW55KQpjb25zdCBDb21wYXJhclJvdXRlID0gQ29tcGFyYXJSb3V0ZUltcG9ydC51cGRhdGUoewogIGlkOiAnL2NvbXBhcmFyJywKICBwYXRoOiAnL2NvbXBhcmFyJywKICBnZXRQYXJlbnRSb3V0ZTogKCkgPT4gcm9vdFJvdXRlSW1wb3J0LAp9IGFzIGFueSkKY29uc3QgQ29uZmlybWFjYW9Sb3V0ZSA9IENvbmZpcm1hY2FvUm91dGVJbXBvcnQudXBkYXRlKHsKICBpZDogJy9jb25maXJtYWNhbycsCiAgcGF0aDogJy9jb25maXJtYWNhbycsCiAgZ2V0UGFyZW50Um91dGU6ICgpID0+IHJvb3RSb3V0ZUltcG9ydCwKfSBhcyBhbnkpCmNvbnN0IEVuY29tZW5kYXJSb3V0ZSA9IEVuY29tZW5kYXJSb3V0ZUltcG9ydC51cGRhdGUoewogIGlkOiAnL2VuY29tZW5kYXInLAogIHBhdGg6ICcvZW5jb21lbmRhcicsCiAgZ2V0UGFyZW50Um91dGU6ICgpID0+IHJvb3RSb3V0ZUltcG9ydCwKfSBhcyBhbnkpCmNvbnN0IEZhdm9yaXRvc1JvdXRlID0gRmF2b3JpdG9zUm91dGVJbXBvcnQudXBkYXRlKHsKICBpZDogJy9mYXZvcml0b3MnLAogIHBhdGg6ICcvZmF2b3JpdG9zJywKICBnZXRQYXJlbnRSb3V0ZTogKCkgPT4gcm9vdFJvdXRlSW1wb3J0LAp9IGFzIGFueSkKY29uc3QgRmluYW5jaWFtZW50b1JvdXRlID0gRmluYW5jaWFtZW50b1JvdXRlSW1wb3J0LnVwZGF0ZSh7CiAgaWQ6ICcvZmluYW5jaWFtZW50bycsCiAgcGF0aDogJy9maW5hbmNpYW1lbnRvJywKICBnZXRQYXJlbnRSb3V0ZTogKCkgPT4gcm9vdFJvdXRlSW1wb3J0LAp9IGFzIGFueSkKY29uc3QgSW1vdmVpc1JvdXRlID0gSW1vdmVpc1JvdXRlSW1wb3J0LnVwZGF0ZSh7CiAgaWQ6ICcvaW1vdmVpcycsCiAgcGF0aDogJy9pbW92ZWlzJywKICBnZXRQYXJlbnRSb3V0ZTogKCkgPT4gcm9vdFJvdXRlSW1wb3J0LAp9IGFzIGFueSkKY29uc3QgTmVnb2NpYWNhb1JvdXRlID0gTmVnb2NpYWNhb1JvdXRlSW1wb3J0LnVwZGF0ZSh7CiAgaWQ6ICcvbmVnb2NpYWNhbycsCiAgcGF0aDogJy9uZWdvY2lhY2FvJywKICBnZXRQYXJlbnRSb3V0ZTogKCkgPT4gcm9vdFJvdXRlSW1wb3J0LAp9IGFzIGFueSkKY29uc3QgVmVpY3Vsb3NSb3V0ZSA9IFZlaWN1bG9zUm91dGVJbXBvcnQudXBkYXRlKHsKICBpZDogJy92ZWljdWxvcycsCiAgcGF0aDogJy92ZWljdWxvcycsCiAgZ2V0UGFyZW50Um91dGU6ICgpID0+IHJvb3RSb3V0ZUltcG9ydCwKfSBhcyBhbnkpCmNvbnN0IEF0aXZvSWRSb3V0ZSA9IEF0aXZvSWRSb3V0ZUltcG9ydC51cGRhdGUoewogIGlkOiAnL2F0aXZvLyRpZCcsCiAgcGF0aDogJy9hdGl2by8kaWQnLAogIGdldFBhcmVudFJvdXRlOiAoKSA9PiByb290Um91dGVJbXBvcnQsCn0gYXMgYW55KQoKZXhwb3J0IGludGVyZmFjZSBGaWxlUm91dGVzQnlGdWxsUGF0aCB7CiAgJy8nOiB0eXBlb2YgSW5kZXhSb3V0ZQogICcvY29tcGFyYXInOiB0eXBlb2YgQ29tcGFyYXJSb3V0ZQogICcvY29uZmlybWFjYW8nOiB0eXBlb2YgQ29uZmlybWFjYW9Sb3V0ZQogICcvZW5jb21lbmRhcic6IHR5cGVvZiBFbmNvbWVuZGFyUm91dGUKICAnL2Zhdm9yaXRvcyc6IHR5cGVvZiBGYXZvcml0b3NSb3V0ZQogICcvZmluYW5jaWFtZW50byc6IHR5cGVvZiBGaW5hbmNpYW1lbnRvUm91dGUKICAnL2ltb3ZlaXMnOiB0eXBlb2YgSW1vdmVpc1JvdXRlCiAgJy9uZWdvY2lhY2FvJzogdHlwZW9mIE5lZ29jaWFjYW9Sb3V0ZQogICcvdmVpY3Vsb3MnOiB0eXBlb2YgVmVpY3Vsb3NSb3V0ZQogICcvYXRpdm8vJGlkJzogdHlwZW9mIEF0aXZvSWRSb3V0ZQp9CmV4cG9ydCBpbnRlcmZhY2UgRmlsZVJvdXRlc0J5VG8gewogICcvJzogdHlwZW9mIEluZGV4Um91dGUKICAnL2NvbXBhcmFyJzogdHlwZW9mIENvbXBhcmFyUm91dGUKICAnL2NvbmZpcm1hY2FvJzogdHlwZW9mIENvbmZpcm1hY2FvUm91dGUKICAnL2VuY29tZW5kYXInOiB0eXBlb2YgRW5jb21lbmRhclJvdXRlCiAgJy9mYXZvcml0b3MnOiB0eXBlb2YgRmF2b3JpdG9zUm91dGUKICAnL2ZpbmFuY2lhbWVudG8nOiB0eXBlb2YgRmluYW5jaWFtZW50b1JvdXRlCiAgJy9pbW92ZWlzJzogdHlwZW9mIEltb3ZlaXNSb3V0ZQogICcvbmVnb2NpYWNhbyc6IHR5cGVvZiBOZWdvY2lhY2FvUm91dGUKICAnL3ZlaWN1bG9zJzogdHlwZW9mIFZlaWN1bG9zUm91dGUKICAnL2F0aXZvLyRpZCc6IHR5cGVvZiBBdGl2b0lkUm91dGUKfQpleHBvcnQgaW50ZXJmYWNlIEZpbGVSb3V0ZXNCeUlkIHsKICBfX3Jvb3RfXzogdHlwZW9mIHJvb3RSb3V0ZUltcG9ydAogICcvJzogdHlwZW9mIEluZGV4Um91dGUKICAnL2NvbXBhcmFyJzogdHlwZW9mIENvbXBhcmFyUm91dGUKICAnL2NvbmZpcm1hY2FvJzogdHlwZW9mIENvbmZpcm1hY2FvUm91dGUKICAnL2VuY29tZW5kYXInOiB0eXBlb2YgRW5jb21lbmRhclJvdXRlCiAgJy9mYXZvcml0b3MnOiB0eXBlb2YgRmF2b3JpdG9zUm91dGUKICAnL2ZpbmFuY2lhbWVudG8nOiB0eXBlb2YgRmluYW5jaWFtZW50b1JvdXRlCiAgJy9pbW92ZWlzJzogdHlwZW9mIEltb3ZlaXNSb3V0ZQogICcvbmVnb2NpYWNhbyc6IHR5cGVvZiBOZWdvY2lhY2FvUm91dGUKICAnL3ZlaWN1bG9zJzogdHlwZW9mIFZlaWN1bG9zUm91dGUKICAnL2F0aXZvLyRpZCc6IHR5cGVvZiBBdGl2b0lkUm91dGUKfQpleHBvcnQgaW50ZXJmYWNlIEZpbGVSb3V0ZVR5cGVzIHsKICBmaWxlUm91dGVzQnlGdWxsUGF0aDogRmlsZVJvdXRlc0J5RnVsbFBhdGgKICBmdWxsUGF0aHM6CiAgICB8ICcvJwogICAgfCAnL2NvbXBhcmFyJwogICAgfCAnL2NvbmZpcm1hY2FvJwogICAgfCAnL2VuY29tZW5kYXInCiAgICB8ICcvZmF2b3JpdG9zJwogICAgfCAnL2ZpbmFuY2lhbWVudG8nCiAgICB8ICcvaW1vdmVpcycKICAgIHwgJy9uZWdvY2lhY2FvJwogICAgfCAnL3ZlaWN1bG9zJwogICAgfCAnL2F0aXZvLyRpZCcKICBmaWxlUm91dGVzQnlUbzogRmlsZVJvdXRlc0J5VG8KICB0bzoKICAgIHwgJy8nCiAgICB8ICcvY29tcGFyYXInCiAgICB8ICcvY29uZmlybWFjYW8nCiAgICB8ICcvZW5jb21lbmRhcicKICAgIHwgJy9mYXZvcml0b3MnCiAgICB8ICcvZmluYW5jaWFtZW50bycKICAgIHwgJy9pbW92ZWlzJwogICAgfCAnL25lZ29jaWFjYW8nCiAgICB8ICcvdmVpY3Vsb3MnCiAgICB8ICcvYXRpdm8vJGlkJwogIGlkOgogICAgfCAnX19yb290X18nCiAgICB8ICcvJwogICAgfCAnL2NvbXBhcmFyJwogICAgfCAnL2NvbmZpcm1hY2FvJwogICAgfCAnL2VuY29tZW5kYXInCiAgICB8ICcvZmF2b3JpdG9zJwogICAgfCAnL2ZpbmFuY2lhbWVudG8nCiAgICB8ICcvaW1vdmVpcycKICAgIHwgJy9uZWdvY2lhY2FvJwogICAgfCAnL3ZlaWN1bG9zJwogICAgfCAnL2F0aXZvLyRpZCcKICBmaWxlUm91dGVzQnlJZDogRmlsZVJvdXRlc0J5SWQKfQpleHBvcnQgaW50ZXJmYWNlIFJvb3RSb3V0ZUNoaWxkcmVuIHsKICBJbmRleFJvdXRlOiB0eXBlb2YgSW5kZXhSb3V0ZQogIENvbXBhcmFyUm91dGU6IHR5cGVvZiBDb21wYXJhclJvdXRlCiAgQ29uZmlybWFjYW9Sb3V0ZTogdHlwZW9mIENvbmZpcm1hY2FvUm91dGUKICBFbmNvbWVuZGFyUm91dGU6IHR5cGVvZiBFbmNvbWVuZGFyUm91dGUKICBGYXZvcml0b3NSb3V0ZTogdHlwZW9mIEZhdm9yaXRvc1JvdXRlCiAgRmluYW5jaWFtZW50b1JvdXRlOiB0eXBlb2YgRmluYW5jaWFtZW50b1JvdXRlCiAgSW1vdmVpc1JvdXRlOiB0eXBlb2YgSW1vdmVpc1JvdXRlCiAgTmVnb2NpYWNhb1JvdXRlOiB0eXBlb2YgTmVnb2NpYWNhb1JvdXRlCiAgVmVpY3Vsb3NSb3V0ZTogdHlwZW9mIFZlaWN1bG9zUm91dGUKICBBdGl2b0lkUm91dGU6IHR5cGVvZiBBdGl2b0lkUm91dGUKfQoKZGVjbGFyZSBtb2R1bGUgJ0B0YW5zdGFjay9yZWFjdC1yb3V0ZXInIHsKICBpbnRlcmZhY2UgRmlsZVJvdXRlc0J5UGF0aCB7CiAgICAnLyc6IHsKICAgICAgaWQ6ICcvJwogICAgICBwYXRoOiAnLycKICAgICAgZnVsbFBhdGg6ICcvJwogICAgICBwcmVMb2FkZXJSb3V0ZTogdHlwZW9mIEluZGV4Um91dGVJbXBvcnQKICAgICAgcGFyZW50Um91dGU6IHR5cGVvZiByb290Um91dGVJbXBvcnQKICAgIH0KICAgICcvY29tcGFyYXInOiB7CiAgICAgIGlkOiAnL2NvbXBhcmFyJwogICAgICBwYXRoOiAnL2NvbXBhcmFyJwogICAgICBmdWxsUGF0aDogJy9jb21wYXJhcicKICAgICAgcHJlTG9hZGVyUm91dGU6IHR5cGVvZiBDb21wYXJhclJvdXRlSW1wb3J0CiAgICAgIHBhcmVudFJvdXRlOiB0eXBlb2Ygcm9vdFJvdXRlSW1wb3J0CiAgICB9CiAgICAnL2NvbmZpcm1hY2FvJzogewogICAgICBpZDogJy9jb25maXJtYWNhbycKICAgICAgcGF0aDogJy9jb25maXJtYWNhbycKICAgICAgZnVsbFBhdGg6ICcvY29uZmlybWFjYW8nCiAgICAgIHByZUxvYWRlclJvdXRlOiB0eXBlb2YgQ29uZmlybWFjYW9Sb3V0ZUltcG9ydAogICAgICBwYXJlbnRSb3V0ZTogdHlwZW9mIHJvb3RSb3V0ZUltcG9ydAogICAgfQogICAgJy9lbmNvbWVuZGFyJzogewogICAgICBpZDogJy9lbmNvbWVuZGFyJwogICAgICBwYXRoOiAnL2VuY29tZW5kYXInCiAgICAgIGZ1bGxQYXRoOiAnL2VuY29tZW5kYXInCiAgICAgIHByZUxvYWRlclJvdXRlOiB0eXBlb2YgRW5jb21lbmRhclJvdXRlSW1wb3J0CiAgICAgIHBhcmVudFJvdXRlOiB0eXBlb2Ygcm9vdFJvdXRlSW1wb3J0CiAgICB9CiAgICAnL2Zhdm9yaXRvcyc6IHsKICAgICAgaWQ6ICcvZmF2b3JpdG9zJwogICAgICBwYXRoOiAnL2Zhdm9yaXRvcycKICAgICAgZnVsbFBhdGg6ICcvZmF2b3JpdG9zJwogICAgICBwcmVMb2FkZXJSb3V0ZTogdHlwZW9mIEZhdm9yaXRvc1JvdXRlSW1wb3J0CiAgICAgIHBhcmVudFJvdXRlOiB0eXBlb2Ygcm9vdFJvdXRlSW1wb3J0CiAgICB9CiAgICAnL2ZpbmFuY2lhbWVudG8nOiB7CiAgICAgIGlkOiAnL2ZpbmFuY2lhbWVudG8nCiAgICAgIHBhdGg6ICcvZmluYW5jaWFtZW50bycKICAgICAgZnVsbFBhdGg6ICcvZmluYW5jaWFtZW50bycKICAgICAgcHJlTG9hZGVyUm91dGU6IHR5cGVvZiBGaW5hbmNpYW1lbnRvUm91dGVJbXBvcnQKICAgICAgcGFyZW50Um91dGU6IHR5cGVvZiByb290Um91dGVJbXBvcnQKICAgIH0KICAgICcvaW1vdmVpcyc6IHsKICAgICAgaWQ6ICcvaW1vdmVpcycKICAgICAgcGF0aDogJy9pbW92ZWlzJwogICAgICBmdWxsUGF0aDogJy9pbW92ZWlzJwogICAgICBwcmVMb2FkZXJSb3V0ZTogdHlwZW9mIEltb3ZlaXNSb3V0ZUltcG9ydAogICAgICBwYXJlbnRSb3V0ZTogdHlwZW9mIHJvb3RSb3V0ZUltcG9ydAogICAgfQogICAgJy9uZWdvY2lhY2FvJzogewogICAgICBpZDogJy9uZWdvY2lhY2FvJwogICAgICBwYXRoOiAnL25lZ29jaWFjYW8nCiAgICAgIGZ1bGxQYXRoOiAnL25lZ29jaWFjYW8nCiAgICAgIHByZUxvYWRlclJvdXRlOiB0eXBlb2YgTmVnb2NpYWNhb1JvdXRlSW1wb3J0CiAgICAgIHBhcmVudFJvdXRlOiB0eXBlb2Ygcm9vdFJvdXRlSW1wb3J0CiAgICB9CiAgICAnL3ZlaWN1bG9zJzogewogICAgICBpZDogJy92ZWljdWxvcycKICAgICAgcGF0aDogJy92ZWljdWxvcycKICAgICAgZnVsbFBhdGg6ICcvdmVpY3Vsb3MnCiAgICAgIHByZUxvYWRlclJvdXRlOiB0eXBlb2YgVmVpY3Vsb3NSb3V0ZUltcG9ydAogICAgICBwYXJlbnRSb3V0ZTogdHlwZW9mIHJvb3RSb3V0ZUltcG9ydAogICAgfQogICAgJy9hdGl2by8kaWQnOiB7CiAgICAgIGlkOiAnL2F0aXZvLyRpZCcKICAgICAgcGF0aDogJy9hdGl2by8kaWQnCiAgICAgIGZ1bGxQYXRoOiAnL2F0aXZvLyRpZCcKICAgICAgcHJlTG9hZGVyUm91dGU6IHR5cGVvZiBBdGl2b0lkUm91dGVJbXBvcnQKICAgICAgcGFyZW50Um91dGU6IHR5cGVvZiByb290Um91dGVJbXBvcnQKICAgIH0KICB9Cn0KCmNvbnN0IHJvb3RSb3V0ZUNoaWxkcmVuOiBSb290Um91dGVDaGlsZHJlbiA9IHsKICBJbmRleFJvdXRlOiBJbmRleFJvdXRlLAogIENvbXBhcmFyUm91dGU6IENvbXBhcmFyUm91dGUsCiAgQ29uZmlybWFjYW9Sb3V0ZTogQ29uZmlybWFjYW9Sb3V0ZSwKICBFbmNvbWVuZGFyUm91dGU6IEVuY29tZW5kYXJSb3V0ZSwKICBGYXZvcml0b3NSb3V0ZTogRmF2b3JpdG9zUm91dGUsCiAgRmluYW5jaWFtZW50b1JvdXRlOiBGaW5hbmNpYW1lbnRvUm91dGUsCiAgSW1vdmVpc1JvdXRlOiBJbW92ZWlzUm91dGUsCiAgTmVnb2NpYWNhb1JvdXRlOiBOZWdvY2lhY2FvUm91dGUsCiAgVmVpY3Vsb3NSb3V0ZTogVmVpY3Vsb3NSb3V0ZSwKICBBdGl2b0lkUm91dGU6IEF0aXZvSWRSb3V0ZSwKfQpleHBvcnQgY29uc3Qgcm91dGVUcmVlID0gcm9vdFJvdXRlSW1wb3J0CiAgLl9hZGRGaWxlQ2hpbGRyZW4ocm9vdFJvdXRlQ2hpbGRyZW4pCiAgLl9hZGRGaWxlVHlwZXM8RmlsZVJvdXRlVHlwZXM+KCkKCmltcG9ydCB0eXBlIHsgZ2V0Um91dGVyIH0gZnJvbSAnLi9yb3V0ZXIudHN4JwppbXBvcnQgdHlwZSB7IGNyZWF0ZVN0YXJ0IH0gZnJvbSAnQHRhbnN0YWNrL3JlYWN0LXN0YXJ0JwpkZWNsYXJlIG1vZHVsZSAnQHRhbnN0YWNrL3JlYWN0LXN0YXJ0JyB7CiAgaW50ZXJmYWNlIFJlZ2lzdGVyIHsKICAgIHNzcjogdHJ1ZQogICAgcm91dGVyOiBBd2FpdGVkPFJldHVyblR5cGU8dHlwZW9mIGdldFJvdXRlcj4+CiAgfQp9Cg==
+/* eslint-disable */
+
+// @ts-nocheck
+
+// noinspection JSUnusedGlobalSymbols
+
+// This file was automatically generated by TanStack Router.
+// You should NOT make any changes in this file as it will be overwritten.
+// Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
+
+import { Route as rootRouteImport } from './routes/__root'
+import { Route as IndexRouteImport } from './routes/index'
+import { Route as CompararRouteImport } from './routes/comparar'
+import { Route as ConfirmacaoRouteImport } from './routes/confirmacao'
+import { Route as EncomendarRouteImport } from './routes/encomendar'
+import { Route as FavoritosRouteImport } from './routes/favoritos'
+import { Route as FinanciamentoRouteImport } from './routes/financiamento'
+import { Route as ImoveisRouteImport } from './routes/imoveis'
+import { Route as NegociacaoRouteImport } from './routes/negociacao'
+import { Route as VeiculosRouteImport } from './routes/veiculos'
+import { Route as AtivoIdRouteImport } from './routes/ativo.$id'
+
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CompararRoute = CompararRouteImport.update({
+  id: '/comparar',
+  path: '/comparar',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ConfirmacaoRoute = ConfirmacaoRouteImport.update({
+  id: '/confirmacao',
+  path: '/confirmacao',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EncomendarRoute = EncomendarRouteImport.update({
+  id: '/encomendar',
+  path: '/encomendar',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FavoritosRoute = FavoritosRouteImport.update({
+  id: '/favoritos',
+  path: '/favoritos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FinanciamentoRoute = FinanciamentoRouteImport.update({
+  id: '/financiamento',
+  path: '/financiamento',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ImoveisRoute = ImoveisRouteImport.update({
+  id: '/imoveis',
+  path: '/imoveis',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NegociacaoRoute = NegociacaoRouteImport.update({
+  id: '/negociacao',
+  path: '/negociacao',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VeiculosRoute = VeiculosRouteImport.update({
+  id: '/veiculos',
+  path: '/veiculos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AtivoIdRoute = AtivoIdRouteImport.update({
+  id: '/ativo/$id',
+  path: '/ativo/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
+
+export interface FileRoutesByFullPath {
+  '/': typeof IndexRoute
+  '/comparar': typeof CompararRoute
+  '/confirmacao': typeof ConfirmacaoRoute
+  '/encomendar': typeof EncomendarRoute
+  '/favoritos': typeof FavoritosRoute
+  '/financiamento': typeof FinanciamentoRoute
+  '/imoveis': typeof ImoveisRoute
+  '/negociacao': typeof NegociacaoRoute
+  '/veiculos': typeof VeiculosRoute
+  '/ativo/$id': typeof AtivoIdRoute
+}
+export interface FileRoutesByTo {
+  '/': typeof IndexRoute
+  '/comparar': typeof CompararRoute
+  '/confirmacao': typeof ConfirmacaoRoute
+  '/encomendar': typeof EncomendarRoute
+  '/favoritos': typeof FavoritosRoute
+  '/financiamento': typeof FinanciamentoRoute
+  '/imoveis': typeof ImoveisRoute
+  '/negociacao': typeof NegociacaoRoute
+  '/veiculos': typeof VeiculosRoute
+  '/ativo/$id': typeof AtivoIdRoute
+}
+export interface FileRoutesById {
+  __root__: typeof rootRouteImport
+  '/': typeof IndexRoute
+  '/comparar': typeof CompararRoute
+  '/confirmacao': typeof ConfirmacaoRoute
+  '/encomendar': typeof EncomendarRoute
+  '/favoritos': typeof FavoritosRoute
+  '/financiamento': typeof FinanciamentoRoute
+  '/imoveis': typeof ImoveisRoute
+  '/negociacao': typeof NegociacaoRoute
+  '/veiculos': typeof VeiculosRoute
+  '/ativo/$id': typeof AtivoIdRoute
+}
+export interface FileRouteTypes {
+  fileRoutesByFullPath: FileRoutesByFullPath
+  fullPaths:
+    | '/'
+    | '/comparar'
+    | '/confirmacao'
+    | '/encomendar'
+    | '/favoritos'
+    | '/financiamento'
+    | '/imoveis'
+    | '/negociacao'
+    | '/veiculos'
+    | '/ativo/$id'
+  fileRoutesByTo: FileRoutesByTo
+  to:
+    | '/'
+    | '/comparar'
+    | '/confirmacao'
+    | '/encomendar'
+    | '/favoritos'
+    | '/financiamento'
+    | '/imoveis'
+    | '/negociacao'
+    | '/veiculos'
+    | '/ativo/$id'
+  id:
+    | '__root__'
+    | '/'
+    | '/comparar'
+    | '/confirmacao'
+    | '/encomendar'
+    | '/favoritos'
+    | '/financiamento'
+    | '/imoveis'
+    | '/negociacao'
+    | '/veiculos'
+    | '/ativo/$id'
+  fileRoutesById: FileRoutesById
+}
+export interface RootRouteChildren {
+  IndexRoute: typeof IndexRoute
+  CompararRoute: typeof CompararRoute
+  ConfirmacaoRoute: typeof ConfirmacaoRoute
+  EncomendarRoute: typeof EncomendarRoute
+  FavoritosRoute: typeof FavoritosRoute
+  FinanciamentoRoute: typeof FinanciamentoRoute
+  ImoveisRoute: typeof ImoveisRoute
+  NegociacaoRoute: typeof NegociacaoRoute
+  VeiculosRoute: typeof VeiculosRoute
+  AtivoIdRoute: typeof AtivoIdRoute
+}
+
+declare module '@tanstack/react-router' {
+  interface FileRoutesByPath {
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/comparar': {
+      id: '/comparar'
+      path: '/comparar'
+      fullPath: '/comparar'
+      preLoaderRoute: typeof CompararRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/confirmacao': {
+      id: '/confirmacao'
+      path: '/confirmacao'
+      fullPath: '/confirmacao'
+      preLoaderRoute: typeof ConfirmacaoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/encomendar': {
+      id: '/encomendar'
+      path: '/encomendar'
+      fullPath: '/encomendar'
+      preLoaderRoute: typeof EncomendarRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/favoritos': {
+      id: '/favoritos'
+      path: '/favoritos'
+      fullPath: '/favoritos'
+      preLoaderRoute: typeof FavoritosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/financiamento': {
+      id: '/financiamento'
+      path: '/financiamento'
+      fullPath: '/financiamento'
+      preLoaderRoute: typeof FinanciamentoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/imoveis': {
+      id: '/imoveis'
+      path: '/imoveis'
+      fullPath: '/imoveis'
+      preLoaderRoute: typeof ImoveisRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/negociacao': {
+      id: '/negociacao'
+      path: '/negociacao'
+      fullPath: '/negociacao'
+      preLoaderRoute: typeof NegociacaoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/veiculos': {
+      id: '/veiculos'
+      path: '/veiculos'
+      fullPath: '/veiculos'
+      preLoaderRoute: typeof VeiculosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ativo/$id': {
+      id: '/ativo/$id'
+      path: '/ativo/$id'
+      fullPath: '/ativo/$id'
+      preLoaderRoute: typeof AtivoIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+  }
+}
+
+const rootRouteChildren: RootRouteChildren = {
+  IndexRoute: IndexRoute,
+  CompararRoute: CompararRoute,
+  ConfirmacaoRoute: ConfirmacaoRoute,
+  EncomendarRoute: EncomendarRoute,
+  FavoritosRoute: FavoritosRoute,
+  FinanciamentoRoute: FinanciamentoRoute,
+  ImoveisRoute: ImoveisRoute,
+  NegociacaoRoute: NegociacaoRoute,
+  VeiculosRoute: VeiculosRoute,
+  AtivoIdRoute: AtivoIdRoute,
+}
+export const routeTree = rootRouteImport
+  ._addFileChildren(rootRouteChildren)
+  ._addFileTypes<FileRouteTypes>()
+
+import type { getRouter } from './router.tsx'
+import type { createStart } from '@tanstack/react-start'
+declare module '@tanstack/react-start' {
+  interface Register {
+    ssr: true
+    router: Awaited<ReturnType<typeof getRouter>>
+  }
+}

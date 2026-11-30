@@ -1,1 +1,46 @@
-Ly8gQHRzLWNoZWNrCi8qKgogKiBNaWdyYXRpb24gYm9va2tlZXBpbmcgc2hhcmVkIGJ5IHRoZSB0d28gYXBwbGllcnMg4oCUIGBzY3JpcHRzL21pZ3JhdGUubWpzYAogKiAoZGVwbG95LCBgcmVhZGRpcmApIGFuZCBgc3JjL2xpYi9kYi50c2AgKFBHTGl0ZSBwcmV2aWV3LCBgaW1wb3J0Lm1ldGEuZ2xvYmApLgogKgogKiBBcHBsaWVkIGZpbGVzIGFyZSBrZXllZCBieSBCQVNFTkFNRSwgc28gdGhlIHNhbWUgZmlsZSBhcHBsaWVzIG9uY2Ugbm8gbWF0dGVyCiAqIHdoaWNoIGRpcmVjdG9yeSBpdCBpcyBnbG9iYmVkIGZyb20uIFRoYXQgaXMgd2hhdCBtYWtlcyB0aGUgYXV0aCBzY2hlbWEgc2FmZSB0bwogKiBjb3B5IGZyb20gYG1pZ3JhdGlvbnMvYXV0aC9gIGludG8gYG1pZ3JhdGlvbnMvYCB3aGVuIGFuIGFwcCB0dXJucyBzaWduLWluIG9uOgogKiBhIGRhdGFiYXNlIHRoYXQgYWxyZWFkeSBoYXMgYDAwMDFfYXV0aC5zcWxgIHdpbGwgbm90IHJlLXJ1biBpdC4KICoKICogTmVpdGhlciBhcHBsaWVyIGRlc2NlbmRzIGludG8gc3ViZGlyZWN0b3JpZXMsIHNvIGBtaWdyYXRpb25zL2F1dGgvKi5zcWxgIGlzCiAqIG91dCBvZiBzY29wZSBmb3IgYm90aCB1bnRpbCBpdCBpcyBjb3BpZWQgdXAuCiAqLwoKLyoqCiAqIFRoZSBgX21pZ3JhdGlvbnNgIGtleSBmb3IgYSBtaWdyYXRpb24gcGF0aCAob3IgYmFyZSBmaWxlbmFtZSkuCiAqIEBwYXJhbSB7c3RyaW5nfSBwYXRoCiAqIEByZXR1cm5zIHtzdHJpbmd9CiAqLwpleHBvcnQgZnVuY3Rpb24gbWlncmF0aW9uTmFtZShwYXRoKSB7CiAgcmV0dXJuIHBhdGguc3BsaXQoIi8iKS5wb3AoKSA/PyBwYXRoOwp9CgovKioKICogQHBhcmFtIHtzdHJpbmd9IHBhdGgKICogQHJldHVybnMge2Jvb2xlYW59CiAqLwpleHBvcnQgZnVuY3Rpb24gaXNNaWdyYXRpb25GaWxlKHBhdGgpIHsKICByZXR1cm4gcGF0aC5lbmRzV2l0aCgiLnNxbCIpOwp9CgovKioKICogTWlncmF0aW9ucyBpbiBgcGF0aHNgIHRoYXQgYXJlIG5vdCB5ZXQgaW4gYGFwcGxpZWRgLCBpbiBhcHBseSBvcmRlci4KICogTm9uLWAuc3FsYCBlbnRyaWVzIChhIGByZWFkZGlyYCBhbHNvIHlpZWxkcyBgbWlncmF0aW9ucy9hdXRoL2ApIGFyZSBkcm9wcGVkLgogKiBAcGFyYW0ge0l0ZXJhYmxlPHN0cmluZz59IHBhdGhzCiAqIEBwYXJhbSB7SXRlcmFibGU8c3RyaW5nPn0gYXBwbGllZAogKiBAcmV0dXJucyB7QXJyYXk8eyBuYW1lOiBzdHJpbmcsIHBhdGg6IHN0cmluZyB9Pn0KICovCmV4cG9ydCBmdW5jdGlvbiBwZW5kaW5nTWlncmF0aW9ucyhwYXRocywgYXBwbGllZCkgewogIGNvbnN0IGRvbmUgPSBuZXcgU2V0KGFwcGxpZWQpOwogIHJldHVybiBbLi4ucGF0aHNdCiAgICAuZmlsdGVyKGlzTWlncmF0aW9uRmlsZSkKICAgIC5tYXAoKHBhdGgpID0+ICh7IG5hbWU6IG1pZ3JhdGlvbk5hbWUocGF0aCksIHBhdGggfSkpCiAgICAuc29ydCgoYSwgYikgPT4gYS5uYW1lLmxvY2FsZUNvbXBhcmUoYi5uYW1lKSkKICAgIC5maWx0ZXIoKHsgbmFtZSB9KSA9PiAhZG9uZS5oYXMobmFtZSkpOwp9Cg==
+// @ts-check
+/**
+ * Migration bookkeeping shared by the two appliers — `scripts/migrate.mjs`
+ * (deploy, `readdir`) and `src/lib/db.ts` (PGLite preview, `import.meta.glob`).
+ *
+ * Applied files are keyed by BASENAME, so the same file applies once no matter
+ * which directory it is globbed from. That is what makes the auth schema safe to
+ * copy from `migrations/auth/` into `migrations/` when an app turns sign-in on:
+ * a database that already has `0001_auth.sql` will not re-run it.
+ *
+ * Neither applier descends into subdirectories, so `migrations/auth/*.sql` is
+ * out of scope for both until it is copied up.
+ */
+
+/**
+ * The `_migrations` key for a migration path (or bare filename).
+ * @param {string} path
+ * @returns {string}
+ */
+export function migrationName(path) {
+  return path.split("/").pop() ?? path;
+}
+
+/**
+ * @param {string} path
+ * @returns {boolean}
+ */
+export function isMigrationFile(path) {
+  return path.endsWith(".sql");
+}
+
+/**
+ * Migrations in `paths` that are not yet in `applied`, in apply order.
+ * Non-`.sql` entries (a `readdir` also yields `migrations/auth/`) are dropped.
+ * @param {Iterable<string>} paths
+ * @param {Iterable<string>} applied
+ * @returns {Array<{ name: string, path: string }>}
+ */
+export function pendingMigrations(paths, applied) {
+  const done = new Set(applied);
+  return [...paths]
+    .filter(isMigrationFile)
+    .map((path) => ({ name: migrationName(path), path }))
+    .sort((a, b) => a.name.localeCompare(b.name))
+    .filter(({ name }) => !done.has(name));
+}

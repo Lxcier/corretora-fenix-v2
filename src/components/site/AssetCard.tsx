@@ -1,1 +1,103 @@
-aW1wb3J0IHsgTGluayB9IGZyb20gIkB0YW5zdGFjay9yZWFjdC1yb3V0ZXIiOwppbXBvcnQgeyBCYXRoLCBCZWREb3VibGUsIEdhdWdlLCBIZWFydCwgTWFwUGluLCBSdWxlciwgU2NhbGUgfSBmcm9tICJsdWNpZGUtcmVhY3QiOwppbXBvcnQgdHlwZSB7IEFzc2V0IH0gZnJvbSAiQC9kYXRhL2NhdGFsb2ciOwppbXBvcnQgeyBicmwsIGttIH0gZnJvbSAiQC9saWIvZm9ybWF0IjsKaW1wb3J0IHsgdXNlUHJlZnMgfSBmcm9tICJAL2xpYi9wcmVmcyI7CmltcG9ydCB7IGNuIH0gZnJvbSAiQC9saWIvY24iOwppbXBvcnQgeyBub3RpZnlDb21wYXJlIH0gZnJvbSAiLi9GcmFtZSI7CgpleHBvcnQgZnVuY3Rpb24gQXNzZXRDYXJkKHsgYXNzZXQgfTogeyBhc3NldDogQXNzZXQgfSkgewogIGNvbnN0IGh5ZHJhdGVkID0gdXNlUHJlZnMoKHN0YXRlKSA9PiBzdGF0ZS5oeWRyYXRlZCk7CiAgY29uc3QgZmF2b3JpdGUgPSB1c2VQcmVmcygoc3RhdGUpID0+IHN0YXRlLmZhdm9yaXRlcy5pbmNsdWRlcyhhc3NldC5pZCkpOwogIGNvbnN0IGNvbXBhcmVkID0gdXNlUHJlZnMoKHN0YXRlKSA9PiBzdGF0ZS5jb21wYXJlLmluY2x1ZGVzKGFzc2V0LmlkKSk7CiAgY29uc3QgdG9nZ2xlRmF2b3JpdGUgPSB1c2VQcmVmcygoc3RhdGUpID0+IHN0YXRlLnRvZ2dsZUZhdm9yaXRlKTsKICBjb25zdCB0b2dnbGVDb21wYXJlID0gdXNlUHJlZnMoKHN0YXRlKSA9PiBzdGF0ZS50b2dnbGVDb21wYXJlKTsKCiAgcmV0dXJuICgKICAgIDxhcnRpY2xlIGNsYXNzTmFtZT0iZmxleCBoLWZ1bGwgZmxleC1jb2wgb3ZlcmZsb3ctaGlkZGVuIHJvdW5kZWQtY2FyZCBib3JkZXIgYm9yZGVyLWxpbmUgYmctc3VyZmFjZSBzaGFkb3ctc20gdHJhbnNpdGlvbi1zaGFkb3cgaG92ZXI6c2hhZG93LW1kIj4KICAgICAgPGRpdiBjbGFzc05hbWU9InJlbGF0aXZlIj4KICAgICAgICA8TGluayB0bz0iL2F0aXZvLyRpZCIgcGFyYW1zPXt7IGlkOiBhc3NldC5pZCB9fSBjbGFzc05hbWU9ImJsb2NrIj4KICAgICAgICAgIDxpbWcgc3JjPXthc3NldC5pbWFnZXNbMF19IGFsdD17YXNzZXQudGl0bGV9IGNsYXNzTmFtZT0iaC01MiB3LWZ1bGwgb2JqZWN0LWNvdmVyIiAvPgogICAgICAgIDwvTGluaz4KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iYWJzb2x1dGUgdG9wLTMgbGVmdC0zIGZsZXggZ2FwLTIiPgogICAgICAgICAge2Fzc2V0LmlzTmV3ICYmICgKICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJyb3VuZGVkLWZ1bGwgYmctYWNjZW50IHB4LTIgcHktMSB0ZXh0LXhzIGZvbnQtYm9sZCB0ZXh0LWluayI+Tm92bzwvc3Bhbj4KICAgICAgICAgICl9CiAgICAgICAgICB7YXNzZXQuaGlnaGxpZ2h0ICYmICFhc3NldC5pc05ldyAmJiAoCiAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0icm91bmRlZC1mdWxsIGJnLXByaW1hcnkgcHgtMiBweS0xIHRleHQteHMgZm9udC1ib2xkIHRleHQtb24tcHJpbWFyeSI+RGVzdGFxdWU8L3NwYW4+CiAgICAgICAgICApfQogICAgICAgICAge2Fzc2V0LmZvclJlbnQgJiYgYXNzZXQuZm9yU2FsZSAmJiAoCiAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0icm91bmRlZC1mdWxsIGJnLWhlcm8vODAgcHgtMiBweS0xIHRleHQteHMgZm9udC1zZW1pYm9sZCB0ZXh0LW9uLWRhcmsiPlZlbmRhIGUgYWx1Z3VlbDwvc3Bhbj4KICAgICAgICAgICl9CiAgICAgICAgPC9kaXY+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9ImFic29sdXRlIHRvcC0zIHJpZ2h0LTMgZmxleCBnYXAtMiI+CiAgICAgICAgICA8YnV0dG9uCiAgICAgICAgICAgIHR5cGU9ImJ1dHRvbiIKICAgICAgICAgICAgYXJpYS1sYWJlbD17Y29tcGFyZWQgPyAiVGlyYXIgZGEgY29tcGFyYcOnw6NvIiA6ICJDb21wYXJhciJ9CiAgICAgICAgICAgIGFyaWEtcHJlc3NlZD17Y29tcGFyZWR9CiAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+IG5vdGlmeUNvbXBhcmUodG9nZ2xlQ29tcGFyZShhc3NldC5pZCkpfQogICAgICAgICAgICBjbGFzc05hbWU9e2NuKAogICAgICAgICAgICAgICJncmlkIGgtMTEgdy0xMSBwbGFjZS1pdGVtcy1jZW50ZXIgcm91bmRlZC1mdWxsIGJnLXN1cmZhY2UvOTUiLAogICAgICAgICAgICAgIGNvbXBhcmVkID8gInRleHQtcHJpbWFyeSIgOiAidGV4dC1tdXRlZCIsCiAgICAgICAgICAgICl9CiAgICAgICAgICA+CiAgICAgICAgICAgIDxTY2FsZSBjbGFzc05hbWU9InNpemUtNSIgLz4KICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgICAgPGJ1dHRvbgogICAgICAgICAgICB0eXBlPSJidXR0b24iCiAgICAgICAgICAgIGFyaWEtbGFiZWw9e2Zhdm9yaXRlID8gIlJlbW92ZXIgZG9zIGZhdm9yaXRvcyIgOiAiU2FsdmFyIG5vcyBmYXZvcml0b3MifQogICAgICAgICAgICBhcmlhLXByZXNzZWQ9e2Zhdm9yaXRlfQogICAgICAgICAgICBvbkNsaWNrPXsoKSA9PiB0b2dnbGVGYXZvcml0ZShhc3NldC5pZCl9CiAgICAgICAgICAgIGNsYXNzTmFtZT0iZ3JpZCBoLTExIHctMTEgcGxhY2UtaXRlbXMtY2VudGVyIHJvdW5kZWQtZnVsbCBiZy1zdXJmYWNlLzk1IgogICAgICAgICAgPgogICAgICAgICAgICA8SGVhcnQgY2xhc3NOYW1lPXtjbigic2l6ZS01IiwgaHlkcmF0ZWQgJiYgZmF2b3JpdGUgPyAiZmlsbC1wcmltYXJ5IHRleHQtcHJpbWFyeSIgOiAidGV4dC1tdXRlZCIpfSAvPgogICAgICAgICAgPC9idXR0b24+CiAgICAgICAgPC9kaXY+CiAgICAgIDwvZGl2PgogICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBmbGV4LTEgZmxleC1jb2wgcC00Ij4KICAgICAgICA8TGluayB0bz0iL2F0aXZvLyRpZCIgcGFyYW1zPXt7IGlkOiBhc3NldC5pZCB9fSBjbGFzc05hbWU9ImJsb2NrIj4KICAgICAgICAgIDxoMyBjbGFzc05hbWU9ImZvbnQtZGlzcGxheSB0ZXh0LTJ4bCBsZWFkaW5nLXRpZ2h0IGZvbnQtc2VtaWJvbGQiPnthc3NldC50aXRsZX08L2gzPgogICAgICAgICAgPHAgY2xhc3NOYW1lPSJtdC0xIGZsZXggaXRlbXMtY2VudGVyIGdhcC0xIHRleHQtc20gdGV4dC1tdXRlZCI+CiAgICAgICAgICAgIDxNYXBQaW4gY2xhc3NOYW1lPSJzaXplLTQgc2hyaW5rLTAiIC8+CiAgICAgICAgICAgIHthc3NldC5uZWlnaGJvcmhvb2R9LCB7YXNzZXQuY2l0eX0KICAgICAgICAgIDwvcD4KICAgICAgICA8L0xpbms+CiAgICAgICAgPHAgY2xhc3NOYW1lPSJtdC0zIGZvbnQtZGlzcGxheSB0ZXh0LTN4bCBmb250LXNlbWlib2xkIHRleHQtcHJpbWFyeSI+e2JybChhc3NldC5wcmljZSl9PC9wPgogICAgICAgIHthc3NldC5yZW50UHJpY2UgJiYgKAogICAgICAgICAgPHAgY2xhc3NOYW1lPSJ0ZXh0LXNtIHRleHQtbXV0ZWQiPm91IHticmwoYXNzZXQucmVudFByaWNlKX0gLyBtw6pzPC9wPgogICAgICAgICl9CiAgICAgICAgPGRpdiBjbGFzc05hbWU9Im10LWF1dG8gZmxleCBmbGV4LXdyYXAgZ2FwLTMgcHQtNCB0ZXh0LXNtIHRleHQtbXV0ZWQiPgogICAgICAgICAge2Fzc2V0LmtpbmQgPT09ICJpbW92ZWwiID8gKAogICAgICAgICAgICA8PgogICAgICAgICAgICAgIHthc3NldC5iZWRyb29tcyAhPSBudWxsICYmICgKICAgICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0iaW5saW5lLWZsZXggaXRlbXMtY2VudGVyIGdhcC0xIj4KICAgICAgICAgICAgICAgICAgPEJlZERvdWJsZSBjbGFzc05hbWU9InNpemUtNCIgLz4ge2Fzc2V0LmJlZHJvb21zfQogICAgICAgICAgICAgICAgPC9zcGFuPgogICAgICAgICAgICAgICl9CiAgICAgICAgICAgICAge2Fzc2V0LmJhdGhyb29tcyAhPSBudWxsICYmICgKICAgICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0iaW5saW5lLWZsZXggaXRlbXMtY2VudGVyIGdhcC0xIj4KICAgICAgICAgICAgICAgICAgPEJhdGggY2xhc3NOYW1lPSJzaXplLTQiIC8+IHthc3NldC5iYXRocm9vbXN9CiAgICAgICAgICAgICAgICA8L3NwYW4+CiAgICAgICAgICAgICAgKX0KICAgICAgICAgICAgICB7YXNzZXQuYXJlYSAhPSBudWxsICYmICgKICAgICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0iaW5saW5lLWZsZXggaXRlbXMtY2VudGVyIGdhcC0xIj4KICAgICAgICAgICAgICAgICAgPFJ1bGVyIGNsYXNzTmFtZT0ic2l6ZS00IiAvPiB7YXNzZXQuYXJlYX0gbcKyCiAgICAgICAgICAgICAgICA8L3NwYW4+CiAgICAgICAgICAgICAgKX0KICAgICAgICAgICAgPC8+CiAgICAgICAgICApIDogKAogICAgICAgICAgICA8PgogICAgICAgICAgICAgIDxzcGFuPnthc3NldC55ZWFyfTwvc3Bhbj4KICAgICAgICAgICAgICB7YXNzZXQubWlsZWFnZSAhPSBudWxsICYmICgKICAgICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0iaW5saW5lLWZsZXggaXRlbXMtY2VudGVyIGdhcC0xIj4KICAgICAgICAgICAgICAgICAgPEdhdWdlIGNsYXNzTmFtZT0ic2l6ZS00IiAvPiB7a20oYXNzZXQubWlsZWFnZSl9CiAgICAgICAgICAgICAgICA8L3NwYW4+CiAgICAgICAgICAgICAgKX0KICAgICAgICAgICAgICA8c3Bhbj57YXNzZXQudHJhbnNtaXNzaW9ufTwvc3Bhbj4KICAgICAgICAgICAgPC8+CiAgICAgICAgICApfQogICAgICAgIDwvZGl2PgogICAgICA8L2Rpdj4KICAgIDwvYXJ0aWNsZT4KICApOwp9Cg==
+import { Link } from "@tanstack/react-router";
+import { Bath, BedDouble, Gauge, Heart, MapPin, Ruler, Scale } from "lucide-react";
+import type { Asset } from "@/data/catalog";
+import { brl, km } from "@/lib/format";
+import { usePrefs } from "@/lib/prefs";
+import { cn } from "@/lib/cn";
+import { notifyCompare } from "./Frame";
+
+export function AssetCard({ asset }: { asset: Asset }) {
+  const hydrated = usePrefs((state) => state.hydrated);
+  const favorite = usePrefs((state) => state.favorites.includes(asset.id));
+  const compared = usePrefs((state) => state.compare.includes(asset.id));
+  const toggleFavorite = usePrefs((state) => state.toggleFavorite);
+  const toggleCompare = usePrefs((state) => state.toggleCompare);
+
+  return (
+    <article className="flex h-full flex-col overflow-hidden rounded-card border border-line bg-surface shadow-sm transition-shadow hover:shadow-md">
+      <div className="relative">
+        <Link to="/ativo/$id" params={{ id: asset.id }} className="block">
+          <img src={asset.images[0]} alt={asset.title} className="h-52 w-full object-cover" />
+        </Link>
+        <div className="absolute top-3 left-3 flex gap-2">
+          {asset.isNew && (
+            <span className="rounded-full bg-accent px-2 py-1 text-xs font-bold text-ink">Novo</span>
+          )}
+          {asset.highlight && !asset.isNew && (
+            <span className="rounded-full bg-primary px-2 py-1 text-xs font-bold text-on-primary">Destaque</span>
+          )}
+          {asset.forRent && asset.forSale && (
+            <span className="rounded-full bg-hero/80 px-2 py-1 text-xs font-semibold text-on-dark">Venda e aluguel</span>
+          )}
+        </div>
+        <div className="absolute top-3 right-3 flex gap-2">
+          <button
+            type="button"
+            aria-label={compared ? "Tirar da comparação" : "Comparar"}
+            aria-pressed={compared}
+            onClick={() => notifyCompare(toggleCompare(asset.id))}
+            className={cn(
+              "grid h-11 w-11 place-items-center rounded-full bg-surface/95",
+              compared ? "text-primary" : "text-muted",
+            )}
+          >
+            <Scale className="size-5" />
+          </button>
+          <button
+            type="button"
+            aria-label={favorite ? "Remover dos favoritos" : "Salvar nos favoritos"}
+            aria-pressed={favorite}
+            onClick={() => toggleFavorite(asset.id)}
+            className="grid h-11 w-11 place-items-center rounded-full bg-surface/95"
+          >
+            <Heart className={cn("size-5", hydrated && favorite ? "fill-primary text-primary" : "text-muted")} />
+          </button>
+        </div>
+      </div>
+      <div className="flex flex-1 flex-col p-4">
+        <Link to="/ativo/$id" params={{ id: asset.id }} className="block">
+          <h3 className="font-display text-2xl leading-tight font-semibold">{asset.title}</h3>
+          <p className="mt-1 flex items-center gap-1 text-sm text-muted">
+            <MapPin className="size-4 shrink-0" />
+            {asset.neighborhood}, {asset.city}
+          </p>
+        </Link>
+        <p className="mt-3 font-display text-3xl font-semibold text-primary">{brl(asset.price)}</p>
+        {asset.rentPrice && (
+          <p className="text-sm text-muted">ou {brl(asset.rentPrice)} / mês</p>
+        )}
+        <div className="mt-auto flex flex-wrap gap-3 pt-4 text-sm text-muted">
+          {asset.kind === "imovel" ? (
+            <>
+              {asset.bedrooms != null && (
+                <span className="inline-flex items-center gap-1">
+                  <BedDouble className="size-4" /> {asset.bedrooms}
+                </span>
+              )}
+              {asset.bathrooms != null && (
+                <span className="inline-flex items-center gap-1">
+                  <Bath className="size-4" /> {asset.bathrooms}
+                </span>
+              )}
+              {asset.area != null && (
+                <span className="inline-flex items-center gap-1">
+                  <Ruler className="size-4" /> {asset.area} m²
+                </span>
+              )}
+            </>
+          ) : (
+            <>
+              <span>{asset.year}</span>
+              {asset.mileage != null && (
+                <span className="inline-flex items-center gap-1">
+                  <Gauge className="size-4" /> {km(asset.mileage)}
+                </span>
+              )}
+              <span>{asset.transmission}</span>
+            </>
+          )}
+        </div>
+      </div>
+    </article>
+  );
+}

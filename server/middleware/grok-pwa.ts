@@ -1,1 +1,111 @@
-LyoqCiAqIERlcGxveWVkLWFwcCAoTml0cm8pIGhhbGYgb2YgdGhlIHBsYXRmb3JtIFBXQSBjaHJvbWUuIEF1dG8tcmVnaXN0ZXJlZCBhcwogKiBnbG9iYWwgaDMgbWlkZGxld2FyZSBiZWNhdXNlIHZpdGUuY29uZmlnLnRzIHNldHMgYHNlcnZlckRpcjogIi4vc2VydmVyImAg4oCUCiAqIHdpdGhvdXQgdGhhdCBvcHRpb24gTml0cm8gdjMgbmV2ZXIgc2NhbnMgdGhpcyBkaXJlY3RvcnkuCiAqCiAqIC0gYD9pbnN0YWxsPTEmcGxhdGZvcm09aW9zYCBvbiBhIGRvY3VtZW50IHBhdGgg4oaSIHRoZSBIb21lIFNjcmVlbiB0dXRvcmlhbCwKICogICBidW5kbGVkIGludG8gdGhlIHNlcnZlciBidWlsZCB2aWEgYD9yYXdgICh0aGUgcHVibGljLyBkaXJlY3RvcnkgaXMgQ0ROCiAqICAgc3RhdGljIG91dHB1dCBvbiBWZXJjZWwgYW5kIG5vdCByZWFkYWJsZSBmcm9tIHRoZSBmdW5jdGlvbikuCiAqIC0gYC9fX2dyb2svbWFuaWZlc3Qud2VibWFuaWZlc3RgIOKGkiBwZXItYXBwLW5hbWVkIG1hbmlmZXN0IChrZXB0IG91dCBvZgogKiAgIHB1YmxpYy8gc28gdGhpcyBkeW5hbWljIHJlc3BvbnNlIGlzIHRoZSBvbmx5IG9uZSkuCiAqIC0gT3RoZXIgSFRNTCBkb2N1bWVudHMg4oaSIHN0cmVhbS1pbmplY3QgUFdBICsgT0cgaGVhZCB0YWdzIGF0IGA8L2hlYWQ+YC4KICogICBPRyBpZGVudGl0eSBpcyBiYWtlZCB2aWEgYHZpcnR1YWw6Z3Jvay1vZy1pZGVudGl0eWAgYXQgYHZpdGUgYnVpbGRgCiAqICAgKHRoaXMgZnVuY3Rpb24gY2Fubm90IHJlYWQgYHNyYy9saWIvb2cvc2l0ZS5qc29uYCBvciBgcHVibGljL29nLmpwZ2ApLgogKiAgIFRoaXMgbXVzdCBiZSBhIG1pZGRsZXdhcmUgdHJhbnNmb3JtaW5nIGBuZXh0KClgOiBoMyBkaXNjYXJkcyB0aGUgYHJlc3BvbnNlYAogKiAgIHJ1bnRpbWUgaG9vaydzIHJldHVybiB2YWx1ZSwgYW5kIGByZW5kZXI6aHRtbGAgZG9lcyBub3QgZXhpc3QgaW4gTml0cm8gdjMuCiAqLwppbXBvcnQgaW5zdGFsbFBhZ2VUZW1wbGF0ZSBmcm9tICIuLi8uLi9zY3JpcHRzL2luc3RhbGwtcGFnZS5odG1sP3JhdyI7CmltcG9ydCB7IGdyb2tPZ0lkZW50aXR5IH0gZnJvbSAidmlydHVhbDpncm9rLW9nLWlkZW50aXR5IjsKaW1wb3J0IHsKICBhY2NlcHRzSHRtbCwKICBjcmVhdGVIZWFkSW5qZWN0b3IsCiAgaXNEb2N1bWVudFBhdGgsCiAgaXNJbnN0YWxsUXVlcnksCiAgcmVuZGVySW5zdGFsbFBhZ2VIdG1sLAogIHJlbmRlcldlYk1hbmlmZXN0LAp9IGZyb20gIi4uLy4uL3NjcmlwdHMvZ3Jvay1wd2Etc2hhcmVkLm1qcyI7CgppbnRlcmZhY2UgR3Jva1B3YUV2ZW50IHsKICB1cmw6IFVSTDsKICByZXE6IHsgbWV0aG9kOiBzdHJpbmc7IGhlYWRlcnM6IEhlYWRlcnMgfTsKfQoKZnVuY3Rpb24gcmVxdWVzdEhvc3QoZXZlbnQ6IEdyb2tQd2FFdmVudCk6IHN0cmluZyB7CiAgcmV0dXJuICgKICAgIGV2ZW50LnJlcS5oZWFkZXJzLmdldCgieC1mb3J3YXJkZWQtaG9zdCIpID8/IGV2ZW50LnJlcS5oZWFkZXJzLmdldCgiaG9zdCIpID8/IGV2ZW50LnVybC5ob3N0CiAgKTsKfQoKZnVuY3Rpb24gaW5qZWN0SGVhZFN0cmVhbWluZyhyZXNwb25zZTogUmVzcG9uc2UsIGhvc3Q6IHN0cmluZyk6IFJlc3BvbnNlIHsKICBjb25zdCBpbmplY3RvciA9IGNyZWF0ZUhlYWRJbmplY3Rvcih7CiAgICBob3N0LAogICAgc2l0ZTogZ3Jva09nSWRlbnRpdHkuc2l0ZSwKICB9KTsKICBjb25zdCB0cmFuc2Zvcm1lZCA9IHJlc3BvbnNlLmJvZHkhLnBpcGVUaHJvdWdoKAogICAgbmV3IFRyYW5zZm9ybVN0cmVhbTxVaW50OEFycmF5LCBVaW50OEFycmF5Pih7CiAgICAgIHRyYW5zZm9ybShjaHVuaywgY29udHJvbGxlcikgewogICAgICAgIGZvciAoY29uc3Qgb3V0IG9mIGluamVjdG9yLnB1c2goY2h1bmspKSBjb250cm9sbGVyLmVucXVldWUob3V0KTsKICAgICAgfSwKICAgICAgZmx1c2goY29udHJvbGxlcikgewogICAgICAgIGZvciAoY29uc3Qgb3V0IG9mIGluamVjdG9yLmZsdXNoKCkpIGNvbnRyb2xsZXIuZW5xdWV1ZShvdXQpOwogICAgICB9LAogICAgfSksCiAgKTsKICBjb25zdCBoZWFkZXJzID0gbmV3IEhlYWRlcnMocmVzcG9uc2UuaGVhZGVycyk7CiAgaGVhZGVycy5kZWxldGUoImNvbnRlbnQtbGVuZ3RoIik7CiAgcmV0dXJuIG5ldyBSZXNwb25zZSh0cmFuc2Zvcm1lZCwgewogICAgc3RhdHVzOiByZXNwb25zZS5zdGF0dXMsCiAgICBzdGF0dXNUZXh0OiByZXNwb25zZS5zdGF0dXNUZXh0LAogICAgaGVhZGVycywKICB9KTsKfQoKZXhwb3J0IGRlZmF1bHQgYXN5bmMgZnVuY3Rpb24gZ3Jva1B3YU1pZGRsZXdhcmUoCiAgZXZlbnQ6IEdyb2tQd2FFdmVudCwKICBuZXh0OiAoKSA9PiB1bmtub3duIHwgUHJvbWlzZTx1bmtub3duPiwKKTogUHJvbWlzZTx1bmtub3duPiB7CiAgY29uc3QgbWV0aG9kID0gKGV2ZW50LnJlcS5tZXRob2QgPz8gIkdFVCIpLnRvVXBwZXJDYXNlKCk7CiAgaWYgKG1ldGhvZCAhPT0gIkdFVCIpIHJldHVybiBuZXh0KCk7CgogIGNvbnN0IHBhdGggPSBldmVudC51cmwucGF0aG5hbWU7CiAgY29uc3QgdXJsV2l0aFF1ZXJ5ID0gcGF0aCArIGV2ZW50LnVybC5zZWFyY2g7CgogIGlmIChwYXRoID09PSAiL19fZ3Jvay9tYW5pZmVzdC53ZWJtYW5pZmVzdCIgfHwgcGF0aCA9PT0gIi9fX2dyb2svbWFuaWZlc3QuanNvbiIpIHsKICAgIHJldHVybiBuZXcgUmVzcG9uc2UocmVuZGVyV2ViTWFuaWZlc3QocmVxdWVzdEhvc3QoZXZlbnQpKSwgewogICAgICBoZWFkZXJzOiB7CiAgICAgICAgImNvbnRlbnQtdHlwZSI6ICJhcHBsaWNhdGlvbi9tYW5pZmVzdCtqc29uOyBjaGFyc2V0PXV0Zi04IiwKICAgICAgICAiY2FjaGUtY29udHJvbCI6ICJuby1jYWNoZSIsCiAgICAgIH0sCiAgICB9KTsKICB9CgogIGlmICgKICAgIGlzSW5zdGFsbFF1ZXJ5KHVybFdpdGhRdWVyeSkgJiYKICAgIGlzRG9jdW1lbnRQYXRoKHBhdGgpICYmCiAgICBhY2NlcHRzSHRtbChldmVudC5yZXEuaGVhZGVycy5nZXQoImFjY2VwdCIpKQogICkgewogICAgY29uc3QgaHRtbCA9IHJlbmRlckluc3RhbGxQYWdlSHRtbChpbnN0YWxsUGFnZVRlbXBsYXRlLCB7CiAgICAgIGhvc3Q6IHJlcXVlc3RIb3N0KGV2ZW50KSwKICAgICAgdXJsOiB1cmxXaXRoUXVlcnksCiAgICB9KTsKICAgIHJldHVybiBuZXcgUmVzcG9uc2UoaHRtbCwgewogICAgICBoZWFkZXJzOiB7CiAgICAgICAgImNvbnRlbnQtdHlwZSI6ICJ0ZXh0L2h0bWw7IGNoYXJzZXQ9dXRmLTgiLAogICAgICAgICJjYWNoZS1jb250cm9sIjogIm5vLWNhY2hlIiwKICAgICAgfSwKICAgIH0pOwogIH0KCiAgaWYgKCFpc0RvY3VtZW50UGF0aChwYXRoKSkgcmV0dXJuIG5leHQoKTsKCiAgY29uc3QgcmVzdWx0ID0gYXdhaXQgbmV4dCgpOwogIGlmICgKICAgIHJlc3VsdCBpbnN0YW5jZW9mIFJlc3BvbnNlICYmCiAgICByZXN1bHQuYm9keSAmJgogICAgU3RyaW5nKHJlc3VsdC5oZWFkZXJzLmdldCgiY29udGVudC10eXBlIikgPz8gIiIpLmluY2x1ZGVzKCJ0ZXh0L2h0bWwiKSAmJgogICAgIXJlc3VsdC5oZWFkZXJzLmdldCgiY29udGVudC1lbmNvZGluZyIpCiAgKSB7CiAgICByZXR1cm4gaW5qZWN0SGVhZFN0cmVhbWluZyhyZXN1bHQsIHJlcXVlc3RIb3N0KGV2ZW50KSk7CiAgfQogIHJldHVybiByZXN1bHQ7Cn0K
+/**
+ * Deployed-app (Nitro) half of the platform PWA chrome. Auto-registered as
+ * global h3 middleware because vite.config.ts sets `serverDir: "./server"` —
+ * without that option Nitro v3 never scans this directory.
+ *
+ * - `?install=1&platform=ios` on a document path → the Home Screen tutorial,
+ *   bundled into the server build via `?raw` (the public/ directory is CDN
+ *   static output on Vercel and not readable from the function).
+ * - `/__grok/manifest.webmanifest` → per-app-named manifest (kept out of
+ *   public/ so this dynamic response is the only one).
+ * - Other HTML documents → stream-inject PWA + OG head tags at `</head>`.
+ *   OG identity is baked via `virtual:grok-og-identity` at `vite build`
+ *   (this function cannot read `src/lib/og/site.json` or `public/og.jpg`).
+ *   This must be a middleware transforming `next()`: h3 discards the `response`
+ *   runtime hook's return value, and `render:html` does not exist in Nitro v3.
+ */
+import installPageTemplate from "../../scripts/install-page.html?raw";
+import { grokOgIdentity } from "virtual:grok-og-identity";
+import {
+  acceptsHtml,
+  createHeadInjector,
+  isDocumentPath,
+  isInstallQuery,
+  renderInstallPageHtml,
+  renderWebManifest,
+} from "../../scripts/grok-pwa-shared.mjs";
+
+interface GrokPwaEvent {
+  url: URL;
+  req: { method: string; headers: Headers };
+}
+
+function requestHost(event: GrokPwaEvent): string {
+  return (
+    event.req.headers.get("x-forwarded-host") ?? event.req.headers.get("host") ?? event.url.host
+  );
+}
+
+function injectHeadStreaming(response: Response, host: string): Response {
+  const injector = createHeadInjector({
+    host,
+    site: grokOgIdentity.site,
+  });
+  const transformed = response.body!.pipeThrough(
+    new TransformStream<Uint8Array, Uint8Array>({
+      transform(chunk, controller) {
+        for (const out of injector.push(chunk)) controller.enqueue(out);
+      },
+      flush(controller) {
+        for (const out of injector.flush()) controller.enqueue(out);
+      },
+    }),
+  );
+  const headers = new Headers(response.headers);
+  headers.delete("content-length");
+  return new Response(transformed, {
+    status: response.status,
+    statusText: response.statusText,
+    headers,
+  });
+}
+
+export default async function grokPwaMiddleware(
+  event: GrokPwaEvent,
+  next: () => unknown | Promise<unknown>,
+): Promise<unknown> {
+  const method = (event.req.method ?? "GET").toUpperCase();
+  if (method !== "GET") return next();
+
+  const path = event.url.pathname;
+  const urlWithQuery = path + event.url.search;
+
+  if (path === "/__grok/manifest.webmanifest" || path === "/__grok/manifest.json") {
+    return new Response(renderWebManifest(requestHost(event)), {
+      headers: {
+        "content-type": "application/manifest+json; charset=utf-8",
+        "cache-control": "no-cache",
+      },
+    });
+  }
+
+  if (
+    isInstallQuery(urlWithQuery) &&
+    isDocumentPath(path) &&
+    acceptsHtml(event.req.headers.get("accept"))
+  ) {
+    const html = renderInstallPageHtml(installPageTemplate, {
+      host: requestHost(event),
+      url: urlWithQuery,
+    });
+    return new Response(html, {
+      headers: {
+        "content-type": "text/html; charset=utf-8",
+        "cache-control": "no-cache",
+      },
+    });
+  }
+
+  if (!isDocumentPath(path)) return next();
+
+  const result = await next();
+  if (
+    result instanceof Response &&
+    result.body &&
+    String(result.headers.get("content-type") ?? "").includes("text/html") &&
+    !result.headers.get("content-encoding")
+  ) {
+    return injectHeadStreaming(result, requestHost(event));
+  }
+  return result;
+}

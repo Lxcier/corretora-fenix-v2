@@ -1,1 +1,80 @@
-aW1wb3J0IHsgdXNlRWZmZWN0LCB1c2VTdGF0ZSB9IGZyb20gInJlYWN0IjsKaW1wb3J0IHsgTGluayB9IGZyb20gIkB0YW5zdGFjay9yZWFjdC1yb3V0ZXIiOwppbXBvcnQgeyBNZXNzYWdlQ2lyY2xlLCBTY2FsZSB9IGZyb20gImx1Y2lkZS1yZWFjdCI7CmltcG9ydCB7IFRvYXN0ZXIsIHRvYXN0IH0gZnJvbSAic29ubmVyIjsKaW1wb3J0IHsgYXNzZXRzIH0gZnJvbSAiQC9kYXRhL2NhdGFsb2ciOwppbXBvcnQgeyB3YUxpbmsgfSBmcm9tICJAL2xpYi9jb250YWN0IjsKaW1wb3J0IHsgdXNlUHJlZnMgfSBmcm9tICJAL2xpYi9wcmVmcyI7CmltcG9ydCB7IEZvb3RlciB9IGZyb20gIi4vRm9vdGVyIjsKaW1wb3J0IHsgSGVhZGVyIH0gZnJvbSAiLi9IZWFkZXIiOwoKZXhwb3J0IGZ1bmN0aW9uIEZyYW1lKHsKICBvdmVybGF5ID0gZmFsc2UsCiAgY2hpbGRyZW4sCn06IHsKICBvdmVybGF5PzogYm9vbGVhbjsKICBjaGlsZHJlbjogUmVhY3QuUmVhY3ROb2RlOwp9KSB7CiAgY29uc3QgY29tcGFyZSA9IHVzZVByZWZzKChzdGF0ZSkgPT4gc3RhdGUuY29tcGFyZSk7CiAgY29uc3QgaHlkcmF0ZWQgPSB1c2VQcmVmcygoc3RhdGUpID0+IHN0YXRlLmh5ZHJhdGVkKTsKICBjb25zdCBbc2hvd0ZhYiwgc2V0U2hvd0ZhYl0gPSB1c2VTdGF0ZSghb3ZlcmxheSk7CgogIHVzZUVmZmVjdCgoKSA9PiB7CiAgICB2b2lkIHVzZVByZWZzLnBlcnNpc3QucmVoeWRyYXRlKCk7CiAgfSwgW10pOwoKICB1c2VFZmZlY3QoKCkgPT4gewogICAgaWYgKCFvdmVybGF5KSB7CiAgICAgIHNldFNob3dGYWIodHJ1ZSk7CiAgICAgIHJldHVybjsKICAgIH0KICAgIGNvbnN0IG9uU2Nyb2xsID0gKCkgPT4gc2V0U2hvd0ZhYih3aW5kb3cuc2Nyb2xsWSA+IDUyMCk7CiAgICBvblNjcm9sbCgpOwogICAgd2luZG93LmFkZEV2ZW50TGlzdGVuZXIoInNjcm9sbCIsIG9uU2Nyb2xsLCB7IHBhc3NpdmU6IHRydWUgfSk7CiAgICByZXR1cm4gKCkgPT4gd2luZG93LnJlbW92ZUV2ZW50TGlzdGVuZXIoInNjcm9sbCIsIG9uU2Nyb2xsKTsKICB9LCBbb3ZlcmxheV0pOwoKICBjb25zdCBuYW1lcyA9IGNvbXBhcmUKICAgIC5tYXAoKGlkKSA9PiBhc3NldHMuZmluZCgoYXNzZXQpID0+IGFzc2V0LmlkID09PSBpZCk/LnRpdGxlKQogICAgLmZpbHRlcihCb29sZWFuKTsKCiAgcmV0dXJuICgKICAgIDxkaXYgY2xhc3NOYW1lPSJtaW4taC1zY3JlZW4gYmctYmcgdGV4dC1pbmsiPgogICAgICA8SGVhZGVyIG92ZXJsYXk9e292ZXJsYXl9IC8+CiAgICAgIDxkaXYgY2xhc3NOYW1lPXtjb21wYXJlLmxlbmd0aCA+IDAgJiYgaHlkcmF0ZWQgPyAicGItMjQiIDogdW5kZWZpbmVkfT57Y2hpbGRyZW59PC9kaXY+CiAgICAgIDxGb290ZXIgLz4KICAgICAge3Nob3dGYWIgJiYgKAogICAgICAgIDxhCiAgICAgICAgICBocmVmPXt3YUxpbmsoIk9sw6EsIHZpbSBwZWxvIHNpdGUgZGEgQ29ycmV0b3JhIEbDqm5peCBlbSBGZWlyYSBkZSBTYW50YW5hIChCQSkgZSBxdWVybyBmYWxhciBjb20gdW0gZXNwZWNpYWxpc3RhLiIpfQogICAgICAgICAgY2xhc3NOYW1lPXtgZml4ZWQgcmlnaHQtNCB6LTQwIGdyaWQgaC0xNCB3LTE0IHBsYWNlLWl0ZW1zLWNlbnRlciByb3VuZGVkLWZ1bGwgYmctcHJpbWFyeSB0ZXh0LW9uLXByaW1hcnkgc2hhZG93LWxnIGhvdmVyOmJnLXByaW1hcnktZGFyayAke2NvbXBhcmUubGVuZ3RoID4gMCAmJiBoeWRyYXRlZCA/ICJib3R0b20tMjQiIDogImJvdHRvbS01In1gfQogICAgICAgICAgYXJpYS1sYWJlbD0iRmFsYXIgbm8gV2hhdHNBcHAiCiAgICAgICAgPgogICAgICAgICAgPE1lc3NhZ2VDaXJjbGUgY2xhc3NOYW1lPSJzaXplLTciIC8+CiAgICAgICAgPC9hPgogICAgICApfQogICAgICB7aHlkcmF0ZWQgJiYgY29tcGFyZS5sZW5ndGggPiAwICYmICgKICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZml4ZWQgaW5zZXQteC0wIGJvdHRvbS0wIHotMzAgYm9yZGVyLXQgYm9yZGVyLWxpbmUgYmctc3VyZmFjZS85NSBiYWNrZHJvcC1ibHVyIj4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJteC1hdXRvIGZsZXggbWF4LXctNnhsIGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWJldHdlZW4gZ2FwLTMgcHgtNCBweS0zIj4KICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJmbGV4IGl0ZW1zLWNlbnRlciBnYXAtMiB0ZXh0LXNtIj4KICAgICAgICAgICAgICA8U2NhbGUgY2xhc3NOYW1lPSJzaXplLTQgdGV4dC1wcmltYXJ5IiAvPgogICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0ibGluZS1jbGFtcC0xIj4KICAgICAgICAgICAgICAgIHtjb21wYXJlLmxlbmd0aH0gbmEgY29tcGFyYcOnw6Nve25hbWVzWzBdID8gYDogJHtuYW1lcy5qb2luKCIgwrcgIil9YCA6ICIifQogICAgICAgICAgICAgIDwvc3Bhbj4KICAgICAgICAgICAgPC9wPgogICAgICAgICAgICA8TGluawogICAgICAgICAgICAgIHRvPSIvY29tcGFyYXIiCiAgICAgICAgICAgICAgY2xhc3NOYW1lPSJpbmxpbmUtZmxleCBoLTExIHNocmluay0wIGl0ZW1zLWNlbnRlciByb3VuZGVkLXhsIGJnLXByaW1hcnkgcHgtNCB0ZXh0LXNtIGZvbnQtc2VtaWJvbGQgdGV4dC1vbi1wcmltYXJ5IGhvdmVyOmJnLXByaW1hcnktZGFyayIKICAgICAgICAgICAgPgogICAgICAgICAgICAgIENvbXBhcmFyCiAgICAgICAgICAgIDwvTGluaz4KICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvZGl2PgogICAgICApfQogICAgICA8VG9hc3RlciBwb3NpdGlvbj0idG9wLWNlbnRlciIgLz4KICAgIDwvZGl2PgogICk7Cn0KCmV4cG9ydCBmdW5jdGlvbiBub3RpZnlDb21wYXJlKG9rOiBib29sZWFuKSB7CiAgaWYgKCFvaykgdG9hc3QoIkTDoSBwYXJhIGNvbXBhcmFyIGF0w6kgMyBhdGl2b3MgcG9yIHZlei4iKTsKfQo=
+import { useEffect, useState } from "react";
+import { Link } from "@tanstack/react-router";
+import { MessageCircle, Scale } from "lucide-react";
+import { Toaster, toast } from "sonner";
+import { assets } from "@/data/catalog";
+import { waLink } from "@/lib/contact";
+import { usePrefs } from "@/lib/prefs";
+import { Footer } from "./Footer";
+import { Header } from "./Header";
+
+export function Frame({
+  overlay = false,
+  children,
+}: {
+  overlay?: boolean;
+  children: React.ReactNode;
+}) {
+  const compare = usePrefs((state) => state.compare);
+  const hydrated = usePrefs((state) => state.hydrated);
+  const [showFab, setShowFab] = useState(!overlay);
+
+  useEffect(() => {
+    void usePrefs.persist.rehydrate();
+  }, []);
+
+  useEffect(() => {
+    if (!overlay) {
+      setShowFab(true);
+      return;
+    }
+    const onScroll = () => setShowFab(window.scrollY > 520);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, [overlay]);
+
+  const names = compare
+    .map((id) => assets.find((asset) => asset.id === id)?.title)
+    .filter(Boolean);
+
+  return (
+    <div className="min-h-screen bg-bg text-ink">
+      <Header overlay={overlay} />
+      <div className={compare.length > 0 && hydrated ? "pb-24" : undefined}>{children}</div>
+      <Footer />
+      {showFab && (
+        <a
+          href={waLink("Olá, vim pelo site da Corretora Fênix em Feira de Santana (BA) e quero falar com um especialista.")}
+          className={`fixed right-4 z-40 grid h-14 w-14 place-items-center rounded-full bg-primary text-on-primary shadow-lg hover:bg-primary-dark ${compare.length > 0 && hydrated ? "bottom-24" : "bottom-5"}`}
+          aria-label="Falar no WhatsApp"
+        >
+          <MessageCircle className="size-7" />
+        </a>
+      )}
+      {hydrated && compare.length > 0 && (
+        <div className="fixed inset-x-0 bottom-0 z-30 border-t border-line bg-surface/95 backdrop-blur">
+          <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3">
+            <p className="flex items-center gap-2 text-sm">
+              <Scale className="size-4 text-primary" />
+              <span className="line-clamp-1">
+                {compare.length} na comparação{names[0] ? `: ${names.join(" · ")}` : ""}
+              </span>
+            </p>
+            <Link
+              to="/comparar"
+              className="inline-flex h-11 shrink-0 items-center rounded-xl bg-primary px-4 text-sm font-semibold text-on-primary hover:bg-primary-dark"
+            >
+              Comparar
+            </Link>
+          </div>
+        </div>
+      )}
+      <Toaster position="top-center" />
+    </div>
+  );
+}
+
+export function notifyCompare(ok: boolean) {
+  if (!ok) toast("Dá para comparar até 3 ativos por vez.");
+}

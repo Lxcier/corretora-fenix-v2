@@ -1,1 +1,339 @@
-aW1wb3J0IHR5cGUgeyBCZXR0ZXJBdXRoUGx1Z2luIH0gZnJvbSAiYmV0dGVyLWF1dGgiOwppbXBvcnQgeyBjcmVhdGVBdXRoTWlkZGxld2FyZSwgZ2V0U2Vzc2lvbkZyb21DdHggfSBmcm9tICJiZXR0ZXItYXV0aC9hcGkiOwppbXBvcnQgewogIHBhcnNlU2V0Q29va2llSGVhZGVyLAogIHNldFJlcXVlc3RDb29raWUsCiAgc2V0U2Vzc2lvbkNvb2tpZSwKfSBmcm9tICJiZXR0ZXItYXV0aC9jb29raWVzIjsKaW1wb3J0IHsgaGFuZGxlT0F1dGhVc2VySW5mbyB9IGZyb20gImJldHRlci1hdXRoL29hdXRoMiI7CmltcG9ydCB7CiAgR0FURV9JREVOVElUWV9IRUFERVIsCiAgZ2F0ZUlkZW50aXR5RW5hYmxlZCwKICBnYXRlSWRlbnRpdHlGcm9tSGVhZGVycywKICBnYXRlSWRlbnRpdHlVc2VySW5mbywKICBzZXNzaW9uQm91bmRUb0dhdGVJZGVudGl0eSwKfSBmcm9tICIuL2dhdGUtaWRlbnRpdHkuc2VydmVyIjsKaW1wb3J0IHsgR0FURV9TRVNTSU9OX01BUktFUl9DT09LSUUgfSBmcm9tICIuL2dhdGUtc2Vzc2lvbi1tYXJrZXIiOwoKZXhwb3J0IGNvbnN0IEdBVEVfUFJPVklERVJfSUQgPSAiZ3Jvay1nYXRlIjsKY29uc3QgR0FURV9BQ0NPVU5UX0lTU1VFUiA9ICJodHRwczovL2dyb2suY29tIjsKY29uc3QgTE9HID0gIltnYXRlLWlkZW50aXR5XSI7Cgp0eXBlIEdhdGVBY2NvdW50ID0gUGFyYW1ldGVyczx0eXBlb2YgaGFuZGxlT0F1dGhVc2VySW5mbz5bMV1bImFjY291bnQiXTsKCi8qKgogKiBFbWl0IHRoZSBzaWduZWQgc2Vzc2lvbiBjb29raWUgc28gdGhlIGJyb3dzZXIgYWN0dWFsbHkgcmVjZWl2ZXMgaXQuCiAqCiAqIGBzZXRTZXNzaW9uQ29va2llYCB3cml0ZXMgaW50byB0aGUgQmV0dGVyIEF1dGggbWlkZGxld2FyZSBoZWFkZXIgYmFnLCBidXQgb24KICogVGFuU3RhY2sgU3RhcnQgdGhhdCBiYWcgaXMgbm90IGFsd2F5cyBjb3BpZWQgb250byB0aGUgZmluYWwgSFRUUCByZXNwb25zZQogKiAodGhlIHJlc3BvbnNlIGNhbiBlbmQgdXAgd2l0aCBubyBgU2V0LUNvb2tpZWApLiBTaWduIHRoZSB0b2tlbiBvdXJzZWx2ZXMgYW5kCiAqIHB1c2ggaXQgdGhyb3VnaCBUYW5TdGFjaydzIGBzZXRDb29raWVgICsgYHJlc3BvbnNlSGVhZGVyc2Agc28gYm90aCB0aGUKICogZnJhbWV3b3JrIGNvb2tpZSBzdG9yZSBhbmQgYW55IGFmdGVyLWhvb2tzIHNlZSBpdC4KICovCmFzeW5jIGZ1bmN0aW9uIGVtaXRTZXNzaW9uQ29va2llKAogIGN0eDogUGFyYW1ldGVyczxQYXJhbWV0ZXJzPHR5cGVvZiBjcmVhdGVBdXRoTWlkZGxld2FyZT5bMF0+WzBdLAogIHNlc3Npb25Ub2tlbk5hbWU6IHN0cmluZywKICBzZXNzaW9uVG9rZW46IHN0cmluZywKKTogUHJvbWlzZTxzdHJpbmcgfCBudWxsPiB7CiAgY29uc3QgYXR0cmlidXRlcyA9IGN0eC5jb250ZXh0LmF1dGhDb29raWVzLnNlc3Npb25Ub2tlbi5hdHRyaWJ1dGVzOwogIGNvbnN0IG1heEFnZSA9IGN0eC5jb250ZXh0LnNlc3Npb25Db25maWcuZXhwaXJlc0luOwogIGNvbnN0IGNvb2tpZU9wdGlvbnMgPSB7CiAgICAuLi5hdHRyaWJ1dGVzLAogICAgbWF4QWdlLAogIH07CgogIGxldCBzaWduZWRDb29raWU6IHN0cmluZzsKICB0cnkgewogICAgc2lnbmVkQ29va2llID0gYXdhaXQgY3R4LnNldFNpZ25lZENvb2tpZSgKICAgICAgc2Vzc2lvblRva2VuTmFtZSwKICAgICAgc2Vzc2lvblRva2VuLAogICAgICBjdHguY29udGV4dC5zZWNyZXQsCiAgICAgIGNvb2tpZU9wdGlvbnMsCiAgICApOwogIH0gY2F0Y2ggKGVycikgewogICAgY29uc29sZS5lcnJvcihgJHtMT0d9IHNldFNpZ25lZENvb2tpZSBmYWlsZWRgLCBlcnIpOwogICAgcmV0dXJuIG51bGw7CiAgfQoKICBjb25zdCBzZXNzaW9uVmFsdWUgPSBwYXJzZVNldENvb2tpZUhlYWRlcihzaWduZWRDb29raWUpLmdldCgKICAgIHNlc3Npb25Ub2tlbk5hbWUsCiAgKT8udmFsdWU7CiAgaWYgKCFzZXNzaW9uVmFsdWUpIHsKICAgIGNvbnNvbGUuZXJyb3IoYCR7TE9HfSBzaWduZWQgU2V0LUNvb2tpZSBtaXNzaW5nIHNlc3Npb24gdG9rZW4gdmFsdWVgLCB7CiAgICAgIGNvb2tpZVByZXZpZXc6IHNpZ25lZENvb2tpZS5zbGljZSgwLCAxMjApLAogICAgfSk7CiAgICByZXR1cm4gbnVsbDsKICB9CgogIC8vIFByaW1hcnkgcGF0aDogVGFuU3RhY2sgU3RhcnQncyByZXNwb25zZSBjb29raWUgc3RvcmUgKHJlYWNoZXMgdGhlIGJyb3dzZXIpLgogIHRyeSB7CiAgICBjb25zdCB7IHNldENvb2tpZSB9ID0gYXdhaXQgaW1wb3J0KCJAdGFuc3RhY2svcmVhY3Qtc3RhcnQvc2VydmVyIik7CiAgICBzZXRDb29raWUoc2Vzc2lvblRva2VuTmFtZSwgc2Vzc2lvblZhbHVlLCB7CiAgICAgIHBhdGg6IGNvb2tpZU9wdGlvbnMucGF0aCA/PyAiLyIsCiAgICAgIGh0dHBPbmx5OiBjb29raWVPcHRpb25zLmh0dHBPbmx5ID8/IHRydWUsCiAgICAgIHNlY3VyZTogY29va2llT3B0aW9ucy5zZWN1cmUgPz8gdHJ1ZSwKICAgICAgc2FtZVNpdGU6IChjb29raWVPcHRpb25zLnNhbWVTaXRlIGFzICJsYXgiIHwgInN0cmljdCIgfCAibm9uZSIpID8/ICJsYXgiLAogICAgICBtYXhBZ2U6IHR5cGVvZiBtYXhBZ2UgPT09ICJudW1iZXIiID8gbWF4QWdlIDogdW5kZWZpbmVkLAogICAgICBkb21haW46IGNvb2tpZU9wdGlvbnMuZG9tYWluLAogICAgfSk7CiAgfSBjYXRjaCAoZXJyKSB7CiAgICBjb25zb2xlLmVycm9yKGAke0xPR30gVGFuU3RhY2sgc2V0Q29va2llIGZhaWxlZGAsIGVycik7CiAgfQoKICAvLyBBbHNvIHN0YXNoIG9uIEJldHRlciBBdXRoIHJlc3BvbnNlSGVhZGVycyBzbyBhZnRlci1ob29rcyAodGFuc3RhY2tTdGFydENvb2tpZXMpCiAgLy8gY2FuIGZvcndhcmQgaXQgaWYgdGhleSBydW4uCiAgdHJ5IHsKICAgIGNvbnN0IHJlc3BvbnNlSGVhZGVycyA9IGN0eC5jb250ZXh0LnJlc3BvbnNlSGVhZGVyczsKICAgIGlmIChyZXNwb25zZUhlYWRlcnMpIHsKICAgICAgcmVzcG9uc2VIZWFkZXJzLmFwcGVuZCgic2V0LWNvb2tpZSIsIHNpZ25lZENvb2tpZSk7CiAgICB9IGVsc2UgewogICAgICBjb25zb2xlLmVycm9yKGAke0xPR30gY3R4LmNvbnRleHQucmVzcG9uc2VIZWFkZXJzIGlzIG1pc3NpbmdgKTsKICAgIH0KICB9IGNhdGNoIChlcnIpIHsKICAgIGNvbnNvbGUuZXJyb3IoYCR7TE9HfSByZXNwb25zZUhlYWRlcnMuYXBwZW5kKHNldC1jb29raWUpIGZhaWxlZGAsIGVycik7CiAgfQoKICByZXR1cm4gc2Vzc2lvblZhbHVlOwp9CgovKioKICogRXhwaXJlIHRoZSBwcmV2aW91cyB1c2VyJ3MgYHNlc3Npb25fZGF0YWAgY29va2llIGNhY2hlIGFmdGVyIGFuIGlkZW50aXR5CiAqIHN3YXAuIFRoZSBjYWNoZSBpcyBzaWduZWQgYWdhaW5zdCB0aGUgb2xkIHNlc3Npb24gYW5kIG91dGxpdmVzIGl0ICg1LW1pbgogKiBUVEwpLCBzbyB3aXRob3V0IHRoaXMgYC9nZXQtc2Vzc2lvbmAga2VlcHMgc2VydmluZyB0aGUgcmVwbGFjZWQgdXNlci4KICogTWlycm9ycyBgZW1pdFNlc3Npb25Db29raWVgJ3MgZHVhbC1wYXRoIGRlbGl2ZXJ5OiBUYW5TdGFjaydzIHJlc3BvbnNlCiAqIGNvb2tpZSBzdG9yZSBwbHVzIEJldHRlciBBdXRoJ3MgYHJlc3BvbnNlSGVhZGVyc2AgYmFnLgogKi8KYXN5bmMgZnVuY3Rpb24gZXhwaXJlU2Vzc2lvbkRhdGFDb29raWUoCiAgY3R4OiBQYXJhbWV0ZXJzPFBhcmFtZXRlcnM8dHlwZW9mIGNyZWF0ZUF1dGhNaWRkbGV3YXJlPlswXT5bMF0sCiAgY29va2llOiB7IG5hbWU6IHN0cmluZzsgYXR0cmlidXRlczogeyBwYXRoPzogc3RyaW5nOyBzZWN1cmU/OiBib29sZWFuIH0gfSwKKTogUHJvbWlzZTx2b2lkPiB7CiAgY29uc3QgcGF0aCA9IGNvb2tpZS5hdHRyaWJ1dGVzLnBhdGggPz8gIi8iOwogIGNvbnN0IHNlY3VyZSA9IGNvb2tpZS5hdHRyaWJ1dGVzLnNlY3VyZSA/PyB0cnVlOwogIHRyeSB7CiAgICBjb25zdCB7IHNldENvb2tpZSB9ID0gYXdhaXQgaW1wb3J0KCJAdGFuc3RhY2svcmVhY3Qtc3RhcnQvc2VydmVyIik7CiAgICBzZXRDb29raWUoY29va2llLm5hbWUsICIiLCB7CiAgICAgIHBhdGgsCiAgICAgIGh0dHBPbmx5OiB0cnVlLAogICAgICBzZWN1cmUsCiAgICAgIHNhbWVTaXRlOiAibGF4IiwKICAgICAgbWF4QWdlOiAwLAogICAgfSk7CiAgfSBjYXRjaCAoZXJyKSB7CiAgICBjb25zb2xlLmVycm9yKGAke0xPR30gVGFuU3RhY2sgc2V0Q29va2llIChleHBpcmUgc2Vzc2lvbl9kYXRhKSBmYWlsZWRgLCBlcnIpOwogIH0KICB0cnkgewogICAgY3R4LmNvbnRleHQucmVzcG9uc2VIZWFkZXJzPy5hcHBlbmQoCiAgICAgICJzZXQtY29va2llIiwKICAgICAgYCR7Y29va2llLm5hbWV9PTsgUGF0aD0ke3BhdGh9OyBIdHRwT25seTsgYCArCiAgICAgICAgYCR7c2VjdXJlID8gIlNlY3VyZTsgIiA6ICIifVNhbWVTaXRlPUxheDsgTWF4LUFnZT0wYCwKICAgICk7CiAgfSBjYXRjaCAoZXJyKSB7CiAgICBjb25zb2xlLmVycm9yKAogICAgICBgJHtMT0d9IHJlc3BvbnNlSGVhZGVycy5hcHBlbmQgKGV4cGlyZSBzZXNzaW9uX2RhdGEpIGZhaWxlZGAsCiAgICAgIGVyciwKICAgICk7CiAgfQp9CgovKioKICogV3JpdGUgb3IgY2xlYXIgdGhlIGNsaWVudC1yZWFkYWJsZSBnYXRlLXNlc3Npb24gbWFya2VyCiAqIChgZ2F0ZS1zZXNzaW9uLW1hcmtlci50c2ApLCB0aHJvdWdoIHRoZSBzYW1lIGR1YWwtcGF0aCBkZWxpdmVyeSBhcwogKiBgZW1pdFNlc3Npb25Db29raWVgLiBOb3QgSHR0cE9ubHkgYnkgZGVzaWduOiBgVXNlckJ1dHRvbmAgcmVhZHMgaXQgdG8gaGlkZQogKiBzaWduLW91dCBmb3IgZ2F0ZSBzZXNzaW9ucyAoc2lnbmluZyBvdXQgd291bGQgcmUtbWF0ZXJpYWxpemUgaW5zdGFudGx5KS4KICovCmFzeW5jIGZ1bmN0aW9uIHdyaXRlR2F0ZU1hcmtlckNvb2tpZSgKICBjdHg6IFBhcmFtZXRlcnM8UGFyYW1ldGVyczx0eXBlb2YgY3JlYXRlQXV0aE1pZGRsZXdhcmU+WzBdPlswXSwKICBjbGVhcjogYm9vbGVhbiwKKTogUHJvbWlzZTx2b2lkPiB7CiAgY29uc3Qgc2Vzc2lvbk1heEFnZSA9IGN0eC5jb250ZXh0LnNlc3Npb25Db25maWcuZXhwaXJlc0luOwogIGNvbnN0IG1heEFnZSA9IGNsZWFyCiAgICA/IDAKICAgIDogdHlwZW9mIHNlc3Npb25NYXhBZ2UgPT09ICJudW1iZXIiCiAgICAgID8gc2Vzc2lvbk1heEFnZQogICAgICA6IHVuZGVmaW5lZDsKICBjb25zdCB2YWx1ZSA9IGNsZWFyID8gIiIgOiAiMSI7CiAgdHJ5IHsKICAgIGNvbnN0IHsgc2V0Q29va2llIH0gPSBhd2FpdCBpbXBvcnQoIkB0YW5zdGFjay9yZWFjdC1zdGFydC9zZXJ2ZXIiKTsKICAgIHNldENvb2tpZShHQVRFX1NFU1NJT05fTUFSS0VSX0NPT0tJRSwgdmFsdWUsIHsKICAgICAgcGF0aDogIi8iLAogICAgICBodHRwT25seTogZmFsc2UsCiAgICAgIHNlY3VyZTogdHJ1ZSwKICAgICAgc2FtZVNpdGU6ICJsYXgiLAogICAgICBtYXhBZ2UsCiAgICB9KTsKICB9IGNhdGNoIChlcnIpIHsKICAgIGNvbnNvbGUuZXJyb3IoYCR7TE9HfSBUYW5TdGFjayBzZXRDb29raWUgKGdhdGUgbWFya2VyKSBmYWlsZWRgLCBlcnIpOwogIH0KICB0cnkgewogICAgY3R4LmNvbnRleHQucmVzcG9uc2VIZWFkZXJzPy5hcHBlbmQoCiAgICAgICJzZXQtY29va2llIiwKICAgICAgYCR7R0FURV9TRVNTSU9OX01BUktFUl9DT09LSUV9PSR7dmFsdWV9OyBQYXRoPS87IFNlY3VyZTsgU2FtZVNpdGU9TGF4YCArCiAgICAgICAgKG1heEFnZSA9PT0gdW5kZWZpbmVkID8gIiIgOiBgOyBNYXgtQWdlPSR7bWF4QWdlfWApLAogICAgKTsKICB9IGNhdGNoIChlcnIpIHsKICAgIGNvbnNvbGUuZXJyb3IoYCR7TE9HfSByZXNwb25zZUhlYWRlcnMuYXBwZW5kIChnYXRlIG1hcmtlcikgZmFpbGVkYCwgZXJyKTsKICB9Cn0KCi8qKgogKiBDbGVhciBhIHN0YWxlIG1hcmtlciB3aGVuIGEgYC9nZXQtc2Vzc2lvbmAgYXJyaXZlcyB3aXRob3V0IGB4LWdyb2staWRlbnRpdHlgOgogKiB0aGUgYnJvd3NlciBpcyBubyBsb25nZXIgYmVoaW5kIGEgZ2F0ZSB2aWV3ZXIgKHJldHVybmVkIGFub255bW91c2x5LCBvciB0aGUKICogc2Vzc2lvbiBpcyBhIGJyb2tlciBvbmUpLCBzbyBzaWduLW91dCBtdXN0IG5vdCBzdGF5IGhpZGRlbi4gRW1pdHMgdGhlCiAqIE1heC1BZ2U9MCBjbGVhciBvbmx5IHdoZW4gdGhlIG1hcmtlciBpcyBhY3R1YWxseSBvbiB0aGUgcmVxdWVzdC4KICovCmFzeW5jIGZ1bmN0aW9uIGNsZWFyR2F0ZU1hcmtlcklmUHJlc2VudCgKICBjdHg6IFBhcmFtZXRlcnM8UGFyYW1ldGVyczx0eXBlb2YgY3JlYXRlQXV0aE1pZGRsZXdhcmU+WzBdPlswXSwKICBpbmJvdW5kOiBIZWFkZXJzLAopOiBQcm9taXNlPHZvaWQ+IHsKICBjb25zdCBjb29raWVIZWFkZXIgPSBpbmJvdW5kLmdldCgiY29va2llIikgPz8gIiI7CiAgaWYgKCFjb29raWVIZWFkZXIuaW5jbHVkZXMoYCR7R0FURV9TRVNTSU9OX01BUktFUl9DT09LSUV9PWApKSByZXR1cm47CiAgYXdhaXQgd3JpdGVHYXRlTWFya2VyQ29va2llKGN0eCwgdHJ1ZSk7Cn0KCi8qKiBEcm9wIGEgY29va2llIGZyb20gdGhlIHJlcXVlc3QgYENvb2tpZWAgaGVhZGVyIChpbnZlcnNlIG9mIGBzZXRSZXF1ZXN0Q29va2llYCkuICovCmZ1bmN0aW9uIHJlbW92ZVJlcXVlc3RDb29raWUoaGVhZGVyczogSGVhZGVycywgbmFtZTogc3RyaW5nKTogdm9pZCB7CiAgY29uc3QgY29va2llSGVhZGVyID0gaGVhZGVycy5nZXQoImNvb2tpZSIpOwogIGlmICghY29va2llSGVhZGVyKSByZXR1cm47CiAgY29uc3Qga2VwdCA9IGNvb2tpZUhlYWRlcgogICAgLnNwbGl0KCI7IikKICAgIC5tYXAoKHBhaXIpID0+IHBhaXIudHJpbSgpKQogICAgLmZpbHRlcigocGFpcikgPT4gcGFpciAmJiAhcGFpci5zdGFydHNXaXRoKGAke25hbWV9PWApKTsKICBpZiAoa2VwdC5sZW5ndGggPiAwKSB7CiAgICBoZWFkZXJzLnNldCgiY29va2llIiwga2VwdC5qb2luKCI7ICIpKTsKICB9IGVsc2UgewogICAgaGVhZGVycy5kZWxldGUoImNvb2tpZSIpOwogIH0KfQoKZXhwb3J0IGZ1bmN0aW9uIGdhdGVJZGVudGl0eVNlc3Npb25zKCkgewogIHJldHVybiB7CiAgICBpZDogImdyb2stZ2F0ZS1pZGVudGl0eSIsCiAgICBob29rczogewogICAgICBiZWZvcmU6IFsKICAgICAgICB7CiAgICAgICAgICBtYXRjaGVyOiAoY3R4OiB7IHBhdGg/OiBzdHJpbmcgfSkgPT4gY3R4LnBhdGggPT09ICIvZ2V0LXNlc3Npb24iLAogICAgICAgICAgaGFuZGxlcjogY3JlYXRlQXV0aE1pZGRsZXdhcmUoYXN5bmMgKGN0eCkgPT4gewogICAgICAgICAgICBpZiAoIWdhdGVJZGVudGl0eUVuYWJsZWQoKSkgcmV0dXJuOwogICAgICAgICAgICBjb25zdCBpbmJvdW5kID0gY3R4LnJlcXVlc3Q/LmhlYWRlcnMgPz8gY3R4LmhlYWRlcnM7CiAgICAgICAgICAgIGlmICghaW5ib3VuZCkgewogICAgICAgICAgICAgIGNvbnNvbGUuZXJyb3IoYCR7TE9HfSBubyByZXF1ZXN0IGhlYWRlcnMgb24gL2dldC1zZXNzaW9uYCk7CiAgICAgICAgICAgICAgcmV0dXJuOwogICAgICAgICAgICB9CiAgICAgICAgICAgIC8vIEJlYXJlciBhdXRoIChsaXZlLXByZXZpZXcgcG9wdXApIGFscmVhZHkgY2FycmllcyBhIHNlc3Npb24g4oCUIGxlYXZlIGl0IGFsb25lLgogICAgICAgICAgICBpZiAoaW5ib3VuZC5nZXQoImF1dGhvcml6YXRpb24iKSkgcmV0dXJuOwogICAgICAgICAgICBpZiAoIWluYm91bmQuZ2V0KEdBVEVfSURFTlRJVFlfSEVBREVSKSkgewogICAgICAgICAgICAgIGF3YWl0IGNsZWFyR2F0ZU1hcmtlcklmUHJlc2VudChjdHgsIGluYm91bmQpOwogICAgICAgICAgICAgIHJldHVybjsKICAgICAgICAgICAgfQoKICAgICAgICAgICAgY29uc3QgaWRlbnRpdHkgPSBhd2FpdCBnYXRlSWRlbnRpdHlGcm9tSGVhZGVycyhpbmJvdW5kKTsKICAgICAgICAgICAgaWYgKCFpZGVudGl0eSkgewogICAgICAgICAgICAgIGNvbnNvbGUuZXJyb3IoCiAgICAgICAgICAgICAgICBgJHtMT0d9ICR7R0FURV9JREVOVElUWV9IRUFERVJ9IHByZXNlbnQgYnV0IHZlcmlmaWNhdGlvbiBmYWlsZWRgLAogICAgICAgICAgICAgICk7CiAgICAgICAgICAgICAgcmV0dXJuOwogICAgICAgICAgICB9CgogICAgICAgICAgICBjb25zdCBzZXNzaW9uQ29va2llTmFtZSA9IGN0eC5jb250ZXh0LmF1dGhDb29raWVzLnNlc3Npb25Ub2tlbi5uYW1lOwogICAgICAgICAgICBjb25zdCBjb29raWVIZWFkZXIgPSBpbmJvdW5kLmdldCgiY29va2llIikgPz8gIiI7CiAgICAgICAgICAgIGlmIChjb29raWVIZWFkZXIuaW5jbHVkZXMoYCR7c2Vzc2lvbkNvb2tpZU5hbWV9PWApKSB7CiAgICAgICAgICAgICAgY29uc3QgZXhpc3RpbmcgPSBhd2FpdCBnZXRTZXNzaW9uRnJvbUN0eChjdHgpLmNhdGNoKChlcnIpID0+IHsKICAgICAgICAgICAgICAgIGNvbnNvbGUuZXJyb3IoYCR7TE9HfSBnZXRTZXNzaW9uRnJvbUN0eCBmYWlsZWRgLCBlcnIpOwogICAgICAgICAgICAgICAgcmV0dXJuIG51bGw7CiAgICAgICAgICAgICAgfSk7CiAgICAgICAgICAgICAgaWYgKGV4aXN0aW5nPy5zZXNzaW9uICYmIGV4aXN0aW5nLnVzZXIpIHsKICAgICAgICAgICAgICAgIGNvbnN0IGFjY291bnRzID0gYXdhaXQgY3R4LmNvbnRleHQuaW50ZXJuYWxBZGFwdGVyCiAgICAgICAgICAgICAgICAgIC5maW5kQWNjb3VudHMoZXhpc3RpbmcudXNlci5pZCkKICAgICAgICAgICAgICAgICAgLmNhdGNoKChlcnIpID0+IHsKICAgICAgICAgICAgICAgICAgICBjb25zb2xlLmVycm9yKGAke0xPR30gZmluZEFjY291bnRzIGZhaWxlZGAsIGVycik7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIG51bGw7CiAgICAgICAgICAgICAgICAgIH0pOwogICAgICAgICAgICAgICAgaWYgKCFhY2NvdW50cykgewogICAgICAgICAgICAgICAgICBjb25zb2xlLmVycm9yKAogICAgICAgICAgICAgICAgICAgIGAke0xPR30gY291bGQgbm90IGxvYWQgYWNjb3VudHMgZm9yIGV4aXN0aW5nIHNlc3Npb24gdXNlcmAsCiAgICAgICAgICAgICAgICAgICAgeyB1c2VySWQ6IGV4aXN0aW5nLnVzZXIuaWQgfSwKICAgICAgICAgICAgICAgICAgKTsKICAgICAgICAgICAgICAgICAgcmV0dXJuOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKAogICAgICAgICAgICAgICAgICBzZXNzaW9uQm91bmRUb0dhdGVJZGVudGl0eSgKICAgICAgICAgICAgICAgICAgICBhY2NvdW50cywKICAgICAgICAgICAgICAgICAgICBpZGVudGl0eS5zdWIsCiAgICAgICAgICAgICAgICAgICAgR0FURV9QUk9WSURFUl9JRCwKICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgIGF3YWl0IHdyaXRlR2F0ZU1hcmtlckNvb2tpZShjdHgsIGZhbHNlKTsKICAgICAgICAgICAgICAgICAgcmV0dXJuOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgYXdhaXQgY3R4LmNvbnRleHQuaW50ZXJuYWxBZGFwdGVyCiAgICAgICAgICAgICAgICAgIC5kZWxldGVTZXNzaW9uKGV4aXN0aW5nLnNlc3Npb24udG9rZW4pCiAgICAgICAgICAgICAgICAgIC5jYXRjaCgoZXJyKSA9PiB7CiAgICAgICAgICAgICAgICAgICAgY29uc29sZS5lcnJvcigKICAgICAgICAgICAgICAgICAgICAgIGAke0xPR30gZGVsZXRlU2Vzc2lvbiAoc3RhbGUgbm9uLWdhdGUgc2Vzc2lvbikgZmFpbGVkYCwKICAgICAgICAgICAgICAgICAgICAgIGVyciwKICAgICAgICAgICAgICAgICAgICApOwogICAgICAgICAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgICAgICAgICAgICB9KTsKICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgY29uc3QgcmVzdWx0ID0gYXdhaXQgaGFuZGxlT0F1dGhVc2VySW5mbyhjdHgsIHsKICAgICAgICAgICAgICAgIHVzZXJJbmZvOiBnYXRlSWRlbnRpdHlVc2VySW5mbyhpZGVudGl0eSksCiAgICAgICAgICAgICAgICBhY2NvdW50OiB7CiAgICAgICAgICAgICAgICAgIHByb3ZpZGVySWQ6IEdBVEVfUFJPVklERVJfSUQsCiAgICAgICAgICAgICAgICAgIGlzc3VlcjogR0FURV9BQ0NPVU5UX0lTU1VFUiwKICAgICAgICAgICAgICAgICAgYWNjb3VudElkOiBpZGVudGl0eS5zdWIsCiAgICAgICAgICAgICAgICB9IGFzIEdhdGVBY2NvdW50LAogICAgICAgICAgICAgIH0pOwogICAgICAgICAgICAgIGlmIChyZXN1bHQuZXJyb3IgfHwgIXJlc3VsdC5kYXRhKSB7CiAgICAgICAgICAgICAgICBjb25zb2xlLmVycm9yKGAke0xPR30gaGFuZGxlT0F1dGhVc2VySW5mbyBmYWlsZWRgLCB7CiAgICAgICAgICAgICAgICAgIGVycm9yOiByZXN1bHQuZXJyb3IsCiAgICAgICAgICAgICAgICAgIGhhc0RhdGE6IEJvb2xlYW4ocmVzdWx0LmRhdGEpLAogICAgICAgICAgICAgICAgICBzdWI6IGlkZW50aXR5LnN1YiwKICAgICAgICAgICAgICAgIH0pOwogICAgICAgICAgICAgICAgcmV0dXJuOwogICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgLy8gUGVyc2lzdCBzZXNzaW9uIHJvd3MgKyBpbnRlcm5hbCBuZXdTZXNzaW9uIHN0YXRlLgogICAgICAgICAgICAgIGF3YWl0IHNldFNlc3Npb25Db29raWUoY3R4LCByZXN1bHQuZGF0YSk7CgogICAgICAgICAgICAgIC8vIEV4cGxpY2l0bHkgc2lnbiB0aGUgdG9rZW4gYW5kIGVtaXQgU2V0LUNvb2tpZSDigJQgZG8gTk9UIHJlbHkgb24KICAgICAgICAgICAgICAvLyByZWFkaW5nIGl0IGJhY2sgZnJvbSBjdHguY29udGV4dC5yZXNwb25zZUhlYWRlcnMgKG9mdGVuIGVtcHR5CiAgICAgICAgICAgICAgLy8gaGVyZSwgd2hpY2ggcHJldmlvdXNseSBjYXVzZWQgYSBzaWxlbnQgc2lnbmVkLW91dCByZW5kZXIpLgogICAgICAgICAgICAgIGNvbnN0IHNlc3Npb25WYWx1ZSA9IGF3YWl0IGVtaXRTZXNzaW9uQ29va2llKAogICAgICAgICAgICAgICAgY3R4LAogICAgICAgICAgICAgICAgc2Vzc2lvbkNvb2tpZU5hbWUsCiAgICAgICAgICAgICAgICByZXN1bHQuZGF0YS5zZXNzaW9uLnRva2VuLAogICAgICAgICAgICAgICk7CiAgICAgICAgICAgICAgaWYgKCFzZXNzaW9uVmFsdWUpIHsKICAgICAgICAgICAgICAgIGNvbnNvbGUuZXJyb3IoCiAgICAgICAgICAgICAgICAgIGAke0xPR30gc2Vzc2lvbiBjcmVhdGVkIGluIERCIGJ1dCBjb29raWUgd2FzIG5vdCBlbWl0dGVkYCwKICAgICAgICAgICAgICAgICAgeyB1c2VySWQ6IHJlc3VsdC5kYXRhLnVzZXIuaWQgfSwKICAgICAgICAgICAgICAgICk7CiAgICAgICAgICAgICAgICByZXR1cm47CiAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICBhd2FpdCB3cml0ZUdhdGVNYXJrZXJDb29raWUoY3R4LCBmYWxzZSk7CgogICAgICAgICAgICAgIGNvbnN0IHNlc3Npb25EYXRhQ29va2llID0gY3R4LmNvbnRleHQuYXV0aENvb2tpZXMuc2Vzc2lvbkRhdGE7CiAgICAgICAgICAgICAgYXdhaXQgZXhwaXJlU2Vzc2lvbkRhdGFDb29raWUoY3R4LCBzZXNzaW9uRGF0YUNvb2tpZSk7CgogICAgICAgICAgICAgIC8vIEluamVjdCB0aGUgY29va2llIGludG8gdGhpcyByZXF1ZXN0IHNvIHRoZSByZXN0IG9mIC9nZXQtc2Vzc2lvbgogICAgICAgICAgICAgIC8vIHJlc29sdmVzIHRoZSBuZXdseSBjcmVhdGVkIHNlc3Npb24gaW4gdGhlIHNhbWUgcm91bmQtdHJpcC4KICAgICAgICAgICAgICBjb25zdCBoZWFkZXJzID0gbmV3IEhlYWRlcnMoCiAgICAgICAgICAgICAgICBPYmplY3QuZnJvbUVudHJpZXMoaW5ib3VuZC5lbnRyaWVzKCkpLAogICAgICAgICAgICAgICk7CiAgICAgICAgICAgICAgc2V0UmVxdWVzdENvb2tpZShoZWFkZXJzLCBzZXNzaW9uQ29va2llTmFtZSwgc2Vzc2lvblZhbHVlKTsKICAgICAgICAgICAgICByZW1vdmVSZXF1ZXN0Q29va2llKGhlYWRlcnMsIHNlc3Npb25EYXRhQ29va2llLm5hbWUpOwogICAgICAgICAgICAgIHJldHVybiB7IGNvbnRleHQ6IHsgaGVhZGVycyB9IH07CiAgICAgICAgICAgIH0gY2F0Y2ggKGVycikgewogICAgICAgICAgICAgIGNvbnNvbGUuZXJyb3IoYCR7TE9HfSBnYXRlIGlkZW50aXR5IHNlc3Npb24gaG9vayB0aHJld2AsIGVycik7CiAgICAgICAgICAgICAgcmV0dXJuOwogICAgICAgICAgICB9CiAgICAgICAgICB9KSwKICAgICAgICB9LAogICAgICBdLAogICAgfSwKICB9IHNhdGlzZmllcyBCZXR0ZXJBdXRoUGx1Z2luOwp9Cg==
+import type { BetterAuthPlugin } from "better-auth";
+import { createAuthMiddleware, getSessionFromCtx } from "better-auth/api";
+import {
+  parseSetCookieHeader,
+  setRequestCookie,
+  setSessionCookie,
+} from "better-auth/cookies";
+import { handleOAuthUserInfo } from "better-auth/oauth2";
+import {
+  GATE_IDENTITY_HEADER,
+  gateIdentityEnabled,
+  gateIdentityFromHeaders,
+  gateIdentityUserInfo,
+  sessionBoundToGateIdentity,
+} from "./gate-identity.server";
+import { GATE_SESSION_MARKER_COOKIE } from "./gate-session-marker";
+
+export const GATE_PROVIDER_ID = "grok-gate";
+const GATE_ACCOUNT_ISSUER = "https://grok.com";
+const LOG = "[gate-identity]";
+
+type GateAccount = Parameters<typeof handleOAuthUserInfo>[1]["account"];
+
+/**
+ * Emit the signed session cookie so the browser actually receives it.
+ *
+ * `setSessionCookie` writes into the Better Auth middleware header bag, but on
+ * TanStack Start that bag is not always copied onto the final HTTP response
+ * (the response can end up with no `Set-Cookie`). Sign the token ourselves and
+ * push it through TanStack's `setCookie` + `responseHeaders` so both the
+ * framework cookie store and any after-hooks see it.
+ */
+async function emitSessionCookie(
+  ctx: Parameters<Parameters<typeof createAuthMiddleware>[0]>[0],
+  sessionTokenName: string,
+  sessionToken: string,
+): Promise<string | null> {
+  const attributes = ctx.context.authCookies.sessionToken.attributes;
+  const maxAge = ctx.context.sessionConfig.expiresIn;
+  const cookieOptions = {
+    ...attributes,
+    maxAge,
+  };
+
+  let signedCookie: string;
+  try {
+    signedCookie = await ctx.setSignedCookie(
+      sessionTokenName,
+      sessionToken,
+      ctx.context.secret,
+      cookieOptions,
+    );
+  } catch (err) {
+    console.error(`${LOG} setSignedCookie failed`, err);
+    return null;
+  }
+
+  const sessionValue = parseSetCookieHeader(signedCookie).get(
+    sessionTokenName,
+  )?.value;
+  if (!sessionValue) {
+    console.error(`${LOG} signed Set-Cookie missing session token value`, {
+      cookiePreview: signedCookie.slice(0, 120),
+    });
+    return null;
+  }
+
+  // Primary path: TanStack Start's response cookie store (reaches the browser).
+  try {
+    const { setCookie } = await import("@tanstack/react-start/server");
+    setCookie(sessionTokenName, sessionValue, {
+      path: cookieOptions.path ?? "/",
+      httpOnly: cookieOptions.httpOnly ?? true,
+      secure: cookieOptions.secure ?? true,
+      sameSite: (cookieOptions.sameSite as "lax" | "strict" | "none") ?? "lax",
+      maxAge: typeof maxAge === "number" ? maxAge : undefined,
+      domain: cookieOptions.domain,
+    });
+  } catch (err) {
+    console.error(`${LOG} TanStack setCookie failed`, err);
+  }
+
+  // Also stash on Better Auth responseHeaders so after-hooks (tanstackStartCookies)
+  // can forward it if they run.
+  try {
+    const responseHeaders = ctx.context.responseHeaders;
+    if (responseHeaders) {
+      responseHeaders.append("set-cookie", signedCookie);
+    } else {
+      console.error(`${LOG} ctx.context.responseHeaders is missing`);
+    }
+  } catch (err) {
+    console.error(`${LOG} responseHeaders.append(set-cookie) failed`, err);
+  }
+
+  return sessionValue;
+}
+
+/**
+ * Expire the previous user's `session_data` cookie cache after an identity
+ * swap. The cache is signed against the old session and outlives it (5-min
+ * TTL), so without this `/get-session` keeps serving the replaced user.
+ * Mirrors `emitSessionCookie`'s dual-path delivery: TanStack's response
+ * cookie store plus Better Auth's `responseHeaders` bag.
+ */
+async function expireSessionDataCookie(
+  ctx: Parameters<Parameters<typeof createAuthMiddleware>[0]>[0],
+  cookie: { name: string; attributes: { path?: string; secure?: boolean } },
+): Promise<void> {
+  const path = cookie.attributes.path ?? "/";
+  const secure = cookie.attributes.secure ?? true;
+  try {
+    const { setCookie } = await import("@tanstack/react-start/server");
+    setCookie(cookie.name, "", {
+      path,
+      httpOnly: true,
+      secure,
+      sameSite: "lax",
+      maxAge: 0,
+    });
+  } catch (err) {
+    console.error(`${LOG} TanStack setCookie (expire session_data) failed`, err);
+  }
+  try {
+    ctx.context.responseHeaders?.append(
+      "set-cookie",
+      `${cookie.name}=; Path=${path}; HttpOnly; ` +
+        `${secure ? "Secure; " : ""}SameSite=Lax; Max-Age=0`,
+    );
+  } catch (err) {
+    console.error(
+      `${LOG} responseHeaders.append (expire session_data) failed`,
+      err,
+    );
+  }
+}
+
+/**
+ * Write or clear the client-readable gate-session marker
+ * (`gate-session-marker.ts`), through the same dual-path delivery as
+ * `emitSessionCookie`. Not HttpOnly by design: `UserButton` reads it to hide
+ * sign-out for gate sessions (signing out would re-materialize instantly).
+ */
+async function writeGateMarkerCookie(
+  ctx: Parameters<Parameters<typeof createAuthMiddleware>[0]>[0],
+  clear: boolean,
+): Promise<void> {
+  const sessionMaxAge = ctx.context.sessionConfig.expiresIn;
+  const maxAge = clear
+    ? 0
+    : typeof sessionMaxAge === "number"
+      ? sessionMaxAge
+      : undefined;
+  const value = clear ? "" : "1";
+  try {
+    const { setCookie } = await import("@tanstack/react-start/server");
+    setCookie(GATE_SESSION_MARKER_COOKIE, value, {
+      path: "/",
+      httpOnly: false,
+      secure: true,
+      sameSite: "lax",
+      maxAge,
+    });
+  } catch (err) {
+    console.error(`${LOG} TanStack setCookie (gate marker) failed`, err);
+  }
+  try {
+    ctx.context.responseHeaders?.append(
+      "set-cookie",
+      `${GATE_SESSION_MARKER_COOKIE}=${value}; Path=/; Secure; SameSite=Lax` +
+        (maxAge === undefined ? "" : `; Max-Age=${maxAge}`),
+    );
+  } catch (err) {
+    console.error(`${LOG} responseHeaders.append (gate marker) failed`, err);
+  }
+}
+
+/**
+ * Clear a stale marker when a `/get-session` arrives without `x-grok-identity`:
+ * the browser is no longer behind a gate viewer (returned anonymously, or the
+ * session is a broker one), so sign-out must not stay hidden. Emits the
+ * Max-Age=0 clear only when the marker is actually on the request.
+ */
+async function clearGateMarkerIfPresent(
+  ctx: Parameters<Parameters<typeof createAuthMiddleware>[0]>[0],
+  inbound: Headers,
+): Promise<void> {
+  const cookieHeader = inbound.get("cookie") ?? "";
+  if (!cookieHeader.includes(`${GATE_SESSION_MARKER_COOKIE}=`)) return;
+  await writeGateMarkerCookie(ctx, true);
+}
+
+/** Drop a cookie from the request `Cookie` header (inverse of `setRequestCookie`). */
+function removeRequestCookie(headers: Headers, name: string): void {
+  const cookieHeader = headers.get("cookie");
+  if (!cookieHeader) return;
+  const kept = cookieHeader
+    .split(";")
+    .map((pair) => pair.trim())
+    .filter((pair) => pair && !pair.startsWith(`${name}=`));
+  if (kept.length > 0) {
+    headers.set("cookie", kept.join("; "));
+  } else {
+    headers.delete("cookie");
+  }
+}
+
+export function gateIdentitySessions() {
+  return {
+    id: "grok-gate-identity",
+    hooks: {
+      before: [
+        {
+          matcher: (ctx: { path?: string }) => ctx.path === "/get-session",
+          handler: createAuthMiddleware(async (ctx) => {
+            if (!gateIdentityEnabled()) return;
+            const inbound = ctx.request?.headers ?? ctx.headers;
+            if (!inbound) {
+              console.error(`${LOG} no request headers on /get-session`);
+              return;
+            }
+            // Bearer auth (live-preview popup) already carries a session — leave it alone.
+            if (inbound.get("authorization")) return;
+            if (!inbound.get(GATE_IDENTITY_HEADER)) {
+              await clearGateMarkerIfPresent(ctx, inbound);
+              return;
+            }
+
+            const identity = await gateIdentityFromHeaders(inbound);
+            if (!identity) {
+              console.error(
+                `${LOG} ${GATE_IDENTITY_HEADER} present but verification failed`,
+              );
+              return;
+            }
+
+            const sessionCookieName = ctx.context.authCookies.sessionToken.name;
+            const cookieHeader = inbound.get("cookie") ?? "";
+            if (cookieHeader.includes(`${sessionCookieName}=`)) {
+              const existing = await getSessionFromCtx(ctx).catch((err) => {
+                console.error(`${LOG} getSessionFromCtx failed`, err);
+                return null;
+              });
+              if (existing?.session && existing.user) {
+                const accounts = await ctx.context.internalAdapter
+                  .findAccounts(existing.user.id)
+                  .catch((err) => {
+                    console.error(`${LOG} findAccounts failed`, err);
+                    return null;
+                  });
+                if (!accounts) {
+                  console.error(
+                    `${LOG} could not load accounts for existing session user`,
+                    { userId: existing.user.id },
+                  );
+                  return;
+                }
+                if (
+                  sessionBoundToGateIdentity(
+                    accounts,
+                    identity.sub,
+                    GATE_PROVIDER_ID,
+                  )
+                ) {
+                  await writeGateMarkerCookie(ctx, false);
+                  return;
+                }
+                await ctx.context.internalAdapter
+                  .deleteSession(existing.session.token)
+                  .catch((err) => {
+                    console.error(
+                      `${LOG} deleteSession (stale non-gate session) failed`,
+                      err,
+                    );
+                    return null;
+                  });
+              }
+            }
+
+            try {
+              const result = await handleOAuthUserInfo(ctx, {
+                userInfo: gateIdentityUserInfo(identity),
+                account: {
+                  providerId: GATE_PROVIDER_ID,
+                  issuer: GATE_ACCOUNT_ISSUER,
+                  accountId: identity.sub,
+                } as GateAccount,
+              });
+              if (result.error || !result.data) {
+                console.error(`${LOG} handleOAuthUserInfo failed`, {
+                  error: result.error,
+                  hasData: Boolean(result.data),
+                  sub: identity.sub,
+                });
+                return;
+              }
+
+              // Persist session rows + internal newSession state.
+              await setSessionCookie(ctx, result.data);
+
+              // Explicitly sign the token and emit Set-Cookie — do NOT rely on
+              // reading it back from ctx.context.responseHeaders (often empty
+              // here, which previously caused a silent signed-out render).
+              const sessionValue = await emitSessionCookie(
+                ctx,
+                sessionCookieName,
+                result.data.session.token,
+              );
+              if (!sessionValue) {
+                console.error(
+                  `${LOG} session created in DB but cookie was not emitted`,
+                  { userId: result.data.user.id },
+                );
+                return;
+              }
+
+              await writeGateMarkerCookie(ctx, false);
+
+              const sessionDataCookie = ctx.context.authCookies.sessionData;
+              await expireSessionDataCookie(ctx, sessionDataCookie);
+
+              // Inject the cookie into this request so the rest of /get-session
+              // resolves the newly created session in the same round-trip.
+              const headers = new Headers(
+                Object.fromEntries(inbound.entries()),
+              );
+              setRequestCookie(headers, sessionCookieName, sessionValue);
+              removeRequestCookie(headers, sessionDataCookie.name);
+              return { context: { headers } };
+            } catch (err) {
+              console.error(`${LOG} gate identity session hook threw`, err);
+              return;
+            }
+          }),
+        },
+      ],
+    },
+  } satisfies BetterAuthPlugin;
+}

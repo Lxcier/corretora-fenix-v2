@@ -1,1 +1,120 @@
-aW1wb3J0IHsgdXNlRWZmZWN0LCB1c2VSZWYsIHVzZVN0YXRlIH0gZnJvbSAicmVhY3QiOwppbXBvcnQgeyBpc0ZyYW1lZCB9IGZyb20gIi4vbG9naW4udHMiOwppbXBvcnQgeyBnZXRDb25uZWN0b3JSZWFkaW5lc3MgfSBmcm9tICIuL3JlYWRpbmVzcy50cyI7CmltcG9ydCB7CiAgUkVBRElORVNTX1BST0JFX01BWF9UT1RBTF9NUywKICByZWFkaW5lc3NQcm9iZURlbGF5TXMsCiAgcmVhZGluZXNzUHJvYmVFeGhhdXN0ZWQsCn0gZnJvbSAiLi9yZWFkaW5lc3Mtc2NoZWR1bGUudHMiOwppbXBvcnQgeyBDT05ORUNUT1JfVE9LRU5fUkVBRFlfRVZFTlQgfSBmcm9tICIuL3R5cGVzLnRzIjsKCmV4cG9ydCB0eXBlIENvbm5lY3RvcldhaXRTdGF0dXMgPQogIHwgImlkbGUiCiAgfCAid2FpdGluZyIKICB8ICJ0aW1lZF9vdXQiCiAgfCAibm90X2VtYmVkZGVkIjsKCmV4cG9ydCBjb25zdCBSRUFESU5FU1NfUFJPQkVfVElNRU9VVF9NUyA9IDEwXzAwMDsKCmZ1bmN0aW9uIHdpdGhUaW1lb3V0PFQ+KHByb21pc2U6IFByb21pc2U8VD4sIG1zOiBudW1iZXIpOiBQcm9taXNlPFQgfCBudWxsPiB7CiAgcmV0dXJuIG5ldyBQcm9taXNlKChyZXNvbHZlKSA9PiB7CiAgICBjb25zdCB0aW1lciA9IHNldFRpbWVvdXQoKCkgPT4gcmVzb2x2ZShudWxsKSwgbXMpOwogICAgY29uc3Qgc2V0dGxlID0gKHZhbHVlOiBUIHwgbnVsbCkgPT4gewogICAgICBjbGVhclRpbWVvdXQodGltZXIpOwogICAgICByZXNvbHZlKHZhbHVlKTsKICAgIH07CiAgICBwcm9taXNlLnRoZW4oc2V0dGxlLCAoKSA9PiBzZXR0bGUobnVsbCkpOwogIH0pOwp9Cgphc3luYyBmdW5jdGlvbiBpc0Nvbm5lY3RvclJlYWR5KCk6IFByb21pc2U8Ym9vbGVhbj4gewogIGNvbnN0IHJlc3VsdCA9IGF3YWl0IHdpdGhUaW1lb3V0KAogICAgZ2V0Q29ubmVjdG9yUmVhZGluZXNzKCksCiAgICBSRUFESU5FU1NfUFJPQkVfVElNRU9VVF9NUywKICApOwogIHJldHVybiByZXN1bHQ/LnJlYWR5ID09PSB0cnVlOwp9CgovKioKICogV2hpbGUgYHdhaXRpbmdgIGlzIHRydWUgKGEgY29ubmVjdG9yIGNhbGwgcmV0dXJuZWQgYHBlbmRpbmdgKSwgcHJvYmVzIHRoZQogKiBzZXJ2ZXIgZm9yIHRoZSBjb25uZWN0b3IgdG9rZW4gYW5kIGNhbGxzIGByZWZldGNoYCBvbmNlIGl0IGlzIHByZXNlbnQuIFRoZQogKiBwcm9iZSBpcyBhIGhlYWRlciBjaGVjayBvbiB0aGUgYXBwJ3Mgb3duIHNlcnZlciDigJQgaXQgbmV2ZXIgcmVhY2hlcyB0aGUgZ2F0ZS4KICogQSBgY29ubmVjdG9yLXRva2VuLXJlYWR5YCBicmlkZ2UgZXZlbnQgZnJvbSB0aGUgR3JvayBwcmV2aWV3IGNocm9tZSB0cmlnZ2VycwogKiBgcmVmZXRjaGAgaW1tZWRpYXRlbHkuIEEgdG9wLWxldmVsIHBhZ2UgKGRvd25sb2FkL2V4cG9ydCwgbG9jYWwgZGV2LCB0aGUKICogc2FuZGJveCdzIG93biBgbnBtIHJ1biBwcmV2aWV3YCkgaXMgbm90IGZyYW1lZCBieSBhbnkgcHJldmlldywgc28gbm8gdG9rZW4KICogY2FuIGV2ZXIgYXJyaXZlOiB0aGUgaG9vayByZXBvcnRzIGBub3RfZW1iZWRkZWRgIHdpdGhvdXQgcHJvYmluZy4gQW55IGZyYW1lZAogKiBwYWdlIHByb2JlcywgZXZlbiB3aGVuIHRoZSBwYXJlbnQgb3JpZ2luIGNhbm5vdCBiZSByZXNvbHZlZCAoZW1wdHkgcmVmZXJyZXIsCiAqIG5vIGBhbmNlc3Rvck9yaWdpbnNgKTogdGhlIHRva2VuIGNvbWVzIHRocm91Z2ggdGhlIHByZXZpZXcgcHJveHksIGFuZCB0aGUKICogYnJpZGdlIGV2ZW50IGlzIG9ubHkgdGhlIGZhc3RlciBzaWduYWwuCiAqLwpleHBvcnQgZnVuY3Rpb24gdXNlUmVmZXRjaFdoZW5Db25uZWN0b3JSZWFkeSgKICB3YWl0aW5nOiBib29sZWFuLAogIHJlZmV0Y2g6ICgpID0+IHVua25vd24sCik6IENvbm5lY3RvcldhaXRTdGF0dXMgewogIGNvbnN0IHJlZmV0Y2hSZWYgPSB1c2VSZWYocmVmZXRjaCk7CiAgY29uc3QgW3RpbWVkT3V0LCBzZXRUaW1lZE91dF0gPSB1c2VTdGF0ZShmYWxzZSk7CiAgY29uc3QgW25vdEVtYmVkZGVkLCBzZXROb3RFbWJlZGRlZF0gPSB1c2VTdGF0ZShmYWxzZSk7CgogIHVzZUVmZmVjdCgoKSA9PiB7CiAgICByZWZldGNoUmVmLmN1cnJlbnQgPSByZWZldGNoOwogIH0sIFtyZWZldGNoXSk7CgogIHVzZUVmZmVjdCgoKSA9PiB7CiAgICBpZiAoIXdhaXRpbmcpIHJldHVybjsKICAgIGlmICghaXNGcmFtZWQoKSkgewogICAgICBzZXROb3RFbWJlZGRlZCh0cnVlKTsKICAgICAgcmV0dXJuICgpID0+IHNldE5vdEVtYmVkZGVkKGZhbHNlKTsKICAgIH0KICAgIGxldCBjYW5jZWxsZWQgPSBmYWxzZTsKICAgIGxldCByZWZldGNoaW5nID0gZmFsc2U7CiAgICBsZXQgYXR0ZW1wdCA9IDA7CiAgICBsZXQgdGltZXI6IFJldHVyblR5cGU8dHlwZW9mIHNldFRpbWVvdXQ+IHwgdW5kZWZpbmVkOwogICAgY29uc3Qgc3RhcnRlZEF0ID0gRGF0ZS5ub3coKTsKCiAgICBjb25zdCBydW5SZWZldGNoID0gYXN5bmMgKCkgPT4gewogICAgICBpZiAocmVmZXRjaGluZykgcmV0dXJuOwogICAgICByZWZldGNoaW5nID0gdHJ1ZTsKICAgICAgdHJ5IHsKICAgICAgICBhd2FpdCByZWZldGNoUmVmLmN1cnJlbnQoKTsKICAgICAgfSBjYXRjaCB7CiAgICAgICAgLy8gVGhlIHF1ZXJ5IG93bnMgaXRzIG93biBlcnJvciBzdGF0ZTsgYSBmYWlsZWQgcmVmZXRjaCBtdXN0IG5vdCBzdG9wCiAgICAgICAgLy8gdGhlIHByb2JlIGxvb3AuCiAgICAgIH0gZmluYWxseSB7CiAgICAgICAgcmVmZXRjaGluZyA9IGZhbHNlOwogICAgICB9CiAgICB9OwogICAgY29uc3Qgc2NoZWR1bGUgPSAoKSA9PiB7CiAgICAgIHRpbWVyID0gc2V0VGltZW91dChwcm9iZSwgcmVhZGluZXNzUHJvYmVEZWxheU1zKGF0dGVtcHQpKTsKICAgICAgYXR0ZW1wdCArPSAxOwogICAgfTsKICAgIGNvbnN0IHByb2JlID0gYXN5bmMgKCkgPT4gewogICAgICBpZiAoY2FuY2VsbGVkIHx8IHJlYWRpbmVzc1Byb2JlRXhoYXVzdGVkKHN0YXJ0ZWRBdCwgRGF0ZS5ub3coKSkpIHJldHVybjsKICAgICAgY29uc3QgcmVhZHkgPSBhd2FpdCBpc0Nvbm5lY3RvclJlYWR5KCk7CiAgICAgIGlmIChjYW5jZWxsZWQpIHJldHVybjsKICAgICAgaWYgKHJlYWR5KSBhd2FpdCBydW5SZWZldGNoKCk7CiAgICAgIGlmICghY2FuY2VsbGVkKSBzY2hlZHVsZSgpOwogICAgfTsKICAgIGNvbnN0IG9uVG9rZW5SZWFkeSA9ICgpID0+IHsKICAgICAgdm9pZCBydW5SZWZldGNoKCk7CiAgICB9OwogICAgLy8gVGltZS1iYXNlZCB0ZXJtaW5hbCBzdGF0ZTogYSBwcm9iZSB0aGF0IG5ldmVyIHNldHRsZXMgb3IgYSByZWZldGNoIHRoYXQKICAgIC8vIHRocm93cyBjYW5ub3QgbGVhdmUgdGhlIFVJIG9uICJ3YWl0aW5nIiBmb3JldmVyLgogICAgY29uc3QgZGVhZGxpbmUgPSBzZXRUaW1lb3V0KCgpID0+IHsKICAgICAgaWYgKCFjYW5jZWxsZWQpIHNldFRpbWVkT3V0KHRydWUpOwogICAgfSwgUkVBRElORVNTX1BST0JFX01BWF9UT1RBTF9NUyk7CgogICAgd2luZG93LmFkZEV2ZW50TGlzdGVuZXIoQ09OTkVDVE9SX1RPS0VOX1JFQURZX0VWRU5ULCBvblRva2VuUmVhZHkpOwogICAgc2NoZWR1bGUoKTsKICAgIHJldHVybiAoKSA9PiB7CiAgICAgIGNhbmNlbGxlZCA9IHRydWU7CiAgICAgIGNsZWFyVGltZW91dChkZWFkbGluZSk7CiAgICAgIGlmICh0aW1lciAhPT0gdW5kZWZpbmVkKSBjbGVhclRpbWVvdXQodGltZXIpOwogICAgICB3aW5kb3cucmVtb3ZlRXZlbnRMaXN0ZW5lcihDT05ORUNUT1JfVE9LRU5fUkVBRFlfRVZFTlQsIG9uVG9rZW5SZWFkeSk7CiAgICAgIHNldFRpbWVkT3V0KGZhbHNlKTsKICAgIH07CiAgfSwgW3dhaXRpbmddKTsKCiAgaWYgKCF3YWl0aW5nKSByZXR1cm4gImlkbGUiOwogIGlmIChub3RFbWJlZGRlZCkgcmV0dXJuICJub3RfZW1iZWRkZWQiOwogIHJldHVybiB0aW1lZE91dCA/ICJ0aW1lZF9vdXQiIDogIndhaXRpbmciOwp9Cg==
+import { useEffect, useRef, useState } from "react";
+import { isFramed } from "./login.ts";
+import { getConnectorReadiness } from "./readiness.ts";
+import {
+  READINESS_PROBE_MAX_TOTAL_MS,
+  readinessProbeDelayMs,
+  readinessProbeExhausted,
+} from "./readiness-schedule.ts";
+import { CONNECTOR_TOKEN_READY_EVENT } from "./types.ts";
+
+export type ConnectorWaitStatus =
+  | "idle"
+  | "waiting"
+  | "timed_out"
+  | "not_embedded";
+
+export const READINESS_PROBE_TIMEOUT_MS = 10_000;
+
+function withTimeout<T>(promise: Promise<T>, ms: number): Promise<T | null> {
+  return new Promise((resolve) => {
+    const timer = setTimeout(() => resolve(null), ms);
+    const settle = (value: T | null) => {
+      clearTimeout(timer);
+      resolve(value);
+    };
+    promise.then(settle, () => settle(null));
+  });
+}
+
+async function isConnectorReady(): Promise<boolean> {
+  const result = await withTimeout(
+    getConnectorReadiness(),
+    READINESS_PROBE_TIMEOUT_MS,
+  );
+  return result?.ready === true;
+}
+
+/**
+ * While `waiting` is true (a connector call returned `pending`), probes the
+ * server for the connector token and calls `refetch` once it is present. The
+ * probe is a header check on the app's own server — it never reaches the gate.
+ * A `connector-token-ready` bridge event from the Grok preview chrome triggers
+ * `refetch` immediately. A top-level page (download/export, local dev, the
+ * sandbox's own `npm run preview`) is not framed by any preview, so no token
+ * can ever arrive: the hook reports `not_embedded` without probing. Any framed
+ * page probes, even when the parent origin cannot be resolved (empty referrer,
+ * no `ancestorOrigins`): the token comes through the preview proxy, and the
+ * bridge event is only the faster signal.
+ */
+export function useRefetchWhenConnectorReady(
+  waiting: boolean,
+  refetch: () => unknown,
+): ConnectorWaitStatus {
+  const refetchRef = useRef(refetch);
+  const [timedOut, setTimedOut] = useState(false);
+  const [notEmbedded, setNotEmbedded] = useState(false);
+
+  useEffect(() => {
+    refetchRef.current = refetch;
+  }, [refetch]);
+
+  useEffect(() => {
+    if (!waiting) return;
+    if (!isFramed()) {
+      setNotEmbedded(true);
+      return () => setNotEmbedded(false);
+    }
+    let cancelled = false;
+    let refetching = false;
+    let attempt = 0;
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    const startedAt = Date.now();
+
+    const runRefetch = async () => {
+      if (refetching) return;
+      refetching = true;
+      try {
+        await refetchRef.current();
+      } catch {
+        // The query owns its own error state; a failed refetch must not stop
+        // the probe loop.
+      } finally {
+        refetching = false;
+      }
+    };
+    const schedule = () => {
+      timer = setTimeout(probe, readinessProbeDelayMs(attempt));
+      attempt += 1;
+    };
+    const probe = async () => {
+      if (cancelled || readinessProbeExhausted(startedAt, Date.now())) return;
+      const ready = await isConnectorReady();
+      if (cancelled) return;
+      if (ready) await runRefetch();
+      if (!cancelled) schedule();
+    };
+    const onTokenReady = () => {
+      void runRefetch();
+    };
+    // Time-based terminal state: a probe that never settles or a refetch that
+    // throws cannot leave the UI on "waiting" forever.
+    const deadline = setTimeout(() => {
+      if (!cancelled) setTimedOut(true);
+    }, READINESS_PROBE_MAX_TOTAL_MS);
+
+    window.addEventListener(CONNECTOR_TOKEN_READY_EVENT, onTokenReady);
+    schedule();
+    return () => {
+      cancelled = true;
+      clearTimeout(deadline);
+      if (timer !== undefined) clearTimeout(timer);
+      window.removeEventListener(CONNECTOR_TOKEN_READY_EVENT, onTokenReady);
+      setTimedOut(false);
+    };
+  }, [waiting]);
+
+  if (!waiting) return "idle";
+  if (notEmbedded) return "not_embedded";
+  return timedOut ? "timed_out" : "waiting";
+}

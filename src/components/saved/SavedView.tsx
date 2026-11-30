@@ -1,1 +1,38 @@
-aW1wb3J0IHsgTGluayB9IGZyb20gIkB0YW5zdGFjay9yZWFjdC1yb3V0ZXIiOwppbXBvcnQgeyBhc3NldHMgfSBmcm9tICJAL2RhdGEvY2F0YWxvZyI7CmltcG9ydCB7IEFzc2V0Q2FyZCB9IGZyb20gIkAvY29tcG9uZW50cy9zaXRlL0Fzc2V0Q2FyZCI7CmltcG9ydCB7IEZyYW1lIH0gZnJvbSAiQC9jb21wb25lbnRzL3NpdGUvRnJhbWUiOwppbXBvcnQgeyB1c2VQcmVmcyB9IGZyb20gIkAvbGliL3ByZWZzIjsKCmV4cG9ydCBmdW5jdGlvbiBTYXZlZFZpZXcoKSB7CiAgY29uc3QgaWRzID0gdXNlUHJlZnMoKHN0YXRlKSA9PiBzdGF0ZS5mYXZvcml0ZXMpOwogIGNvbnN0IGh5ZHJhdGVkID0gdXNlUHJlZnMoKHN0YXRlKSA9PiBzdGF0ZS5oeWRyYXRlZCk7CiAgY29uc3Qgc2F2ZWQgPSBpZHMubWFwKChpZCkgPT4gYXNzZXRzLmZpbmQoKGFzc2V0KSA9PiBhc3NldC5pZCA9PT0gaWQpKS5maWx0ZXIoKGFzc2V0KSA9PiBhc3NldCAhPSBudWxsKTsKCiAgcmV0dXJuICgKICAgIDxGcmFtZT4KICAgICAgPG1haW4gY2xhc3NOYW1lPSJteC1hdXRvIG1heC13LTZ4bCBweC00IHB0LTI4IHBiLTE2Ij4KICAgICAgICA8cCBjbGFzc05hbWU9InRleHQtc20gZm9udC1zZW1pYm9sZCB0cmFja2luZy13aWRlc3QgdGV4dC1hY2NlbnQgdXBwZXJjYXNlIj5TdWEgbGlzdGE8L3A+CiAgICAgICAgPGgxIGNsYXNzTmFtZT0ibXQtMSBmb250LWRpc3BsYXkgdGV4dC01eGwgZm9udC1zZW1pYm9sZCB0ZXh0LXByaW1hcnkiPkZhdm9yaXRvczwvaDE+CiAgICAgICAgPHAgY2xhc3NOYW1lPSJtdC0yIHRleHQtbXV0ZWQiPkZpY2EgbmVzdGUgbmF2ZWdhZG9yLiBPIGNvcmHDp8OjbyBubyBjYXJkIHRpcmEgb3UgY29sb2NhIG8gYW7Dum5jaW8gZGFxdWkuPC9wPgogICAgICAgIHshaHlkcmF0ZWQgPyAoCiAgICAgICAgICA8cCBjbGFzc05hbWU9Im10LTEwIHRleHQtbXV0ZWQiPkNhcnJlZ2FuZG8gc3VhIGxpc3RhLi4uPC9wPgogICAgICAgICkgOiBzYXZlZC5sZW5ndGggPT09IDAgPyAoCiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibXQtMTAgcm91bmRlZC1jYXJkIGJvcmRlciBib3JkZXItZGFzaGVkIGJvcmRlci1saW5lIGJnLXN1cmZhY2UgcHgtNiBweS0xNiB0ZXh0LWNlbnRlciI+CiAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0iZm9udC1kaXNwbGF5IHRleHQtM3hsIGZvbnQtc2VtaWJvbGQiPk5lbmh1bSBzYWx2byBhaW5kYTwvcD4KICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJtdC0yIHRleHQtbXV0ZWQiPkFicmEgYSBjYXJ0ZWlyYSBlIG1hcnF1ZSBvIHF1ZSBxdWlzZXIgcmV2aXNpdGFyIG91IGNvbXBhcmFyLjwvcD4KICAgICAgICAgICAgPExpbmsgdG89Ii9pbW92ZWlzIiBjbGFzc05hbWU9Im10LTUgaW5saW5lLWZsZXggaC0xMiBpdGVtcy1jZW50ZXIgcm91bmRlZC14bCBiZy1wcmltYXJ5IHB4LTUgZm9udC1zZW1pYm9sZCB0ZXh0LW9uLXByaW1hcnkiPgogICAgICAgICAgICAgIFZlciBpbcOzdmVpcwogICAgICAgICAgICA8L0xpbms+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICApIDogKAogICAgICAgICAgPGRpdiBjbGFzc05hbWU9Im10LTggZ3JpZCBnYXAtNSBzbTpncmlkLWNvbHMtMiBsZzpncmlkLWNvbHMtMyI+CiAgICAgICAgICAgIHtzYXZlZC5tYXAoKGFzc2V0KSA9PiAoCiAgICAgICAgICAgICAgPEFzc2V0Q2FyZCBrZXk9e2Fzc2V0LmlkfSBhc3NldD17YXNzZXR9IC8+CiAgICAgICAgICAgICkpfQogICAgICAgICAgPC9kaXY+CiAgICAgICAgKX0KICAgICAgPC9tYWluPgogICAgPC9GcmFtZT4KICApOwp9Cg==
+import { Link } from "@tanstack/react-router";
+import { assets } from "@/data/catalog";
+import { AssetCard } from "@/components/site/AssetCard";
+import { Frame } from "@/components/site/Frame";
+import { usePrefs } from "@/lib/prefs";
+
+export function SavedView() {
+  const ids = usePrefs((state) => state.favorites);
+  const hydrated = usePrefs((state) => state.hydrated);
+  const saved = ids.map((id) => assets.find((asset) => asset.id === id)).filter((asset) => asset != null);
+
+  return (
+    <Frame>
+      <main className="mx-auto max-w-6xl px-4 pt-28 pb-16">
+        <p className="text-sm font-semibold tracking-widest text-accent uppercase">Sua lista</p>
+        <h1 className="mt-1 font-display text-5xl font-semibold text-primary">Favoritos</h1>
+        <p className="mt-2 text-muted">Fica neste navegador. O coração no card tira ou coloca o anúncio daqui.</p>
+        {!hydrated ? (
+          <p className="mt-10 text-muted">Carregando sua lista...</p>
+        ) : saved.length === 0 ? (
+          <div className="mt-10 rounded-card border border-dashed border-line bg-surface px-6 py-16 text-center">
+            <p className="font-display text-3xl font-semibold">Nenhum salvo ainda</p>
+            <p className="mt-2 text-muted">Abra a carteira e marque o que quiser revisitar ou comparar.</p>
+            <Link to="/imoveis" className="mt-5 inline-flex h-12 items-center rounded-xl bg-primary px-5 font-semibold text-on-primary">
+              Ver imóveis
+            </Link>
+          </div>
+        ) : (
+          <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {saved.map((asset) => (
+              <AssetCard key={asset.id} asset={asset} />
+            ))}
+          </div>
+        )}
+      </main>
+    </Frame>
+  );
+}

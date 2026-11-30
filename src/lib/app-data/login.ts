@@ -1,1 +1,33 @@
-aW1wb3J0IHR5cGUgeyBDYWxsVG9vbFJlc3VsdCB9IGZyb20gIi4vdHlwZXMudHMiOwoKZXhwb3J0IGZ1bmN0aW9uIGlzTG9naW5SZXF1aXJlZChyZXN1bHQ6IENhbGxUb29sUmVzdWx0KTogYm9vbGVhbiB7CiAgcmV0dXJuIHJlc3VsdC5vayA9PT0gZmFsc2UgJiYgcmVzdWx0LmxvZ2luUmVxdWlyZWQgPT09IHRydWU7Cn0KCmV4cG9ydCBmdW5jdGlvbiBpc0Nvbm5lY3RvclBlbmRpbmcocmVzdWx0OiBDYWxsVG9vbFJlc3VsdCk6IGJvb2xlYW4gewogIHJldHVybiByZXN1bHQub2sgPT09IGZhbHNlICYmIHJlc3VsdC5wZW5kaW5nID09PSB0cnVlOwp9CgpleHBvcnQgZnVuY3Rpb24gaXNGcmFtZWQoKTogYm9vbGVhbiB7CiAgdHJ5IHsKICAgIHJldHVybiB3aW5kb3cuc2VsZiAhPT0gd2luZG93LnRvcDsKICB9IGNhdGNoIHsKICAgIHJldHVybiB0cnVlOwogIH0KfQoKZXhwb3J0IGZ1bmN0aW9uIHJlZGlyZWN0VG9Mb2dpbklmUmVxdWlyZWQocmVzdWx0OiBDYWxsVG9vbFJlc3VsdCk6IGJvb2xlYW4gewogIGlmICghaXNMb2dpblJlcXVpcmVkKHJlc3VsdCkpIHJldHVybiBmYWxzZTsKICBjb25zdCB1cmwgPSByZXN1bHQubG9naW5Vcmw7CiAgaWYgKCF1cmwpIHJldHVybiBmYWxzZTsKICBpZiAodHlwZW9mIHdpbmRvdyA9PT0gInVuZGVmaW5lZCIpIHJldHVybiBmYWxzZTsKICBpZiAoaXNGcmFtZWQoKSkgewogICAgY29uc3Qgb3BlbmVkID0gd2luZG93Lm9wZW4odXJsLCAiX2JsYW5rIik7CiAgICBpZiAob3BlbmVkKSB7CiAgICAgIG9wZW5lZC5vcGVuZXIgPSBudWxsOwogICAgICByZXR1cm4gdHJ1ZTsKICAgIH0KICB9CiAgd2luZG93LmxvY2F0aW9uLmFzc2lnbih1cmwpOwogIHJldHVybiB0cnVlOwp9Cg==
+import type { CallToolResult } from "./types.ts";
+
+export function isLoginRequired(result: CallToolResult): boolean {
+  return result.ok === false && result.loginRequired === true;
+}
+
+export function isConnectorPending(result: CallToolResult): boolean {
+  return result.ok === false && result.pending === true;
+}
+
+export function isFramed(): boolean {
+  try {
+    return window.self !== window.top;
+  } catch {
+    return true;
+  }
+}
+
+export function redirectToLoginIfRequired(result: CallToolResult): boolean {
+  if (!isLoginRequired(result)) return false;
+  const url = result.loginUrl;
+  if (!url) return false;
+  if (typeof window === "undefined") return false;
+  if (isFramed()) {
+    const opened = window.open(url, "_blank");
+    if (opened) {
+      opened.opener = null;
+      return true;
+    }
+  }
+  window.location.assign(url);
+  return true;
+}

@@ -1,1 +1,53 @@
-aW1wb3J0IHsgY3JlYXRlIH0gZnJvbSAienVzdGFuZCI7CmltcG9ydCB7IHBlcnNpc3QgfSBmcm9tICJ6dXN0YW5kL21pZGRsZXdhcmUiOwoKdHlwZSBQcmVmc1N0YXRlID0gewogIGZhdm9yaXRlczogc3RyaW5nW107CiAgY29tcGFyZTogc3RyaW5nW107CiAgaHlkcmF0ZWQ6IGJvb2xlYW47CiAgc2V0SHlkcmF0ZWQ6ICgpID0+IHZvaWQ7CiAgdG9nZ2xlRmF2b3JpdGU6IChpZDogc3RyaW5nKSA9PiB2b2lkOwogIHRvZ2dsZUNvbXBhcmU6IChpZDogc3RyaW5nKSA9PiBib29sZWFuOwogIGNsZWFyQ29tcGFyZTogKCkgPT4gdm9pZDsKfTsKCmV4cG9ydCBjb25zdCB1c2VQcmVmcyA9IGNyZWF0ZTxQcmVmc1N0YXRlPigpKAogIHBlcnNpc3QoCiAgICAoc2V0LCBnZXQpID0+ICh7CiAgICAgIGZhdm9yaXRlczogW10sCiAgICAgIGNvbXBhcmU6IFtdLAogICAgICBoeWRyYXRlZDogZmFsc2UsCiAgICAgIHNldEh5ZHJhdGVkOiAoKSA9PiBzZXQoeyBoeWRyYXRlZDogdHJ1ZSB9KSwKICAgICAgdG9nZ2xlRmF2b3JpdGU6IChpZCkgPT4gewogICAgICAgIGNvbnN0IGN1cnJlbnQgPSBnZXQoKS5mYXZvcml0ZXM7CiAgICAgICAgc2V0KHsKICAgICAgICAgIGZhdm9yaXRlczogY3VycmVudC5pbmNsdWRlcyhpZCkKICAgICAgICAgICAgPyBjdXJyZW50LmZpbHRlcigoaXRlbSkgPT4gaXRlbSAhPT0gaWQpCiAgICAgICAgICAgIDogWy4uLmN1cnJlbnQsIGlkXSwKICAgICAgICB9KTsKICAgICAgfSwKICAgICAgdG9nZ2xlQ29tcGFyZTogKGlkKSA9PiB7CiAgICAgICAgY29uc3QgY3VycmVudCA9IGdldCgpLmNvbXBhcmU7CiAgICAgICAgaWYgKGN1cnJlbnQuaW5jbHVkZXMoaWQpKSB7CiAgICAgICAgICBzZXQoeyBjb21wYXJlOiBjdXJyZW50LmZpbHRlcigoaXRlbSkgPT4gaXRlbSAhPT0gaWQpIH0pOwogICAgICAgICAgcmV0dXJuIHRydWU7CiAgICAgICAgfQogICAgICAgIGlmIChjdXJyZW50Lmxlbmd0aCA+PSAzKSByZXR1cm4gZmFsc2U7CiAgICAgICAgc2V0KHsgY29tcGFyZTogWy4uLmN1cnJlbnQsIGlkXSB9KTsKICAgICAgICByZXR1cm4gdHJ1ZTsKICAgICAgfSwKICAgICAgY2xlYXJDb21wYXJlOiAoKSA9PiBzZXQoeyBjb21wYXJlOiBbXSB9KSwKICAgIH0pLAogICAgewogICAgICBuYW1lOiAiZmVuaXgtcHJlZnMiLAogICAgICBza2lwSHlkcmF0aW9uOiB0cnVlLAogICAgICBwYXJ0aWFsaXplOiAoc3RhdGUpID0+ICh7CiAgICAgICAgZmF2b3JpdGVzOiBzdGF0ZS5mYXZvcml0ZXMsCiAgICAgICAgY29tcGFyZTogc3RhdGUuY29tcGFyZSwKICAgICAgfSksCiAgICAgIG9uUmVoeWRyYXRlU3RvcmFnZTogKCkgPT4gKHN0YXRlKSA9PiB7CiAgICAgICAgc3RhdGU/LnNldEh5ZHJhdGVkKCk7CiAgICAgIH0sCiAgICB9LAogICksCik7Cg==
+import { create } from "zustand";
+import { persist } from "zustand/middleware";
+
+type PrefsState = {
+  favorites: string[];
+  compare: string[];
+  hydrated: boolean;
+  setHydrated: () => void;
+  toggleFavorite: (id: string) => void;
+  toggleCompare: (id: string) => boolean;
+  clearCompare: () => void;
+};
+
+export const usePrefs = create<PrefsState>()(
+  persist(
+    (set, get) => ({
+      favorites: [],
+      compare: [],
+      hydrated: false,
+      setHydrated: () => set({ hydrated: true }),
+      toggleFavorite: (id) => {
+        const current = get().favorites;
+        set({
+          favorites: current.includes(id)
+            ? current.filter((item) => item !== id)
+            : [...current, id],
+        });
+      },
+      toggleCompare: (id) => {
+        const current = get().compare;
+        if (current.includes(id)) {
+          set({ compare: current.filter((item) => item !== id) });
+          return true;
+        }
+        if (current.length >= 3) return false;
+        set({ compare: [...current, id] });
+        return true;
+      },
+      clearCompare: () => set({ compare: [] }),
+    }),
+    {
+      name: "fenix-prefs",
+      skipHydration: true,
+      partialize: (state) => ({
+        favorites: state.favorites,
+        compare: state.compare,
+      }),
+      onRehydrateStorage: () => (state) => {
+        state?.setHydrated();
+      },
+    },
+  ),
+);

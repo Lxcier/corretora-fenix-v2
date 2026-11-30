@@ -1,1 +1,21 @@
-IyBDb3JyZXRvcmEgRsOqbml4CgpJbcOzdmVpcyBlIHZlw61jdWxvcyBlbSBGZWlyYSBkZSBTYW50YW5hIChCQSkuIEJ1c2NhLCBzaW11bGFkb3IgZGUgZmluYW5jaWFtZW50byBTQUMgZSBQUklDRSwgbmVnb2NpYcOnw6NvIGUgZW5jb21lbmRhIHNvYiBtZWRpZGEuCgpQcm9qZXRvIHJlYWwgZGEgKipDSUVSKiogKGV4ZW1wbG8gZGUgcG9ydGbDs2xpbykg4oCUIGJhc2VhZG8gZW0gcHJvamV0byBhbnRpZ28gZmVpdG8gw6AgbcOjbywgYXR1YWxpemFkbyBwYXJhIFRhblN0YWNrIFN0YXJ0IC8gUmVhY3QgMTkgLyBWaXRlLgoKIyMgQ29tbyByb2RhcgoKYGBgYmFzaApucG0gaW5zdGFsbApucG0gcnVuIGRldiAgICMgaHR0cDovL2xvY2FsaG9zdDo4MDgwCm5wbSBydW4gYnVpbGQKYGBgCgojIyBDb250YXRvIC8gV2hhdHNBcHAKClRvZG9zIG9zIGJvdMO1ZXMgZGUgV2hhdHNBcHAgbGV2YW0gcGFyYSBvIGNvbnRhdG8gZGEgQ0lFUi4gTm8gZGV0YWxoZSBkZSBjYWRhIGF0aXZvLCBhIG1lbnNhZ2VtIGrDoSB2YWkgcHJlZW5jaGlkYSBjb20gbyB0w610dWxvLCBjw7NkaWdvLCBiYWlycm8sIGNpZGFkZS9VRiBlIHByZcOnbyBkbyBhdGl2byBjbGljYWRvLgoKIyMgQ3LDqWRpdG9zCgpTaXRlIGNyaWFkbyBwb3IgKipDSUVSIOKAlCBTaXRlcywgSWRlbnRpZGFkZSBWaXN1YWwgZSBJbnRlcmZhY2VzKiogKHZlciBsb2dvIGUgY3LDqWRpdG8gbm8gcm9kYXDDqSkuCg==
+# Corretora Fênix
+
+Imóveis e veículos em Feira de Santana (BA). Busca, simulador de financiamento SAC e PRICE, negociação e encomenda sob medida.
+
+Projeto real da **CIER** (exemplo de portfólio) — baseado em projeto antigo feito à mão, atualizado para TanStack Start / React 19 / Vite.
+
+## Como rodar
+
+```bash
+npm install
+npm run dev   # http://localhost:8080
+npm run build
+```
+
+## Contato / WhatsApp
+
+Todos os botões de WhatsApp levam para o contato da CIER. No detalhe de cada ativo, a mensagem já vai preenchida com o título, código, bairro, cidade/UF e preço do ativo clicado.
+
+## Créditos
+
+Site criado por **CIER — Sites, Identidade Visual e Interfaces** (ver logo e crédito no rodapé).

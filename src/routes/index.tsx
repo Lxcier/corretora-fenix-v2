@@ -1,1 +1,6 @@
-aW1wb3J0IHsgY3JlYXRlRmlsZVJvdXRlIH0gZnJvbSAiQHRhbnN0YWNrL3JlYWN0LXJvdXRlciI7CmltcG9ydCB7IEhvbWVWaWV3IH0gZnJvbSAiQC9jb21wb25lbnRzL2hvbWUvSG9tZVZpZXciOwoKZXhwb3J0IGNvbnN0IFJvdXRlID0gY3JlYXRlRmlsZVJvdXRlKCIvIikoewogIGNvbXBvbmVudDogSG9tZVZpZXcsCn0pOwo=
+import { createFileRoute } from "@tanstack/react-router";
+import { HomeView } from "@/components/home/HomeView";
+
+export const Route = createFileRoute("/")({
+  component: HomeView,
+});

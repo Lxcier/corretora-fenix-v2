@@ -1,1 +1,11 @@
-aW1wb3J0IHsgY3JlYXRlRmlsZVJvdXRlIH0gZnJvbSAiQHRhbnN0YWNrL3JlYWN0LXJvdXRlciI7CmltcG9ydCB7IEFzc2V0VmlldyB9IGZyb20gIkAvY29tcG9uZW50cy9hc3NldC9Bc3NldFZpZXciOwoKZXhwb3J0IGNvbnN0IFJvdXRlID0gY3JlYXRlRmlsZVJvdXRlKCIvYXRpdm8vJGlkIikoewogIGNvbXBvbmVudDogUGFnZSwKfSk7CgpmdW5jdGlvbiBQYWdlKCkgewogIGNvbnN0IHsgaWQgfSA9IFJvdXRlLnVzZVBhcmFtcygpOwogIHJldHVybiA8QXNzZXRWaWV3IGlkPXtpZH0gLz47Cn0K
+import { createFileRoute } from "@tanstack/react-router";
+import { AssetView } from "@/components/asset/AssetView";
+
+export const Route = createFileRoute("/ativo/$id")({
+  component: Page,
+});
+
+function Page() {
+  const { id } = Route.useParams();
+  return <AssetView id={id} />;
+}

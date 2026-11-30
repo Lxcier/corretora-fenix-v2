@@ -1,1 +1,11 @@
-ZXhwb3J0IGZ1bmN0aW9uIGFzc2VydEFwcERhdGFTZXJ2ZXJPbmx5KAogIGNvbnRleHQgPSAiYXBwLWRhdGEvY2xpZW50LnNlcnZlciIsCik6IHZvaWQgewogIGlmICh0eXBlb2Ygd2luZG93ICE9PSAidW5kZWZpbmVkIikgewogICAgdGhyb3cgbmV3IEVycm9yKAogICAgICBgQC9saWIvJHtjb250ZXh0fSBpcyBzZXJ2ZXItb25seS4gQ2FsbCBjb25uZWN0b3IgdG9vbHMgZnJvbSBhIGNyZWF0ZVNlcnZlckZuIGhhbmRsZXIgKGR5bmFtaWMgaW1wb3J0IG9mIEAvbGliL2FwcC1kYXRhL2NsaWVudC5zZXJ2ZXIpLCBuZXZlciBmcm9tIGEgUmVhY3QgY29tcG9uZW50LCB1c2VFZmZlY3QsIG9yIGJyb3dzZXIgZmV0Y2guIFR5cGVzIGFuZCBsb2dpbiBoZWxwZXJzIGFyZSBjbGllbnQtc2FmZSB2aWEgQC9saWIvYXBwLWRhdGEuYCwKICAgICk7CiAgfQp9Cgphc3NlcnRBcHBEYXRhU2VydmVyT25seSgiYXBwLWRhdGEvY2xpZW50LnNlcnZlciIpOwo=
+export function assertAppDataServerOnly(
+  context = "app-data/client.server",
+): void {
+  if (typeof window !== "undefined") {
+    throw new Error(
+      `@/lib/${context} is server-only. Call connector tools from a createServerFn handler (dynamic import of @/lib/app-data/client.server), never from a React component, useEffect, or browser fetch. Types and login helpers are client-safe via @/lib/app-data.`,
+    );
+  }
+}
+
+assertAppDataServerOnly("app-data/client.server");

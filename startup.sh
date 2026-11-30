@@ -1,1 +1,6 @@
-IyEvYmluL3NoCmNkIC93b3Jrc3BhY2UKaWYgY3VybCAtc2YgLW8gL2Rldi9udWxsIC0tbWF4LXRpbWUgMiBodHRwOi8vMTI3LjAuMC4xOjgwODAvOyB0aGVuCiAgZXhpdCAwCmZpCm5wbSBydW4gZGV2ID4gL3RtcC9mZW5peC1kZXYubG9nIDI+JjEgJgo=
+#!/bin/sh
+cd /workspace
+if curl -sf -o /dev/null --max-time 2 http://127.0.0.1:8080/; then
+  exit 0
+fi
+npm run dev > /tmp/fenix-dev.log 2>&1 &

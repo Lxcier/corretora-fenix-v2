@@ -1,1 +1,31 @@
-LyoqCiAqIFRoZSB1cHN0cmVhbSBpZGVudGl0eSBwcm92aWRlcnMgdGhpcyBhcHAgb2ZmZXJzIGZvciBzaWduLWluICh2aWEgdGhlIGJyb2tlcikuCiAqCiAqIFNvdXJjZSBvZiB0cnV0aCBmb3IgQk9USCB0aGUgc2VydmVyIChgc2VydmVyLnRzYCwgb25lIGBnZW5lcmljT0F1dGhgIHByb3ZpZGVyCiAqIHBlciBlbnRyeSkgYW5kIHRoZSBjbGllbnQgKGBjbGllbnQudHNgIC8gc2lnbi1pbiBidXR0b25zKS4gS2VwdCBpbiBpdHMgb3duCiAqIGRlcGVuZGVuY3ktZnJlZSBtb2R1bGUgc28gdGhlIGNsaWVudCBjYW4gaW1wb3J0IGl0IHdpdGhvdXQgcHVsbGluZyB0aGUKICogc2VydmVyLW9ubHkgQmV0dGVyIEF1dGggaW5zdGFuY2UgKGFuZCBgcGdgKSBpbnRvIHRoZSBicm93c2VyIGJ1bmRsZS4KICoKICogRWFjaCBhcHAgZmVkZXJhdGVzIHRvIHRoZSBzaGFyZWQgKiphdXRoIGJyb2tlcioqIChgR1JPS19BVVRIX0lTU1VFUmApLCB3aGljaAogKiBob2xkcyB0aGUgcmVhbCBHb29nbGUvWCBzZWNyZXRzLiBUaGUgYXBwIG5ldmVyIHNlZXMgdGhlbSDigJQgaXQgb25seSBrbm93cyBpdHMKICogb3duIHBlci1hcHAgY2xpZW50IGlkL3NlY3JldCBhbmQgd2hpY2ggdXBzdHJlYW0gdG8gYXNrIHRoZSBicm9rZXIgZm9yIChgaWRwYCkuCiAqCiAqIFRvIGFkZCBhbiB1cHN0cmVhbSAoZS5nLiBHaXRIdWIpIG9uY2UgdGhlIGJyb2tlciBzdXBwb3J0cyBpdDogYWRkIG9uZSBlbnRyeQogKiBoZXJlIChgeyBwcm92aWRlcklkOiAiZ3Jvay1naXRodWIiLCBpZHA6ICJnaXRodWIiLCBsYWJlbDogIkdpdEh1YiIgfWApLiBUaGUKICogYHByb3ZpZGVySWRgIGlzIHRoaXMgYXBwJ3MgbG9jYWwgaWQgYW5kIHRoZSBPQXV0aCBjYWxsYmFjayBwYXRoIHNlZ21lbnQKICogKGAvYXBpL2F1dGgvb2F1dGgyL2NhbGxiYWNrLzxwcm92aWRlcklkPmApOyBgaWRwYCBpcyB0aGUgaGludCB0aGUgYnJva2VyIHJlYWRzCiAqIHRvIHBpY2sgdGhlIHVwc3RyZWFtIChCZXR0ZXIgQXV0aCdzIGlkIGZvciBYIGlzIHN0aWxsIGB0d2l0dGVyYCkuCiAqLwpleHBvcnQgdHlwZSBHcm9rUHJvdmlkZXIgPSB7CiAgLyoqIFRoaXMgYXBwJ3MgbG9jYWwgcHJvdmlkZXIgaWQ7IGFsc28gdGhlIGNhbGxiYWNrIHBhdGggc2VnbWVudC4gKi8KICBwcm92aWRlcklkOiBzdHJpbmc7CiAgLyoqIFVwc3RyZWFtIGhpbnQgdGhlIGJyb2tlciBmb3J3YXJkcyB0byAoQmV0dGVyIEF1dGggc29jaWFsIGlkKS4gKi8KICBpZHA6IHN0cmluZzsKICAvKiogSHVtYW4gbGFiZWwgZm9yIHRoZSBzaWduLWluIGJ1dHRvbi4gKi8KICBsYWJlbDogc3RyaW5nOwp9OwoKZXhwb3J0IGNvbnN0IEdST0tfUFJPVklERVJTOiByZWFkb25seSBHcm9rUHJvdmlkZXJbXSA9IFsKICB7IHByb3ZpZGVySWQ6ICJncm9rLWdvb2dsZSIsIGlkcDogImdvb2dsZSIsIGxhYmVsOiAiR29vZ2xlIiB9LAogIHsgcHJvdmlkZXJJZDogImdyb2steCIsIGlkcDogInR3aXR0ZXIiLCBsYWJlbDogIlgiIH0sCl07Cg==
+/**
+ * The upstream identity providers this app offers for sign-in (via the broker).
+ *
+ * Source of truth for BOTH the server (`server.ts`, one `genericOAuth` provider
+ * per entry) and the client (`client.ts` / sign-in buttons). Kept in its own
+ * dependency-free module so the client can import it without pulling the
+ * server-only Better Auth instance (and `pg`) into the browser bundle.
+ *
+ * Each app federates to the shared **auth broker** (`GROK_AUTH_ISSUER`), which
+ * holds the real Google/X secrets. The app never sees them — it only knows its
+ * own per-app client id/secret and which upstream to ask the broker for (`idp`).
+ *
+ * To add an upstream (e.g. GitHub) once the broker supports it: add one entry
+ * here (`{ providerId: "grok-github", idp: "github", label: "GitHub" }`). The
+ * `providerId` is this app's local id and the OAuth callback path segment
+ * (`/api/auth/oauth2/callback/<providerId>`); `idp` is the hint the broker reads
+ * to pick the upstream (Better Auth's id for X is still `twitter`).
+ */
+export type GrokProvider = {
+  /** This app's local provider id; also the callback path segment. */
+  providerId: string;
+  /** Upstream hint the broker forwards to (Better Auth social id). */
+  idp: string;
+  /** Human label for the sign-in button. */
+  label: string;
+};
+
+export const GROK_PROVIDERS: readonly GrokProvider[] = [
+  { providerId: "grok-google", idp: "google", label: "Google" },
+  { providerId: "grok-x", idp: "twitter", label: "X" },
+];
