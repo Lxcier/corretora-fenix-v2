@@ -15,6 +15,7 @@ type AssetForContact = {
   kind: "imovel" | "veiculo";
   price: number;
   rentPrice?: number;
+  forRent?: boolean;
 };
 
 export function assetWhatsAppMessage(asset: AssetForContact) {
