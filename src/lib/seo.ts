@@ -45,6 +45,9 @@ export function buildMeta(m: PageMeta) {
     { property: "og:description", content: m.description },
     { property: "og:url", content: url },
     { property: "og:image", content: image },
+    { property: "og:image:url", content: image },
+    { property: "og:image:secure_url", content: image },
+    { property: "og:image:type", content: "image/jpeg" },
     { property: "og:image:width", content: String(width) },
     { property: "og:image:height", content: String(height) },
     { property: "og:image:alt", content: alt },
@@ -52,6 +55,7 @@ export function buildMeta(m: PageMeta) {
     { name: "twitter:title", content: m.title },
     { name: "twitter:description", content: m.description },
     { name: "twitter:image", content: image },
+    { name: "twitter:image:src", content: image },
   ];
   return {
     meta,
